@@ -1,0 +1,95 @@
+{
+  "created": "2026-10-19",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "source_words": 1100,
+      "script_words": 1904,
+      "script_clean_chars": 10116,
+      "paragraphs": 69,
+      "corrections": 10,
+      "notes": "Three corrections change what the script can ARGUE. (1) 'Like You': the draft said Jonghyun wrote it 'from the woman's side instead' because he 'sensed the listener was carrying a kind of guilt' - the sourcing says he wrote from the MALE LISTENER's perspective, guessing the feelings of the person he likes, and the guilt motive is invented. The draft then built later argument on top of it. Rewritten to the documented version, which carries the same thesis more sharply. (2) 'Breathe': the draft had Lee Hi asking Tablo for a comforting song and Tablo pulling a track 'out of the archives'. Neither is sourced and the song was COMMISSIONED - and the true story is far stronger, because Lee Hi did not know who wrote it until recording had begun, which removes his name from the test as well as his voice. (3) 'End of a Day', the album's lead single, is not a listener's story at all - he wrote it about his own feeling of coming home from work. Kept as a deliberate complication rather than smoothed over. Also: Story Op.1 dated to 17 Sept 2015 with the sourced 'not promoted on music shows' line that PROVES the draft's asserted lack of commercial upside; Base dated and its two number ones named; 'Juliette' corrected from co-written to written; the IU track dated to Oct 2013 as a composition credit; the departure dated to 2 April 2017 with the crew's fatigue comment attributed as reported speech rather than quoted; the foundation made concrete. See 01-factcheck.md."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Opus 5",
+      "duration_s": 764.2,
+      "duration_human": "12:44.2",
+      "billed_characters": 11016,
+      "chunks": 3,
+      "asr_similarity_raw": "96.88%",
+      "asr_similarity_adjusted": "99.97%",
+      "notes": "Four names probed before the render, none previously on the confirmed list: Lee Hi, Tablo, IU, WeFreaky. Three came back unambiguous. Lee Hi needed a second probe of its own and was settled by JUDGEMENT on a ko/en split - the en decode returned the identical 'Lee Hai' (correct vowel) for all four candidates, while the ko decode alone discriminated in favour of 'Ee Hi' (이하이, her actual Hangul); 'Ee Hi' was rejected deliberately because the only difference is the L-initial and dropping it diverges from the standard English rendering. Jonghyun kept as written, per the proven neighbourhood collapse in pronunciations.json - fifth video to ship it unrespelled, 9/9 in this ASR check. 42 diff hunks, all but one orthography; the one exception, MBC -> 'NBC', was re-isolated and is the collapse already adjudicated on 2026-10-02 as ordinary M/N nasal confusion. No tail artifact, which is worth noting because the three previous renders all had one. See verify-asr.txt."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Opus 5",
+      "scene_count": 77,
+      "scene_mode": "fixed-grid",
+      "step_s": 10,
+      "notes": "THE DEVICE is which way the letter travels, taken from the script's own one-way/reply distinction: a one-way picture is the host at the microphone with a row of listeners facing him and NO letter in the frame; a reply picture is the host and exactly one other figure with ONE letter between them. Both invariant sentences are asserted byte-identical, no scene may be both, and the audit proves the letter absent from every one-way and present in every reply - so the argument is readable with the sound off. THE LAMP is the only object that changes state and the audit proves it goes out in exactly one frame, scene 64, the window where he leaves the show. The first Blue Night video predates gen/ and has no clauses.py, so its objects cannot be compared block-for-block; instead the audit reads its cast.json directly and asserts the two cast colours survived the copy. Its three argument-carrying motifs (THE WALL, THE TRAINING RACK, THE ROOM) are undefined, so a scene reaching for one raises NameError. Three audit failures were real and fixed: six scenes drew paper with nothing else in the frame (the documented safety-refusal class), two scenes picked a background matching an object in them, and scene 76 collided with the pinned bookend background."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Gemini (browser)",
+      "generated": 77,
+      "expected": 77,
+      "verified_against_scene_text": 77,
+      "accounts": [
+        "account-a@example.com (u/0) - scenes 1-15, then capped at ~100 images",
+        "account-b@example.com (u/1) - scenes 16-62, then capped",
+        "account-c@example.com (u/2) - the 5 re-rolls plus scenes 56 and 63-77"
+      ],
+      "method": "Two methods, and the SECOND one is the keeper. Most of the set was made one fresh thread per scene (assert zero download buttons before the send, exactly one after), which is correct but costs a page load per frame, trips Google's 429 interstitial sooner, and leaves one chat per frame for the owner to delete by hand. Scenes 71-77 were then done in a SINGLE thread with the download button scoped to the last model-response turn - page.locator('model-response').last().locator('button[aria-label*=\"Download\"]') - which fixes the actual root cause (a GLOBAL button index drifting as a long thread virtualizes) without giving up long threads. All seven came back correct and distinct. Use the turn-scoped selector from now on; see docs/fixed-grid-mode.md.",
+      "regenerated_from_scratch": "YES, once. The first pass batched 8-12 scenes per thread and took the last download button each time. About twenty of the seventy-seven frames came back holding a NEIGHBOURING scene's picture, because a long Gemini thread virtualizes its conversation and the download-button list stops growing monotonically. Every mechanical check passed - correct size, no gaps, all hashes distinct, no cross-project contamination - because each file was a genuine, unique, correctly-styled render of the wrong scene. Only reading each frame against its own scene text found it. The whole set was deleted and regenerated.",
+      "blocking_defect": "The LETTER object inherited from projects/jonghyun-blue-night - a plain white folded sheet with nothing drawn on it - cannot be generated any more, although it shipped throughout that video's 80 frames in August 2026. Every scene containing it failed; every scene without it rendered first time; a minimal control ('one plain orange circle') rendered in 15s in the same session, ruling out the account and the service; and the sibling's BYTE-EXACT cast.json wording failed as well, ruling out this project's phrasing. Replaced by ENVELOPE, a closed envelope, which rendered in 10s on the first send. LETTER is still defined, still checked against the sibling's cast.json, and asserted used in NO scene.",
+      "prompt_defects_found_by_eye": "Two, both invisible to the generator's audit. (1) ENVELOPE carried no colour, so the frame drawing three of them produced one red, one blue and one ochre - the lamp's and the host's reserved colours. Pinned WHITE, deliberately a colour that is not on the free list so it can never collide with a background, and the audit now asserts every envelope in the doc is pinned. (2) Named figures kept taking a second reserved colour on their TROUSERS while their jackets stayed correct.",
+      "note_on_clause_drift": "The 61 existing frames were generated BEFORE the RES() trouser clause was strengthened, and were each verified by eye against the same constraints the old clause expressed. 03-scenes.md now carries the stronger wording, so the doc and those 61 prompts differ in that one clause.",
+      "dimensions": "1024x572",
+      "rerolls": "Five, all of them TROUSERS and all found by reading the frames rather than by any mechanical check: 21 a green jacket on an unnamed figure (green is not on the free list); 27 and 42 the host in DEEP TEAL trousers (the other singer's reserved colour); 41 the host in charcoal trousers (the company's colour); 43 a crowd row carrying both teal and coral. Jackets were correct every time. RES() now restates the closed free list AT the trouser instruction and says a named figure in a coloured jacket has pale neutral trousers every single time. All five re-rolls came back clean.",
+      "final_audit": "77/77, no gaps, every stem matched against 03-chunks.json, all 1024x572, all 77 MD5 hashes distinct, and zero hash collisions against every other project's images - the contamination check that the exo-cbx run showed is the only way to catch a cross-project leak. All 77 frames were additionally read by eye against their own scene text.",
+      "generations_spent": "~160 for 77 frames, against a normal ~85-90. The set was built twice: the first build used a global download index and mis-assigned about twenty frames, and was deleted rather than salvaged. Salvaging the ~25 frames that were both verified correct and envelope-free would have saved roughly 25 generations; a clean rebuild was judged worth more, and that call is part of why two accounts were exhausted."
+    },
+    "5_drive": {
+      "done": true,
+      "model": "Opus 5",
+      "account": "account-b@example.com (u/1)",
+      "folder_name": "Jonghyun's Songs Weren't Written For Fans. They Were Written Back.",
+      "folder_id": "1raERS-uuR07GnCKcWOHwI9jZmS6ssM3Q",
+      "parent_folder": "Kpop All Day images (1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC)",
+      "file_count": 88,
+      "file_breakdown": "77 frames + 11 project files, including 02-narration.mp3 (11.6 MB)",
+      "upload_list_source": "bin/upload_list.py walking the project directory, per the standing rule - never hand-built",
+      "duplicate_upload_caught": "Drive accepted 28_4-30.png TWICE, as two distinct file ids with identical size and timestamp, so the folder held 89 rows for 88 files. Drive permits same-name files, and the upload banner's own '88 uploads complete' did NOT reveal it - only harvesting the row list and counting duplicate NAMES did. One copy was moved to trash after confirming both were 475 KB. Worth knowing: a file-count check alone would have read 89 vs 88 as a surplus and a name-set check alone would have read it as correct; it takes counting names WITH multiplicity.",
+      "verification": "Independent harvest of the Drive folder's own row list, diffed against a fresh os.walk of the project directory rather than against the upload list that built it: 88 drive / 88 local, MISSING none, EXTRA none, no duplicate names. The mp3 was confirmed present by name and size, since that is the file that historically goes missing.",
+      "row_harvest_note": "The documented scrollTop-stepping harvest returned only 28 of 88 rows because the scroller element could not be identified from inside page.evaluate. What worked was driving the list from the Playwright side instead: click the first row to give the table keyboard focus, press PageUp repeatedly to force the true top, then PageDown in a loop collecting tr[data-id] until the set stops growing for four consecutive pages.",
+      "ownership_transfer": "Sent to the Drive owner (drive-owner@example.com). TWO STAGES ARE REQUIRED and the first one alone is not a transfer: the add-people panel's role picker offers no ownership option, so she was first shared as Editor via Send, and only then, with the share dialog REOPENED on her existing row, did the role dropdown expose 'Transfer ownership' -> 'Send Invitation'.",
+      "automation_note": "The role dropdown would not open from element.click() inside the iframe, nor from Playwright's own .click({force:true}) - aria-expanded stayed false and no menu rendered. It opened only on a real page.mouse.click() at the button's centre, computed by adding the button's bounding box to the iframe element's bounding box. Trusted pointer events at real coordinates are what this menu needs.",
+      "ownership_confirmation": "Confirmed independently, per the standing rule that the transfer dialog lies. The post-send 'Pending owner / Invitation sent' was NOT accepted. Escape, navigate to my-drive, navigate back to the parent folder, reopen Share from the row's context menu, and read the Drive owner's row again from the drivesharing iframe on that fresh load: still 'Editor / Pending owner', with account-b@example.com still listed as Owner, which is correct until she accepts."
+    }
+  },
+  "slug": "jonghyun-reply-songs",
+  "title": "Jonghyun's Songs Weren't Written For Fans. They Were Written Back.",
+  "source_received": "2026-10-19",
+  "scene_mode": "fixed-grid",
+  "repeat_subject": {
+    "is_repeat": true,
+    "axes": 1,
+    "note": "SECOND video built on Blue Night. Arrived with no indication it repeats anything, which is now the standing pattern for this channel's drafts.",
+    "closest_sibling": "projects/jonghyun-blue-night ('The K-pop Industry Wasn't Built to Hear This', shipped 2026-08-29, 80 frames) - same radio show, same song-writing corner, same start and end dates, same album.",
+    "distinction": "The shipped video uses Blue Night as evidence in an argument about the INDUSTRY'S MENTAL-HEALTH INFRASTRUCTURE and closes on KOCCA's 2021 guidelines, agency counselling and Q2 2025 revenue. This one asks why THE SONGS THEMSELVES are built differently - a one-way song writes a 'you' wide enough for millions, a reply song writes to one person who wrote first - and carries it on evidence the shipped video contains not a word of: 'Like You' and the letter behind it, 'U & I' and the diary line, the commercial shape of Story Op.1 against Base, the lead single that breaks the pattern, and Lee Hi's 'Breathe'.",
+    "deliberately_withheld": "The May 2017 Esquire interview and its depression quotes, the on-air 'including myself' quote, the 1,155 broadcast count (the shipped video's closing beat), KOCCA 2021, in-house counselling, the Q2 2025 revenue table, Skeleton Flower, Story Op.2. All checked and usable; all belong to the first video. See 00-source.md.",
+    "owner_decision_needed": "Whether a second Blue Night video should ship seven weeks after the first. Pipeline proceeded per the run-unattended rule; this is a programming call."
+  },
+  "branded_segments": {
+    "intro": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered.",
+    "signoff": "Let me know what you think in the comments. And if you want more stories about the decisions and systems shaping K-pop careers, subscribe to Kpop All Day.",
+    "note": "Fixed-grid mode gives the intro window (scene 7) and the sign-off windows (scenes 76-77) frames anyway, all drawn with no named cast, per docs/fixed-grid-mode.md."
+  },
+  "handling": "This subject died by suicide. The handling rules from projects/jonghyun-blue-night/01-factcheck.md are carried forward VERBATIM and are binding on script and scene doc; they are restated at the end of 01-factcheck.md and at the top of 03-scenes.md. Scene 15 is the window carrying that sentence and contains no figure at all, by design. The generator greps all 77 scenes for memorial and distress vocabulary and refuses to build if any appears."
+}

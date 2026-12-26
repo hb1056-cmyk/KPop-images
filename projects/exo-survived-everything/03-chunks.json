@@ -1,0 +1,630 @@
+{
+  "count": 52,
+  "runtime_s": 441.69,
+  "mode": "phrase-driven",
+  "branded": [
+    5,
+    31
+  ],
+  "frames": 50,
+  "phrases": [
+    {
+      "n": 1,
+      "start": 0.329,
+      "end": 14.56,
+      "frame": "00-00.png",
+      "tag": null,
+      "spoken_clean": "EXO lost three members in their first three years. Then they lost the market they were built for. Then they lost years of group activity to military service. Then a contract fight split the group in two."
+    },
+    {
+      "n": 2,
+      "start": 15.395,
+      "end": 24.32,
+      "frame": "00-15.png",
+      "tag": null,
+      "spoken_clean": "Any one of those has ended K-pop groups before. EXO went through all of them. And in two thousand twenty six, they came back anyway."
+    },
+    {
+      "n": 3,
+      "start": 24.939,
+      "end": 36.32,
+      "frame": "00-24.png",
+      "tag": null,
+      "spoken_clean": "Here's why, in one line. Lineups break. What survives is the thing fans actually belong to. And EXO built something their fans never stopped belonging to."
+    },
+    {
+      "n": 4,
+      "start": 36.979,
+      "end": 44.086,
+      "frame": "00-36.png",
+      "tag": null,
+      "spoken_clean": "There's one number from two thousand twenty six that proves it. By the end of the first half of this video, you'll know what it is."
+    },
+    {
+      "n": 5,
+      "start": 44.416,
+      "end": 50.486,
+      "frame": "00-44.png",
+      "tag": null,
+      "spoken_clean": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered."
+    },
+    {
+      "n": 6,
+      "start": 51.273,
+      "end": 56.486,
+      "frame": "00-51.png",
+      "tag": null,
+      "spoken_clean": "So what exactly should have ended EXO? It starts almost as soon as they debuted."
+    },
+    {
+      "n": 7,
+      "start": 57.326,
+      "end": 68.246,
+      "frame": "00-57.png",
+      "tag": null,
+      "spoken_clean": "EXO launched in two thousand twelve with twelve members, built as two halves. EXO-K performed in Korean. EXO-M performed the same songs in Mandarin."
+    },
+    {
+      "n": 8,
+      "start": 68.686,
+      "end": 73.686,
+      "frame": "01-08.png",
+      "tag": null,
+      "spoken_clean": "The plan was one group living in two of Asia's biggest markets at the same time."
+    },
+    {
+      "n": 9,
+      "start": 74.3,
+      "end": 86.01,
+      "frame": "01-14.png",
+      "tag": null,
+      "spoken_clean": "And it worked fast. In two thousand thirteen, their first album, XOXO, sold over a million copies, the first album to do that in Korea in twelve years."
+    },
+    {
+      "n": 10,
+      "start": 86.965,
+      "end": 96.41,
+      "frame": "01-26.png",
+      "tag": null,
+      "spoken_clean": "Then, in May of two thousand fourteen, Kris filed a lawsuit against SM Entertainment to end his contract. Luhan followed. Then Tao."
+    },
+    {
+      "n": 11,
+      "start": 96.581,
+      "end": 102.25,
+      "frame": "01-36.png",
+      "tag": null,
+      "spoken_clean": "Within about a year and a half, three of the members built to anchor EXO in China were gone."
+    },
+    {
+      "n": 12,
+      "start": 103.035,
+      "end": 109.53,
+      "frame": "01-43.png",
+      "tag": null,
+      "spoken_clean": "For most groups, losing a quarter of your members that early is the end. So why wasn't it for EXO?"
+    },
+    {
+      "n": 13,
+      "start": 110.139,
+      "end": 122.419,
+      "frame": "01-50.png",
+      "tag": null,
+      "spoken_clean": "Because of what happened next. Their two thousand fifteen album EXODUS sold over a million copies. So did EX'ACT in two thousand sixteen. Then The War in two thousand seventeen."
+    },
+    {
+      "n": 14,
+      "start": 122.846,
+      "end": 138.339,
+      "frame": "02-02.png",
+      "tag": null,
+      "spoken_clean": "EXO won Album of the Year at the Mnet Asian Music Awards five years in a row, from two thousand thirteen to two thousand seventeen, and that run helped them set a Guinness World Record for the most grand prizes won at the ceremony."
+    },
+    {
+      "n": 15,
+      "start": 139.124,
+      "end": 142.019,
+      "frame": "02-19.png",
+      "tag": null,
+      "spoken_clean": "The lineup got smaller. The group got bigger."
+    },
+    {
+      "n": 16,
+      "start": 142.468,
+      "end": 148.268,
+      "frame": "02-22.png",
+      "tag": null,
+      "spoken_clean": "But losing members was only the first threat. The second one had nothing to do with music."
+    },
+    {
+      "n": 17,
+      "start": 148.935,
+      "end": 159.388,
+      "frame": "02-28.png",
+      "tag": null,
+      "spoken_clean": "In two thousand sixteen, South Korea agreed to deploy THAAD, an American missile defense system, and Korean entertainment was effectively shut out of the Chinese market."
+    },
+    {
+      "n": 18,
+      "start": 159.681,
+      "end": 165.387,
+      "frame": "02-39.png",
+      "tag": null,
+      "spoken_clean": "EXO-M existed to win China. And that door was now closed for everyone."
+    },
+    {
+      "n": 19,
+      "start": 165.528,
+      "end": 171.149,
+      "frame": "02-45.png",
+      "tag": null,
+      "spoken_clean": "So EXO had lost members and their second home market. What could possibly be next?"
+    },
+    {
+      "n": 20,
+      "start": 172.338,
+      "end": 172.509,
+      "frame": "02-52.png",
+      "tag": null,
+      "spoken_clean": "Time."
+    },
+    {
+      "n": 21,
+      "start": 173.216,
+      "end": 185.069,
+      "frame": "02-53.png",
+      "tag": null,
+      "spoken_clean": "In two thousand nineteen, Xiumin and D.O. enlisted, starting EXO's long military era. One by one, the members left to serve. Group activity slowed for years."
+    },
+    {
+      "n": 22,
+      "start": 185.249,
+      "end": 191.869,
+      "frame": "03-05.png",
+      "tag": null,
+      "spoken_clean": "And the last member, Sehun, wasn't discharged until the twentieth of September, two thousand twenty five."
+    },
+    {
+      "n": 23,
+      "start": 192.731,
+      "end": 200.678,
+      "frame": "03-12.png",
+      "tag": null,
+      "spoken_clean": "Years without a full group is exactly when fandoms drift. New groups debut. Fans move on. So did EXO-L?"
+    },
+    {
+      "n": 24,
+      "start": 201.825,
+      "end": 207.718,
+      "frame": "03-21.png",
+      "tag": null,
+      "spoken_clean": "No. In two thousand twenty three, in the middle of the enlistment years, EXO released Exist."
+    },
+    {
+      "n": 25,
+      "start": 207.905,
+      "end": 217.638,
+      "frame": "03-27.png",
+      "tag": null,
+      "spoken_clean": "It sold over one point five six million copies in its first week, their best first week ever, and became their seventh million-selling album."
+    },
+    {
+      "n": 26,
+      "start": 218.405,
+      "end": 220.438,
+      "frame": "03-38.png",
+      "tag": null,
+      "spoken_clean": "Which brings us to the number I promised."
+    },
+    {
+      "n": 27,
+      "start": 220.9,
+      "end": 228.917,
+      "frame": "03-40.png",
+      "tag": null,
+      "spoken_clean": "In January of two thousand twenty six, EXO returned with their eighth studio album, Reverxe, and the lead single Crown."
+    },
+    {
+      "n": 28,
+      "start": 229.038,
+      "end": 237.638,
+      "frame": "03-49.png",
+      "tag": null,
+      "spoken_clean": "And on the twenty sixth of February, it passed one million in cumulative sales. That made it EXO's eighth million-selling album."
+    },
+    {
+      "n": 29,
+      "start": 238.531,
+      "end": 245.238,
+      "frame": "03-58.png",
+      "tag": null,
+      "spoken_clean": "Eight. Fourteen years after debut. After losing members, a market, and years of time."
+    },
+    {
+      "n": 30,
+      "start": 246.147,
+      "end": 252.598,
+      "frame": "04-06.png",
+      "tag": null,
+      "spoken_clean": "That's the answer. A lineup can break. But if fans belong to the group itself, the group keeps going."
+    },
+    {
+      "n": 31,
+      "start": 253.362,
+      "end": 260.118,
+      "frame": "04-13.png",
+      "tag": null,
+      "spoken_clean": "If you're an EXO-L, or you just found a new respect for this group, hit like. It helps more fans find this."
+    },
+    {
+      "n": 32,
+      "start": 260.298,
+      "end": 270.118,
+      "frame": "04-20.png",
+      "tag": null,
+      "spoken_clean": "And subscribe, because we're breaking down how K-pop's longest-lasting groups actually last. And this story has one more chapter that fans don't agree on."
+    },
+    {
+      "n": 33,
+      "start": 270.768,
+      "end": 274.678,
+      "frame": "04-30.png",
+      "tag": null,
+      "spoken_clean": "Because there was a fourth threat. And this one came from inside."
+    },
+    {
+      "n": 34,
+      "start": 275.451,
+      "end": 285.798,
+      "frame": "04-35.png",
+      "tag": null,
+      "spoken_clean": "In June of two thousand twenty three, just before Exist, Chen, Baekhyun, and Xiumin, the sub-unit known as CBX, moved to end their contracts with SM."
+    },
+    {
+      "n": 35,
+      "start": 286.038,
+      "end": 298.038,
+      "frame": "04-46.png",
+      "tag": null,
+      "spoken_clean": "They cited a lack of transparency in financial settlements and contracts they said ran far longer than the recommended seven years. Within weeks, both sides announced an amicable settlement."
+    },
+    {
+      "n": 36,
+      "start": 298.586,
+      "end": 311.558,
+      "frame": "04-58.png",
+      "tag": null,
+      "spoken_clean": "But it didn't stay settled. In two thousand twenty four, the two sides clashed again over the terms of that agreement. And by October of two thousand twenty five, SM had won most of the legal disputes that followed."
+    },
+    {
+      "n": 37,
+      "start": 312.233,
+      "end": 321.646,
+      "frame": "05-12.png",
+      "tag": null,
+      "spoken_clean": "So when EXO came back in two thousand twenty six, it was with six members: Suho, Chanyeol, D.O., Kai, Sehun, and Lay."
+    },
+    {
+      "n": 38,
+      "start": 322.4,
+      "end": 331.12,
+      "frame": "05-22.png",
+      "tag": null,
+      "spoken_clean": "Lay, who had been focused on activities in China for years, returned to the group. Chen, Baekhyun, and Xiumin sat out."
+    },
+    {
+      "n": 39,
+      "start": 331.645,
+      "end": 337.60499999999996,
+      "frame": "05-31.png",
+      "tag": null,
+      "spoken_clean": "And this is where the story gets complicated, because survival isn't the same as being unharmed."
+    },
+    {
+      "n": 40,
+      "start": 338.55699999999996,
+      "end": 348.092,
+      "frame": "05-38.png",
+      "tag": null,
+      "spoken_clean": "Reverxe sold about nine hundred and eight thousand copies in its first week. That's huge. But it's around forty two percent below Exist."
+    },
+    {
+      "n": 41,
+      "start": 348.37199999999996,
+      "end": 358.652,
+      "frame": "05-48.png",
+      "tag": null,
+      "spoken_clean": "And many fans felt the comeback wasn't complete without all nine. Both of those things can be true at once: EXO survived, and something was still missing."
+    },
+    {
+      "n": 42,
+      "start": 359.431,
+      "end": 362.092,
+      "frame": "05-59.png",
+      "tag": null,
+      "spoken_clean": "So why does the group keep going, even divided?"
+    },
+    {
+      "n": 43,
+      "start": 362.85699999999997,
+      "end": 370.414,
+      "frame": "06-02.png",
+      "tag": null,
+      "spoken_clean": "Because EXO stopped being one lineup a long time ago. Members now work with different agencies for their solo careers."
+    },
+    {
+      "n": 44,
+      "start": 370.854,
+      "end": 378.094,
+      "frame": "06-10.png",
+      "tag": null,
+      "spoken_clean": "D.O. moved to his own company, Company Soo Soo, in two thousand twenty three, and still returns for EXO."
+    },
+    {
+      "n": 45,
+      "start": 378.43399999999997,
+      "end": 384.33399999999995,
+      "frame": "06-18.png",
+      "tag": null,
+      "spoken_clean": "The group became something members come back to, not something a single contract holds together."
+    },
+    {
+      "n": 46,
+      "start": 384.94399999999996,
+      "end": 394.49399999999997,
+      "frame": "06-24.png",
+      "tag": null,
+      "spoken_clean": "And they're not the only SM group living like that. SHINee's members are also spread across different agencies, and SHINee still comes back as SHINee."
+    },
+    {
+      "n": 47,
+      "start": 394.774,
+      "end": 404.174,
+      "frame": "06-34.png",
+      "tag": null,
+      "spoken_clean": "For K-pop's longest-lasting groups, that seems to be the real secret: the group outlives any one company, and any one version of itself."
+    },
+    {
+      "n": 48,
+      "start": 404.953,
+      "end": 408.49399999999997,
+      "frame": "06-44.png",
+      "tag": null,
+      "spoken_clean": "So how did EXO survive everything that should have ended them?"
+    },
+    {
+      "n": 49,
+      "start": 408.643,
+      "end": 418.654,
+      "frame": "06-48.png",
+      "tag": null,
+      "spoken_clean": "They lost members, and the group got bigger. They lost China, and the fandom stayed global. They lost years to the military, and fans waited."
+    },
+    {
+      "n": 50,
+      "start": 418.99,
+      "end": 424.33399999999995,
+      "frame": "06-58.png",
+      "tag": null,
+      "spoken_clean": "They went through a split, and EXO-L still made Reverxe their eighth million-seller."
+    },
+    {
+      "n": 51,
+      "start": 424.83399999999995,
+      "end": 434.57399999999996,
+      "frame": "07-04.png",
+      "tag": null,
+      "spoken_clean": "EXO's slogan has always been \"We Are One.\" Fourteen years in, that's not really about the lineup anymore. It's about the people who never left."
+    },
+    {
+      "n": 52,
+      "start": 435.274,
+      "end": 441.45399999999995,
+      "frame": "07-15.png",
+      "tag": null,
+      "spoken_clean": "Now I want to hear from you. Which EXO era made you an EXO-L? Tell me in the comments."
+    }
+  ],
+  "windows": [
+    {
+      "n": 1,
+      "stem": "00-00"
+    },
+    {
+      "n": 2,
+      "stem": "00-15"
+    },
+    {
+      "n": 3,
+      "stem": "00-24"
+    },
+    {
+      "n": 4,
+      "stem": "00-36"
+    },
+    {
+      "n": 6,
+      "stem": "00-51"
+    },
+    {
+      "n": 7,
+      "stem": "00-57"
+    },
+    {
+      "n": 8,
+      "stem": "01-08"
+    },
+    {
+      "n": 9,
+      "stem": "01-14"
+    },
+    {
+      "n": 10,
+      "stem": "01-26"
+    },
+    {
+      "n": 11,
+      "stem": "01-36"
+    },
+    {
+      "n": 12,
+      "stem": "01-43"
+    },
+    {
+      "n": 13,
+      "stem": "01-50"
+    },
+    {
+      "n": 14,
+      "stem": "02-02"
+    },
+    {
+      "n": 15,
+      "stem": "02-19"
+    },
+    {
+      "n": 16,
+      "stem": "02-22"
+    },
+    {
+      "n": 17,
+      "stem": "02-28"
+    },
+    {
+      "n": 18,
+      "stem": "02-39"
+    },
+    {
+      "n": 19,
+      "stem": "02-45"
+    },
+    {
+      "n": 20,
+      "stem": "02-52"
+    },
+    {
+      "n": 21,
+      "stem": "02-53"
+    },
+    {
+      "n": 22,
+      "stem": "03-05"
+    },
+    {
+      "n": 23,
+      "stem": "03-12"
+    },
+    {
+      "n": 24,
+      "stem": "03-21"
+    },
+    {
+      "n": 25,
+      "stem": "03-27"
+    },
+    {
+      "n": 26,
+      "stem": "03-38"
+    },
+    {
+      "n": 27,
+      "stem": "03-40"
+    },
+    {
+      "n": 28,
+      "stem": "03-49"
+    },
+    {
+      "n": 29,
+      "stem": "03-58"
+    },
+    {
+      "n": 30,
+      "stem": "04-06"
+    },
+    {
+      "n": 32,
+      "stem": "04-20"
+    },
+    {
+      "n": 33,
+      "stem": "04-30"
+    },
+    {
+      "n": 34,
+      "stem": "04-35"
+    },
+    {
+      "n": 35,
+      "stem": "04-46"
+    },
+    {
+      "n": 36,
+      "stem": "04-58"
+    },
+    {
+      "n": 37,
+      "stem": "05-12"
+    },
+    {
+      "n": 38,
+      "stem": "05-22"
+    },
+    {
+      "n": 39,
+      "stem": "05-31"
+    },
+    {
+      "n": 40,
+      "stem": "05-38"
+    },
+    {
+      "n": 41,
+      "stem": "05-48"
+    },
+    {
+      "n": 42,
+      "stem": "05-59"
+    },
+    {
+      "n": 43,
+      "stem": "06-02"
+    },
+    {
+      "n": 44,
+      "stem": "06-10"
+    },
+    {
+      "n": 45,
+      "stem": "06-18"
+    },
+    {
+      "n": 46,
+      "stem": "06-24"
+    },
+    {
+      "n": 47,
+      "stem": "06-34"
+    },
+    {
+      "n": 48,
+      "stem": "06-44"
+    },
+    {
+      "n": 49,
+      "stem": "06-48"
+    },
+    {
+      "n": 50,
+      "stem": "06-58"
+    },
+    {
+      "n": 51,
+      "stem": "07-04"
+    },
+    {
+      "n": 52,
+      "stem": "07-15"
+    }
+  ]
+}

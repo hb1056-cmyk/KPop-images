@@ -1,0 +1,60 @@
+{
+ "video_title": "TWICE Still Sells Out Stadiums",
+ "created": "2026-12-21",
+ "style": "style-3",
+ "palette": "full-colour-storybook",
+ "voice_id": "B6fNWrPIxY0nyTY8X99N",
+ "model": "eleven_v3",
+ "stages": {
+  "1_script": {
+   "done": true,
+   "notes": "New TWICE script (tracker row 19, title 'Twice', no Script ID yet; 'KP-114' is an unconfirmed placeholder, not written to the sheet). Raw 1,663 words -> 00-source.md. Fact-checked fresh (01-factcheck.md): repeat-subject diff clean (no TWICE project). 14 corrections: 3 high (shows were 25/26/28 April not 'in a row'; Mina diagnosed LATER; invented lyric about Mina removed), 5 medium (unverified 'resting rest of 2026' cut; 'new companies'; 'solo concert'; 'separate but together' attribution; Jihyo statement), 6 low. Branded intro/CTA untouched. 2NE1 -> 'Two N E One' tagged-only. Title is the sheet title 'Twice' (working title, rename before Drive upload)."
+  },
+  "2_audio": {
+   "done": true,
+   "chars": 9893,
+   "duration_s": 667.44,
+   "chunks": 3,
+   "voice_id": "B6fNWrPIxY0nyTY8X99N",
+   "verify": "verify_asr 95.2% similarity (1694 script words vs 1679 decoded); 53 diff blocks all orthographic (numerals, k pop, Shinee->shiny, jung young spellings); no delete blocks, word deficit reconciles to numeral collapses; one extra 7-word ASR insert at 7:02 was a whisper stitch artefact, fresh-context reclip of 405-445s is clean. No TTS skip; no re-render.",
+   "pronunciation": "Probes probe-tw114-a..g: 2NE1 -> 'Two N E One' (plain read as '21'); Jihyo/Chaeyoung/Mina/Sana/Jeongyeon/Park Jin-young/JYP/TWICE/Feel Special plain (candidates round-tripped identically; ko decodes snap to commoner names - judgement calls recorded in pronunciations.json _confirmed_as_written)."
+  },
+  "3_scenes": {
+   "done": true,
+   "scene_count": 71,
+   "beats": 73,
+   "branded_skipped": [
+    8,
+    55
+   ],
+   "branded_note": "8 = channel intro, 55 = mid-script like/subscribe CTA; 73 (comment question) keeps a frame",
+   "scene_mode": "cut-point / phrase-driven",
+   "holds": "enforce_holds.py 16s cap (longest 15.7s)",
+   "reserved_colours": {
+    "DEEP INDIGO": "Jihyo",
+    "SCARLET RED": "Jeongyeon",
+    "WARM OCHRE": "Mina"
+   },
+   "count_table": "gen/scenes.py EXPECT_MEMBERS/EXPECT_OTHERS/EXPECT_CROWD (independent of bodies); audit gen/gen_scenes.py clean; gen/negtest.py 19/19 perturbations caught",
+   "readable_text_frames": 44,
+   "prompts": ".gemini-run/prompts-twice-still-sells-out-stadiums.json (gen/build_prompts.py)"
+  },
+  "3_images": {
+   "done": true,
+   "generated": 71,
+   "expected": 71,
+   "last_scene": "11-00",
+   "notes": "2026-12-24/25: all 71 frames generated first try on account-a@example.com (/u/0) in 8 fresh threads (10 per thread, first frame of each thread sent as a fresh scene); no errors, refusals, stalls or throttle (account-b@example.com /u/2 probed signed in, not needed); 0 regenerations; every thread deleted by exact id after its frames were on disk. Name-card frames (08-29 JEONGYEON/CHAEYOUNG/JIHYO, 08-48 CHAEYOUNG) were NOT refused. check_frames 71/71, 71 distinct md5. Read every frame against its prompt: nine in a row on 00-00, 03-50, 05-08, 05-46, 09-18 (circle), 10-49 - all nine, Jeongyeon scarlet 2nd / Jihyo indigo 5th / Mina ochre 8th where specified; all readable text spelled correctly (incl. NATIONAL STADIUM, SOFI STADIUM, THE STORY GOES ON, 2NE1, GFRIEND); counted objects right (10 candles, 10 stickers, 9 pencils, 9 islands, 7 cups, 5 bars). Couple/gender reads checked on 04-29, 08-29, 08-48, 09-18: bandmates, not couples. Accepted deviations: check_frames flagged beat 28 (04-29) WARM OCHRE MISSING - false flag, Mina's ochre jacket and ponytail are present by eye; 'faint' notes on beats 23/72 also fine by eye. 00-00: the NATIONAL STADIUM is cropped by the right frame edge (figures and banner intact). 09-18: ochre/plum figures slightly overlap at the left of the circle (still nine, hands joined)."
+  },
+  "4_drive": {
+   "done": true,
+   "folder_id": "1NRszVApjo14sXY5a_w61deVVNK5LdplW",
+   "uploaded": "2026-12-25",
+   "account": "drive-owner@example.com (/u/1)",
+   "parent": "Kpop All Day images (1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC)",
+   "files": 84,
+   "notes": "84 files (13 project + 71 frames) created and uploaded as drive-owner@example.com; parent checked first, no name collision. 84 rows harvested in list layout (harvest_twice.js), 84 distinct, diffed against an independent os.walk of the project dir: 0 missing, 0 extra, 0 duplicate names; all 84 rows owner 'me'; exactly one manifest.json; mp3 10,680,155 bytes local = 10.2 MB on Drive. manifest.json first uploaded with 3_images done, then replaced with this copy as a new version."
+  }
+ },
+ "script_id": "KP-114"
+}

@@ -1,0 +1,109 @@
+{
+  "slug": "rosabel",
+  "subproject": "Rosabel",
+  "title": "Tarnish-Free Jewelry",
+  "source_received": "2026-10-05",
+  "channel": "Rosabel (not Kpop All Day)",
+  "output_format": {
+    "aspect": "9:16 vertical",
+    "resolution": "1080x1920",
+    "destination": "Instagram Reels"
+  },
+  "style": {
+    "file": "styles/style-4.md",
+    "name": "Style 4 - Rosabel",
+    "rendering": "Ref A (2D flat cel-shaded)",
+    "refs": [
+      "refs/ref-a-2d-portrait.jpg",
+      "refs/ref-b-3d-chibi.jpg"
+    ],
+    "no_text_in_images": true
+  },
+  "scene_mode": "background-driven, host/insert split",
+  "repeat_subject": {
+    "is_repeat": false,
+    "siblings": [],
+    "note": "First Rosabel script. Subject log starts here; run the cross-project diff from script two onward."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "script_words": 110,
+      "corrections": 0,
+      "flags": 1,
+      "notes": "Editor asked to stick closely to the script and keep fact-checking light. Four load-bearing claims spot-checked and confirmed; wording left verbatim. One flag raised without changing the line: 'It won't turn your skin green' is slightly strong as an absolute, since 14k is ~41% alloy including copper. Only narration-side change is spelling out 14k/18k as 'fourteen karat'/'eighteen karat' for TTS."
+    },
+    "2_tts": {
+      "done": true,
+      "voice_id": "kF2XytjegyzOkKLFxpKX",
+      "voice_name": "Rosabel voice 1",
+      "voice_note": "Exact name match; account also holds 'rosabel test 2', 'Rosa', 'Rosa2' which were not used.",
+      "model": "eleven_v3",
+      "duration_s": 53.1,
+      "billed_characters": 833,
+      "chunks": 1,
+      "notes": "No pronunciation probes needed - no proper nouns or non-English terms in the script. Timed transcript verified line by line against 01-script.txt: all 16 lines present, both karat figures read correctly. 53.1s sits well inside the Reels limit."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Opus 5",
+      "scene_count": 13,
+      "scene_doc": "03-scenes.md (v2)",
+      "superseded": "03-scenes-draft1.md",
+      "notes": "Draft 1 (10 scenes) was rejected by the editor and is archived in images/draft-1/. It illustrated the narrator instead of the subject: ten near-identical bust portraits varying only in wall colour, with the jewelry incidental. v2 splits the set into 4 HOST frames (hook, turn, pivot, close) and 9 INSERT frames showing the jewelry itself, governed by a fixed insert recipe (same ring, same angle, same scale, flat field, no people) so the product shots read as one set."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Opus 5",
+      "frame_count": 13,
+      "output_dir": "images/draft-2",
+      "reused_from_draft1": [
+        "00-00.png",
+        "00-12.png",
+        "00-37.png"
+      ],
+      "accounts": {
+        "account-a@example.com (/u/0/)": "frames 01-04 of draft 2 plus all of draft 1; hit the image-generation limit mid-run",
+        "account-b@example.com (/u/1/)": "remaining frames; index discovered fresh this session, not assumed"
+      },
+      "rerolls": [
+        {
+          "scene": "00-04",
+          "reason": "rings rendered small, low in frame, with a drop shadow the recipe forbids",
+          "fix": "strengthened scale wording to 'two thirds of frame width, vertical centre' and added an explicit no-drop-shadow clause; rerolled so all nine inserts match"
+        },
+        {
+          "scene": "00-27",
+          "reason": "'looks a little dull over time' came back as a clean bright gold ring with no dulling visible - the beat was invisible",
+          "fix": "rewrote as an explicit bright-to-dull gradient across the band with 'strong, visible difference, not subtle'; clean on reroll"
+        },
+        {
+          "scene": "00-30",
+          "reason": "18k vs 14k rings came back with near-identical gold/grey proportions, so the comparison the line depends on did not read",
+          "fix": "specified explicit proportions (three-quarters gold vs half gold) and stated the difference was the entire point; clean on reroll"
+        }
+      ],
+      "notes": "Polling correction found: on these accounts the signed-in avatar is served from lh3.googleusercontent.com, not a blob URL, so the blob filter already excludes it and N must equal the scene number, NOT scene+1 as recorded for shinee-home-base. Using N=scene+1 made a completed frame look like a stall for two full poll cycles. Known remaining weakness: 00-30 reads as a flat donut chart, slightly more graphic than the dimensional rings around it."
+    },
+    "5_drive": {
+      "done": true,
+      "account_used": "account-b@example.com (/u/1/), discovered fresh this session",
+      "parent_folder": {
+        "id": "1uKeu_G6bAykOt8BALb-4sBcaV1P4UAgQ",
+        "name": "Rosabel images"
+      },
+      "folder_name": "Tarnish-Free Jewelry",
+      "folder_id": "1XBi4TqJwsKqdXYFXP1b-F19Y9ZFC6-QB",
+      "file_count": 22,
+      "contents": "9 project files (source, factcheck, both scripts, narration mp3, alignment, raw + clean timed transcripts, scene doc) + 13 frames",
+      "verification": "22/22 matched by name via virtualized-scroll harvest, 0 missing, 0 extra",
+      "ownership_transfer": {
+        "to": "drive-owner@example.com",
+        "method": "she had NO inherited access on this parent (unlike the Kpop All Day parent), so she was added as Editor and notified first, then Share -> role dropdown -> Transfer ownership -> Send Invitation",
+        "confirmed": "row reads 'Pending owner'; transfer completes when she accepts"
+      },
+      "notes": "Rosabel images parent is owned by account-b@example.com directly, not Shared-with-me, so none of the inherited-access behaviour from the Kpop parent applies. the Drive owner must be added explicitly on each new video subfolder before ownership can transfer."
+    }
+  }
+}

@@ -1,0 +1,873 @@
+{
+  "count": 72,
+  "runtime_s": 575.95,
+  "mode": "phrase-driven",
+  "branded": [
+    14
+  ],
+  "frames": 71,
+  "phrases": [
+    {
+      "n": 1,
+      "start": 0.2,
+      "end": 10.88,
+      "frame": "00-00.png",
+      "tag": null,
+      "spoken_clean": "SEVENTEEN is one of the biggest K-pop groups in the world. They have thirteen members. And in K-pop, a group that big almost always falls apart."
+    },
+    {
+      "n": 2,
+      "start": 11.728,
+      "end": 22.0,
+      "frame": "00-11.png",
+      "tag": null,
+      "spoken_clean": "Here's why. In a big group, there's only so much to go around. Each song only has so many lines. Each music video only has so much camera time."
+    },
+    {
+      "n": 3,
+      "start": 22.507,
+      "end": 29.84,
+      "frame": "00-22.png",
+      "tag": null,
+      "spoken_clean": "So some members end up with one line a song, standing at the edge of every shot, barely noticed."
+    },
+    {
+      "n": 4,
+      "start": 30.1,
+      "end": 35.84,
+      "frame": "00-30.png",
+      "tag": null,
+      "spoken_clean": "And when a member feels like they don't really matter, leaving starts to look like a good idea."
+    },
+    {
+      "n": 5,
+      "start": 36.52,
+      "end": 47.928,
+      "frame": "00-36.png",
+      "tag": null,
+      "spoken_clean": "Then there's the contract. In K-pop, an idol's first contract usually lasts seven years. When it ends, that's when members leave for solo careers or other companies."
+    },
+    {
+      "n": 6,
+      "start": 48.328,
+      "end": 53.688,
+      "frame": "00-48.png",
+      "tag": null,
+      "spoken_clean": "It happens so often that fans have a name for it: the seven-year curse."
+    },
+    {
+      "n": 7,
+      "start": 54.547,
+      "end": 63.768,
+      "frame": "00-54.png",
+      "tag": null,
+      "spoken_clean": "SEVENTEEN broke it. Twice. In two thousand twenty one, every single member signed to stay, a full year before they had to."
+    },
+    {
+      "n": 8,
+      "start": 64.148,
+      "end": 70.568,
+      "frame": "01-04.png",
+      "tag": null,
+      "spoken_clean": "And in two thousand twenty six they did it again, while part of the group was away doing military service."
+    },
+    {
+      "n": 9,
+      "start": 71.155,
+      "end": 74.408,
+      "frame": "01-11.png",
+      "tag": null,
+      "spoken_clean": "So how did a group this big never fall apart?"
+    },
+    {
+      "n": 10,
+      "start": 75.176,
+      "end": 87.768,
+      "frame": "01-15.png",
+      "tag": null,
+      "spoken_clean": "Here's the short answer. In SEVENTEEN, nobody is just standing there. The members write their own songs. They make their own dances. Every member has a real job inside the group."
+    },
+    {
+      "n": 11,
+      "start": 87.968,
+      "end": 91.608,
+      "frame": "01-27.png",
+      "tag": null,
+      "spoken_clean": "And it's really hard to walk away from something you helped build."
+    },
+    {
+      "n": 12,
+      "start": 92.156,
+      "end": 102.408,
+      "frame": "01-32.png",
+      "tag": null,
+      "spoken_clean": "But that creates a scary question. If the members make everything themselves, what happens when the two members who make the most are gone at the same time?"
+    },
+    {
+      "n": 13,
+      "start": 102.955,
+      "end": 106.648,
+      "frame": "01-42.png",
+      "tag": null,
+      "spoken_clean": "In September of two thousand twenty five, SEVENTEEN found out."
+    },
+    {
+      "n": 14,
+      "start": 107.178,
+      "end": 112.728,
+      "frame": "01-47.png",
+      "tag": null,
+      "spoken_clean": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered."
+    },
+    {
+      "n": 15,
+      "start": 113.4,
+      "end": 120.728,
+      "frame": "01-53.png",
+      "tag": null,
+      "spoken_clean": "Most people explain SEVENTEEN the easy way. They're best friends. Their fans are loyal. Their dancing is unreal."
+    },
+    {
+      "n": 16,
+      "start": 121.548,
+      "end": 131.368,
+      "frame": "02-01.png",
+      "tag": null,
+      "spoken_clean": "All true. But plenty of groups had close friends, loyal fans and great dancing, and still lost members the moment their contracts ended."
+    },
+    {
+      "n": 17,
+      "start": 132.056,
+      "end": 136.968,
+      "frame": "02-12.png",
+      "tag": null,
+      "spoken_clean": "What SEVENTEEN has is different. And you can see it from the very first day."
+    },
+    {
+      "n": 18,
+      "start": 137.576,
+      "end": 151.368,
+      "frame": "02-17.png",
+      "tag": null,
+      "spoken_clean": "When SEVENTEEN debuted in two thousand fifteen, almost nobody noticed. Their first album sold around sixteen hundred copies in its first week. Back when they were trainees, they sometimes performed for about thirty people."
+    },
+    {
+      "n": 19,
+      "start": 152.264,
+      "end": 160.888,
+      "frame": "02-32.png",
+      "tag": null,
+      "spoken_clean": "Most groups that start that small just disappear. SEVENTEEN had something most new groups don't. They could make their own music."
+    },
+    {
+      "n": 20,
+      "start": 161.572,
+      "end": 174.408,
+      "frame": "02-41.png",
+      "tag": null,
+      "spoken_clean": "Woozi, the member who writes and produces most of their songs, helped make every track on that first album. Hoshi, the member who creates their dances, choreographed their very first song, \"Adore U.\""
+    },
+    {
+      "n": 21,
+      "start": 175.026,
+      "end": 183.936,
+      "frame": "02-55.png",
+      "tag": null,
+      "spoken_clean": "And this wasn't some big plan from their company. The staff simply noticed the boys could already write songs and make dances, so they let them do it."
+    },
+    {
+      "n": 22,
+      "start": 184.752,
+      "end": 193.136,
+      "frame": "03-04.png",
+      "tag": null,
+      "spoken_clean": "That's the first piece. But two talented members can't keep a whole group together. The real secret is how the group is organized."
+    },
+    {
+      "n": 23,
+      "start": 193.829,
+      "end": 203.296,
+      "frame": "03-13.png",
+      "tag": null,
+      "spoken_clean": "SEVENTEEN splits itself into three smaller teams. A hip-hop team, a vocal team and a performance team. Each one has its own leader."
+    },
+    {
+      "n": 24,
+      "start": 203.836,
+      "end": 211.456,
+      "frame": "03-23.png",
+      "tag": null,
+      "spoken_clean": "S.Coups leads the hip-hop team, and the whole group. Woozi leads the vocal team. Hoshi leads the performance team."
+    },
+    {
+      "n": 25,
+      "start": 212.165,
+      "end": 226.501,
+      "frame": "03-32.png",
+      "tag": null,
+      "spoken_clean": "That's also where the name comes from, if you've ever wondered why a group with thirteen members is called SEVENTEEN. Fans do the math like this: thirteen members, plus three teams, plus one group, equals seventeen."
+    },
+    {
+      "n": 26,
+      "start": 227.087,
+      "end": 229.387,
+      "frame": "03-47.png",
+      "tag": null,
+      "spoken_clean": "But here's why the teams really matter."
+    },
+    {
+      "n": 27,
+      "start": 230.098,
+      "end": 241.947,
+      "frame": "03-50.png",
+      "tag": null,
+      "spoken_clean": "Remember the member stuck at the edge of the stage with one line? In SEVENTEEN, that member doesn't exist. Inside their small team, everyone has a clear role and real work to do."
+    },
+    {
+      "n": 28,
+      "start": 242.347,
+      "end": 252.187,
+      "frame": "04-02.png",
+      "tag": null,
+      "spoken_clean": "The rappers write their own verses. The performance team builds its own dances. And for the group's biggest songs, the members do the creative work together."
+    },
+    {
+      "n": 29,
+      "start": 252.971,
+      "end": 262.186,
+      "frame": "04-12.png",
+      "tag": null,
+      "spoken_clean": "Hoshi has explained how it often works. He describes the stage he can already see in his head. Then Woozi turns that picture into a full song."
+    },
+    {
+      "n": 30,
+      "start": 262.321,
+      "end": 263.628,
+      "frame": "04-22.png",
+      "tag": null,
+      "spoken_clean": "Think about what that means."
+    },
+    {
+      "n": 31,
+      "start": 264.095,
+      "end": 274.988,
+      "frame": "04-24.png",
+      "tag": null,
+      "spoken_clean": "If you only sing the song, a company can replace you. But if you wrote the verse, or made the dance, or helped shape the song, you're part of what makes SEVENTEEN, SEVENTEEN."
+    },
+    {
+      "n": 32,
+      "start": 275.205,
+      "end": 281.228,
+      "frame": "04-35.png",
+      "tag": null,
+      "spoken_clean": "Nobody can just swap you out. And you're not going to walk away from something you built yourself."
+    },
+    {
+      "n": 33,
+      "start": 281.855,
+      "end": 282.748,
+      "frame": "04-41.png",
+      "tag": null,
+      "spoken_clean": "So did it work?"
+    },
+    {
+      "n": 34,
+      "start": 283.423,
+      "end": 291.388,
+      "frame": "04-43.png",
+      "tag": null,
+      "spoken_clean": "All thirteen members renewed their contracts in July of two thousand twenty one, even though they weren't due to run out for another year."
+    },
+    {
+      "n": 35,
+      "start": 291.772,
+      "end": 296.348,
+      "frame": "04-51.png",
+      "tag": null,
+      "spoken_clean": "They said they were staying because they trusted each other and believed in what they'd built."
+    },
+    {
+      "n": 36,
+      "start": 297.11,
+      "end": 302.588,
+      "frame": "04-57.png",
+      "tag": null,
+      "spoken_clean": "That was six years in, a full year before the seven-year curse usually hits."
+    },
+    {
+      "n": 37,
+      "start": 303.133,
+      "end": 306.428,
+      "frame": "05-03.png",
+      "tag": null,
+      "spoken_clean": "And then SEVENTEEN had the biggest years of their career."
+    },
+    {
+      "n": 38,
+      "start": 307.099,
+      "end": 313.84,
+      "frame": "05-07.png",
+      "tag": null,
+      "spoken_clean": "In two thousand twenty three, their album FML sold over six million copies worldwide."
+    },
+    {
+      "n": 39,
+      "start": 314.09299999999996,
+      "end": 322.64,
+      "frame": "05-14.png",
+      "tag": null,
+      "spoken_clean": "Later that same year, their next album broke the record for the most copies a K-pop group had ever sold in its first week."
+    },
+    {
+      "n": 40,
+      "start": 322.91999999999996,
+      "end": 334.64,
+      "frame": "05-22.png",
+      "tag": null,
+      "spoken_clean": "And in two thousand twenty four, SEVENTEEN became the first K-pop group ever to perform on the main stage at Glastonbury, the most famous music festival in Britain."
+    },
+    {
+      "n": 41,
+      "start": 335.30199999999996,
+      "end": 343.52599999999995,
+      "frame": "05-35.png",
+      "tag": null,
+      "spoken_clean": "From sixteen hundred albums to the biggest stage in Britain. And they made it there with songs and dances they built themselves."
+    },
+    {
+      "n": 42,
+      "start": 344.216,
+      "end": 353.286,
+      "frame": "05-44.png",
+      "tag": null,
+      "spoken_clean": "But all of this leaned on two people more than anyone else. Woozi, who makes the music. And Hoshi, who makes the dances."
+    },
+    {
+      "n": 43,
+      "start": 353.971,
+      "end": 356.24699999999996,
+      "frame": "05-53.png",
+      "tag": null,
+      "spoken_clean": "So what happens when both of them are gone?"
+    },
+    {
+      "n": 44,
+      "start": 356.947,
+      "end": 369.92699999999996,
+      "frame": "05-56.png",
+      "tag": null,
+      "spoken_clean": "The first warning came in August of two thousand twenty three. S.Coups, the leader, tore a ligament in his knee and needed surgery. He was away for months, and the group kept performing without him."
+    },
+    {
+      "n": 45,
+      "start": 370.604,
+      "end": 375.686,
+      "frame": "06-10.png",
+      "tag": null,
+      "spoken_clean": "Then came the thing no Korean boy group gets to skip. Military service."
+    },
+    {
+      "n": 46,
+      "start": 375.827,
+      "end": 383.288,
+      "frame": "06-15.png",
+      "tag": null,
+      "spoken_clean": "Jeonghan went first, in September of two thousand twenty four. Wonwoo followed in April of two thousand twenty five."
+    },
+    {
+      "n": 47,
+      "start": 383.96799999999996,
+      "end": 390.168,
+      "frame": "06-23.png",
+      "tag": null,
+      "spoken_clean": "And then, in September of two thousand twenty five, Woozi and Hoshi enlisted one day apart."
+    },
+    {
+      "n": 48,
+      "start": 390.70799999999997,
+      "end": 398.96799999999996,
+      "frame": "06-30.png",
+      "tag": null,
+      "spoken_clean": "The man behind the music and the man behind the dances, both gone in the same week. This is the moment from the start of the video."
+    },
+    {
+      "n": 49,
+      "start": 399.51,
+      "end": 408.64799999999997,
+      "frame": "06-39.png",
+      "tag": null,
+      "spoken_clean": "If SEVENTEEN were a group their company had simply put together, this is where things would stall. No main producer. No main choreographer."
+    },
+    {
+      "n": 50,
+      "start": 409.128,
+      "end": 416.888,
+      "frame": "06-49.png",
+      "tag": null,
+      "spoken_clean": "A world tour that had started just two days earlier. And a lot of fans quietly wondering if this was the beginning of the end."
+    },
+    {
+      "n": 51,
+      "start": 417.573,
+      "end": 419.529,
+      "frame": "06-57.png",
+      "tag": null,
+      "spoken_clean": "So what did the rest of SEVENTEEN do?"
+    },
+    {
+      "n": 52,
+      "start": 420.193,
+      "end": 421.457,
+      "frame": "07-00.png",
+      "tag": null,
+      "spoken_clean": "They kept the tour going."
+    },
+    {
+      "n": 53,
+      "start": 422.049,
+      "end": 434.017,
+      "frame": "07-02.png",
+      "tag": null,
+      "spoken_clean": "With four members serving in the military, nine members took the tour to stadiums across Asia, from Hong Kong to Singapore to Bangkok to the Philippine Sports Stadium in Bulacan."
+    },
+    {
+      "n": 54,
+      "start": 434.417,
+      "end": 439.37699999999995,
+      "frame": "07-14.png",
+      "tag": null,
+      "spoken_clean": "The tour ended in Incheon, Korea, on April fifth, two thousand twenty six."
+    },
+    {
+      "n": 55,
+      "start": 439.84499999999997,
+      "end": 443.13699999999994,
+      "frame": "07-19.png",
+      "tag": null,
+      "spoken_clean": "And on that final night, S.Coups made an announcement."
+    },
+    {
+      "n": 56,
+      "start": 443.917,
+      "end": 447.784,
+      "frame": "07-23.png",
+      "tag": null,
+      "spoken_clean": "Every member had decided to renew their contract. Again."
+    },
+    {
+      "n": 57,
+      "start": 448.604,
+      "end": 459.224,
+      "frame": "07-28.png",
+      "tag": null,
+      "spoken_clean": "Not just the nine on stage. All thirteen, including the four who were away serving that night. S.Coups said they would keep rowing forward together, in the same boat."
+    },
+    {
+      "n": 58,
+      "start": 459.85299999999995,
+      "end": 470.58399999999995,
+      "frame": "07-39.png",
+      "tag": null,
+      "spoken_clean": "In July of two thousand twenty six, their company made it official. The members who weren't serving had signed. The ones in the military would sign once their service allowed it."
+    },
+    {
+      "n": 59,
+      "start": 470.904,
+      "end": 477.46399999999994,
+      "frame": "07-50.png",
+      "tag": null,
+      "spoken_clean": "The Korea Herald called it one of the first times in K-pop that an entire group renewed together twice."
+    },
+    {
+      "n": 60,
+      "start": 478.087,
+      "end": 482.504,
+      "frame": "07-58.png",
+      "tag": null,
+      "spoken_clean": "Think about when they did this. Not when everyone was together and things were easy."
+    },
+    {
+      "n": 61,
+      "start": 482.888,
+      "end": 493.544,
+      "frame": "08-02.png",
+      "tag": null,
+      "spoken_clean": "They signed when part of the group was missing, when their songwriter and their choreographer were both gone, and when nobody knew exactly when they'd all be on stage together again."
+    },
+    {
+      "n": 62,
+      "start": 494.164,
+      "end": 504.34399999999994,
+      "frame": "08-14.png",
+      "tag": null,
+      "spoken_clean": "And they signed knowing more members were about to leave. Within a few months, Vernon, DK, Mingyu, Seungkwan and Dino had all enlisted too."
+    },
+    {
+      "n": 63,
+      "start": 504.79699999999997,
+      "end": 510.024,
+      "frame": "08-24.png",
+      "tag": null,
+      "spoken_clean": "By the end of two thousand twenty six, more than half of SEVENTEEN was in the military."
+    },
+    {
+      "n": 64,
+      "start": 510.49399999999997,
+      "end": 512.264,
+      "frame": "08-30.png",
+      "tag": null,
+      "spoken_clean": "And the group is still standing."
+    },
+    {
+      "n": 65,
+      "start": 512.937,
+      "end": 514.67,
+      "frame": "08-32.png",
+      "tag": null,
+      "spoken_clean": "So why is SEVENTEEN great?"
+    },
+    {
+      "n": 66,
+      "start": 515.3199999999999,
+      "end": 525.31,
+      "frame": "08-35.png",
+      "tag": null,
+      "spoken_clean": "Because they turned the thing that should have broken them into their biggest strength. In most big groups, more members means smaller parts and more people feeling left out."
+    },
+    {
+      "n": 67,
+      "start": 525.63,
+      "end": 536.3499999999999,
+      "frame": "08-45.png",
+      "tag": null,
+      "spoken_clean": "In SEVENTEEN, more members meant more songwriters, more dance makers and more ideas. Everybody had a real job, so nobody felt like an extra."
+    },
+    {
+      "n": 68,
+      "start": 536.87,
+      "end": 541.55,
+      "frame": "08-56.png",
+      "tag": null,
+      "spoken_clean": "And when every member helped build the group, nobody wants to be the one who leaves it."
+    },
+    {
+      "n": 69,
+      "start": 542.163,
+      "end": 548.43,
+      "frame": "09-02.png",
+      "tag": null,
+      "spoken_clean": "It's not perfect. The group still leans heavily on a few people, and the real test is still ahead."
+    },
+    {
+      "n": 70,
+      "start": 548.622,
+      "end": 558.3499999999999,
+      "frame": "09-08.png",
+      "tag": null,
+      "spoken_clean": "When everyone comes home from the military, will SEVENTEEN sound and move the way they used to? Their company says it's already preparing for that day."
+    },
+    {
+      "n": 71,
+      "start": 558.9749999999999,
+      "end": 568.03,
+      "frame": "09-18.png",
+      "tag": null,
+      "spoken_clean": "But look at where they started. A debut almost nobody bought. Shows for thirty people. A group so big everyone expected it to break."
+    },
+    {
+      "n": 72,
+      "start": 568.948,
+      "end": 575.79,
+      "frame": "09-28.png",
+      "tag": null,
+      "spoken_clean": "Instead, SEVENTEEN built a group where nobody gets left behind. And that's exactly why nobody left."
+    }
+  ],
+  "windows": [
+    {
+      "n": 1,
+      "stem": "00-00"
+    },
+    {
+      "n": 2,
+      "stem": "00-11"
+    },
+    {
+      "n": 3,
+      "stem": "00-22"
+    },
+    {
+      "n": 4,
+      "stem": "00-30"
+    },
+    {
+      "n": 5,
+      "stem": "00-36"
+    },
+    {
+      "n": 6,
+      "stem": "00-48"
+    },
+    {
+      "n": 7,
+      "stem": "00-54"
+    },
+    {
+      "n": 8,
+      "stem": "01-04"
+    },
+    {
+      "n": 9,
+      "stem": "01-11"
+    },
+    {
+      "n": 10,
+      "stem": "01-15"
+    },
+    {
+      "n": 11,
+      "stem": "01-27"
+    },
+    {
+      "n": 12,
+      "stem": "01-32"
+    },
+    {
+      "n": 13,
+      "stem": "01-42"
+    },
+    {
+      "n": 15,
+      "stem": "01-53"
+    },
+    {
+      "n": 16,
+      "stem": "02-01"
+    },
+    {
+      "n": 17,
+      "stem": "02-12"
+    },
+    {
+      "n": 18,
+      "stem": "02-17"
+    },
+    {
+      "n": 19,
+      "stem": "02-32"
+    },
+    {
+      "n": 20,
+      "stem": "02-41"
+    },
+    {
+      "n": 21,
+      "stem": "02-55"
+    },
+    {
+      "n": 22,
+      "stem": "03-04"
+    },
+    {
+      "n": 23,
+      "stem": "03-13"
+    },
+    {
+      "n": 24,
+      "stem": "03-23"
+    },
+    {
+      "n": 25,
+      "stem": "03-32"
+    },
+    {
+      "n": 26,
+      "stem": "03-47"
+    },
+    {
+      "n": 27,
+      "stem": "03-50"
+    },
+    {
+      "n": 28,
+      "stem": "04-02"
+    },
+    {
+      "n": 29,
+      "stem": "04-12"
+    },
+    {
+      "n": 30,
+      "stem": "04-22"
+    },
+    {
+      "n": 31,
+      "stem": "04-24"
+    },
+    {
+      "n": 32,
+      "stem": "04-35"
+    },
+    {
+      "n": 33,
+      "stem": "04-41"
+    },
+    {
+      "n": 34,
+      "stem": "04-43"
+    },
+    {
+      "n": 35,
+      "stem": "04-51"
+    },
+    {
+      "n": 36,
+      "stem": "04-57"
+    },
+    {
+      "n": 37,
+      "stem": "05-03"
+    },
+    {
+      "n": 38,
+      "stem": "05-07"
+    },
+    {
+      "n": 39,
+      "stem": "05-14"
+    },
+    {
+      "n": 40,
+      "stem": "05-22"
+    },
+    {
+      "n": 41,
+      "stem": "05-35"
+    },
+    {
+      "n": 42,
+      "stem": "05-44"
+    },
+    {
+      "n": 43,
+      "stem": "05-53"
+    },
+    {
+      "n": 44,
+      "stem": "05-56"
+    },
+    {
+      "n": 45,
+      "stem": "06-10"
+    },
+    {
+      "n": 46,
+      "stem": "06-15"
+    },
+    {
+      "n": 47,
+      "stem": "06-23"
+    },
+    {
+      "n": 48,
+      "stem": "06-30"
+    },
+    {
+      "n": 49,
+      "stem": "06-39"
+    },
+    {
+      "n": 50,
+      "stem": "06-49"
+    },
+    {
+      "n": 51,
+      "stem": "06-57"
+    },
+    {
+      "n": 52,
+      "stem": "07-00"
+    },
+    {
+      "n": 53,
+      "stem": "07-02"
+    },
+    {
+      "n": 54,
+      "stem": "07-14"
+    },
+    {
+      "n": 55,
+      "stem": "07-19"
+    },
+    {
+      "n": 56,
+      "stem": "07-23"
+    },
+    {
+      "n": 57,
+      "stem": "07-28"
+    },
+    {
+      "n": 58,
+      "stem": "07-39"
+    },
+    {
+      "n": 59,
+      "stem": "07-50"
+    },
+    {
+      "n": 60,
+      "stem": "07-58"
+    },
+    {
+      "n": 61,
+      "stem": "08-02"
+    },
+    {
+      "n": 62,
+      "stem": "08-14"
+    },
+    {
+      "n": 63,
+      "stem": "08-24"
+    },
+    {
+      "n": 64,
+      "stem": "08-30"
+    },
+    {
+      "n": 65,
+      "stem": "08-32"
+    },
+    {
+      "n": 66,
+      "stem": "08-35"
+    },
+    {
+      "n": 67,
+      "stem": "08-45"
+    },
+    {
+      "n": 68,
+      "stem": "08-56"
+    },
+    {
+      "n": 69,
+      "stem": "09-02"
+    },
+    {
+      "n": 70,
+      "stem": "09-08"
+    },
+    {
+      "n": 71,
+      "stem": "09-18"
+    },
+    {
+      "n": 72,
+      "stem": "09-28"
+    }
+  ]
+}

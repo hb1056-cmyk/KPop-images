@@ -1,0 +1,65 @@
+{
+  "slug": "minho-shop-window",
+  "title": "Nineteen Years in the Window",
+  "source_received": "2026-10-27",
+  "created": "2026-10-27",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "scene_mode": "fixed-grid",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "repeat_subject": {
+    "is_repeat": true,
+    "minho_led_pass_number": 2,
+    "closest_sibling": "projects/minho-the-long-way-around (shipped 2026-10-02)",
+    "distinction": "long-way-around asks why Minho's SOLO TIMELINE looked unlike everyone else's and answers with the Ace/Base/Face/Voice/Chase puzzle set and a decade spent building a person before a record. This asks what the VISUAL POSITION actually is - why a music group has an official job for a face - and whether nineteen years in it is a trap. Different question, different unit, and the shop-window frame is nowhere in the sibling.",
+    "shared_evidence": "2010 acting debut, Flaming Charisma, the 2019 Marine Corps enlistment, and Make It Hot. All compressed to single lines here and used for a different purpose.",
+    "stage1_enforcement": "Never introduced although they fit: the puzzle set and every album title in it, the bookshelf quote, the Olympic Friends appointment, Call Back, Tempo, HYROX, Waiting for Waiting for Godot, To the Beautiful You, Hwarang, Jangsari, and the whole solo-debut-order argument.",
+    "stage3_enforcement": "TWO projects' motifs banned. shinee-grief-audit (shipped yesterday) owns VIEWFINDER - four disconnected corner brackets with a figure inside or outside them. This video also puts a figure in a frame, so they are separated by construction: the window is a COMPLETE closed rectangle with a sill, looked into rather than scored against, and the argument is accumulation. The audit greps every rendered scene for 'corner bracket'."
+  },
+  "branded_segments": {
+    "intro": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered.",
+    "signoff": "Let me know in the comments which idol you think proved they were more than their group's visual. And if you want more stories about the decisions and systems shaping K-pop careers, subscribe to Kpop All Day.",
+    "note": "The draft put a 'tell me in the comments' question in the BODY and then had no sign-off, which would have asked twice since the standard sign-off opens with that line. The question is folded into the sign-off instead. Scenes 6 and 67 are the branded windows, drawn generic with no named cast."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "script_words": 1557,
+      "paragraphs": 82,
+      "notes": "A good draft. ONE CLAIM CUT as unsupported: 'His fans are even called Flames.' Nothing supports it; SHINee's fandom is Shawol. The nickname Flaming Charisma is well attested and stays. CORRECTIONS: the lyric-writing credits start with The SHINee World, the first FULL-LENGTH album (Aug 2008), not the May debut mini Replay - the script says 'first full-length album, three months after the debut single', which is both accurate and a stronger point; the drama is titled Pianist, not The Pianist, a KBS2 drama special aired 27 Nov 2010; and the Best New Actor nomination is real and nameable - 2013 MBC Drama Awards, for Medical Top Team, a different drama from any the sibling uses. EVERYTHING ELSE VERIFIED, including the whole hook: Korea Times (14 Sep 2026) reports Minho performing Make it hot on SBS Inkigayo in a voluminous fur jacket with no shirt, under a headline that itself says '19 years into SHINee career'. The flame hand gesture in the choreography is confirmed, which matters because it is the hinge of the draft's best argument - that the comeback sells the nickname rather than the face. Seoul Collection F/W 08-09 for Ha Sang-baek in March 2008, two months before the 22 May debut, is confirmed and datable. A NUANCE DELIBERATELY NOT UPGRADED: English reference sources list Minho as main rapper and sub vocalist; 'visual' appears on FAN profiles, not in an official SM designation. The draft attributes it that way and the script keeps it there, which is both accurate and better for the argument, since the video is about a label the audience applies. The script also does not claim he pursued acting, lyrics or the Marines in order to escape the label - the draft's own hedge is kept and strengthened."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Opus 5",
+      "duration_s": 667.28,
+      "duration_human": "11:07.3",
+      "billed_characters": 9563,
+      "chunks": 3,
+      "asr_similarity": "97.3%",
+      "notes": "The cleanest render in a while. Zero delete blocks, so nothing was skipped; the decoded count is 10 words ABOVE the script, the opposite of what a dropped phrase looks like. One span looped at 344s and was re-cut automatically with no content discarded - the bug fixed on the previous project. Probed Inkigayo and Medical Top Team; both clean as written. No glossary respelling is triggered by this script at all, which is a first."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Opus 5",
+      "scene_count": 67,
+      "scene_mode": "fixed-grid",
+      "step_s": 10,
+      "notes": "Device is THE SHOP WINDOW, the script's own metaphor, and the argument is ACCUMULATION: the window starts holding the figure and nothing else and ends holding him plus three things he put there - lyrics, a blank screen, a flame. 34 window frames, 23 occupied, running 0 to 3. THE AUDIT ENFORCES THE ORDER: it walks the occupied frames in sequence and refuses to build if the count ever FALLS, if the first occupied window is not empty-handed, if the last is not full, or if a full window appears before the turn at scene 48. A frame showing all three early would state the opposite of the script and nothing in the prompt text would look wrong. Two frames set two windows side by side so the before and after exist in one image. Minho is SCARLET RED, inherited from minho-the-long-way-around which re-cast him for a stated reason (on-theme for Flaming Charisma); the audit reads that project's scene doc to confirm. RES/NOCAST rewritten rather than inherited, since the sibling's hardcode a five-member cast none of whom appear here. ALL 15 AUDITS NEGATIVE-TESTED, AND THE TESTING FOUND A REAL GAP: the flame-colour-on-a-garment check only ran on scenes that already contained the FLAME constant, so a burnt-orange jacket in a frame with no flame passed straight through. Now every scene is checked, and burnt orange is additionally required to belong to the flame and nothing else. Two other test failures were bad expectations rather than bugs."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Opus 5",
+      "frame_count": 67,
+      "generated": "2026-10-28",
+      "accounts": "Frames 1-41 on the Workspace account (account-a@example.com). It hit the daily image wall at 41 - well short of the usual 100, because the account had already generated images earlier that day. Frames 42-67 ran on the personal account (account-b@example.com) at the index discovered this session, with the user's explicit approval; the style matched with no prompt adjustment, as on three previous sets.",
+      "notes": "67 of 67 verified by bin/check_frames.py: zero mismatches, zero inconclusive. The clean result was itself negative-tested by swapping frames 1 and 9, which produced exactly the two expected flags (MISSING SCARLET RED on 1, UNEXPECTED SCARLET RED on 9) and cleared again on restore. Scene 48 - the turn the audit demanded - renders the first full window: sheet, blank screen and flame together. Scenes 55 and 58 correctly show a generic figure rather than the scarlet lead, which is what their scene text asks for. Six scenes needed a resend (7, 38 twice, 45, 50, 54 twice, 63); all came back clean with the ORIGINAL wording in a fresh thread, so no prompt was ever rewritten. Every Gemini thread was deleted after its frames were confirmed on disk."
+    },
+    "5_drive": {
+      "done": false,
+      "blocked_by": "the user is switching Google accounts",
+      "plan": "CHANGED FOR THIS PROJECT at the user's request on 2026-10-28: do NOT upload to the Workspace account and transfer ownership. The user is logging in as drive-owner@example.com and the folder plus all 78 files are to be uploaded directly into that Drive, so there is no ownership transfer stage at all. Waiting on the user to confirm the account is live in the browser."
+    }
+  }
+}

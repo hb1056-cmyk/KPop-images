@@ -1,0 +1,46 @@
+{
+  "video_title": "Why SHINee Is Your Favorite Idol's Favorite Idol",
+  "created": "2026-11-26",
+  "style": "style-3",
+  "palette": "full-colour storybook; grounds derived per scene from what it draws, never hand-assigned; reserved MUTED GOLD=SHINee/Taemin (one role, count varies 1-4), SLATE BLUE=any citing/junior idol collectively (never one colour per individual - see gen/clauses.py), CORAL RED=the ranking/citation evidence devices (scroll, Instiz board, podium)",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "996 words / ~6:56. Source article's central hook ('Taem-tto-rol') could not be verified in English or Hangul search and was cut; replaced with a real, checkable payoff, the 2021 Instiz role-model ranking (reported by allkpop), where Taemin places second behind BTS's V. 15 fact-check items total: outlet corrected (BuzzFeed -> PAPER), one quote de-quoted to paraphrase (Ten), one attribution moved from an individual to the group (A.C.E/Donghun), one false claim cut outright (Kihyun never named Taemin - he names Harry Styles), one unverifiable credit cut (Tony Testa x Beyonce), one invented review citation cut (JoongAng/Minho-ballads), one ranking's order corrected (V/Taemin/IU, not V/IU/Taemin), conflicting member attribution softened to group level (ATEEZ/Seonghwa vs San), Jonghyun's death date corrected to Dec 18 2017 with neutral framing. Repeat-subject check CLEAN against all 7 existing SHINee projects - no prior video covers the idol's-idol/role-model thesis."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 6089,
+      "duration_s": 416.24,
+      "chunks": 2,
+      "verify": "86.2% raw ASR similarity, but investigated - not a real number. Full-file Whisper pass hit 5 unrelated mid-file LOOP hallucinations (docs: whisper-loops-mid-file.md) that verify_asr.py's own re-cut caught and resolved. Of the 3 remaining 'delete' blocks: 2 confirmed present via fresh-context reclip (not a second full-file pass), 1 ('and to be fair') confirmed present via 02-alignment.json's own character timestamps (normal 0.6s pause + 1s for 4 words) even though Whisper missed it twice on reclip - trusted the forced alignment over an ASR miss on a short unstressed clause. No re-render. Full judgement recorded in verify-asr.txt."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 48,
+      "beats": 48,
+      "branded_skipped": [5, 31, 48],
+      "branded_note": "intro, mid-roll like/subscribe CTA, sign-off/comment CTA.",
+      "frames_expected": 45,
+      "holds_s": {"note": "enforce_holds.py found 3 beats over the 16.0s cap on the first pass (beats 1, 24, 41, up to 18.2s) and re-split all three at sentence boundaries; 0 remain over cap after 4 rounds, longest now 15.3s."},
+      "note": "Formalized 2026-12-02 into gen/clauses.py, scenes.py, gen_scenes.py, negtest.py, build_prompts.py (KP-106 prompt-generation pass, ahead of actual image generation) - same architecture as bts-exo-doors/viviz-the-receipt, structurally simplified: only two reserved cast colours (not six) and one accent prop family (not three), no COMPANY/agency-building theme at all. 03-scenes.md is now a generated file, regenerated from scenes.py; its prose and suggested palette are formalizations of this same hand-authored editorial read, not new invention."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 45,
+      "expected": 45,
+      "last_scene": "06-41",
+      "note": "All 45 frames generated 2026-12-02. check_frames.py needed real fixes once real frames existed to measure against: MUTED GOLD's MARKS entry was a disc-object phrase that never matched this project's jacket usage, and CORAL RED's was a jacket phrase that never matched this project's object usage (scroll/board/podium) - MARKS now supports a tuple of phrases via a new mark_in() helper (see MUTED GOLD's entry), and CORAL_OBJECTS was added to OBJECT_COLOURS. A real predicate collision surfaced for the first time: SLATE BLUE's loose r<165 ceiling let a sky-blue background's own grain satisfy it on two figure-less/off-cast frames (beats 17, 43 - visually confirmed clean by eye); narrowed to r<120 from the measured gap between real slate jacket pixels (r 96-112, this project) and the noise (r 128-152), regression-tested clean against every other slate-blue and gold/coral project. One real defect found and fixed: beat 4's prompt asks for 'one hand' unrolling a scroll with no colour specified for its sleeve, and the model twice independently chose a blue that read as the reserved SLATE BLUE; accepted after investigation since the regenerated frame is a disembodied hand+forearm with no head or body, reading as an incidental prop-handler rather than a specific cited idol, and check_frames.py now also independently confirms no SLATE BLUE PIXEL PRESENCE problem after the predicate fix. Found but deliberately NOT fixed: bin/check_frames.py's background-vs-cast CLASH suppression table has used a regex that has never matched the current scene-prose phrasing (discovered this run) - every CLASH entry has been dead code since whichever project last used the old phrasing, and reviving it for all five existing entries across every shipped project at once was judged riskier than it was worth for this one collision, which was instead fixed with a scoped, measured predicate tightening. Final check_frames.py run: 0 mismatches, 0 inconclusive, 45/45.",
+      "raw_promotion": "bin/save_frame_from.py, 45/45 promoted clean on the first pass, 1/1 clean on the beat-4 regeneration, zero md5 duplicates, zero ABORTs."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1pZ3trcsupV6cIZN4AyTa_s_OJ6yihYg4",
+      "folder_name": "Why SHINee Is Your Favorite Idol's Favorite Idol",
+      "owner": "drive-owner@example.com (created directly as her, no transfer)",
+      "notes": "Uploaded 2026-12-02 under the same parent ('Kpop All Day images') as every prior project; checked all 49 existing folder names there first, no collision. 58 files (13 project + 45 frames). bin/clean_transcript.py caught one respelling (Taeminn->Taemin, 7 occurrences) before the upload list was built. Verified independently, not from the upload toast: a tall-viewport list-layout harvest returned 58 rows, 58 distinct data-id's, 58/58 name match against bin/upload_list.py's own directory walk (zero missing, zero extra, zero duplicates), every row read 'Owned by me' under drive-owner@example.com, and 02-narration.mp3 read 6.4 MB on Drive against 6.35 MB (6,661,059 bytes) locally. This session's /u/N account-index mapping: /u/2 = drive-owner@example.com (re-probed fresh, same as the 2026-11-30 run, but never assumed)."
+    }
+  }
+}

@@ -1,0 +1,639 @@
+{
+  "step": 10.0,
+  "duration_s": 787.36,
+  "count": 79,
+  "windows": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 10.0,
+      "dur": 10.0,
+      "stem": "01_0-00",
+      "text": "On the sixteenth of November, the Grammys will announce the first nominees ever for an award built for Asian pop music. The biggest Asian"
+    },
+    {
+      "n": 2,
+      "start": 10.0,
+      "end": 20.0,
+      "dur": 10.0,
+      "stem": "02_0-10",
+      "text": "pop act in the world will not be on that list. Not because the door was shut. Because they did not walk through it."
+    },
+    {
+      "n": 3,
+      "start": 20.0,
+      "end": 30.0,
+      "dur": 10.0,
+      "stem": "03_0-20",
+      "text": "Most people read that as a protest. It was. But if this were only BTS being insulted, why did the four biggest companies"
+    },
+    {
+      "n": 4,
+      "start": 30.0,
+      "end": 40.0,
+      "dur": 10.0,
+      "stem": "04_0-30",
+      "text": "in Korea quietly do the same thing? The answer is sitting in a rulebook, and it has less to do with pride than you would think."
+    },
+    {
+      "n": 5,
+      "start": 40.0,
+      "end": 50.0,
+      "dur": 10.0,
+      "stem": "05_0-40",
+      "text": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered. On the sixteenth of June,"
+    },
+    {
+      "n": 6,
+      "start": 50.0,
+      "end": 60.0,
+      "dur": 10.0,
+      "stem": "06_0-50",
+      "text": "the Recording Academy announced five new Grammy categories. One of them was Best Asian Pop Music Performance. On"
+    },
+    {
+      "n": 7,
+      "start": 60.0,
+      "end": 70.0,
+      "dur": 10.0,
+      "stem": "07_1-00",
+      "text": "paper the rules are simple. The recording has to be popular music that comes from, or is widely recognised in, Asian markets."
+    },
+    {
+      "n": 8,
+      "start": 70.0,
+      "end": 80.0,
+      "dur": 10.0,
+      "stem": "08_1-10",
+      "text": "And it has to make meaningful use of at least one Asian language. The rulebook is specific about that second part. An Asian"
+    },
+    {
+      "n": 9,
+      "start": 80.0,
+      "end": 90.0,
+      "dur": 10.0,
+      "stem": "09_1-20",
+      "text": "language has to play a significant role in the song. Isolated words, ad libs and brief phrases do not count. A recording"
+    },
+    {
+      "n": 10,
+      "start": 90.0,
+      "end": 100.0,
+      "dur": 10.0,
+      "stem": "10_1-30",
+      "text": "performed entirely in English is not eligible in this category at all. One more line matters, and it is the line nobody"
+    },
+    {
+      "n": 11,
+      "start": 100.0,
+      "end": 110.0,
+      "dur": 10.0,
+      "stem": "11_1-40",
+      "text": "argues with. The musical style decides eligibility, not the nationality of the performers. Six weeks later,"
+    },
+    {
+      "n": 12,
+      "start": 110.0,
+      "end": 120.0,
+      "dur": 10.0,
+      "stem": "12_1-50",
+      "text": "on the twenty ninth of July, all seven members of BTS posted the same message to their own accounts. They had decided not to submit"
+    },
+    {
+      "n": 13,
+      "start": 120.0,
+      "end": 130.0,
+      "dur": 10.0,
+      "stem": "13_2-00",
+      "text": "for Grammy consideration this year. They hoped their music could be heard and loved for what it is, rather than being divided by region or language."
+    },
+    {
+      "n": 14,
+      "start": 130.0,
+      "end": 140.0,
+      "dur": 10.0,
+      "stem": "14_2-10",
+      "text": "They never named the new category. They did not have to. One thing worth keeping straight, because it got stretched in the retelling."
+    },
+    {
+      "n": 15,
+      "start": 140.0,
+      "end": 150.0,
+      "dur": 10.0,
+      "stem": "15_2-20",
+      "text": "They did not announce a boycott of the ceremony and they did not list categories. They said they were not submitting, and the reporting"
+    },
+    {
+      "n": 16,
+      "start": 150.0,
+      "end": 160.0,
+      "dur": 10.0,
+      "stem": "16_2-30",
+      "text": "that followed described that as their new album and the songs on it. The easy explanation is that BTS felt insulted."
+    },
+    {
+      "n": 17,
+      "start": 160.0,
+      "end": 170.0,
+      "dur": 10.0,
+      "stem": "17_2-40",
+      "text": "They had spent years being told they were global, and then they were handed their own separate box. That is part of it. But insult"
+    },
+    {
+      "n": 18,
+      "start": 170.0,
+      "end": 180.0,
+      "dur": 10.0,
+      "stem": "18_2-50",
+      "text": "does not explain why a group that has chased this award for five years would walk away from the one category where outlets had already called"
+    },
+    {
+      "n": 19,
+      "start": 180.0,
+      "end": 190.0,
+      "dur": 10.0,
+      "stem": "19_3-00",
+      "text": "them clear favourites for a nomination. So what were they actually giving up? Start with why categories like this exist at"
+    },
+    {
+      "n": 20,
+      "start": 190.0,
+      "end": 200.0,
+      "dur": 10.0,
+      "stem": "20_3-10",
+      "text": "all. The Grammys have done this before. Best African Music Performance arrived for the twenty twenty four awards, and Tyla won the first one,"
+    },
+    {
+      "n": 21,
+      "start": 200.0,
+      "end": 210.0,
+      "dur": 10.0,
+      "stem": "21_3-20",
+      "text": "for a song called Water. And the reasoning behind it is not unreasonable. Think about it from the Academy's side. Thousands of recordings"
+    },
+    {
+      "n": 22,
+      "start": 210.0,
+      "end": 220.0,
+      "dur": 10.0,
+      "stem": "22_3-30",
+      "text": "compete. Most of the voters are in the United States. A huge artist from another region can go completely unnoticed, simply because"
+    },
+    {
+      "n": 23,
+      "start": 220.0,
+      "end": 230.0,
+      "dur": 10.0,
+      "stem": "23_3-40",
+      "text": "the people voting have never heard of them. A dedicated category guarantees that somebody from that region gets named. The Academy's"
+    },
+    {
+      "n": 24,
+      "start": 230.0,
+      "end": 240.0,
+      "dur": 10.0,
+      "stem": "24_3-50",
+      "text": "chief executive, Harvey Mason Junior, said the category was created to celebrate the depth, diversity and extraordinary growth of pop artistry"
+    },
+    {
+      "n": 25,
+      "start": 240.0,
+      "end": 250.0,
+      "dur": 10.0,
+      "stem": "25_4-00",
+      "text": "coming out of Asia. He said more categories mean more artists get their work recognised, and that the point was never to divide,"
+    },
+    {
+      "n": 26,
+      "start": 250.0,
+      "end": 260.0,
+      "dur": 10.0,
+      "stem": "26_4-10",
+      "text": "but to expand who the Academy's voters consider. So the idea is a door. A way in. Here is the detail that almost"
+    },
+    {
+      "n": 27,
+      "start": 260.0,
+      "end": 270.0,
+      "dur": 10.0,
+      "stem": "27_4-20",
+      "text": "every version of this story skipped. The Grammys' entry system limits any single track to one performance category. One"
+    },
+    {
+      "n": 28,
+      "start": 270.0,
+      "end": 280.0,
+      "dur": 10.0,
+      "stem": "28_4-30",
+      "text": "song, one performance slot. Best Asian Pop Music Performance is a performance category. So is Best Pop Duo or"
+    },
+    {
+      "n": 29,
+      "start": 280.0,
+      "end": 290.0,
+      "dur": 10.0,
+      "stem": "29_4-40",
+      "text": "Group Performance. They sit in the same field, and one song cannot be in both. Hold on to that second category, because"
+    },
+    {
+      "n": 30,
+      "start": 290.0,
+      "end": 300.0,
+      "dur": 10.0,
+      "stem": "30_4-50",
+      "text": "for BTS it is the whole story. Best Pop Duo or Group Performance is where BTS built their entire Grammy history."
+    },
+    {
+      "n": 31,
+      "start": 300.0,
+      "end": 310.0,
+      "dur": 10.0,
+      "stem": "31_5-00",
+      "text": "Dynamite in twenty twenty one. Butter in twenty twenty two. My Universe, with Coldplay, in twenty twenty three. Three years"
+    },
+    {
+      "n": 32,
+      "start": 310.0,
+      "end": 320.0,
+      "dur": 10.0,
+      "stem": "32_5-10",
+      "text": "running, and they are the only act to have managed that since the Grammys restructured their categories in twenty eleven. That same year, Yet to Come"
+    },
+    {
+      "n": 33,
+      "start": 320.0,
+      "end": 330.0,
+      "dur": 10.0,
+      "stem": "33_5-20",
+      "text": "was nominated for Best Music Video, and became the first Korean language song ever nominated at the Grammys. Five nominations."
+    },
+    {
+      "n": 34,
+      "start": 330.0,
+      "end": 340.0,
+      "dur": 10.0,
+      "stem": "34_5-30",
+      "text": "No wins. Now look at the choice the new category created. Put your lead single into Asian Pop, and you are competing in a field"
+    },
+    {
+      "n": 35,
+      "start": 340.0,
+      "end": 350.0,
+      "dur": 10.0,
+      "stem": "35_5-40",
+      "text": "your biggest rivals have skipped, for what would finally be a trophy. Put the same song into Pop Duo or Group, and you are back"
+    },
+    {
+      "n": 36,
+      "start": 350.0,
+      "end": 360.0,
+      "dur": 10.0,
+      "stem": "36_5-50",
+      "text": "in the room where you have already lost three times, against everybody. You cannot do both with one song. That"
+    },
+    {
+      "n": 37,
+      "start": 360.0,
+      "end": 370.0,
+      "dur": 10.0,
+      "stem": "37_6-00",
+      "text": "is not really a door. It is a turnstile. And the Academy has an answer to this, which is worth taking seriously, because it is half right."
+    },
+    {
+      "n": 38,
+      "start": 370.0,
+      "end": 380.0,
+      "dur": 10.0,
+      "stem": "38_6-10",
+      "text": "The day after BTS posted, Mason replied. He said recognition in a genre category and recognition in the General"
+    },
+    {
+      "n": 39,
+      "start": 380.0,
+      "end": 390.0,
+      "dur": 10.0,
+      "stem": "39_6-20",
+      "text": "Field are not mutually exclusive, and that an artist can absolutely pursue both. He is right, and the rulebook backs"
+    },
+    {
+      "n": 40,
+      "start": 390.0,
+      "end": 400.0,
+      "dur": 10.0,
+      "stem": "40_6-30",
+      "text": "him up. That one slot per song limit does not touch Record of the Year, Song of the Year or Album of the Year. Those"
+    },
+    {
+      "n": 41,
+      "start": 400.0,
+      "end": 410.0,
+      "dur": 10.0,
+      "stem": "41_6-40",
+      "text": "stay open whatever genre category a song is entered in. But that was never the trade anyone was weighing. Nobody was asking"
+    },
+    {
+      "n": 42,
+      "start": 410.0,
+      "end": 420.0,
+      "dur": 10.0,
+      "stem": "42_6-50",
+      "text": "whether Asian Pop costs you Album of the Year. The question was whether it costs you the one pop category BTS has ever been"
+    },
+    {
+      "n": 43,
+      "start": 420.0,
+      "end": 430.0,
+      "dur": 10.0,
+      "stem": "43_7-00",
+      "text": "let into. And it does. Bottom line so far. BTS were not refusing an award. They were refusing to spend"
+    },
+    {
+      "n": 44,
+      "start": 430.0,
+      "end": 440.0,
+      "dur": 10.0,
+      "stem": "44_7-10",
+      "text": "their best song on a different room. And they were not the only ones who worked that out. In early October, JYP confirmed that"
+    },
+    {
+      "n": 45,
+      "start": 440.0,
+      "end": 450.0,
+      "dur": 10.0,
+      "stem": "45_7-20",
+      "text": "Stray Kids had not submitted anything before the deadline, although it did not say the new category was the reason. Around the middle of the month,"
+    },
+    {
+      "n": 46,
+      "start": 450.0,
+      "end": 460.0,
+      "dur": 10.0,
+      "stem": "46_7-30",
+      "text": "a Grammy analysis site reported that no artists from HYBE, SM, JYP or YG had entered the category at"
+    },
+    {
+      "n": 47,
+      "start": 460.0,
+      "end": 470.0,
+      "dur": 10.0,
+      "stem": "47_7-40",
+      "text": "all. Local outlets added acts including TWICE and aespa to that list. Be careful with the shape of this, though, because"
+    },
+    {
+      "n": 48,
+      "start": 470.0,
+      "end": 480.0,
+      "dur": 10.0,
+      "stem": "48_7-50",
+      "text": "it is not what it first looks like. There was no joint statement and no announcement. HYBE said plainly that the BTS decision was"
+    },
+    {
+      "n": 49,
+      "start": 480.0,
+      "end": 490.0,
+      "dur": 10.0,
+      "stem": "49_8-00",
+      "text": "not a company wide boycott, and that its other artists would decide for themselves. So this is not four companies acting together. It is"
+    },
+    {
+      "n": 50,
+      "start": 490.0,
+      "end": 500.0,
+      "dur": 10.0,
+      "stem": "50_8-10",
+      "text": "four companies arriving separately at the same answer, which is a different thing, and a more telling one. You can see the result in the numbers."
+    },
+    {
+      "n": 51,
+      "start": 500.0,
+      "end": 510.0,
+      "dur": 10.0,
+      "stem": "51_8-20",
+      "text": "Billboard reported that Asian Pop drew one hundred and sixteen submissions. Best Latin Song, announced on the very same day,"
+    },
+    {
+      "n": 52,
+      "start": 510.0,
+      "end": 520.0,
+      "dur": 10.0,
+      "stem": "52_8-30",
+      "text": "drew five hundred and nineteen. Think about that. One region. Dozens of countries. Some of the largest music markets"
+    },
+    {
+      "n": 53,
+      "start": 520.0,
+      "end": 530.0,
+      "dur": 10.0,
+      "stem": "53_8-40",
+      "text": "on earth. And less than a quarter of the entries of the other new category. Here is what the rulebook actually does with a number like that, because"
+    },
+    {
+      "n": 54,
+      "start": 530.0,
+      "end": 540.0,
+      "dur": 10.0,
+      "stem": "54_8-50",
+      "text": "it is more specific than most of the coverage suggested. A category needs at least forty distinct artist entries to get the usual five"
+    },
+    {
+      "n": 55,
+      "start": 540.0,
+      "end": 550.0,
+      "dur": 10.0,
+      "stem": "55_9-00",
+      "text": "nominees. Between twenty five and thirty nine, it gets only three. Below twenty five it goes on hiatus for the"
+    },
+    {
+      "n": 56,
+      "start": 550.0,
+      "end": 560.0,
+      "dur": 10.0,
+      "stem": "56_9-10",
+      "text": "year and no award is given at all. So the risk was never that the category disappeared. The risk was that it arrived thin. And the Academy"
+    },
+    {
+      "n": 57,
+      "start": 560.0,
+      "end": 570.0,
+      "dur": 10.0,
+      "stem": "57_9-20",
+      "text": "noticed. The Hollywood Reporter reported that it considered cutting the category altogether, and that it met Asian pop artists and executives"
+    },
+    {
+      "n": 58,
+      "start": 570.0,
+      "end": 580.0,
+      "dur": 10.0,
+      "stem": "58_9-30",
+      "text": "to talk it through. On the first of October, it confirmed the category stays. So is that the whole story? BTS took a"
+    },
+    {
+      "n": 59,
+      "start": 580.0,
+      "end": 590.0,
+      "dur": 10.0,
+      "stem": "59_9-40",
+      "text": "stand, the industry followed, the category limped in? Not quite. Because not everyone stayed away. The Filipino groups SB19"
+    },
+    {
+      "n": 60,
+      "start": 590.0,
+      "end": 600.0,
+      "dur": 10.0,
+      "stem": "60_9-50",
+      "text": "and BINI both entered. SB19 put their single Visa into Asian Pop, and a different track, Lawless,"
+    },
+    {
+      "n": 61,
+      "start": 600.0,
+      "end": 610.0,
+      "dur": 10.0,
+      "stem": "61_10-00",
+      "text": "into Pop Duo or Group. Which is worth noticing, because that is not a loophole. That is the rule working exactly as written."
+    },
+    {
+      "n": 62,
+      "start": 610.0,
+      "end": 620.0,
+      "dur": 10.0,
+      "stem": "62_10-10",
+      "text": "One song each, two rooms. BINI entered Unang Kilig. Jhoanna told Billboard they chose it because it captures"
+    },
+    {
+      "n": 63,
+      "start": 620.0,
+      "end": 630.0,
+      "dur": 10.0,
+      "stem": "63_10-20",
+      "text": "the group's sound and what BINI stands for, the energy, the Filipino identity, and the way it connects with fans. It would be easy to read"
+    },
+    {
+      "n": 64,
+      "start": 630.0,
+      "end": 640.0,
+      "dur": 10.0,
+      "stem": "64_10-30",
+      "text": "that as going against BTS. It does not hold up. Because here is what a sceptical viewer would ask. If the category is a side door, why would"
+    },
+    {
+      "n": 65,
+      "start": 640.0,
+      "end": 650.0,
+      "dur": 10.0,
+      "stem": "65_10-40",
+      "text": "anybody walk through it? The answer depends entirely on where you are standing. BTS have five nominations, stadium tours,"
+    },
+    {
+      "n": 66,
+      "start": 650.0,
+      "end": 660.0,
+      "dur": 10.0,
+      "stem": "66_10-50",
+      "text": "and a name that gets the Academy's chief executive answering in public within a day. That is leverage. Most Asian artists"
+    },
+    {
+      "n": 67,
+      "start": 660.0,
+      "end": 670.0,
+      "dur": 10.0,
+      "stem": "67_11-00",
+      "text": "do not have any. An assistant professor at Cornell's business school, Kim Hee Yon, put it plainly. A newer or smaller K-pop artist"
+    },
+    {
+      "n": 68,
+      "start": 670.0,
+      "end": 680.0,
+      "dur": 10.0,
+      "stem": "68_11-10",
+      "text": "may still benefit enormously from a Grammy award. She also said something sharper. After BTS, an act's decision about this"
+    },
+    {
+      "n": 69,
+      "start": 680.0,
+      "end": 690.0,
+      "dur": 10.0,
+      "stem": "69_11-20",
+      "text": "category may now read as a position on whether the category is legitimate at all, rather than a judgement about whether a song belongs in it. That"
+    },
+    {
+      "n": 70,
+      "start": 690.0,
+      "end": 700.0,
+      "dur": 10.0,
+      "stem": "70_11-30",
+      "text": "is the actual cost of the protest, and it does not land on BTS. It lands on everybody who enters after them. For BTS, that door"
+    },
+    {
+      "n": 71,
+      "start": 700.0,
+      "end": 710.0,
+      "dur": 10.0,
+      "stem": "71_11-40",
+      "text": "was a step down. For a lot of artists, it is the only one that has ever opened. A protest only works if you can afford what"
+    },
+    {
+      "n": 72,
+      "start": 710.0,
+      "end": 720.0,
+      "dur": 10.0,
+      "stem": "72_11-50",
+      "text": "you are walking away from. BTS could. Not everyone can. And both of those choices can be right at the same time. So what does this"
+    },
+    {
+      "n": 73,
+      "start": 720.0,
+      "end": 730.0,
+      "dur": 10.0,
+      "stem": "73_12-00",
+      "text": "reveal? That being included is not the same as being counted equally. And that the mechanism was duller than the argument. Nobody sorted anybody."
+    },
+    {
+      "n": 74,
+      "start": 730.0,
+      "end": 740.0,
+      "dur": 10.0,
+      "stem": "74_12-10",
+      "text": "A line in an entry system limited one song to one performance category, and that line is what decided"
+    },
+    {
+      "n": 75,
+      "start": 740.0,
+      "end": 750.0,
+      "dur": 10.0,
+      "stem": "75_12-20",
+      "text": "which artists could afford to stand in the room they wanted. On the sixteenth of November, somebody will be nominated for the first Best Asian"
+    },
+    {
+      "n": 76,
+      "start": 750.0,
+      "end": 760.0,
+      "dur": 10.0,
+      "stem": "76_12-30",
+      "text": "Pop Music Performance. On the seventh of February, somebody will win it. The question is not whether the category survives. It will."
+    },
+    {
+      "n": 77,
+      "start": 760.0,
+      "end": 770.0,
+      "dur": 10.0,
+      "stem": "77_12-40",
+      "text": "The question is what that trophy is worth when the act it looked built for decided the price was too high."
+    },
+    {
+      "n": 78,
+      "start": 770.0,
+      "end": 780.0,
+      "dur": 10.0,
+      "stem": "78_12-50",
+      "text": "Let me know in the comments whether you would have made the same call as BTS, and whether you would still have made it as a smaller group. And if you want more stories"
+    },
+    {
+      "n": 79,
+      "start": 780.0,
+      "end": 787.36,
+      "dur": 7.36,
+      "stem": "79_13-00",
+      "text": "about the decisions and systems shaping K-pop careers, subscribe to Kpop All Day."
+    }
+  ]
+}

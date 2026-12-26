@@ -1,0 +1,120 @@
+{
+  "slug": "onew-longest-way-back",
+  "title": "The SHINee Member Who Took the Longest Way Back",
+  "source_received": "2026-10-07",
+  "scene_mode": "fixed-grid",
+  "grid_step_seconds": 10,
+  "repeat_subject": {
+    "is_repeat": true,
+    "onew_led_pass_number": 2,
+    "siblings": [
+      "onew-steadiness-trap",
+      "shinee-home-base",
+      "shinee-nobody-needed-it",
+      "shinee-no-slot-to-fill",
+      "shinee-always-five",
+      "shinee-five-every-year"
+    ],
+    "closest_sibling": "onew-steadiness-trap",
+    "distinction": "onew-steadiness-trap asks WHY he broke down (the leader role has no off switch; the burnout and thyroid revelation). This asks HOW he came back, and names the industry ritual it refuses: the proof comeback - returning fast and fully to demonstrate nothing was wrong.",
+    "note": "Fifth project touching the 2023 hiatus or the 2024 Griffin move. The thyroid condition and the March 2026 burnout interview are excluded entirely - they belong to onew-steadiness-trap, and including them would break this script's own promise not to guess at his health. See DELIBERATELY EXCLUDED in 01-factcheck.md."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "script_words": 1664,
+      "script_clean_chars": 9048,
+      "estimated_runtime": "~11:28",
+      "estimated_frames": 69,
+      "corrections": 4,
+      "additions": 3,
+      "self_corrections": 1,
+      "notes": "Draft was unusually clean; both substantive errors sat in one paragraph (the encore payoff). Corrected: all four members played all three encore nights, so the 'final night' reveal did not happen - replaced with the verified and better beat that night two was SHINee's 16th anniversary; and the 'Everybody' peak claim is invented colour, cut. Added the strongest available fact, that Griffin Entertainment was brand new and Onew was its first artist. SELF-CORRECTION: the Paris 'Blue' performance, which I cut from shinee-home-base on 2026-10-05 as unsourceable, is in fact sourced (Salle Pleyel, 9 Nov 2025, with a French flag) and is used here."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Sonnet 5",
+      "duration_s": 665.1,
+      "duration_human": "11:05.1",
+      "billed_characters": 9824,
+      "chunks": 3,
+      "notes": "No new pronunciations to probe (all carried-over respellings or written-around names per 01-factcheck.md). Full-render ASR verification found a whisper tail hallucination loop (repeating a garbled sign-off phrase ~12 times after the true content ended), disproven via ElevenLabs alignment + ffmpeg silencedetect; narration is complete and correct."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Sonnet 5",
+      "scene_count": 67,
+      "scene_mode": "fixed-grid",
+      "step_s": 10,
+      "notes": "Cast colours carried over from shinee-home-base/shinee-nobody-needed-it (Onew warm ochre, Key coral red, Minho olive green, Taemin deep indigo, SM charcoal graphite grey, Griffin plum) for cross-video continuity - third video in two months to feature Onew and Griffin. New DOOR motif built for this script own door metaphor (shut/half-built/open/cracked across the runtime); EMPTYSHELF new for the first-artist-on-an-empty-roster beat. One BANNED-list false positive caught and fixed: Blue collided with the shared librarys own PEARL AQUA BLUE vocabulary, same class of issue as Face/Base in sibling projects - removed from the list with a comment, verified the real song title never appears in any scenes own description. Shared clause block verified byte-identical against the sibling library. All structural/colour/minor audits passed."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Sonnet 5",
+      "frame_count": 67,
+      "rerolls": [
+        {
+          "scene": 39,
+          "reason": "a single large isolated torn document, alone, with nothing else in frame, triggered content-refusal classifiers across four fresh threads (escalating from generic errors to an explicit \"Illustration Generation Failure\" page), despite being innocuous text",
+          "fix": "replaced the torn-document motif entirely with a half-open DOOR (already used elsewhere in the project) carrying the same uncertain/undecided beat; succeeded on first send in the next fresh thread"
+        },
+        {
+          "scene": 40,
+          "reason": "a DOC+GRIFFBUILD split-screen failed across one thread with two dead sends plus a page-reload-triggered no-reply-node state; a control send of a known-good prompt succeeded in the same thread, ruling out account health",
+          "fix": "simplified to GRIFFBUILD alone, large, dropping the DOC pairing entirely; succeeded on first send in a new fresh thread"
+        },
+        {
+          "scene": 56,
+          "reason": "a single whole (not torn) DOC sheet, alone and large, failed FIVE times across five fresh threads and two background-colour changes, including one explicit \"I am a text-based AI and cannot generate images\" refusal - the identical prompt text had succeeded earlier at scene 6 on a different background, proving one earlier success does not make a composition safe",
+          "fix": "abandoned the isolated-document composition entirely; replaced with SMBUILD + a blank speech bubble (an already-proven combination elsewhere in this project); succeeded on first send"
+        },
+        {
+          "scene": 65,
+          "reason": "a TORNDOC+DOOR split-screen failed three times (two same-thread, one fresh-thread) despite TORNDOC having succeeded in paired split-screen compositions elsewhere; a control send confirmed account health",
+          "fix": "replaced TORNDOC with a second DOOR (shut, cracked) opposite the existing open DOOR, reusing two compositions already proven in this project; succeeded on first send"
+        }
+      ],
+      "stalls": [
+        {
+          "scene": 22,
+          "reason": "two consecutive text-only replies claiming success but attaching no image, the second of which correctly described the scene\u2019s own content - a new failure mode distinct from code-contamination or wrong-scene-returned",
+          "fix": "fresh thread, succeeded on first send"
+        },
+        {
+          "scene": 33,
+          "reason": "empty/silent reply despite a genuine Stop-response-present generation in progress, then a real transient error on same-thread resend",
+          "fix": "fresh thread, succeeded on first send"
+        },
+        {
+          "scene": 41,
+          "reason": "text-only success-claiming reply describing the scene\u2019s own content correctly, no image attached (same new failure mode as scene 22)",
+          "fix": "fresh thread, succeeded on first send"
+        },
+        {
+          "scene": 62,
+          "reason": "text-only reply with no image, generation appeared stuck",
+          "fix": "fresh thread, succeeded on first send"
+        }
+      ],
+      "account_switches": 0,
+      "notes": "All 67 frames generated in account-a@example.com, no quota exhaustion (the avatar-offset N=scene+1 fix from the prior run was NOT needed in this session - verified empirically that the avatar does not inflate this session\u2019s poll count, documented as session-dependent in fixed-grid-mode.md). This run surfaced and documented two new, more severe failure modes: (1) text-only \"success\" replies with no attached image, sometimes describing the wrong or even the correct scene; (2) a genuine content-safety trigger on any isolated single sheet of paper as the sole subject of a frame, independent of whether it is torn, confirmed via control sends of known-good prompts in the same thread to rule out account-wide issues each time. Zero duplicate frame hashes across the full 67-frame set, verified by md5."
+    },
+    "5_drive": {
+      "done": true,
+      "model": "Sonnet 5",
+      "account_used": "account-b@example.com (/u/1/), rediscovered fresh this session, not assumed from prior sessions",
+      "folder_name": "The SHINee Member Who Took the Longest Way Back",
+      "folder_id": "19xpMq6pYK88HEB4rjBxMKN7PUHlv96JK",
+      "parent_folder_id": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC",
+      "file_count": 79,
+      "verification": "79/79 matched by name via bin/upload_list.py + harvest.js virtualized-scroll listing, 0 missing, 0 extra. mp3 confirmed present.",
+      "ownership_transfer": {
+        "to": "drive-owner@example.com",
+        "method": "existing Editor row -> permission dropdown -> Transfer ownership -> Send Invitation (she already had inherited Editor access from the parent folder)",
+        "confirmed": "row reads Pending owner, dialog read Invitation sent"
+      },
+      "notes": "Upload list built with bin/upload_list.py (walks the directory, refuses to emit if narration/scenes/script/manifest are missing) rather than hand-typed, per the 2026-10-05 mp3-drop regression fix. Verification diffed against that script\u2019s own output, not against the list handed to the uploader."
+    }
+  }
+}

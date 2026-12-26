@@ -1,0 +1,97 @@
+{
+  "slug": "shinee-tribute-came-last",
+  "title": "SHINee Put the Tribute Last",
+  "source_received": "2026-10-24",
+  "created": "2026-10-24",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "scene_mode": "fixed-grid",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "repeat_subject": {
+    "is_repeat": true,
+    "shinee_pass_number": 11,
+    "post_jonghyun_pass_number": 7,
+    "siblings": [
+      "shinee-no-slot-to-fill",
+      "shinee-always-five",
+      "shinee-five-every-year",
+      "shinee-reinvention-tax",
+      "shinee-home-base",
+      "shinee-two-addresses",
+      "shinee-songs-keep-coming-back"
+    ],
+    "closest_sibling": "shinee-no-slot-to-fill",
+    "note": "Arrived with no indication it repeats anything, which is the standing pattern for this channel's drafts. Roughly the first two and a half minutes of the supplied draft is material three shipped videos already carry.",
+    "shared_spine": "February 2018 dome tour, five microphone stands with the rose, 'LOVE' with Jonghyun's vocals kept in, redistribution as the industry norm, the memorial trap, 'Our Page' co-written by the members, Hard in 2023",
+    "distinction": "shinee-no-slot-to-fill asks a CASTING question - does the position get filled - and answers it across seven years. This asks a SCHEDULING question: once the tribute concert was over, how did the group survive the ordinary promotional cycle that came next? Its evidence is the one thing no sibling touches, the release ORDER of the three-part anniversary album, with the tribute placed third.",
+    "stage1_enforcement": "The February 2018 tour is setup here, not subject, and was cut to about ninety seconds. Never introduced although they fit: Minho's 'always five' promise, Radio Star, 'An Encore', Taemin at Incheon 2024, 'Poet, Artist', the March 2024 three-company split. All are load-bearing in siblings.",
+    "stage3_enforcement": "SLOT and SLOTROW, the closest sibling's spine, are undefined in gen/clauses.py and raise NameError. PHONEROW, FRAME, LID, DOOR, PEN and STAFF are banned the same way. The audit proves each absent as a constant AND unreferenced in scenes.py."
+  },
+  "branded_segments": {
+    "intro": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered.",
+    "signoff": "Let me know what you think in the comments. And if you want more stories about the decisions and systems shaping K-pop careers, subscribe to Kpop All Day.",
+    "note": "The draft supplied no sign-off; the four most recent projects all close on this identical line and it is the current channel standard. In fixed-grid mode both branded windows (scenes 4 and 64) still get a frame, drawn generic with no named cast, and the audit asserts that."
+  },
+  "open_question": {
+    "placeholder": "[Add personal take here]",
+    "status": "REMOVED from narration; not rendered; nothing fabricated in its place",
+    "position": "between the press-conference beat and the Hard coda",
+    "note": "bts-leaving-safe precedent. The surrounding paragraphs flow without it."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "script_words": 1561,
+      "script_clean_chars": 8559,
+      "paragraphs": 69,
+      "corrections": 0,
+      "notes": "Unusually clean draft - every checkable claim held, including the two expected to fail. The three-part release dates are exact (28 May / 11 June / 25 June 2018, fourteen days apart each), so the script uses dates rather than the draft's 'two weeks apart'. Billboard confirms the 'Our Page' video detail verbatim: the four come together atop stairs 'where a fifth mic stands, left untouched'; a second source adds that it glows pearl aqua, the fandom colour, which was added because it is verified and does real work. Korea Times confirms both press-conference claims (contracts renewed; Onew on ten years) but no transcript surfaced, so the script paraphrases and does not quote. Attendance stated as 'about a hundred and eighty thousand ACROSS THE FOUR NIGHTS' - Wikipedia lists 180,000 against each date, which would total 720,000 and is not credible for two domes. The real stage-1 work was repeat-subject containment, not correction; the draft was 1,180 words and was expanded to 1,561 by developing the release-order argument, with no sibling material imported to pad it."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Opus 5",
+      "duration_s": 636.4,
+      "duration_human": "10:36.4",
+      "billed_characters": 9290,
+      "chunks": 2,
+      "asr_similarity": "96.9%",
+      "notes": "Probed Jonghyun, Osaka, SHINee and the all-caps LOVE before rendering; all four clean, and LOVE confirmed not to be spelled out or shouted. Onew -> Ohnyu is the only glossary entry this script triggers. ASR verification needed unusual work: a single full-file whisper pass produced 3,438 words against a 1,561-word script because it derailed into TWO one-second-per-line hallucination loops, at 01:13 and at 04:33, the second running past the end of the file. Both fired immediately after a line with internal repetition nearby, which is the same n-gram neighbourhood that caused the GENUINE TTS skip on key-second-stage, so it had to be settled on the audio: silencedetect found no gap anywhere at any threshold, and both windows re-decoded verbatim in a fresh context. The final figure was built from three loop-free segment transcripts, each checked for a repeated 6-gram before use - one four-way split had a third loop and that segment was discarded rather than patched. All 35 differences orthographic. See verify-asr.txt."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Opus 5",
+      "scene_count": 64,
+      "scene_mode": "fixed-grid",
+      "step_s": 10,
+      "notes": "Device is THE THREE-PART ROW: three identical rectangles, exactly one carrying a pearl aqua mark, and WHICH one carries it is the entire thesis. 11 tribute-last pictures, 2 tribute-first (the counterfactual), and the audit pins the counterfactual to scenes 29-30 AND cross-checks against 03-chunks.json that those two scenes' narration actually is the counterfactual, rather than trusting the scene numbers. Pearl aqua earns its keep twice: it is the siblings' colour for the absent fifth AND the documented colour of the lone microphone in the music video. Cast colours unchanged for the fourth SHINee project running; 22 clauses asserted byte-identical against shinee-no-slot-to-fill including the whole February 2018 staging, plus 6 house-clause comparisons against the wider family with a floor so a missing sibling cannot pass silently. TWO STRUCTURAL FIXES THIS RUN: (1) add() now takes the background ONCE and derives both the prose and the FB() clause from it - the author used to type it twice and the two could disagree with nothing downstream noticing; (2) the vocabulary scans now run on AUTHORED(b), the scene body with every clause constant subtracted out, after the grief scan fired on ABSENT's own 'thin dotted broken lines' and FB's 'no dark pencil edging'. That is the fourth variant of the same self-reference bug this pipeline has hit, and AUTHORED() is the general fix; it asserts it has not subtracted everything, so the scans cannot pass vacuously. A grounded CLASH table replaced a naive one that left only three legal backgrounds for sixteen group scenes; it is checked against the two figure/background pairings shinee-no-slot-to-fill actually shipped. ALL 12 AUDITS NEGATIVE-TESTED LIVE, each proved to fail on a targeted perturbation with its own message."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Opus 5",
+      "frame_count": 64,
+      "account": "account-a@example.com (/u/0/), no quota stop across the full set",
+      "dimensions": "1024x572, uniform across all 64 frames",
+      "sends": 67,
+      "threads": 9,
+      "notes": "Generated in nine fresh threads of eight sends each, per the standing rule that a thread past ~12 sends starts attaching the wrong scene's image; the download is additionally scoped to the LAST model-response turn and dl.suggestedFilename() is checked, so a code-shaped reply offering a gemini-code-*.json cannot be logged as a frame. Three scenes stalled mid-generation ('Creating your image' hung past 90s with no error) and were resolved by resending the identical prompt in a later thread rather than waiting: scenes 8, 24 and 64, all three clean on the resend. NO REROLLS NEEDED for content - zero refusals, zero colour violations found on read-through. The driver had to be rewritten once: the Playwright sandbox has no require/fs, so the batch now arrives over a loopback HTTP server and results come back as the function's return value. VERIFICATION: filenames matched entry-for-entry against 03-chunks.json stems (not just counted); PIL confirms all 64 at uniform 1024x572; md5 across the set found no duplicate image, which is the check that catches a thread silently re-serving an earlier frame. Both contact sheets read end to end. The load-bearing check was mechanical rather than visual: a pixel scan found the pearl aqua mark's centroid in all 13 three-part-row frames and confirmed it sits right-of-centre in the 11 tribute-last frames and left-of-centre in the 2 counterfactual ones. That is the video's entire thesis, it is a thing the prompt text cannot prove, and reading 64 thumbnails would not reliably catch one flipped frame."
+    },
+    "5_drive": {
+      "done": true,
+      "model": "Opus 5",
+      "account": "account-b@example.com (u/1, index discovered this session, never assumed)",
+      "folder_name": "SHINee Put the Tribute Last",
+      "folder_id": "1oX1iE5bLmQXhDhaAzm724m2mb-KHGZ_g",
+      "parent_folder": "Kpop All Day images (1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC)",
+      "file_count": 75,
+      "file_breakdown": "64 frames + 11 project files, including 02-narration.mp3 (10.2 MB)",
+      "upload_list_source": "bin/upload_list.py walking the project directory, per the standing rule",
+      "verification": "Drive's own row list harvested BY FILE ID and diffed against a FRESH os.walk of the project directory rather than against the upload list that built it: 75 drive / 75 local, MISSING none, EXTRA none, no duplicate names, mp3 confirmed present. Harvesting needed a fix: Drive's list is virtualized and two scroll strategies both returned a stale 28-row window that looked like a complete answer. Resizing the viewport to 9000px tall renders the whole list and was the only approach that returned all 75. The 'fewer rows than expected' case is the dangerous one precisely because a partial harvest reads as a confident failure.",
+      "ownership_transfer_to": "drive-owner@example.com",
+      "ownership_status": "Pending owner",
+      "ownership_method": "Two stages per the standing rule: shared as Editor first ('Access updated'), then the share dialog was REOPENED, her role menu opened, 'Transfer ownership' chosen and exactly 'Send Invitation' clicked ('Invitation sent'). Every click inside the drivesharing iframe was a real page.mouse.click() at frame coordinates offset by the iframe element's box; locator.click() resolved the right element and then timed out on visibility.",
+      "ownership_verification": "The dialog lies, so 'Pending owner' was re-read after a FULL fresh load (navigated away to my-drive, back to the parent, reselected the folder, reopened Share). It survived."
+    }
+  }
+}

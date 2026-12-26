@@ -1,0 +1,40 @@
+{
+  "video_title": "BTS Calls Him a Co-Leader. He Won't Take the Title.",
+  "created": "2026-08-29",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "4 corrections + 4 additions; see 01-factcheck.md. 1525 words / 8497 chars clean, 8837 tagged (36 tags / 58 paras, 62%). Hard misattribution fixed: the 'stands in the middle between our members one by one' quote is V's, not Jungkook's - Jungkook said something else in the same programme, so both are now used and the member count goes from two to four. All four member quotes are from one source, We Love BTS (Hulu Japan, 2019), not years of scattered remarks - script now says so. Restored the clause the draft cut from RM's 'half of my leader role' quote ('he does best leading in performance'), which unlocked the dance-leader evidence: White House 2022-05-31 and World Cup final halftime 2026-07-19. Added RM's own Zane Lowe remarks (2026-03-20) about the title's weight, four weeks before J-Hope said it comes naturally - that contrast is now the spine. 'over a decade' corrected: iHeartRadio said '13 years' (2025-04-04), and the four-year military-service gap is used as evidence rather than glossed. Dropped the trainee near-departure anecdote as fan-sourced only. Draft ran ~530 spoken words; script is at series length on evidence, not restatement. No pronunciation respellings applied yet - Hobi Hyung / Arirang / J-Hope unprobed."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 8843,
+      "duration_s": 621.36,
+      "chunks": 2,
+      "notes": "8843 tagged chars in 2 stitched requests; 621.36s (10:21.4). Alignment reconstructs the script exactly modulo whitespace, timings monotonic across the seam, no emotion tag leaked. RENDERED TWICE. The first render was discarded: bin/stage2_tts.py joined the chunks with ffmpeg concat -c copy, which preserves frame count exactly (12661+11052=23713) and only warns about non-monotonic dts, but strands chunk 2's ~25ms encoder delay and chunk 1's tail padding as real silence mid-file - a decoder honours gapless tags only for the first file in a concatenated stream. Measured by matching alignment gaps against ffmpeg silencedetect: the second half ran +0.068s late against a pre-seam median of -0.011s. Tool now decodes each chunk to wav, joins in the sample domain and encodes once; the re-render measures -0.018s at the seam, i.e. zero within noise. Respellings Hobi Hyung -> Hobee Hyuhng and Hyung -> Hyuhng were applied, so 02-transcript-timed-clean.txt is the reversed transcript and is the file stage 3 should read."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 81,
+      "notes": "81 scenes over 621.4s, average hold 7.7s, shortest 1.9s, longest 12.9s. Every cut lands on a sentence start, verified against the alignment - five cuts were snapped back 0.01-0.24s to the opening quotation mark of a quoted line, which is where the sentence actually starts. 15 scenes have no people. Four reserved colours: deep indigo = the official leader, bright tangerine orange = the other one, charcoal grey = the company, muted gold = the title plaque and nothing else. The plaque is the spine - it is on the indigo figure's chest, on the ground, held out from a building and hanging untouched in the air, and scenes 53/59/67/80 state there is no plaque in the frame at all. The tangerine figure never wears it in any frame. NOTE: the shared STYLE BLOCK licenses accent marks to be gold ('may be gold even where gold is a jacket colour'), which would have broken that motif, so every scene closes with an explicit override - 28 say the plaque is the only gold object, 53 say nothing in the frame is gold. No cast.json for this project by design: every motif is written out in full in every scene rather than expanded from a shorthand."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 81,
+      "expected": 81,
+      "last_scene": "81_10-16",
+      "notes": "81/81 frames, all 1024x572, no gaps and no duplicate bytes. 91 generations for 81 frames: one degenerate text reply instead of an image (frame 12, resent), two re-rolls on the 24/25 pair, one on 55, and a six-frame fix pass after the full visual audit. PROMPT DELIVERY CHANGED: prompts are written to per-frame files and pasted from the macOS clipboard with Cmd+V rather than typed through the tool, which keeps ~390KB of near-identical style block out of the conversation entirely. navigator.clipboard.readText() is NOT a shortcut - it blocks forever on a permission prompt. A JS .click() on the download button does not trigger a real download either; the poll now tags the newest button with id=dlnow and Playwright clicks that. IN-THREAD ANCHORING: after ~29 images the thread began reproducing its own errors verbatim - frame 25 came back with two orange figures three times running, including after an explicit correction. Starting a fresh thread fixed it first try. Long threads are the cause, not the prompt. Four rules had to be pinned per-prompt after they leaked: gold is the plaque only (the shared STYLE BLOCK licenses gold accents), exactly ONE orange figure per frame stated as a count rather than a prohibition, tangerine as a pure traffic-cone orange rather than coral, and short black hair on every crowd figure. FULL VISUAL AUDIT: all 81 frames read. Six re-rolled - 07 (both faces blank in three-quarter view), 10 (a ruled border around the whole frame), 14 (the lead figure in a GOLD jacket WEARING the plaque, breaking both core rules at once), 29 and 50 (a stray orange figure where the scene excludes one), 80 (one figure with grey hair). Residual and accepted: the seven ground circles drift between six and eleven in about a dozen frames, and a coral garment sometimes sits near the tangerine lead."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1_GfNUnHisA1W2vPnmOAZQQzwmvVTIM0q",
+      "folder_name": "BTS Calls Him a Co-Leader. He Won't Take the Title.",
+      "files": 91,
+      "notes": "81 frames + 10 project files, uploaded to account-b@example.com under the 'Kpop All Day images' parent 1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC. Verified 91/91 by name after a fresh reload - all 81 frame numbers present, no gaps, plus all 10 project files. account-b was at index /u/1/ in this session; the index is assigned by sign-in order and is not stable between sessions, so it was probed and the account label read off the page before creating the folder. Account switching was done here in-session by URL index, which needs no login - the sign-in warning in automation.md is about authenticating, not about selecting between already-authenticated sessions."
+    }
+  }
+}

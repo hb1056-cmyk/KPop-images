@@ -1,0 +1,58 @@
+{
+ "video_title": "Stray Kids Were Called Noise. They Kept Making It Anyway.",
+ "created": "2026-12-11",
+ "style": "style-3",
+ "palette": "full-colour storybook; six pale colourful grounds on rotation (gen/clauses.py GROUNDS), picked per scene against a clash table",
+ "voice_id": "B6fNWrPIxY0nyTY8X99N",
+ "model": "eleven_v3",
+ "stages": {
+  "1_script": {
+   "done": true,
+   "notes": "KP-111 rewritten script, processed from scratch (old stray-kids-turned-it-down prep discarded in 633c03f; its verified facts re-checked, not trusted). Repeat-subject diff clean on subject and event (only bts-not-everyone-can mentions Stray Kids, in passing). Six corrections: Lee Know is not the oldest member and not every member is confirmed to serve; the 'own color' quote reattributed from Han to the members generally; 'without the company knowing' softened to 'on their own'; 'biggest week of their entire career' -> 'in America'; 'A year later' -> 'The next year' (Woojin left Oct 2019); dropped 'As always'. Two further wording rewrites after render 1 to fix TTS drops - see 01-factcheck.md."
+  },
+  "2_audio": {
+   "done": true,
+   "chars": 7704,
+   "duration_s": 491.4,
+   "chunks": 2,
+   "verify": "97.0% ASR similarity (verify_asr --seg 120; 1287 vs 1283 words), 24 diff blocks, all orthographic or chunk-stitch artifacts; 2 whisper loops re-cut. Render 1 (509.9s) had two real content drops ('His name is'; 'Their next big test is' after the repeated 'copy' run), confirmed by fresh-context reclips; both lines rewritten and the whole script re-rendered. Render 2 reclips confirm both new lines present. Default-segment verify read 91.3% because of whisper loops past 344s; fresh reclips of 330-491s all matched the script.",
+   "pronunciations": "NOEASY respelled 'Noisy' (Korean title 노이지); Park Jin-young, STAY, THIS & THAT confirmed as written. Member names reused from the glossary."
+  },
+  "3_scenes": {
+   "done": true,
+   "scene_count": 56,
+   "beats": 58,
+   "branded_skipped": [
+    7,
+    57
+   ],
+   "branded_note": "beat 7 channel intro, beat 57 like/subscribe sign-off. Beat 58 (comment question) keeps its frame.",
+   "holds_s": {
+    "min": 2.3,
+    "median": 8.7,
+    "max": 15.9
+   },
+   "hold_cap": "bin/enforce_holds.py on measured screen time: beats over 16s re-split, longest content beat 15.9s.",
+   "cast": "DEEP INDIGO = Bang Chan (13 frames), SCARLET RED = Changbin and GRASS GREEN = Han (6 frames each) - the three songwriters the script follows across beats. Everyone else wears free colours.",
+   "headcount": "GROUP_SIZE in gen/scenes.py, written from the facts: 9 before Woojin left (beats 15, 16, 18), 8 after (3, 40, 55), 7 once Lee Know enlists (53). Audited against the bodies."
+  },
+  "3_images": {
+   "done": true,
+   "generated": 56,
+   "expected": 56,
+   "last_scene": "08-06",
+   "notes": "2026-12-14: all 56 frames generated on account-a@example.com (Gemini /u/0, 0 conversations at start; no cap or limit message hit) via Create image + 16:9 + Format Image, model Auto; native 2720x1530 downscaled with sips (bin/save_frame_from.py) to 1024x572. 6 threads of 10, 10, 10, 10, 8 and 8 frames, 3-4 frames per tool call, every thread deleted by id after its frames were on disk (0 conversations left). Driver .pwsend/drive.js re-pointed (SHA e7b377d82b11a10d, COUNT 56); stale-bridge check: nothing listening on 8731 beforehand, bridge started for this project and /whoami confirmed 56 prompts before any send; bridge killed afterwards. 4 frames needed one driver recovery (05-58, 06-24, 06-32, 07-32 'I encountered/seem to be encountering an error', 05-58/06-24 also a stall) and all saved correct. Review: bin/check_frames.py 55/56 pass; 1 false mismatch (06-02, SCARLET RED 'missing' at 0.013 coverage) confirmed by eye - red-jacketed songwriter is clearly red - plus 1 'faint' inconclusive (01-50, indigo/red/green all visible). All 56 frames then read against their prompts: counts verified by eye (3; 8; 3; 3; 8=5+3; 2; 9 row with INDIGO centre; 7 on TV + 2 outside; 4+2; 8+1 walking away; 5; 6=3+3; 3; 5 dancers; 1; 8 on stage + 3 fans; 3; 6 flags; 9 medals; 3+4 with 3 songwriters; 1 walking; 7 + empty gap; 8 on stage), reserved colours only on cast (Bang Chan indigo, Changbin red, Han green), no thread-context bleed, no defects, no regenerations. Text frames spelled as in their prompts (NOISE x3, No. 1, CHANGE IT/KEEP IT, AUSTRALIA, JYP, 7 YEARS, 3RACHA, MEMBERS, STRAY KIDS, 9 OR NONE, 2019, NOISE!, WRONG, MAX, GOD'S MENU x2, 0, 100,000,000 VIEWS, KINGDOM, NOEASY (album title, correct as a printed title though narration says 'Noisy'), 1,000,000, 0:02, 2022, LOUDER!, AUGUST 2026, THIS & THAT, 9 IN A ROW, LOW/MAX, 2027). Accepted minor deviations: none material (some objects slightly more textured/realistic than flat spec, e.g. 03-40 stamp, 07-01 crane, 07-52 globe)."
+  },
+  "4_drive": {
+   "done": true,
+   "folder_id": "1DAouN4CupYFNIurhgtEmVWeqzcIczu8s",
+   "folder_name": "Stray Kids Were Called Noise. They Kept Making It Anyway",
+   "parent": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC (Kpop All Day images)",
+   "account": "drive-owner@example.com (Drive /u/1; created and uploaded directly as her, no ownership transfer)",
+   "files": 69,
+   "notes": "2026-12-14: 69 files (13 project incl. clean timed transcript from bin/clean_transcript.py + 56 frames) from bin/upload_list.py; parent listed first, no name collision (trailing full stop dropped from the folder name per house rule). Verified from a fresh 1500x9000 list-layout harvest (.pwsend/harvest_list.js), not the toast ('69 uploads complete'): 69 rows, 0 duplicate names, name set identical to an independent directory walk (0 missing, 0 extra), every row owner = me, narration mp3 7.5 MB on Drive vs 7,863,946 bytes (7.50 MiB) local. This manifest was uploaded last as a new version of the interim manifest.json already in the folder (Manage versions > Upload new version), so there is exactly one manifest.json row."
+  }
+ },
+ "script_id": "KP-111",
+ "scene_mode": "cut-point / phrase-driven - one frame per content beat, timestamps MEASURED from the ElevenLabs alignment via bin/phrase_times.py; prompts generated by gen/scenes.py + gen/gen_scenes.py (audited), written to .gemini-run/prompts-stray-kids-kept-the-noise.json by gen/build_prompts.py."
+}

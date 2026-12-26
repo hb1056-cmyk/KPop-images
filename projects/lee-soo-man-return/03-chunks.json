@@ -1,0 +1,2021 @@
+{
+  "count": 168,
+  "runtime_s": 1490.97,
+  "mode": "phrase-driven",
+  "phrases": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 8.48,
+      "frame": "00-00.png",
+      "tag": null,
+      "spoken_clean": "On the twelfth of October, two thousand twenty-six, a seventy-four year old man walked onto a stage at an exhibition hall outside Seoul."
+    },
+    {
+      "n": 2,
+      "start": 8.709,
+      "end": 20.72,
+      "frame": "00-08.png",
+      "tag": null,
+      "spoken_clean": "Behind him stood twenty-four people he had never let the public meet properly. A fifteen member boy group. A nine member girl group. Their average age was fifteen."
+    },
+    {
+      "n": 3,
+      "start": 21.662,
+      "end": 26.8,
+      "frame": "00-21.png",
+      "tag": null,
+      "spoken_clean": "He was not a guest at somebody else's launch. He was the man who built them."
+    },
+    {
+      "n": 4,
+      "start": 27.33,
+      "end": 36.72,
+      "frame": "00-27.png",
+      "tag": null,
+      "spoken_clean": "His name is Lee Soo-man. Thirty-seven years earlier he had opened a small office in Seoul and named the company after his own initials."
+    },
+    {
+      "n": 5,
+      "start": 36.928,
+      "end": 51.28,
+      "frame": "00-36.png",
+      "tag": null,
+      "spoken_clean": "That company became SM Entertainment, and it produced H.O.T., BoA, TVXQ, Super Junior, Girls' Generation, SHINee, EXO, Red Velvet and aespa."
+    },
+    {
+      "n": 6,
+      "start": 52.333,
+      "end": 56.0,
+      "frame": "00-52.png",
+      "tag": null,
+      "spoken_clean": "Three years before this stage, the company he started pushed him out."
+    },
+    {
+      "n": 7,
+      "start": 56.48,
+      "end": 64.56,
+      "frame": "00-56.png",
+      "tag": null,
+      "spoken_clean": "His wife's nephew, who was running SM at the time, went onto his own YouTube channel and made a series of accusations about him."
+    },
+    {
+      "n": 8,
+      "start": 64.82,
+      "end": 72.24,
+      "frame": "01-04.png",
+      "tag": null,
+      "spoken_clean": "Two of the largest companies in Korea spent five weeks bidding against each other for control of what he had built."
+    },
+    {
+      "n": 9,
+      "start": 72.448,
+      "end": 81.28,
+      "frame": "01-12.png",
+      "tag": null,
+      "spoken_clean": "When it finished he had sold his shares, signed an agreement that kept him out of the Korean music industry for three years, and left."
+    },
+    {
+      "n": 10,
+      "start": 82.197,
+      "end": 84.32,
+      "frame": "01-22.png",
+      "tag": null,
+      "spoken_clean": "That agreement expired this year."
+    },
+    {
+      "n": 11,
+      "start": 85.4,
+      "end": 93.84,
+      "frame": "01-25.png",
+      "tag": null,
+      "spoken_clean": "So he came back, debuted two groups on one night, and within two days one of their songs was the number one song in the country."
+    },
+    {
+      "n": 12,
+      "start": 94.955,
+      "end": 107.12,
+      "frame": "01-34.png",
+      "tag": null,
+      "spoken_clean": "This is the story of how the man they call the father of K-pop lost his own company, what he did with the three years he spent locked out of it, and what exactly it was that came back."
+    },
+    {
+      "n": 13,
+      "start": 107.41,
+      "end": 113.6,
+      "frame": "01-47.png",
+      "tag": null,
+      "spoken_clean": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered."
+    },
+    {
+      "n": 14,
+      "start": 114.578,
+      "end": 119.925,
+      "frame": "01-54.png",
+      "tag": null,
+      "spoken_clean": "Start with something easy to forget. Before he built any of it, he was the singer."
+    },
+    {
+      "n": 15,
+      "start": 120.378,
+      "end": 122.565,
+      "frame": "02-00.png",
+      "tag": null,
+      "spoken_clean": "He was born in nineteen fifty-two."
+    },
+    {
+      "n": 16,
+      "start": 122.938,
+      "end": 132.805,
+      "frame": "02-02.png",
+      "tag": null,
+      "spoken_clean": "He started performing in the early nineteen seventies while he was a student at Seoul National University, which is the most competitive university in the country."
+    },
+    {
+      "n": 17,
+      "start": 133.232,
+      "end": 141.845,
+      "frame": "02-13.png",
+      "tag": null,
+      "spoken_clean": "He was in a folk duo called April and May. He had hits of his own. He worked as a radio presenter and a television host."
+    },
+    {
+      "n": 18,
+      "start": 142.245,
+      "end": 147.765,
+      "frame": "02-22.png",
+      "tag": null,
+      "spoken_clean": "The image was the clean, clever one, the singer with the good university on his record."
+    },
+    {
+      "n": 19,
+      "start": 148.165,
+      "end": 151.205,
+      "frame": "02-28.png",
+      "tag": null,
+      "spoken_clean": "Then in the early nineteen eighties he stopped."
+    },
+    {
+      "n": 20,
+      "start": 151.703,
+      "end": 160.885,
+      "frame": "02-31.png",
+      "tag": null,
+      "spoken_clean": "He left the industry and went to California, to study for a master's degree in computer engineering at California State University, Northridge."
+    },
+    {
+      "n": 21,
+      "start": 161.829,
+      "end": 165.925,
+      "frame": "02-41.png",
+      "tag": null,
+      "spoken_clean": "This is the part that matters, and it has nothing to do with engineering."
+    },
+    {
+      "n": 22,
+      "start": 166.485,
+      "end": 174.885,
+      "frame": "02-46.png",
+      "tag": null,
+      "spoken_clean": "He was in America while MTV was becoming the centre of popular music. What he was watching was not a run of good songs."
+    },
+    {
+      "n": 23,
+      "start": 175.098,
+      "end": 185.045,
+      "frame": "02-55.png",
+      "tag": null,
+      "spoken_clean": "It was Michael Jackson, where the music and the dancing and the video and the image had all been designed together, as one object, on purpose."
+    },
+    {
+      "n": 24,
+      "start": 185.834,
+      "end": 195.445,
+      "frame": "03-05.png",
+      "tag": null,
+      "spoken_clean": "He came home in nineteen eighty-five with a single conclusion. Korea was not short of singers. It was short of a system that could produce them deliberately."
+    },
+    {
+      "n": 25,
+      "start": 195.978,
+      "end": 198.405,
+      "frame": "03-15.png",
+      "tag": null,
+      "spoken_clean": "It took him four years to get there."
+    },
+    {
+      "n": 26,
+      "start": 198.885,
+      "end": 210.485,
+      "frame": "03-18.png",
+      "tag": null,
+      "spoken_clean": "He saved money, he worked in the industry, and in nineteen eighty-nine he opened a small company in the Apgujeong district of Seoul and called it SM Studio, after his initials."
+    },
+    {
+      "n": 27,
+      "start": 210.709,
+      "end": 216.885,
+      "frame": "03-30.png",
+      "tag": null,
+      "spoken_clean": "That same year he signed his first artist, a young singer and dancer named Hyun Jin-young."
+    },
+    {
+      "n": 28,
+      "start": 217.472,
+      "end": 224.005,
+      "frame": "03-37.png",
+      "tag": null,
+      "spoken_clean": "It did not work immediately. But in nineteen ninety-five the company was renamed SM Entertainment."
+    },
+    {
+      "n": 29,
+      "start": 224.615,
+      "end": 228.325,
+      "frame": "03-44.png",
+      "tag": null,
+      "spoken_clean": "And then he built the thing he had gone to California and come back for."
+    },
+    {
+      "n": 30,
+      "start": 228.805,
+      "end": 242.005,
+      "frame": "03-48.png",
+      "tag": null,
+      "spoken_clean": "The idea is easy to say. Find people very young. Train them for years, in singing, in dancing, in languages, in how to handle a camera. Write the songs inside the company."
+    },
+    {
+      "n": 31,
+      "start": 242.508,
+      "end": 248.165,
+      "frame": "04-02.png",
+      "tag": null,
+      "spoken_clean": "Design the concept and the styling and the story. Then release them already finished."
+    },
+    {
+      "n": 32,
+      "start": 248.912,
+      "end": 251.525,
+      "frame": "04-08.png",
+      "tag": null,
+      "spoken_clean": "He gave it a name. Culture technology."
+    },
+    {
+      "n": 33,
+      "start": 251.925,
+      "end": 264.645,
+      "frame": "04-11.png",
+      "tag": null,
+      "spoken_clean": "The claim inside that phrase is the whole argument of his career, which is that producing a star is not luck, and is not a feeling, but a process with steps, and the steps can be written down and run again."
+    },
+    {
+      "n": 34,
+      "start": 265.105,
+      "end": 276.165,
+      "frame": "04-25.png",
+      "tag": null,
+      "spoken_clean": "The first full test was a boy group called H.O.T., in nineteen ninety-six. It worked. S.E.S. followed in ninety-seven, Shinhwa in ninety-eight."
+    },
+    {
+      "n": 35,
+      "start": 276.861,
+      "end": 287.693,
+      "frame": "04-36.png",
+      "tag": null,
+      "spoken_clean": "Then in two thousand, a thirteen year old girl debuted under the name BoA. She went on to top the charts in Japan, which no Korean pop act had done that way before."
+    },
+    {
+      "n": 36,
+      "start": 288.221,
+      "end": 297.693,
+      "frame": "04-48.png",
+      "tag": null,
+      "spoken_clean": "That was the proof that mattered, because it meant the system was not just producing stars. It was producing stars that worked in a country that had not asked for them."
+    },
+    {
+      "n": 37,
+      "start": 298.04,
+      "end": 310.493,
+      "frame": "04-58.png",
+      "tag": null,
+      "spoken_clean": "After that it ran for twenty years. TVXQ. Super Junior. Girls' Generation. SHINee. f(x). EXO. Red Velvet. NCT. aespa."
+    },
+    {
+      "n": 38,
+      "start": 310.989,
+      "end": 322.253,
+      "frame": "05-10.png",
+      "tag": null,
+      "spoken_clean": "What spread was not the company. It was the method. The training system, the in-house writing, the overseas members, the years of preparation before anybody sees you."
+    },
+    {
+      "n": 39,
+      "start": 322.509,
+      "end": 332.653,
+      "frame": "05-22.png",
+      "tag": null,
+      "spoken_clean": "Most of the Korean industry now runs some version of it, including the companies that later competed with him, and some of it is run by people who learned it working for him."
+    },
+    {
+      "n": 40,
+      "start": 332.933,
+      "end": 339.28000000000003,
+      "frame": "05-32.png",
+      "tag": null,
+      "spoken_clean": "So that is the thing being argued about for the rest of this video. Not a catalogue. A method."
+    },
+    {
+      "n": 41,
+      "start": 340.195,
+      "end": 343.6,
+      "frame": "05-40.png",
+      "tag": null,
+      "spoken_clean": "Now, while all of that was happening, there was a second company."
+    },
+    {
+      "n": 42,
+      "start": 344.0,
+      "end": 352.96000000000004,
+      "frame": "05-44.png",
+      "tag": null,
+      "spoken_clean": "In nineteen ninety-seven, Lee set up a private company of his own, called Like Planning. It was not part of SM. He owned it."
+    },
+    {
+      "n": 43,
+      "start": 353.387,
+      "end": 360.88,
+      "frame": "05-53.png",
+      "tag": null,
+      "spoken_clean": "SM paid Like Planning to produce SM's music. The fee was reported as around six percent of SM's revenue."
+    },
+    {
+      "n": 44,
+      "start": 361.654,
+      "end": 370.886,
+      "frame": "06-01.png",
+      "tag": null,
+      "spoken_clean": "That arrangement is the quiet centre of everything that happened later, and the reason is not complicated. SM was listed on the stock market."
+    },
+    {
+      "n": 45,
+      "start": 371.135,
+      "end": 377.046,
+      "frame": "06-11.png",
+      "tag": null,
+      "spoken_clean": "Ordinary investors owned shares in it, and what they owned was a claim on SM's profit."
+    },
+    {
+      "n": 46,
+      "start": 377.326,
+      "end": 384.00600000000003,
+      "frame": "06-17.png",
+      "tag": null,
+      "spoken_clean": "Every fee SM sent to Lee's private company was money that left before the profit was counted."
+    },
+    {
+      "n": 47,
+      "start": 384.406,
+      "end": 394.245,
+      "frame": "06-24.png",
+      "tag": null,
+      "spoken_clean": "In two thousand ten he stepped off SM's board. He stayed the largest shareholder, he kept producing, and the Like Planning fee kept running."
+    },
+    {
+      "n": 48,
+      "start": 394.487,
+      "end": 403.286,
+      "frame": "06-34.png",
+      "tag": null,
+      "spoken_clean": "In two thousand nineteen, KB Asset Management, which was SM's third largest shareholder, sent the company an open letter."
+    },
+    {
+      "n": 49,
+      "start": 403.42,
+      "end": 413.927,
+      "frame": "06-43.png",
+      "tag": null,
+      "spoken_clean": "Their figure was that the payments to Like Planning were taking around forty-six percent of SM's operating profit every year. Just under half."
+    },
+    {
+      "n": 50,
+      "start": 414.199,
+      "end": 419.767,
+      "frame": "06-54.png",
+      "tag": null,
+      "spoken_clean": "They asked SM to absorb Like Planning into the company. SM said no."
+    },
+    {
+      "n": 51,
+      "start": 420.473,
+      "end": 425.293,
+      "frame": "07-00.png",
+      "tag": null,
+      "spoken_clean": "And then there is the detail that explains why the investors did not let it go."
+    },
+    {
+      "n": 52,
+      "start": 425.757,
+      "end": 432.413,
+      "frame": "07-05.png",
+      "tag": null,
+      "spoken_clean": "When the contract was later published, it carried an attachment covering what happened after the deal ended."
+    },
+    {
+      "n": 53,
+      "start": 432.866,
+      "end": 440.973,
+      "frame": "07-12.png",
+      "tag": null,
+      "spoken_clean": "On albums already released, Lee was entitled to his six percent of royalties until the year twenty ninety-two."
+    },
+    {
+      "n": 54,
+      "start": 442.146,
+      "end": 450.25300000000004,
+      "frame": "07-22.png",
+      "tag": null,
+      "spoken_clean": "He was sixty-seven years old when that letter was sent. The contract had him being paid for another seventy years."
+    },
+    {
+      "n": 55,
+      "start": 450.626,
+      "end": 464.813,
+      "frame": "07-30.png",
+      "tag": null,
+      "spoken_clean": "By two thousand twenty-two there was an activist fund on the share register. Align Partners. A small holding and a very loud voice, making the same argument KB had made three years earlier."
+    },
+    {
+      "n": 56,
+      "start": 465.18100000000004,
+      "end": 480.01300000000003,
+      "frame": "07-45.png",
+      "tag": null,
+      "spoken_clean": "This time it landed. SM's board agreed to end the Like Planning contract early, and on the thirty-first of December, two thousand twenty-two, the arrangement that had paid Lee for twenty-five years stopped."
+    },
+    {
+      "n": 57,
+      "start": 480.386,
+      "end": 493.37300000000005,
+      "frame": "08-00.png",
+      "tag": null,
+      "spoken_clean": "Align kept going. On the fifteenth of January, two thousand twenty-three, it went to court against Lee and seven former board members over the dealings between SM and his private companies."
+    },
+    {
+      "n": 58,
+      "start": 493.746,
+      "end": 500.973,
+      "frame": "08-13.png",
+      "tag": null,
+      "spoken_clean": "On the third of February, SM's management announced a restructuring plan it called SM three point oh."
+    },
+    {
+      "n": 59,
+      "start": 501.533,
+      "end": 515.133,
+      "frame": "08-21.png",
+      "tag": null,
+      "spoken_clean": "Instead of one producer at the centre of everything, SM would run several production centres, each with its own team. Nobody needed that translated. SM was describing itself without him."
+    },
+    {
+      "n": 60,
+      "start": 515.421,
+      "end": 518.173,
+      "frame": "08-35.png",
+      "tag": null,
+      "spoken_clean": "Four days later SM named a partner."
+    },
+    {
+      "n": 61,
+      "start": 518.573,
+      "end": 532.013,
+      "frame": "08-38.png",
+      "tag": null,
+      "spoken_clean": "Kakao, the technology company behind Korea's largest messaging service, would take a nine point oh five percent stake for two hundred and twenty billion won, through new shares and convertible bonds."
+    },
+    {
+      "n": 62,
+      "start": 532.847,
+      "end": 536.015,
+      "frame": "08-52.png",
+      "tag": null,
+      "spoken_clean": "That would have diluted him inside his own company."
+    },
+    {
+      "n": 63,
+      "start": 536.639,
+      "end": 538.975,
+      "frame": "08-56.png",
+      "tag": null,
+      "spoken_clean": "What he did next surprised everybody."
+    },
+    {
+      "n": 64,
+      "start": 539.348,
+      "end": 550.175,
+      "frame": "08-59.png",
+      "tag": null,
+      "spoken_clean": "On the tenth of February, two thousand twenty-three, it was announced that Lee Soo-man had sold fourteen point eight percent of SM, most of his holding, to HYBE."
+    },
+    {
+      "n": 65,
+      "start": 550.435,
+      "end": 555.935,
+      "frame": "09-10.png",
+      "tag": null,
+      "spoken_clean": "The company behind BTS. SM's biggest competitor in the world."
+    },
+    {
+      "n": 66,
+      "start": 556.195,
+      "end": 563.2950000000001,
+      "frame": "09-16.png",
+      "tag": null,
+      "spoken_clean": "The price was a hundred and twenty thousand won a share, about four hundred and twenty billion won in total."
+    },
+    {
+      "n": 67,
+      "start": 563.748,
+      "end": 573.375,
+      "frame": "09-23.png",
+      "tag": null,
+      "spoken_clean": "HYBE also announced an offer to buy another twenty-five percent from other shareholders, which would have taken it to roughly forty percent and given it control."
+    },
+    {
+      "n": 68,
+      "start": 574.077,
+      "end": 580.335,
+      "frame": "09-34.png",
+      "tag": null,
+      "spoken_clean": "So the sides were set. SM's management and Kakao against Lee Soo-man and HYBE."
+    },
+    {
+      "n": 69,
+      "start": 581.1700000000001,
+      "end": 584.095,
+      "frame": "09-41.png",
+      "tag": null,
+      "spoken_clean": "Six days later it stopped being a corporate story."
+    },
+    {
+      "n": 70,
+      "start": 584.531,
+      "end": 598.735,
+      "frame": "09-44.png",
+      "tag": null,
+      "spoken_clean": "On the sixteenth of February, SM's co-chief executive, Lee Sung-soo, posted a video on his personal YouTube channel. He is Lee Soo-man's nephew by marriage. His wife's nephew. Family."
+    },
+    {
+      "n": 71,
+      "start": 599.268,
+      "end": 607.615,
+      "frame": "09-59.png",
+      "tag": null,
+      "spoken_clean": "In it he made a series of allegations about the founder. These were accusations, not findings, and the video said so itself."
+    },
+    {
+      "n": 72,
+      "start": 608.0450000000001,
+      "end": 612.815,
+      "frame": "10-08.png",
+      "tag": null,
+      "spoken_clean": "The central one concerned a company in Hong Kong called CT Planning."
+    },
+    {
+      "n": 73,
+      "start": 613.315,
+      "end": 629.215,
+      "frame": "10-13.png",
+      "tag": null,
+      "spoken_clean": "Lee Sung-soo said the founder had set it up in two thousand nineteen, owned all of it, and had designed it to take six percent of SM's overseas music earnings, in a structure he suggested was built to keep the money outside Korea's tax system."
+    },
+    {
+      "n": 74,
+      "start": 629.588,
+      "end": 641.7750000000001,
+      "frame": "10-29.png",
+      "tag": null,
+      "spoken_clean": "He made other claims too, including that the founder had delayed an aespa release and had wanted lyrics about planting trees written into aespa songs, to match his own environmental project."
+    },
+    {
+      "n": 75,
+      "start": 642.095,
+      "end": 653.6949999999999,
+      "frame": "10-42.png",
+      "tag": null,
+      "spoken_clean": "Lee Soo-man responded, but did not answer the specific allegations. HYBE said it had not been told about CT Planning and would handle it under the share purchase agreement."
+    },
+    {
+      "n": 76,
+      "start": 653.975,
+      "end": 660.895,
+      "frame": "10-53.png",
+      "tag": null,
+      "spoken_clean": "Korea's National Tax Service said it would look into it. No finding against him has been reported since."
+    },
+    {
+      "n": 77,
+      "start": 661.435,
+      "end": 670.575,
+      "frame": "11-01.png",
+      "tag": null,
+      "spoken_clean": "For anybody watching as a fan, it was a strange week. The company that made your favourite groups was conducting a family argument on YouTube."
+    },
+    {
+      "n": 78,
+      "start": 671.278,
+      "end": 675.44,
+      "frame": "11-11.png",
+      "tag": null,
+      "spoken_clean": "Meanwhile, Lee still had one legal move left, and he used it."
+    },
+    {
+      "n": 79,
+      "start": 676.107,
+      "end": 688.1600000000001,
+      "frame": "11-16.png",
+      "tag": null,
+      "spoken_clean": "He went to court to stop the Kakao share issue, arguing that creating new shares for one buyer in the middle of a contest for control was unfair to the shareholders who were already there."
+    },
+    {
+      "n": 80,
+      "start": 688.52,
+      "end": 694.4,
+      "frame": "11-28.png",
+      "tag": null,
+      "spoken_clean": "The court agreed with him. Kakao's nine point oh five percent route was blocked."
+    },
+    {
+      "n": 81,
+      "start": 695.32,
+      "end": 698.0,
+      "frame": "11-35.png",
+      "tag": null,
+      "spoken_clean": "For about a fortnight it looked like he had won."
+    },
+    {
+      "n": 82,
+      "start": 698.64,
+      "end": 709.2,
+      "frame": "11-38.png",
+      "tag": null,
+      "spoken_clean": "Then the problem with the price showed up. HYBE had offered a hundred and twenty thousand won a share, and SM's share price had already climbed above that."
+    },
+    {
+      "n": 83,
+      "start": 709.589,
+      "end": 719.12,
+      "frame": "11-49.png",
+      "tag": null,
+      "spoken_clean": "Nobody sells at a discount to the open market. HYBE's offer closed at the end of February having picked up less than one percent."
+    },
+    {
+      "n": 84,
+      "start": 719.493,
+      "end": 723.12,
+      "frame": "11-59.png",
+      "tag": null,
+      "spoken_clean": "On the seventh of March, Kakao made its own offer."
+    },
+    {
+      "n": 85,
+      "start": 723.48,
+      "end": 732.0,
+      "frame": "12-03.png",
+      "tag": null,
+      "spoken_clean": "A hundred and fifty thousand won a share, twenty-five percent above HYBE's price, for up to thirty-five percent of the company."
+    },
+    {
+      "n": 86,
+      "start": 732.513,
+      "end": 737.28,
+      "frame": "12-12.png",
+      "tag": null,
+      "spoken_clean": "About one and a quarter trillion won, close to a billion dollars."
+    },
+    {
+      "n": 87,
+      "start": 737.58,
+      "end": 743.76,
+      "frame": "12-17.png",
+      "tag": null,
+      "spoken_clean": "The share price hit a record on the eighth of March. Everyone waited for HYBE to raise."
+    },
+    {
+      "n": 88,
+      "start": 744.3820000000001,
+      "end": 745.04,
+      "frame": "12-24.png",
+      "tag": null,
+      "spoken_clean": "It did not."
+    },
+    {
+      "n": 89,
+      "start": 745.573,
+      "end": 754.4000000000001,
+      "frame": "12-25.png",
+      "tag": null,
+      "spoken_clean": "On the twelfth of March, HYBE announced it was withdrawing, having come to an agreement with Kakao. Kakao would take control of SM."
+    },
+    {
+      "n": 90,
+      "start": 754.7520000000001,
+      "end": 765.76,
+      "frame": "12-34.png",
+      "tag": null,
+      "spoken_clean": "Then HYBE sold its SM shares into Kakao's offer, at a hundred and fifty thousand won each, having bought the bulk of them from Lee at a hundred and twenty thousand."
+    },
+    {
+      "n": 91,
+      "start": 766.24,
+      "end": 772.48,
+      "frame": "12-46.png",
+      "tag": null,
+      "spoken_clean": "A fifteen point eight percent stake, resold at a profit, five weeks after buying it."
+    },
+    {
+      "n": 92,
+      "start": 773.475,
+      "end": 779.6,
+      "frame": "12-53.png",
+      "tag": null,
+      "spoken_clean": "Lee had sold his company to the side that lost, and the side that lost made money on the transaction."
+    },
+    {
+      "n": 93,
+      "start": 780.1600000000001,
+      "end": 791.2,
+      "frame": "13-00.png",
+      "tag": null,
+      "spoken_clean": "HYBE's chairman, Bang Si-hyuk, said afterwards that he had not been able to tell Lee about the talks with Kakao while they were happening, and explained it to him once the deal was done."
+    },
+    {
+      "n": 94,
+      "start": 792.1,
+      "end": 800.5600000000001,
+      "frame": "13-12.png",
+      "tag": null,
+      "spoken_clean": "Lee kept his last three point six five percent rather than selling it into Kakao's offer, which would have paid him more than HYBE had."
+    },
+    {
+      "n": 95,
+      "start": 800.8530000000001,
+      "end": 811.2,
+      "frame": "13-20.png",
+      "tag": null,
+      "spoken_clean": "Later reporting said he felt the arrangement had not been honoured, and had asked to be released from the agreement keeping him out of the industry. He was not released."
+    },
+    {
+      "n": 96,
+      "start": 811.86,
+      "end": 813.6,
+      "frame": "13-31.png",
+      "tag": null,
+      "spoken_clean": "The courts were not finished either."
+    },
+    {
+      "n": 97,
+      "start": 814.194,
+      "end": 825.6800000000001,
+      "frame": "13-34.png",
+      "tag": null,
+      "spoken_clean": "Prosecutors charged Kakao's founder, Kim Beom-su, with manipulating SM's share price during those five weeks, by buying shares to hold the price above HYBE's offer."
+    },
+    {
+      "n": 98,
+      "start": 826.107,
+      "end": 831.12,
+      "frame": "13-46.png",
+      "tag": null,
+      "spoken_clean": "He was arrested in July two thousand twenty-four and bailed that October."
+    },
+    {
+      "n": 99,
+      "start": 831.653,
+      "end": 843.76,
+      "frame": "13-51.png",
+      "tag": null,
+      "spoken_clean": "In October two thousand twenty-five a court acquitted him, holding that large purchases on the open market could not be called manipulation simply because they moved the price."
+    },
+    {
+      "n": 100,
+      "start": 844.046,
+      "end": 852.8000000000001,
+      "frame": "14-04.png",
+      "tag": null,
+      "spoken_clean": "Prosecutors appealed, and asked again for fifteen years. As this was recorded, the appeal verdict had not been delivered."
+    },
+    {
+      "n": 101,
+      "start": 853.792,
+      "end": 858.639,
+      "frame": "14-13.png",
+      "tag": null,
+      "spoken_clean": "Now, before the exile, there is something worth knowing about the man waiting it out."
+    },
+    {
+      "n": 102,
+      "start": 858.78,
+      "end": 860.001,
+      "frame": "14-18.png",
+      "tag": null,
+      "spoken_clean": "He had done it before."
+    },
+    {
+      "n": 103,
+      "start": 860.623,
+      "end": 872.561,
+      "frame": "14-20.png",
+      "tag": null,
+      "spoken_clean": "In two thousand two, with an investigation running in Korea into money at SM, he was in Los Angeles. He came back in May two thousand three. He was arrested that October."
+    },
+    {
+      "n": 104,
+      "start": 872.961,
+      "end": 884.241,
+      "frame": "14-32.png",
+      "tag": null,
+      "spoken_clean": "In September two thousand four he was given two years, suspended, with three years of probation, and in two thousand seven he was covered by a special exemption."
+    },
+    {
+      "n": 105,
+      "start": 885.21,
+      "end": 893.521,
+      "frame": "14-45.png",
+      "tag": null,
+      "spoken_clean": "So the shape of what happened next was not new to him. Leave the country. Keep working from somewhere else. Wait for the clock."
+    },
+    {
+      "n": 106,
+      "start": 893.821,
+      "end": 905.601,
+      "frame": "14-53.png",
+      "tag": null,
+      "spoken_clean": "The agreement he signed with HYBE ran for three years. He could produce music, but only outside Korea. He could not hire SM's staff or sign SM's artists."
+    },
+    {
+      "n": 107,
+      "start": 906.207,
+      "end": 912.966,
+      "frame": "15-06.png",
+      "tag": null,
+      "spoken_clean": "The man who designed the Korean pop system was shut out of the Korean pop market, and left holding the system."
+    },
+    {
+      "n": 108,
+      "start": 913.095,
+      "end": 923.047,
+      "frame": "15-13.png",
+      "tag": null,
+      "spoken_clean": "When he left SM in March two thousand twenty-three, his public statement was about K-pop needing to become global music that reached past Korea."
+    },
+    {
+      "n": 109,
+      "start": 923.394,
+      "end": 927.047,
+      "frame": "15-23.png",
+      "tag": null,
+      "spoken_clean": "At the time that sounded like the thing you say on the way out."
+    },
+    {
+      "n": 110,
+      "start": 927.367,
+      "end": 934.9670000000001,
+      "frame": "15-27.png",
+      "tag": null,
+      "spoken_clean": "In hindsight it reads like a description of what he was about to do, since global was the only direction the agreement allowed."
+    },
+    {
+      "n": 111,
+      "start": 935.3140000000001,
+      "end": 943.047,
+      "frame": "15-35.png",
+      "tag": null,
+      "spoken_clean": "He set up a company called Blooming Grace, and under it, in two thousand twenty-four, A2O Entertainment."
+    },
+    {
+      "n": 112,
+      "start": 943.213,
+      "end": 955.447,
+      "frame": "15-43.png",
+      "tag": null,
+      "spoken_clean": "Headquarters in Singapore, with arms in the United States, Japan and China. A company run from outside Korea, by a man contractually required to be outside Korea."
+    },
+    {
+      "n": 113,
+      "start": 956.1400000000001,
+      "end": 967.767,
+      "frame": "15-56.png",
+      "tag": null,
+      "spoken_clean": "In December two thousand twenty-four, A2O debuted its first group, A2O MAY, a girl group of Chinese members promoting mainly in China and the United States."
+    },
+    {
+      "n": 114,
+      "start": 968.373,
+      "end": 970.493,
+      "frame": "16-08.png",
+      "tag": null,
+      "spoken_clean": "And then the staff started arriving."
+    },
+    {
+      "n": 115,
+      "start": 971.0930000000001,
+      "end": 981.773,
+      "frame": "16-11.png",
+      "tag": null,
+      "spoken_clean": "Yoo Young-jin went. He had spent decades at SM writing and producing a great deal of what you think of when you think of SM, and he is now making records for Lee again."
+    },
+    {
+      "n": 116,
+      "start": 982.2,
+      "end": 991.933,
+      "frame": "16-22.png",
+      "tag": null,
+      "spoken_clean": "In April two thousand twenty-five, Sunny of Girls' Generation signed with A2O. Her SM contract had ended in two thousand twenty-three."
+    },
+    {
+      "n": 117,
+      "start": 992.893,
+      "end": 999.293,
+      "frame": "16-32.png",
+      "tag": null,
+      "spoken_clean": "A2O said she was training as a producer under Yoo Young-jin, and she works on trainee development as well."
+    },
+    {
+      "n": 118,
+      "start": 1000.192,
+      "end": 1009.28,
+      "frame": "16-40.png",
+      "tag": null,
+      "spoken_clean": "That one is worth slowing down for, because of who she is. Sunny is Lee Soo-man's niece by blood, the youngest daughter of his older brother."
+    },
+    {
+      "n": 119,
+      "start": 1010.053,
+      "end": 1023.6,
+      "frame": "16-50.png",
+      "tag": null,
+      "spoken_clean": "So look at what the family did. His wife's nephew is the executive who made the video. His brother's daughter is the producer who followed him out. The split in that family ran exactly along the bloodline."
+    },
+    {
+      "n": 120,
+      "start": 1024.26,
+      "end": 1026.887,
+      "frame": "17-04.png",
+      "tag": null,
+      "spoken_clean": "There was one more name everybody expected."
+    },
+    {
+      "n": 121,
+      "start": 1027.154,
+      "end": 1038.167,
+      "frame": "17-07.png",
+      "tag": null,
+      "spoken_clean": "In January two thousand twenty-six, SM announced that BoA's contract had ended, as of the last day of two thousand twenty-five, after twenty-five years."
+    },
+    {
+      "n": 122,
+      "start": 1038.587,
+      "end": 1050.087,
+      "frame": "17-18.png",
+      "tag": null,
+      "spoken_clean": "The thirteen year old he picked himself. The artist who proved the whole system could work abroad. SM called her the pride and the symbol of the company, and she did not renew."
+    },
+    {
+      "n": 123,
+      "start": 1051.042,
+      "end": 1058.567,
+      "frame": "17-31.png",
+      "tag": null,
+      "spoken_clean": "Fans assumed she was going to him. In March she founded her own company instead, with herself as its only artist."
+    },
+    {
+      "n": 124,
+      "start": 1059.195,
+      "end": 1069.2069999999999,
+      "frame": "17-39.png",
+      "tag": null,
+      "spoken_clean": "The one person who could have validated the comeback simply by turning up decided to run her own small operation rather than join either side."
+    },
+    {
+      "n": 125,
+      "start": 1069.62,
+      "end": 1075.767,
+      "frame": "17-49.png",
+      "tag": null,
+      "spoken_clean": "Which, from the artist the system was proven on, is a quiet and quite precise thing to do."
+    },
+    {
+      "n": 126,
+      "start": 1076.107,
+      "end": 1082.567,
+      "frame": "17-56.png",
+      "tag": null,
+      "spoken_clean": "The agreement expired in March two thousand twenty-six, and he did not spend any of it waiting."
+    },
+    {
+      "n": 127,
+      "start": 1082.94,
+      "end": 1097.367,
+      "frame": "18-02.png",
+      "tag": null,
+      "spoken_clean": "On the twenty-fourth of March, A2O opened an audition in Gangnam, in Seoul. No application, no screening, no invitation. Walk in, every Sunday, one in the afternoon until five."
+    },
+    {
+      "n": 128,
+      "start": 1097.607,
+      "end": 1105.287,
+      "frame": "18-17.png",
+      "tag": null,
+      "spoken_clean": "He called it the Zalpha audition, after the name he has given the music, aimed at the generations after Z."
+    },
+    {
+      "n": 129,
+      "start": 1106.109,
+      "end": 1113.529,
+      "frame": "18-26.png",
+      "tag": null,
+      "spoken_clean": "The man who invented the trainee system was standing in the doorway again, personally, taking whoever came."
+    },
+    {
+      "n": 130,
+      "start": 1114.049,
+      "end": 1118.649,
+      "frame": "18-34.png",
+      "tag": null,
+      "spoken_clean": "Which brings us back to the twelfth of October, and the stage outside Seoul."
+    },
+    {
+      "n": 131,
+      "start": 1118.969,
+      "end": 1126.249,
+      "frame": "18-38.png",
+      "tag": null,
+      "spoken_clean": "Two groups at once. A2O SOUL, fifteen members. A2O LITE, nine members."
+    },
+    {
+      "n": 132,
+      "start": 1126.489,
+      "end": 1139.129,
+      "frame": "18-46.png",
+      "tag": null,
+      "spoken_clean": "Twenty-four people from five countries, inside a fictional universe called A2O Cosmic Epic, set on a planet called Soulite, where the boys come to Earth looking for soul."
+    },
+    {
+      "n": 133,
+      "start": 1139.8220000000001,
+      "end": 1143.609,
+      "frame": "18-59.png",
+      "tag": null,
+      "spoken_clean": "He spent most of his own time on stage talking about cameras."
+    },
+    {
+      "n": 134,
+      "start": 1143.789,
+      "end": 1160.729,
+      "frame": "19-03.png",
+      "tag": null,
+      "spoken_clean": "The technology is called four-dimensional Gaussian splatting, developed with Samsung Electronics, and what it does is record a performance in a way that lets you go back into it afterwards and watch from anywhere in the room, including from behind the dancers."
+    },
+    {
+      "n": 135,
+      "start": 1160.969,
+      "end": 1172.489,
+      "frame": "19-20.png",
+      "tag": null,
+      "spoken_clean": "His framing was that photography captured one moment, video captured time and movement, and this lets you return to the place and the moment and choose where you stand in it."
+    },
+    {
+      "n": 136,
+      "start": 1172.942,
+      "end": 1186.329,
+      "frame": "19-32.png",
+      "tag": null,
+      "spoken_clean": "It is also not new for him. It descends directly from the Matrix Camera System he was using in music videos for Girls' Generation, SHINee, TVXQ and BoA more than a decade ago."
+    },
+    {
+      "n": 137,
+      "start": 1186.622,
+      "end": 1195.769,
+      "frame": "19-46.png",
+      "tag": null,
+      "spoken_clean": "He has been working on the same question for twelve years. He also launched a platform where fans talk to AI versions of the members."
+    },
+    {
+      "n": 138,
+      "start": 1196.369,
+      "end": 1200.809,
+      "frame": "19-56.png",
+      "tag": null,
+      "spoken_clean": "The artists themselves performed and did not speak to the press at all."
+    },
+    {
+      "n": 139,
+      "start": 1201.229,
+      "end": 1214.169,
+      "frame": "20-01.png",
+      "tag": null,
+      "spoken_clean": "And online, the reaction had a particular shape. People said A2O LITE sounded like old SM. The layered vocals, the harmonies, the songs that build to something at the end."
+    },
+    {
+      "n": 140,
+      "start": 1214.714,
+      "end": 1218.489,
+      "frame": "20-14.png",
+      "tag": null,
+      "spoken_clean": "The resemblance is real, and it is not actually in the sound."
+    },
+    {
+      "n": 141,
+      "start": 1219.034,
+      "end": 1228.729,
+      "frame": "20-19.png",
+      "tag": null,
+      "spoken_clean": "The twenty-four members have an average age of fifteen. Three members of the girl group are thirteen. Four members of the boy group are fourteen."
+    },
+    {
+      "n": 142,
+      "start": 1229.2359999999999,
+      "end": 1234.8890000000001,
+      "frame": "20-29.png",
+      "tag": null,
+      "spoken_clean": "BoA debuted at thirteen, in two thousand. Taemin and Krystal were fourteen."
+    },
+    {
+      "n": 143,
+      "start": 1235.509,
+      "end": 1247.129,
+      "frame": "20-35.png",
+      "tag": null,
+      "spoken_clean": "And on his own web series in two thousand twenty, Lee said what he thought the right age was. Debut between thirteen and fifteen. Established by sixteen to eighteen."
+    },
+    {
+      "n": 144,
+      "start": 1247.751,
+      "end": 1257.449,
+      "frame": "20-47.png",
+      "tag": null,
+      "spoken_clean": "So this is not a man accidentally repeating himself. It is a published method, applied again, to the same ages, by the person who wrote it."
+    },
+    {
+      "n": 145,
+      "start": 1257.769,
+      "end": 1263.689,
+      "frame": "20-57.png",
+      "tag": null,
+      "spoken_clean": "The culture critic Kim Heon-sik put the reason plainly, and it is not the cynical one."
+    },
+    {
+      "n": 146,
+      "start": 1263.949,
+      "end": 1273.209,
+      "frame": "21-03.png",
+      "tag": null,
+      "spoken_clean": "You start that early because the company then has years to develop technique and stage presence before an audience ever sees the performer."
+    },
+    {
+      "n": 147,
+      "start": 1274.065,
+      "end": 1280.8890000000001,
+      "frame": "21-14.png",
+      "tag": null,
+      "spoken_clean": "One of the thirteen year olds, Aijing, was immediately compared to BoA, for her dancing and for her age."
+    },
+    {
+      "n": 148,
+      "start": 1281.849,
+      "end": 1291.449,
+      "frame": "21-21.png",
+      "tag": null,
+      "spoken_clean": "Now, the easy way to finish this story is with a shrug. Being the father of K-pop gets you attention on debut day, and attention is not a career."
+    },
+    {
+      "n": 149,
+      "start": 1292.304,
+      "end": 1293.936,
+      "frame": "21-32.png",
+      "tag": null,
+      "spoken_clean": "That is not what happened."
+    },
+    {
+      "n": 150,
+      "start": 1294.496,
+      "end": 1303.616,
+      "frame": "21-34.png",
+      "tag": null,
+      "spoken_clean": "A2O LITE's debut single, Neon, went to number one on Melon, Korea's largest streaming chart, within two days of release."
+    },
+    {
+      "n": 151,
+      "start": 1303.799,
+      "end": 1313.136,
+      "frame": "21-43.png",
+      "tag": null,
+      "spoken_clean": "Number one on Bugs, three on Genie, four on Apple Music Korea. The music video passed six and a half million views."
+    },
+    {
+      "n": 152,
+      "start": 1313.586,
+      "end": 1322.496,
+      "frame": "21-53.png",
+      "tag": null,
+      "spoken_clean": "One Korean paper measured it against the benchmark everyone uses now and reported that it had got to number one faster than NewJeans did."
+    },
+    {
+      "n": 153,
+      "start": 1323.367,
+      "end": 1334.096,
+      "frame": "22-03.png",
+      "tag": null,
+      "spoken_clean": "Although notice which group did it. The nine member girl group, produced in the style people are calling dated, run by a man who has been doing this since nineteen eighty-nine."
+    },
+    {
+      "n": 154,
+      "start": 1334.336,
+      "end": 1339.9199999999998,
+      "frame": "22-14.png",
+      "tag": null,
+      "spoken_clean": "No chart position has been reported for the fifteen member boy group at all."
+    },
+    {
+      "n": 155,
+      "start": 1341.052,
+      "end": 1342.483,
+      "frame": "22-21.png",
+      "tag": null,
+      "spoken_clean": "So, is it revenge?"
+    },
+    {
+      "n": 156,
+      "start": 1342.856,
+      "end": 1352.163,
+      "frame": "22-22.png",
+      "tag": null,
+      "spoken_clean": "He has never once used the word. In public he talks about content and technology and the next format."
+    },
+    {
+      "n": 157,
+      "start": 1352.5829999999999,
+      "end": 1366.643,
+      "frame": "22-32.png",
+      "tag": null,
+      "spoken_clean": "And the facts do line up that way if you want them to. He lost the company. The buyer he chose resold him at a profit. He spent three years outside the industry he created."
+    },
+    {
+      "n": 158,
+      "start": 1367.0159999999998,
+      "end": 1380.403,
+      "frame": "22-47.png",
+      "tag": null,
+      "spoken_clean": "He is now operating in Seoul, competing with SM, alongside SM's old hitmaker and his own niece, making music that sounds like the SM he is no longer part of."
+    },
+    {
+      "n": 159,
+      "start": 1381.336,
+      "end": 1382.963,
+      "frame": "23-01.png",
+      "tag": null,
+      "spoken_clean": "He does not need to say it."
+    },
+    {
+      "n": 160,
+      "start": 1384.023,
+      "end": 1388.8029999999999,
+      "frame": "23-04.png",
+      "tag": null,
+      "spoken_clean": "But revenge is the smaller finding, and I think it is the wrong one."
+    },
+    {
+      "n": 161,
+      "start": 1389.4589999999998,
+      "end": 1407.283,
+      "frame": "23-09.png",
+      "tag": null,
+      "spoken_clean": "What this year actually tested was the claim he made when he came back from California in nineteen eighty-five. That producing a star is a process, not a gift. That it can be written down. That it can be run again."
+    },
+    {
+      "n": 162,
+      "start": 1408.216,
+      "end": 1425.043,
+      "frame": "23-28.png",
+      "tag": null,
+      "spoken_clean": "He lost the catalogue. He lost the building, the staff, the groups and the share register. He kept the method, because the method was the only part that was ever in his head rather than on the balance sheet."
+    },
+    {
+      "n": 163,
+      "start": 1425.4589999999998,
+      "end": 1439.283,
+      "frame": "23-45.png",
+      "tag": null,
+      "spoken_clean": "Then he ran it again, from scratch, at seventy-four, with children, in a market with more companies and more groups and far less patience than the one he started in."
+    },
+    {
+      "n": 164,
+      "start": 1440.219,
+      "end": 1442.089,
+      "frame": "24-00.png",
+      "tag": null,
+      "spoken_clean": "And it went to number one."
+    },
+    {
+      "n": 165,
+      "start": 1443.5819999999999,
+      "end": 1460.089,
+      "frame": "24-03.png",
+      "tag": null,
+      "spoken_clean": "That is a much stranger result than revenge. It says the system he built does not actually need SM Entertainment, and never did. Which means the question that follows is not whether he can build another SM."
+    },
+    {
+      "n": 166,
+      "start": 1460.878,
+      "end": 1463.849,
+      "frame": "24-20.png",
+      "tag": null,
+      "spoken_clean": "It is what that says about the first one."
+    },
+    {
+      "n": 167,
+      "start": 1464.745,
+      "end": 1481.4489999999998,
+      "frame": "24-24.png",
+      "tag": null,
+      "spoken_clean": "Here is what I want to know from you. Do you think Lee Soo-man can do it twice? Or did K-pop move on while he was away, and this is the last time the old method lands? Tell me in the comments."
+    },
+    {
+      "n": 168,
+      "start": 1481.792,
+      "end": 1490.7289999999998,
+      "frame": "24-41.png",
+      "tag": null,
+      "spoken_clean": "Thanks for watching Kpop All Day. If this gave you a new way to look at it, subscribe, and we will see you in the next one."
+    }
+  ],
+  "windows": [
+    {
+      "n": 1,
+      "stem": "001_0-00"
+    },
+    {
+      "n": 2,
+      "stem": "002_0-08"
+    },
+    {
+      "n": 3,
+      "stem": "003_0-21"
+    },
+    {
+      "n": 4,
+      "stem": "004_0-27"
+    },
+    {
+      "n": 5,
+      "stem": "005_0-36"
+    },
+    {
+      "n": 6,
+      "stem": "006_0-52"
+    },
+    {
+      "n": 7,
+      "stem": "007_0-56"
+    },
+    {
+      "n": 8,
+      "stem": "008_1-04"
+    },
+    {
+      "n": 9,
+      "stem": "009_1-12"
+    },
+    {
+      "n": 10,
+      "stem": "010_1-22"
+    },
+    {
+      "n": 11,
+      "stem": "011_1-25"
+    },
+    {
+      "n": 12,
+      "stem": "012_1-34"
+    },
+    {
+      "n": 14,
+      "stem": "014_1-54"
+    },
+    {
+      "n": 15,
+      "stem": "015_2-00"
+    },
+    {
+      "n": 16,
+      "stem": "016_2-02"
+    },
+    {
+      "n": 17,
+      "stem": "017_2-13"
+    },
+    {
+      "n": 18,
+      "stem": "018_2-22"
+    },
+    {
+      "n": 19,
+      "stem": "019_2-28"
+    },
+    {
+      "n": 20,
+      "stem": "020_2-31"
+    },
+    {
+      "n": 21,
+      "stem": "021_2-41"
+    },
+    {
+      "n": 22,
+      "stem": "022_2-46"
+    },
+    {
+      "n": 23,
+      "stem": "023_2-55"
+    },
+    {
+      "n": 24,
+      "stem": "024_3-05"
+    },
+    {
+      "n": 25,
+      "stem": "025_3-15"
+    },
+    {
+      "n": 26,
+      "stem": "026_3-18"
+    },
+    {
+      "n": 27,
+      "stem": "027_3-30"
+    },
+    {
+      "n": 28,
+      "stem": "028_3-37"
+    },
+    {
+      "n": 29,
+      "stem": "029_3-44"
+    },
+    {
+      "n": 30,
+      "stem": "030_3-48"
+    },
+    {
+      "n": 31,
+      "stem": "031_4-02"
+    },
+    {
+      "n": 32,
+      "stem": "032_4-08"
+    },
+    {
+      "n": 33,
+      "stem": "033_4-11"
+    },
+    {
+      "n": 34,
+      "stem": "034_4-25"
+    },
+    {
+      "n": 35,
+      "stem": "035_4-36"
+    },
+    {
+      "n": 36,
+      "stem": "036_4-48"
+    },
+    {
+      "n": 37,
+      "stem": "037_4-58"
+    },
+    {
+      "n": 38,
+      "stem": "038_5-10"
+    },
+    {
+      "n": 39,
+      "stem": "039_5-22"
+    },
+    {
+      "n": 40,
+      "stem": "040_5-32"
+    },
+    {
+      "n": 41,
+      "stem": "041_5-40"
+    },
+    {
+      "n": 42,
+      "stem": "042_5-44"
+    },
+    {
+      "n": 43,
+      "stem": "043_5-53"
+    },
+    {
+      "n": 44,
+      "stem": "044_6-01"
+    },
+    {
+      "n": 45,
+      "stem": "045_6-11"
+    },
+    {
+      "n": 46,
+      "stem": "046_6-17"
+    },
+    {
+      "n": 47,
+      "stem": "047_6-24"
+    },
+    {
+      "n": 48,
+      "stem": "048_6-34"
+    },
+    {
+      "n": 49,
+      "stem": "049_6-43"
+    },
+    {
+      "n": 50,
+      "stem": "050_6-54"
+    },
+    {
+      "n": 51,
+      "stem": "051_7-00"
+    },
+    {
+      "n": 52,
+      "stem": "052_7-05"
+    },
+    {
+      "n": 53,
+      "stem": "053_7-12"
+    },
+    {
+      "n": 54,
+      "stem": "054_7-22"
+    },
+    {
+      "n": 55,
+      "stem": "055_7-30"
+    },
+    {
+      "n": 56,
+      "stem": "056_7-45"
+    },
+    {
+      "n": 57,
+      "stem": "057_8-00"
+    },
+    {
+      "n": 58,
+      "stem": "058_8-13"
+    },
+    {
+      "n": 59,
+      "stem": "059_8-21"
+    },
+    {
+      "n": 60,
+      "stem": "060_8-35"
+    },
+    {
+      "n": 61,
+      "stem": "061_8-38"
+    },
+    {
+      "n": 62,
+      "stem": "062_8-52"
+    },
+    {
+      "n": 63,
+      "stem": "063_8-56"
+    },
+    {
+      "n": 64,
+      "stem": "064_8-59"
+    },
+    {
+      "n": 65,
+      "stem": "065_9-10"
+    },
+    {
+      "n": 66,
+      "stem": "066_9-16"
+    },
+    {
+      "n": 67,
+      "stem": "067_9-23"
+    },
+    {
+      "n": 68,
+      "stem": "068_9-34"
+    },
+    {
+      "n": 69,
+      "stem": "069_9-41"
+    },
+    {
+      "n": 70,
+      "stem": "070_9-44"
+    },
+    {
+      "n": 71,
+      "stem": "071_9-59"
+    },
+    {
+      "n": 72,
+      "stem": "072_10-08"
+    },
+    {
+      "n": 73,
+      "stem": "073_10-13"
+    },
+    {
+      "n": 74,
+      "stem": "074_10-29"
+    },
+    {
+      "n": 75,
+      "stem": "075_10-42"
+    },
+    {
+      "n": 76,
+      "stem": "076_10-53"
+    },
+    {
+      "n": 77,
+      "stem": "077_11-01"
+    },
+    {
+      "n": 78,
+      "stem": "078_11-11"
+    },
+    {
+      "n": 79,
+      "stem": "079_11-16"
+    },
+    {
+      "n": 80,
+      "stem": "080_11-28"
+    },
+    {
+      "n": 81,
+      "stem": "081_11-35"
+    },
+    {
+      "n": 82,
+      "stem": "082_11-38"
+    },
+    {
+      "n": 83,
+      "stem": "083_11-49"
+    },
+    {
+      "n": 84,
+      "stem": "084_11-59"
+    },
+    {
+      "n": 85,
+      "stem": "085_12-03"
+    },
+    {
+      "n": 86,
+      "stem": "086_12-12"
+    },
+    {
+      "n": 87,
+      "stem": "087_12-17"
+    },
+    {
+      "n": 88,
+      "stem": "088_12-24"
+    },
+    {
+      "n": 89,
+      "stem": "089_12-25"
+    },
+    {
+      "n": 90,
+      "stem": "090_12-34"
+    },
+    {
+      "n": 91,
+      "stem": "091_12-46"
+    },
+    {
+      "n": 92,
+      "stem": "092_12-53"
+    },
+    {
+      "n": 93,
+      "stem": "093_13-00"
+    },
+    {
+      "n": 94,
+      "stem": "094_13-12"
+    },
+    {
+      "n": 95,
+      "stem": "095_13-20"
+    },
+    {
+      "n": 96,
+      "stem": "096_13-31"
+    },
+    {
+      "n": 97,
+      "stem": "097_13-34"
+    },
+    {
+      "n": 98,
+      "stem": "098_13-46"
+    },
+    {
+      "n": 99,
+      "stem": "099_13-51"
+    },
+    {
+      "n": 100,
+      "stem": "100_14-04"
+    },
+    {
+      "n": 101,
+      "stem": "101_14-13"
+    },
+    {
+      "n": 102,
+      "stem": "102_14-18"
+    },
+    {
+      "n": 103,
+      "stem": "103_14-20"
+    },
+    {
+      "n": 104,
+      "stem": "104_14-32"
+    },
+    {
+      "n": 105,
+      "stem": "105_14-45"
+    },
+    {
+      "n": 106,
+      "stem": "106_14-53"
+    },
+    {
+      "n": 107,
+      "stem": "107_15-06"
+    },
+    {
+      "n": 108,
+      "stem": "108_15-13"
+    },
+    {
+      "n": 109,
+      "stem": "109_15-23"
+    },
+    {
+      "n": 110,
+      "stem": "110_15-27"
+    },
+    {
+      "n": 111,
+      "stem": "111_15-35"
+    },
+    {
+      "n": 112,
+      "stem": "112_15-43"
+    },
+    {
+      "n": 113,
+      "stem": "113_15-56"
+    },
+    {
+      "n": 114,
+      "stem": "114_16-08"
+    },
+    {
+      "n": 115,
+      "stem": "115_16-11"
+    },
+    {
+      "n": 116,
+      "stem": "116_16-22"
+    },
+    {
+      "n": 117,
+      "stem": "117_16-32"
+    },
+    {
+      "n": 118,
+      "stem": "118_16-40"
+    },
+    {
+      "n": 119,
+      "stem": "119_16-50"
+    },
+    {
+      "n": 120,
+      "stem": "120_17-04"
+    },
+    {
+      "n": 121,
+      "stem": "121_17-07"
+    },
+    {
+      "n": 122,
+      "stem": "122_17-18"
+    },
+    {
+      "n": 123,
+      "stem": "123_17-31"
+    },
+    {
+      "n": 124,
+      "stem": "124_17-39"
+    },
+    {
+      "n": 125,
+      "stem": "125_17-49"
+    },
+    {
+      "n": 126,
+      "stem": "126_17-56"
+    },
+    {
+      "n": 127,
+      "stem": "127_18-02"
+    },
+    {
+      "n": 128,
+      "stem": "128_18-17"
+    },
+    {
+      "n": 129,
+      "stem": "129_18-26"
+    },
+    {
+      "n": 130,
+      "stem": "130_18-34"
+    },
+    {
+      "n": 131,
+      "stem": "131_18-38"
+    },
+    {
+      "n": 132,
+      "stem": "132_18-46"
+    },
+    {
+      "n": 133,
+      "stem": "133_18-59"
+    },
+    {
+      "n": 134,
+      "stem": "134_19-03"
+    },
+    {
+      "n": 135,
+      "stem": "135_19-20"
+    },
+    {
+      "n": 136,
+      "stem": "136_19-32"
+    },
+    {
+      "n": 137,
+      "stem": "137_19-46"
+    },
+    {
+      "n": 138,
+      "stem": "138_19-56"
+    },
+    {
+      "n": 139,
+      "stem": "139_20-01"
+    },
+    {
+      "n": 140,
+      "stem": "140_20-14"
+    },
+    {
+      "n": 141,
+      "stem": "141_20-19"
+    },
+    {
+      "n": 142,
+      "stem": "142_20-29"
+    },
+    {
+      "n": 143,
+      "stem": "143_20-35"
+    },
+    {
+      "n": 144,
+      "stem": "144_20-47"
+    },
+    {
+      "n": 145,
+      "stem": "145_20-57"
+    },
+    {
+      "n": 146,
+      "stem": "146_21-03"
+    },
+    {
+      "n": 147,
+      "stem": "147_21-14"
+    },
+    {
+      "n": 148,
+      "stem": "148_21-21"
+    },
+    {
+      "n": 149,
+      "stem": "149_21-32"
+    },
+    {
+      "n": 150,
+      "stem": "150_21-34"
+    },
+    {
+      "n": 151,
+      "stem": "151_21-43"
+    },
+    {
+      "n": 152,
+      "stem": "152_21-53"
+    },
+    {
+      "n": 153,
+      "stem": "153_22-03"
+    },
+    {
+      "n": 154,
+      "stem": "154_22-14"
+    },
+    {
+      "n": 155,
+      "stem": "155_22-21"
+    },
+    {
+      "n": 156,
+      "stem": "156_22-22"
+    },
+    {
+      "n": 157,
+      "stem": "157_22-32"
+    },
+    {
+      "n": 158,
+      "stem": "158_22-47"
+    },
+    {
+      "n": 159,
+      "stem": "159_23-01"
+    },
+    {
+      "n": 160,
+      "stem": "160_23-04"
+    },
+    {
+      "n": 161,
+      "stem": "161_23-09"
+    },
+    {
+      "n": 162,
+      "stem": "162_23-28"
+    },
+    {
+      "n": 163,
+      "stem": "163_23-45"
+    },
+    {
+      "n": 164,
+      "stem": "164_24-00"
+    },
+    {
+      "n": 165,
+      "stem": "165_24-03"
+    },
+    {
+      "n": 166,
+      "stem": "166_24-20"
+    },
+    {
+      "n": 167,
+      "stem": "167_24-24"
+    }
+  ],
+  "branded": [
+    13,
+    168
+  ]
+}

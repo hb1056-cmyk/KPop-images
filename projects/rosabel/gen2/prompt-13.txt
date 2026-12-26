@@ -1,0 +1,17 @@
+Draw this as a single 2D digital illustration in a soft, modern storybook style. Flat cel-shaded colour with gentle soft-edged shadows, a subtle paper or canvas grain over the whole image, and clean confident line work of even weight. Matte finish throughout.
+
+Rendering rules:
+- Flat colour fills with one soft shadow pass, no harsh cel edges and no smooth airbrush gradients
+- No photorealism, no 3D render, no raytracing, no glossy highlights, no metallic specular shine, no neon, no heavy outlines, no anime style, no comic halftone
+- Soft ambient light, no strong directional sun, no lens flare, no bloom
+
+Absolutely no text anywhere in the image. No words, no letters, no numbers, no signage, no labels, no writing on objects, no watermark, no percentage marks. Captions are added later by the editor.
+
+Composition: vertical 9:16 portrait frame for Instagram Reels, 1080x1920. Not horizontal, not square. The subject sits in the middle band of the frame, roughly between 20% and 75% of the height. Keep the top 15% and the bottom 20% clear of anything important. Readable at a glance on a phone.
+
+Background: Open blue sky with soft rounded clouds and simple flat foliage shapes entering the lower corners. Rendered completely flat, with no photographic detail, no depth of field and no lens effects. Render the background in the same flat style, clearly behind the subject and never competing with it. Keep detail low and shapes large.
+
+The character: a young woman with warm medium-brown wavy hair worn up in a half-up style with loose strands framing the face and a small coloured ribbon at the tie; large expressive brown eyes with a heavy drawn upper lash line, thick dark eyebrows that carry the emotion, small simple nose, full lips; warm skin with soft rosy blush high on the cheeks; simple plain clothing in solid colour with no patterns or logos; natural adult proportions, not chibi.
+One figure only, no second person. Hands stay simple: hand to cheek or chin, or out of frame. Nothing articulated.
+
+The image: Eye level, turned toward the viewer, with a soft wry smile and one eyebrow a touch raised. Hand to cheek. Relaxed shoulders. Warm, companionable and a little self-aware. This is the brightest frame in the set.

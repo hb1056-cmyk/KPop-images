@@ -1,0 +1,519 @@
+{
+  "step": 10.0,
+  "duration_s": 635.42,
+  "count": 64,
+  "windows": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 10.0,
+      "dur": 10.0,
+      "stem": "01_0-00",
+      "text": "In February two thousand eighteen, SHINee walked onto a stage in Osaka in front of a sold-out dome. Most people remember that tour as a tribute. And it was."
+    },
+    {
+      "n": 2,
+      "start": 10.0,
+      "end": 20.0,
+      "dur": 10.0,
+      "stem": "02_0-10",
+      "text": "But a tribute is something K-pop knows how to do. What it does not know how to do is the day after. So how does a group keep performing when its"
+    },
+    {
+      "n": 3,
+      "start": 20.0,
+      "end": 30.0,
+      "dur": 10.0,
+      "stem": "03_0-20",
+      "text": "own history has changed for good? The answer is not really in that concert. It is in three songs SHINee released a few months later, and the"
+    },
+    {
+      "n": 4,
+      "start": 30.0,
+      "end": 40.0,
+      "dur": 10.0,
+      "stem": "04_0-30",
+      "text": "order they came out in. Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered. Two months before that night, in December"
+    },
+    {
+      "n": 5,
+      "start": 40.0,
+      "end": 50.0,
+      "dur": 10.0,
+      "stem": "05_0-40",
+      "text": "two thousand seventeen, SHINee's main vocalist Jonghyun died. The group already had a dome tour sitting on the calendar in Japan. Four"
+    },
+    {
+      "n": 6,
+      "start": 50.0,
+      "end": 60.0,
+      "dur": 10.0,
+      "stem": "06_0-50",
+      "text": "nights, two in Osaka and two in Tokyo, about a hundred and eighty thousand people across the four. For weeks, nobody knew if it would happen. Then"
+    },
+    {
+      "n": 7,
+      "start": 60.0,
+      "end": 70.0,
+      "dur": 10.0,
+      "stem": "07_1-00",
+      "text": "in January, the four remaining members posted handwritten letters to fans. The shows would go ahead. So why go ahead at all? The"
+    },
+    {
+      "n": 8,
+      "start": 70.0,
+      "end": 80.0,
+      "dur": 10.0,
+      "stem": "08_1-10",
+      "text": "easy answer is that the show must go on. Tickets were sold. A company had money on the line. K-pop schedules are locked in months, sometimes a year,"
+    },
+    {
+      "n": 9,
+      "start": 80.0,
+      "end": 90.0,
+      "dur": 10.0,
+      "stem": "09_1-20",
+      "text": "ahead. And honestly, that is part of it. But it does not explain what SHINee actually did once they were out there. If this was only about fulfilling"
+    },
+    {
+      "n": 10,
+      "start": 90.0,
+      "end": 100.0,
+      "dur": 10.0,
+      "stem": "10_1-30",
+      "text": "a booking, the simplest option was obvious. Perform as four, rearrange the parts, and move on. They did not. They performed songs"
+    },
+    {
+      "n": 11,
+      "start": 100.0,
+      "end": 110.0,
+      "dur": 10.0,
+      "stem": "11_1-40",
+      "text": "that had been recorded by all five of them. On the ballad LOVE, they left Jonghyun's recorded vocals exactly where they were, so the dome heard five voices"
+    },
+    {
+      "n": 12,
+      "start": 110.0,
+      "end": 120.0,
+      "dur": 10.0,
+      "stem": "12_1-50",
+      "text": "coming from four people. And on the last night, at the Tokyo Dome, there were five microphone stands on that stage. The one in the centre had a rose"
+    },
+    {
+      "n": 13,
+      "start": 120.0,
+      "end": 130.0,
+      "dur": 10.0,
+      "stem": "13_2-00",
+      "text": "attached to it, and a spotlight on it. That sounds like a simple gesture. Why does it matter so much? Because it is the opposite of how K-pop"
+    },
+    {
+      "n": 14,
+      "start": 130.0,
+      "end": 140.0,
+      "dur": 10.0,
+      "stem": "14_2-10",
+      "text": "normally handles a missing member. In K-pop, a group is not only a group of people. It is a formation. Every member has lines,"
+    },
+    {
+      "n": 15,
+      "start": 140.0,
+      "end": 150.0,
+      "dur": 10.0,
+      "stem": "15_2-20",
+      "text": "a position, and a spot on the floor. When somebody is out, for any reason at all, an injury or a hiatus or military service, the standard fix"
+    },
+    {
+      "n": 16,
+      "start": 150.0,
+      "end": 160.0,
+      "dur": 10.0,
+      "stem": "16_2-30",
+      "text": "is redistribution. The lines get reassigned. The choreography gets redrawn around the hole. Call it the full-frame rule. The audience should"
+    },
+    {
+      "n": 17,
+      "start": 160.0,
+      "end": 170.0,
+      "dur": 10.0,
+      "stem": "17_2-40",
+      "text": "never see a gap. SHINee broke that rule on purpose. For four nights, they let the audience see the gap. And it worked. Fans"
+    },
+    {
+      "n": 18,
+      "start": 170.0,
+      "end": 180.0,
+      "dur": 10.0,
+      "stem": "18_2-50",
+      "text": "understood it immediately. Those shows became one of the most remembered things the group has ever done. But a tribute has one built-in problem."
+    },
+    {
+      "n": 19,
+      "start": 180.0,
+      "end": 190.0,
+      "dur": 10.0,
+      "stem": "19_3-00",
+      "text": "It ends. Because once the tour was over, SHINee ran straight into the one part of K-pop that does not stop for anything. The calendar."
+    },
+    {
+      "n": 20,
+      "start": 190.0,
+      "end": 200.0,
+      "dur": 10.0,
+      "stem": "20_3-10",
+      "text": "May two thousand eighteen was their tenth anniversary. And in K-pop, an anniversary is not a feeling. It is a product cycle. It means"
+    },
+    {
+      "n": 21,
+      "start": 200.0,
+      "end": 210.0,
+      "dur": 10.0,
+      "stem": "21_3-20",
+      "text": "an album. It means promotions, music shows, a concept, bright stages, photo sets, a new era to sell. So the question changed."
+    },
+    {
+      "n": 22,
+      "start": 210.0,
+      "end": 220.0,
+      "dur": 10.0,
+      "stem": "22_3-30",
+      "text": "It was no longer whether SHINee could get through one tribute concert, with the whole industry willing them through it. It was much harder than that. Can a group keep"
+    },
+    {
+      "n": 23,
+      "start": 220.0,
+      "end": 230.0,
+      "dur": 10.0,
+      "stem": "23_3-40",
+      "text": "a space open for its past, and sell a brand-new comeback at the same time? Those two things pull in opposite directions. One of them"
+    },
+    {
+      "n": 24,
+      "start": 230.0,
+      "end": 240.0,
+      "dur": 10.0,
+      "stem": "24_3-50",
+      "text": "asks the audience to look at an absence. The other asks them to buy a record. And SHINee's answer was hidden inside a decision that most people scrolled"
+    },
+    {
+      "n": 25,
+      "start": 240.0,
+      "end": 250.0,
+      "dur": 10.0,
+      "stem": "25_4-00",
+      "text": "straight past. The anniversary album was called The Story of Light. It did not come out all at once. It came out in three parts. Part one"
+    },
+    {
+      "n": 26,
+      "start": 250.0,
+      "end": 260.0,
+      "dur": 10.0,
+      "stem": "26_4-10",
+      "text": "on the twenty-eighth of May. Part two on the eleventh of June. Part three on the twenty-fifth of June. Fourteen days, then fourteen days."
+    },
+    {
+      "n": 27,
+      "start": 260.0,
+      "end": 270.0,
+      "dur": 10.0,
+      "stem": "27_4-20",
+      "text": "Part one was led by Good Evening. A dance track. Part two was led by I Want You. And part three was led by Our Page, a song"
+    },
+    {
+      "n": 28,
+      "start": 270.0,
+      "end": 280.0,
+      "dur": 10.0,
+      "stem": "28_4-30",
+      "text": "the four members co-wrote out of their own memories of him. The tribute came last. Now, we do not know exactly how that order was decided. Nobody"
+    },
+    {
+      "n": 29,
+      "start": 280.0,
+      "end": 290.0,
+      "dur": 10.0,
+      "stem": "29_4-40",
+      "text": "has published that meeting. But look at what the order does. If Our Page had come first, the entire anniversary would have been read as a memorial from"
+    },
+    {
+      "n": 30,
+      "start": 290.0,
+      "end": 300.0,
+      "dur": 10.0,
+      "stem": "30_4-50",
+      "text": "day one. That would have been the headline on the twenty-eighth of May, and every stage for the next two months would have been standing underneath it. Good Evening would not have"
+    },
+    {
+      "n": 31,
+      "start": 300.0,
+      "end": 310.0,
+      "dur": 10.0,
+      "stem": "31_5-00",
+      "text": "been a comeback single. It would have been the thing that came after the sad one. Put it last, and the sequence runs the other way. SHINee"
+    },
+    {
+      "n": 32,
+      "start": 310.0,
+      "end": 320.0,
+      "dur": 10.0,
+      "stem": "32_5-10",
+      "text": "came back as a working group first. A dance track. An ordinary promotion cycle. The boring, unglamorous, enormously difficult"
+    },
+    {
+      "n": 33,
+      "start": 320.0,
+      "end": 330.0,
+      "dur": 10.0,
+      "stem": "33_5-20",
+      "text": "work of being a current act again. And only then, with that established, did they make room for memory, in one specific"
+    },
+    {
+      "n": 34,
+      "start": 330.0,
+      "end": 340.0,
+      "dur": 10.0,
+      "stem": "34_5-30",
+      "text": "and chosen place. Is that cold? Or is it the only way a group like this survives? Because there was a real risk"
+    },
+    {
+      "n": 35,
+      "start": 340.0,
+      "end": 350.0,
+      "dur": 10.0,
+      "stem": "35_5-40",
+      "text": "here, and it is the part fans do not always like to talk about. When a group is carrying a loss, every single stage can quietly turn"
+    },
+    {
+      "n": 36,
+      "start": 350.0,
+      "end": 360.0,
+      "dur": 10.0,
+      "stem": "36_5-50",
+      "text": "into a memorial. Every performance gets read through the absence. Every interview comes back to it. The group stops being an act"
+    },
+    {
+      "n": 37,
+      "start": 360.0,
+      "end": 370.0,
+      "dur": 10.0,
+      "stem": "37_6-00",
+      "text": "that does things and becomes a symbol of something that happened to it. That is respectful. It is also a trap. A symbol"
+    },
+    {
+      "n": 38,
+      "start": 370.0,
+      "end": 380.0,
+      "dur": 10.0,
+      "stem": "38_6-10",
+      "text": "cannot change. It cannot experiment, or take a risk, or put out a weird single and see what happens. A symbol can"
+    },
+    {
+      "n": 39,
+      "start": 380.0,
+      "end": 390.0,
+      "dur": 10.0,
+      "stem": "39_6-20",
+      "text": "only be revisited. So how do you honour somebody without freezing the group around them? Look at how the Our Page video"
+    },
+    {
+      "n": 40,
+      "start": 390.0,
+      "end": 400.0,
+      "dur": 10.0,
+      "stem": "40_6-30",
+      "text": "is built. The four members appear separately, doing ordinary things on their own. Then they come together to perform, at"
+    },
+    {
+      "n": 41,
+      "start": 400.0,
+      "end": 410.0,
+      "dur": 10.0,
+      "stem": "41_6-40",
+      "text": "the top of a flight of stairs. And standing up there with them is a fifth microphone, untouched, glowing in pearl aqua, which is"
+    },
+    {
+      "n": 42,
+      "start": 410.0,
+      "end": 420.0,
+      "dur": 10.0,
+      "stem": "42_6-50",
+      "text": "SHINee's fandom colour. It is the same idea as the rose in Tokyo. The memory is present, and it is unmistakable, and it"
+    },
+    {
+      "n": 43,
+      "start": 420.0,
+      "end": 430.0,
+      "dur": 10.0,
+      "stem": "43_7-00",
+      "text": "is lit in the audience's own colour. But it is placed somewhere specific. It does not take over the whole frame. And at the press conference"
+    },
+    {
+      "n": 44,
+      "start": 430.0,
+      "end": 440.0,
+      "dur": 10.0,
+      "stem": "44_7-10",
+      "text": "for that release, the members revealed something that had nothing to do with grief at all. They had renewed their contracts with SM. Asked"
+    },
+    {
+      "n": 45,
+      "start": 440.0,
+      "end": 450.0,
+      "dur": 10.0,
+      "stem": "45_7-20",
+      "text": "where they saw themselves in ten years, Onew said he still wanted to be part of SHINee. That is not a group closing a chapter."
+    },
+    {
+      "n": 46,
+      "start": 450.0,
+      "end": 460.0,
+      "dur": 10.0,
+      "stem": "46_7-30",
+      "text": "That is a group telling you it intends to keep writing. Five years later, for their fifteenth anniversary, SHINee came back with an album"
+    },
+    {
+      "n": 47,
+      "start": 460.0,
+      "end": 470.0,
+      "dur": 10.0,
+      "stem": "47_7-40",
+      "text": "called Hard. Four members, a new sound, a full group comeback. Not a reunion. Not a nostalgia tour."
+    },
+    {
+      "n": 48,
+      "start": 470.0,
+      "end": 480.0,
+      "dur": 10.0,
+      "stem": "48_7-50",
+      "text": "Not an anniversary lap. A current group, competing. And that is the part that makes the two thousand eighteen decision look"
+    },
+    {
+      "n": 49,
+      "start": 480.0,
+      "end": 490.0,
+      "dur": 10.0,
+      "stem": "49_8-00",
+      "text": "different in hindsight. The thing that was protected in June two thousand eighteen was not the memory. The memory was never in danger. The"
+    },
+    {
+      "n": 50,
+      "start": 490.0,
+      "end": 500.0,
+      "dur": 10.0,
+      "stem": "50_8-10",
+      "text": "thing that was protected was the group's ability to still be making things in two thousand twenty-three. So here is what the order actually bought"
+    },
+    {
+      "n": 51,
+      "start": 500.0,
+      "end": 510.0,
+      "dur": 10.0,
+      "stem": "51_8-20",
+      "text": "them. K-pop usually gives a group two options after a loss. Replace and redistribute, so the frame looks full again"
+    },
+    {
+      "n": 52,
+      "start": 510.0,
+      "end": 520.0,
+      "dur": 10.0,
+      "stem": "52_8-30",
+      "text": "and the machine keeps running. Or let the group become a memory, frozen at the worst moment it ever had. SHINee found"
+    },
+    {
+      "n": 53,
+      "start": 520.0,
+      "end": 530.0,
+      "dur": 10.0,
+      "stem": "53_8-40",
+      "text": "a third option. Keep the gap visible, but only in chosen places. A rose on a microphone stand. An untouched mic"
+    },
+    {
+      "n": 54,
+      "start": 530.0,
+      "end": 540.0,
+      "dur": 10.0,
+      "stem": "54_8-50",
+      "text": "at the top of a staircase. One song, released third. And let absolutely everything else keep moving. And it is worth being"
+    },
+    {
+      "n": 55,
+      "start": 540.0,
+      "end": 550.0,
+      "dur": 10.0,
+      "stem": "55_9-00",
+      "text": "honest about what that is and is not. This is a reading of a decision, not a confession of one. Nobody from SM has ever"
+    },
+    {
+      "n": 56,
+      "start": 550.0,
+      "end": 560.0,
+      "dur": 10.0,
+      "stem": "56_9-10",
+      "text": "said, we put the tribute last so the comeback could breathe. What we have is the order, and what the order made possible."
+    },
+    {
+      "n": 57,
+      "start": 560.0,
+      "end": 570.0,
+      "dur": 10.0,
+      "stem": "57_9-20",
+      "text": "But the order is not nothing. Somebody chose it, and it could have gone the other way. Because the concert was not the hardest part. The"
+    },
+    {
+      "n": 58,
+      "start": 570.0,
+      "end": 580.0,
+      "dur": 10.0,
+      "stem": "58_9-30",
+      "text": "concert had the whole world's permission. The hardest part was the ordinary day after. The first upbeat single. The first"
+    },
+    {
+      "n": 59,
+      "start": 580.0,
+      "end": 590.0,
+      "dur": 10.0,
+      "stem": "59_9-40",
+      "text": "music show with the lights and the cameras and the fan chants. The first time they had to walk out and simply be a working group again,"
+    },
+    {
+      "n": 60,
+      "start": 590.0,
+      "end": 600.0,
+      "dur": 10.0,
+      "stem": "60_9-50",
+      "text": "with no occasion to carry them. At the time, that February tour looked like a goodbye. It was really the moment SHINee decided"
+    },
+    {
+      "n": 61,
+      "start": 600.0,
+      "end": 610.0,
+      "dur": 10.0,
+      "stem": "61_10-00",
+      "text": "how they were going to carry their own history. Not by filling the space. Not by living inside it. By keeping it open,"
+    },
+    {
+      "n": 62,
+      "start": 610.0,
+      "end": 620.0,
+      "dur": 10.0,
+      "stem": "62_10-10",
+      "text": "in places they chose, while everything else kept going. And that is why, nearly a decade later, SHINee still"
+    },
+    {
+      "n": 63,
+      "start": 620.0,
+      "end": 630.0,
+      "dur": 10.0,
+      "stem": "63_10-20",
+      "text": "is not a tribute act. They are still a group. Let me know what you think in the comments. And if you want more stories about the decisions"
+    },
+    {
+      "n": 64,
+      "start": 630.0,
+      "end": 635.42,
+      "dur": 5.42,
+      "stem": "64_10-30",
+      "text": "and systems shaping K-pop careers, subscribe to Kpop All Day."
+    }
+  ]
+}

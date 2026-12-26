@@ -1,0 +1,19 @@
+Draw this as a single 2D digital illustration in the same soft, modern storybook style we have been using: flat cel-shaded colour with gentle soft-edged shadows, a subtle paper or canvas grain over the whole image, clean confident line work of even weight, matte finish throughout.
+
+Rendering rules:
+- Flat colour fills with one soft shadow pass, no harsh cel edges and no smooth airbrush gradients
+- No photorealism, no 3D render, no raytracing, no subsurface skin, no glossy highlights, no neon, no heavy outlines, no anime style, no comic halftone
+- Soft ambient light, no lens flare, no bloom, no depth of field
+- Gold is rendered as flat warm yellow-gold shapes with at most one soft highlight. Never metallic, never chrome, never sparkling, never raytraced
+
+Rendering rules continued:
+- Absolutely no text anywhere in the image. No words, no letters, no numbers, no signage, no labels, no captions, no writing on objects, paper, stone, screens or clothing, no watermark. No hieroglyphs, no inscriptions, no carved or painted characters of any writing system, no runes, no symbols that read as writing. Any page, tablet, wall or surface that could carry writing is completely blank. Captions are added later by the editor.
+
+Composition: vertical 9:16 portrait frame for Instagram Reels, 1080x1920. Not horizontal, not square. The subject sits in the middle band of the frame, roughly between 20% and 75% of the height. Keep the top 15% and the bottom 20% clear of anything important, and keep the right 15% clear of the face and hands. Do not crop the head or hands. Readable at a glance on a phone.
+
+Background: A flat muted sand-beige field with slight grain and one plain darker band across the lower quarter for a floor.
+Render the background in the same flat style, clearly behind the subject and never competing with it. Keep detail low and shapes large.
+
+No people in this frame at all unless the scene explicitly describes a figure. No hands, no faces, no silhouettes of people in the background. Objects are drawn as large simple flat shapes with generous empty space around them, one clear subject only.
+
+The image: A single empty ceremonial chair seen slightly from the side, drawn as large simple flat shapes: a tall plain back, a flat gold frame, a deep blue seat cushion, and two simple animal-paw feet. It is unoccupied, and the emptiness is the point. Nobody in the frame. Every stone surface is completely bare — no hieroglyphs, no carvings, no painted figures, no inscriptions, no markings at all.

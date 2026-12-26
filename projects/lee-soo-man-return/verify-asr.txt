@@ -1,0 +1,203 @@
+duration                    : 1490.96s
+similarity to 01-script.txt : 92.0%   (3680 script words vs 3565 decoded)
+difference blocks           : 149
+
+SPANS THAT LOOPED AND WERE RE-CUT: 1
+  1204.0s +180.0s  6-gram x19: 'he does not need to say'
+
+every span decoded cleanly; the figure covers the whole file
+
+  replace  script['twelfth'] -> asr['12th']
+  replace  script['two thousand twenty six a seventy four'] -> asr['2026 a 74']
+  replace  script['twenty four'] -> asr['24']
+  replace  script['fifteen'] -> asr['15']
+  replace  script['nine'] -> asr['9']
+  replace  script['fifteen'] -> asr['15']
+  replace  script['thirty seven'] -> asr['37']
+  replace  script['h o t'] -> asr['hot']
+  replace  script['aespa'] -> asr['espa']
+  replace  script['call'] -> asr['called']
+  replace  script['kpop'] -> asr['k pop']
+  replace  script['nineteen fifty two'] -> asr['1952']
+  replace  script['nineteen seventies'] -> asr['1970s']
+  replace  script['nineteen eighties'] -> asr['1980s']
+  replace  script['centre'] -> asr['center']
+  replace  script['nineteen eighty five'] -> asr['1985']
+  replace  script['nineteen eighty nine'] -> asr['1989']
+  replace  script['apgujeong'] -> asr['apgujong']
+  replace  script['hyun jin'] -> asr['hyunjin']
+  replace  script['nineteen ninety five'] -> asr['1995']
+  delete   script['and'] -> asr['']
+  replace  script['nineteen ninety six'] -> asr['1996']
+  replace  script['s e s'] -> asr['ses']
+  replace  script['ninety seven shinhwa in ninety eight'] -> asr['1997 xinhua in 1998']
+  replace  script['two thousand a thirteen'] -> asr['2000 a 13']
+  replace  script['twenty'] -> asr['20']
+  replace  script['f x'] -> asr['fx']
+  replace  script['the'] -> asr['a']
+  replace  script['catalogue'] -> asr['catalog']
+  replace  script['nineteen ninety seven'] -> asr['1997']
+  replace  script['six percent'] -> asr['6']
+  replace  script['centre'] -> asr['center']
+  replace  script['two thousand ten'] -> asr['2010']
+  replace  script['two thousand nineteen'] -> asr['2019']
+  replace  script['forty six percent'] -> asr['46']
+  replace  script['there is'] -> asr["there's"]
+  replace  script['six percent'] -> asr['6']
+  replace  script['twenty ninety two he was sixty seven'] -> asr['2092 he was 67']
+  replace  script['seventy'] -> asr['70']
+  replace  script['two thousand twenty two'] -> asr['2022']
+  replace  script['thirty first'] -> asr['31st']
+  replace  script['two thousand twenty two'] -> asr['2022']
+  replace  script['twenty five'] -> asr['25']
+  replace  script['fifteenth'] -> asr['15th']
+  replace  script['two thousand twenty three'] -> asr['2023']
+  replace  script['third'] -> asr['3rd']
+  replace  script['three point oh'] -> asr['3 0']
+  replace  script['centre'] -> asr['center']
+  replace  script['centres'] -> asr['centers']
+  replace  script['nine point oh five percent'] -> asr['few days later sm named a partner kakao the technology compa']
+  replace  script['two hundred and twenty'] -> asr['220']
+  replace  script['tenth'] -> asr['10th']
+  replace  script['two thousand twenty three'] -> asr['2023']
+  replace  script['fourteen point eight percent'] -> asr['14 8']
+  replace  script['a hundred and twenty thousand'] -> asr['120 000']
+  replace  script['four hundred and twenty'] -> asr['420']
+  replace  script['twenty five percent'] -> asr['25']
+  replace  script['forty percent'] -> asr['40']
+  replace  script['sixteenth'] -> asr['16th']
+  replace  script['two thousand nineteen'] -> asr['2019']
+  replace  script['six percent'] -> asr['6']
+  replace  script['favourite'] -> asr['favorite']
+  replace  script['kakao'] -> asr['cacao']
+  replace  script["kakao's nine point oh five percent"] -> asr["cacao's 9 05"]
+  replace  script['a hundred and twenty thousand'] -> asr['120 000']
+  replace  script['one percent'] -> asr['1']
+  replace  script['seventh'] -> asr['7th']
+  replace  script['kakao'] -> asr['cacao']
+  replace  script['a hundred and fifty thousand'] -> asr['150 000']
+  replace  script['twenty five percent'] -> asr['25']
+  replace  script['thirty five percent'] -> asr['35']
+  replace  script['one and a quarter'] -> asr['1 25']
+  replace  script['eighth'] -> asr['8th']
+  replace  script['twelfth'] -> asr['12th']
+  replace  script['kakao kakao'] -> asr['cacao cacao']
+  replace  script["kakao's"] -> asr["cacao's"]
+  replace  script['a hundred and fifty thousand'] -> asr['150 000']
+  replace  script['a hundred and twenty thousand a fifteen point eight percent'] -> asr['120 000 a 15 8']
+  replace  script['five'] -> asr['5']
+  replace  script['kakao'] -> asr['cacao']
+  replace  script['three point six five percent'] -> asr['3 65']
+  replace  script["kakao's"] -> asr["cacao's"]
+  replace  script['honoured'] -> asr['honored']
+  replace  script["kakao's"] -> asr["cacao's"]
+  replace  script['beom'] -> asr['bom']
+  replace  script['five'] -> asr['5']
+  replace  script['two thousand twenty four'] -> asr['2024']
+  replace  script['two thousand twenty five'] -> asr['2025']
+  replace  script['fifteen'] -> asr['15']
+  replace  script['two thousand two'] -> asr['2002']
+  replace  script['two thousand three'] -> asr['2003']
+  replace  script['two thousand four'] -> asr['2004']
+  replace  script['two thousand seven'] -> asr['2007']
+  replace  script['two thousand twenty three'] -> asr['2023']
+  replace  script['two thousand twenty four a2o'] -> asr['2024 a20']
+  replace  script['two thousand twenty four a2o'] -> asr['2024 a20']
+  replace  script['a2o'] -> asr['a20']
+  replace  script['yoo young jin'] -> asr['yu youngjin']
+  replace  script['two thousand twenty five'] -> asr['2025']
+  replace  script['a2o'] -> asr['a20']
+  replace  script['two thousand twenty three a2o'] -> asr['2023 a20']
+  replace  script['yoo young jin'] -> asr['yu youngjin']
+  replace  script["soo man's"] -> asr["suman's"]
+  replace  script['two thousand twenty six'] -> asr['2026']
+  replace  script['two thousand twenty five'] -> asr['2025']
+  replace  script['twenty five'] -> asr['25']
+  replace  script['thirteen'] -> asr['13']
+  replace  script['two thousand twenty six'] -> asr['2026']
+  replace  script['twenty fourth'] -> asr['24th']
+  replace  script['a2o'] -> asr['a20']
+  replace  script['one'] -> asr['1']
+  replace  script['five'] -> asr['5']
+  replace  script['twelfth'] -> asr['12th']
+  replace  script['a2o soul fifteen'] -> asr['a20 seoul 15']
+  replace  script['a2o lite nine'] -> asr['a20 light 9']
+  replace  script['twenty four'] -> asr['24']
+  replace  script['five'] -> asr['5']
+  replace  script['a2o'] -> asr['a20']
+  replace  script['soulite'] -> asr['soul light']
+  replace  script['soul'] -> asr['seoul']
+  replace  script['four'] -> asr['4']
+  replace  script['twelve'] -> asr['12']
+  replace  script['talk'] -> asr['talked']
+  insert   script[''] -> asr['people said a20 light sounded like old sm the layered vocals']
+  replace  script['twenty four'] -> asr['24']
+  replace  script['fifteen'] -> asr['15']
+  replace  script['thirteen'] -> asr['13']
+  replace  script['fourteen'] -> asr['14']
+  replace  script['thirteen in two thousand'] -> asr['13 in 2000']
+  replace  script['krystal'] -> asr['crystal']
+  replace  script['fourteen'] -> asr['14']
+  replace  script['two thousand twenty'] -> asr['2020']
+  replace  script['thirteen and fifteen'] -> asr['13 and 15']
+  replace  script['sixteen to eighteen'] -> asr['16 to 18']
+  replace  script['heon sik'] -> asr['hun shik']
+  replace  script['thirteen'] -> asr['13']
+  replace  script['aijing'] -> asr['ai jing']
+  replace  script['a2o'] -> asr["a20 lite's debut series a20"]
+  replace  script['six and a half'] -> asr['6 5']
+  replace  script['newjeans'] -> asr["nugent's"]
+  replace  script['nineteen eighty nine'] -> asr['1989']
+  replace  script['fifteen'] -> asr['15']
+  replace  script['hitmaker'] -> asr['hit maker']
+  insert   script[''] -> asr["he's"]
+  replace  script['nineteen eighty five'] -> asr['1985']
+  replace  script['catalogue'] -> asr['catalog']
+  replace  script['seventy four'] -> asr['74']
+  replace  script['patience'] -> asr['patients']
+  replace  script['kpop'] -> asr['k pop']
+
+================================================================
+ADJUDICATION (run 2026-11-18)
+================================================================
+92.0% similarity, 149 difference blocks. Read every block. The verdict is
+CLEAN, and almost all of the 149 are the same two non-defects:
+
+  * NUMERAL NORMALISATION. The script spells numbers out for the voice
+    ("nineteen eighty-five", "seventy four", "thirteen and fifteen") and the
+    decoder writes them as digits ("1985", "74", "13 and 15"). Every one of
+    these is the decoder agreeing with the script, not disagreeing with it.
+  * ORTHOGRAPHY. centre/center, catalogue/catalog, kpop/k pop, hitmaker/hit
+    maker, there is/there's.
+
+The name renderings were all adjudicated at probe time and are recorded in
+pronunciations.json: 'krystal'->'crystal' and 'newjeans'->"nugent's" are
+homophone artifacts, 'h o t'->'hot' and 's e s'->'ses' are the decoder
+stripping dots from acronyms it is correctly spelling out (settled by
+duration, 0.80s and 0.92s against 0.48s for the word "hot"), 'aespa'->'espa',
+'apgujeong'->'apgujong', 'heon sik'->'hun shik' and 'shinhwa'->'xinhua' are
+decoder approximations of names the probes confirmed.
+
+TWO ITEMS NEEDED REAL WORK, AND BOTH ARE RESOLVED:
+
+1. ONE SPAN LOOPED AND WAS RE-CUT (1204.0s, 6-gram x19 on "he does not need
+   to say"). That is the verifier's own loop guard doing its job, not a defect
+   in the audio.
+
+2. AN APPARENT DUPLICATED PHRASE. The diff carried an INSERT of
+   "people said a20 light sounded like old sm the layered vocals" - words the
+   decoder heard that the script does not have at that point, which is the
+   signature of a TTS repetition and the one failure the alignment file
+   cannot see.
+
+   CONFIRMED NOT A DEFECT, independently, on the audio. Two fresh-context
+   reclips (1120s +60s and 1185s +70s) both decode the span exactly once:
+   "And online, the reaction had a particular shape. People said A2O Lite
+   sounded like old SM. The layered vocals, the harmonies, the songs that
+   build to something at the end." No repetition in the audio.
+
+   It was a STITCH ARTIFACT: verify_asr.py transcribes overlapping segments
+   and stitches them on the overlap, and this span sat on a seam where the
+   overlap was double-counted. Worth knowing, because it looks exactly like
+   the real failure mode and it is in the class of check that fails wrong as
+   often as the work does. Settle it on a reclip, never on the full-file diff.

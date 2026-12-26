@@ -1,0 +1,37 @@
+{
+  "video_title": "The Trainee Who Owed Half A Million Dollars",
+  "created": "2026-09-24",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "fact-checked 2026-09-24; premise corrected (subject did debut) - see 01-factcheck.md"
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 9061,
+      "duration_s": 641.04,
+      "chunks": 2,
+      "asr_similarity": "97.5% (94.3% raw; EOF hallucination)"
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 64
+    },
+    "3_images": {
+      "done": true,
+      "generated": 64,
+      "expected": 64,
+      "last_scene": 64
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "10AwI3RPMXDE4eVQa0AHwzMxUMLNkfWkd"
+    }
+  },
+  "scene_mode": "fixed-grid",
+  "grid_step_s": 10.0
+}

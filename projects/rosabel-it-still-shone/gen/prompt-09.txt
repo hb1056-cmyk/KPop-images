@@ -1,0 +1,27 @@
+Draw this as a single 2D digital illustration in the same soft, modern storybook style we have been using: flat cel-shaded colour with gentle soft-edged shadows, a subtle paper or canvas grain over the whole image, clean confident line work of even weight, matte finish throughout.
+
+Rendering rules:
+- Flat colour fills with one soft shadow pass, no harsh cel edges and no smooth airbrush gradients
+- No photorealism, no 3D render, no raytracing, no subsurface skin, no glossy highlights, no neon, no heavy outlines, no anime style, no comic halftone
+- Soft ambient light, no lens flare, no bloom, no depth of field
+- Gold is rendered as flat warm yellow-gold shapes with at most one soft highlight. Never metallic, never chrome, never sparkling, never raytraced
+
+Rendering rules continued:
+- Absolutely no text anywhere in the image. No words, no letters, no numbers, no signage, no labels, no captions, no writing on objects, paper, stone, screens or clothing, no watermark. No hieroglyphs, no inscriptions, no carved or painted characters of any writing system, no runes, no symbols that read as writing. Any page, tablet, wall or surface that could carry writing is completely blank. Captions are added later by the editor.
+
+Composition: vertical 9:16 portrait frame for Instagram Reels, 1080x1920. Not horizontal, not square. The subject sits in the middle band of the frame, roughly between 20% and 75% of the height. Keep the top 15% and the bottom 20% clear of anything important, and keep the right 15% clear of the face and hands. Do not crop the head or hands. Readable at a glance on a phone.
+
+Background: A flat sage-green field with slight grain.
+Render the background in the same flat style, clearly behind the subject and never competing with it. Keep detail low and shapes large.
+
+The character is the SAME young woman from the Rosabel illustrations. Draw her consistently:
+- Warm medium-brown wavy hair in a half-up style: a small bun high on the head, the rest falling loose and wavy past her shoulders, with soft strands framing her face
+- A small rust-orange ribbon at the bun
+- Large brown eyes with a heavy drawn upper lash line, thick dark eyebrows, small simple nose, full lips
+- Warm skin with soft rosy blush high on the cheeks
+- A plain solid-colour top, no pattern, no logo
+- Natural adult proportions, not chibi
+- She wears plain gold jewellery: small simple gold earrings and a fine gold chain with a small plain pendant. No gemstones, no logos, no maker's marks
+One figure only. Hands stay simple - resting, or touching the pendant or an earring. Nothing articulated, no counting fingers, no gestures that need precise knuckles.
+
+The image: A closer crop, head and shoulders: she looks straight at the viewer with a slight tilt of the head, steady and a little dry, as though correcting a small misunderstanding.

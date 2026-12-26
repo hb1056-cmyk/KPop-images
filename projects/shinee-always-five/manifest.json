@@ -1,0 +1,105 @@
+{
+  "video_title": "Why SHINee Still Says \"We Will Always Be Five\"",
+  "created": "2026-09-27",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "scene_mode": "fixed-grid",
+  "grid_step_s": 10.0,
+  "second_pass_of": "shinee-five-every-year",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "words": 1634,
+      "notes": "Second draft of a story already produced as shinee-five-every-year (shipped 2026-09-12). Different spine: the 2018 letters against the 2025 You Quiz admission, with grief-versus-schedule as the middle. 7 corrections (2 regressions from the earlier fact-check restored, 1 misattribution reassigned to Minho, 1 date, 1 diagnosis named, 1 image replaced with a better-sourced one), 4 additions filling the 2019-2024 gap the draft asserts and skips. See 01-factcheck.md."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 9403,
+      "duration_s": 640.2,
+      "chunks": 2,
+      "asr_similarity": "96.7%",
+      "notes": "Every difference orthographic: numerals for spelled-out numbers, US spellings, 'shiny' for SHINee, 'onyu'/'ki' confirming the respellings work. No tail scare - the sign-off decoded normally."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 64,
+      "notes": "Fixed grid, 10s. Generator asserts the grid arithmetic, the byte-identity of the shared clause block against three other projects, the no-real-names rule (venue names banned too), the no-minors rule, colour clashes, full-bleed agreement, and that the pearl aqua absence motif only ever lands on a light ground. All three new audits negative-tested live."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 64,
+      "expected": 64,
+      "sends": 66,
+      "accounts": {
+        "/u/0/ account-a@example.com": "all 64 frames plus 2 rerolls in one thread; quota never reached (66 of 100)"
+      },
+      "rerolls": [
+        {
+          "frame": 34,
+          "reason": "trousers drifted off the closed free list - denim blue, plum, olive green",
+          "outcome": "fixed on one resend"
+        },
+        {
+          "frame": 62,
+          "reason": "bare black line legs on three of four figures, an explicit style violation",
+          "outcome": "fixed on one resend"
+        }
+      ],
+      "known_defects": [
+        {
+          "frame": 5,
+          "defect": "seven bubbles where the scene says six - count not spoken"
+        },
+        {
+          "frame": 6,
+          "defect": "a faint nose line, which the style block bans"
+        },
+        {
+          "frame": 26,
+          "defect": "six bubbles where the scene says five - count not spoken"
+        },
+        {
+          "frame": 36,
+          "defect": "the hanging slab is clipped at the top edge"
+        },
+        {
+          "frame": 37,
+          "defect": "the raised hand has no white mitten"
+        },
+        {
+          "frame": 45,
+          "defect": "coral trousers on the green figure, close to but not the reserved scarlet; the scarlet figure is not in frame"
+        },
+        {
+          "frame": 50,
+          "defect": "the audience row is cropped at the lower edge"
+        },
+        {
+          "frame": 11,
+          "defect": "sand-beige trousers on the indigo figure read close to warm ochre; the ochre figure is not in frame"
+        }
+      ],
+      "notes": "Every frame read by eye as it was saved. Mechanical audit clean: 64 files, no gaps, no extras, 0 repeated md5, all 1024x572, filenames match 03-chunks.json exactly, 43.1MB. No stalls, no refusals, no thread contamination, one thread start to finish. Frame 40's SIXTEEN ticks came back exactly right on the first send, laid out as four groups of four - the same count failed twice on the previous project."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1fNIMVmpSce2NSC6HvvWhpJKVL4-VGZNH",
+      "parent": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC",
+      "files": 75,
+      "verified": "75/75 by name, 0 missing, 0 extra",
+      "ownership_transfer": "sent to drive-owner@example.com; row reads \"Pending owner\", dialog confirmed \"Invitation sent.\" (completes only on acceptance)",
+      "account": "/u/1/ account-b@example.com (index discovered this session, not assumed)"
+    }
+  },
+  "reserved_colours": {
+    "the leader": "deep indigo",
+    "the one who speaks": "scarlet red",
+    "the one who visits": "grass green",
+    "the youngest": "warm ochre",
+    "the mother": "warm grey, and the only female figure",
+    "the absent fifth": "pearl aqua blue (never a garment)",
+    "the industry": "charcoal graphite grey"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "video_title": "BLACKPINK Isn't One Star. It's Four.",
+  "created": "2026-12-11",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "script_id": "KP-112",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "Rewritten KP-112 script (tracker CSV export 2026-12-11) -> 00-source.md. Fact-checked fresh (01-factcheck.md): Jisoo absent from Coachella 2025 ('their own bandmates'); APT. 12 non-consecutive weeks on the Global 200 ('a record for a K-pop song at the time'); LA = first US concert in nearly TWO years (not three); tour = 33 shows to 'well over a million' (1.6M is a fan estimate); 'sold out stadiums around the world'; 'first full shows together since 2023'. De-repeated preemptively ('group' cluster, member-intro lines, 'one new song', 'nearly two years'). Ros\u00e9 keeps its accent in 01-script.txt."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 7140,
+      "duration_s": 493.52,
+      "chunks": 2,
+      "verify": "verify_asr 96.4% similarity, 21 diff blocks all orthographic (numerals, k pop, Apateu spellings); word count reconciles 1194-36=1158, no TTS skip; no re-render",
+      "pronunciation": "Ros\u00e9 written accented = correct two-syllable roh-ZAY (isolated probes; plain 'Rose' renders as the flower). SoFi/BLINK/JUMP confirmed as written. APT->Apateu and Jennie/Lisa/Jisoo/Coachella reused from glossary. Probes: probe-bp112b-*.mp3"
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 57,
+      "beats": 59,
+      "branded_skipped": [
+        10,
+        58
+      ],
+      "branded_note": "10 = channel intro, 58 = like/subscribe sign-off; 59 (comment question) keeps a frame",
+      "scene_mode": "cut-point / phrase-driven",
+      "holds": {
+        "min": 2.51,
+        "median": 8.48,
+        "max": 14.44
+      },
+      "hold_cap": "16s cap enforced by bin/enforce_holds.py; member-intro fragments merged at boundaries only",
+      "reserved_colours": {
+        "DEEP INDIGO": "Jisoo",
+        "SCARLET RED": "Jennie",
+        "WARM OCHRE": "Ros\u00e9",
+        "GRASS GREEN": "Lisa"
+      },
+      "count_table": "gen/scenes.py EXPECT_MEMBERS/EXPECT_CROWD (independent of bodies); audit gen/gen_scenes.py clean; gen/negtest.py 15/15 perturbations caught",
+      "readable_text_frames": 32,
+      "prompts": ".gemini-run/prompts-blackpink-four-stars.json (gen/build_prompts.py)"
+    },
+    "3_images": {
+      "done": true,
+      "generated": 57,
+      "expected": 57,
+      "last_scene": "08-09",
+      "notes": "2026-12-16: all 57 style-3 frames generated on account-a@example.com (Gemini /u/0) via Create image + 16:9 + Format Image, model Auto. Driven by .pwsend/drive.js through the /driver bridge (page.keyboard.insertText, no clipboard; page.request bypasses Gemini CSP). 6 threads of 10/10/10/10/10/7, each rotated at PER_THREAD=10; bridge /whoami confirmed sha f9b6a5fb2dd173f1 / 57 prompts before any send; no daily-cap hit. Recoveries: ~13 frames needed the Edit-space-Update resubmit (fresh-thread SVG refusal + 'encountering an error' + stalls), all auto-recovered, no manual intervention. Native 2720x1530 downscaled to 1024x572 (bin/save_frame_from.py). Review: bin/check_frames.py 57/57, 0 mismatches, 2 'faint' inconclusive on beat 49 (06-45) DEEP INDIGO 0.34 / WARM OCHRE 1.137 - confirmed by eye (stage+crowd scene, both jackets present, small figures). All 57 read against prompts on 3 contact sheets: every scene correct, reserved colours only on cast (Jisoo indigo, Jennie scarlet, Rose ochre, Lisa green), all four drawn as women with black hair + distinct trousers, no thread-context bleed, no couples misread, palette varied (no beige run). Readable text spelled as prompted (COACHELLA/2025, LISA JENNIE, LOS ANGELES, BLACKPINK x3, 100,000,000, JISOO/JENNIE/ROSE/LISA, 2016, 2023/2024, NO NEWS, APT., No.1 APT./12 WEEKS, NOMINEE, THAILAND, TAKE 1, ODD ATELIER, APRIL 13, MUSIC/TV/FESTIVAL/DRAMA, GO LISA!, JULY 2025, WORLD TOUR, SOLD OUT, JUMP, 100,000+, 33 SHOWS, NOVELTY ACT?/2019, HEADLINER/2023, 2025). No regenerations needed."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1H8BXIKJzK617ggJ9fH3t-UrQdPOHwdXP",
+      "folder_name": "BLACKPINK Isn't One Star. It's Four.",
+      "account": "drive-owner@example.com (the Drive owner, Drive /u/1) - uploaded through her session, owner = the Drive owner, no transfer",
+      "files": 70,
+      "notes": "2026-12-16: folder created in the Drive owner's Drive inside parent 'Kpop All Day images' (1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC); name = full video_title verbatim (house convention keeps trailing periods). Upload set built by bin/upload_list.py directory walk = 13 project files (incl. 02-narration.mp3 + both transcripts) + 57 frames. Verified by independent tall-viewport harvest, not the toast: 70 rows, type suffixes stripped, exact match to the expected 70 basenames (0 missing, 0 extra), 0 duplicate names; owner column = 'me' (the Drive owner). Checked parent for a prior KP-112 folder first: none - the 'Four Solo Careers That Didn't Need SHINee' folder is the separate SHINee project (90 frames to 8:49), not a stale attempt."
+    }
+  }
+}

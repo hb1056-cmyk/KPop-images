@@ -1,0 +1,63 @@
+{
+  "video_title": "How Minho Actually Talks About His Members",
+  "created": "2026-08-31",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "words": 1568,
+      "chars_clean": 8907,
+      "chars_tagged": 9310,
+      "paragraphs": 62,
+      "tags": 38,
+      "tag_density": "61%",
+      "notes": "5 corrections, 4 additions. Biggest: the Key falling-out is a broken-up fight plus TWO YEARS of awkwardness (tvN Taxi, 27 Apr 2012), not 'bickering'; and the 'not family, not best friends' line is Key's (GQ Korea, 23 Sep 2010), not Jonghyun's. Branded intro and sign-off get NO scenes at stage 3 - editor supplies visuals."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 9300,
+      "duration_s": 657.8,
+      "chunks": 2,
+      "seam_drift_s": -0.04,
+      "verified": "full-file ASR diff vs script, 96.7% similarity, all differences orthographic"
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 89,
+      "avg_hold_s": 7.2,
+      "people_free": 22,
+      "branded_spans_skipped": [
+        "0:15.37-0:21.99 intro",
+        "10:47.78-end sign-off"
+      ],
+      "notes": "No cast.json - motifs written verbatim per scene. Reserved: Minho crimson, Onew ochre, Key cornflower, Jonghyun plum, Taemin green, industry charcoal, safe-sentence bubble pale pink. Four line states carry the argument; mended = exactly three stitch marks."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 89,
+      "expected": 89,
+      "last_scene": 89,
+      "rerolls": [
+        "08 line trailed off-frame",
+        "11 lead figure read as female",
+        "29 four squares instead of two",
+        "38 stray question mark and a crimson crowd figure",
+        "73 x2 crossed stitch marks, then green ground under the green figure",
+        "89 two stitch marks instead of three"
+      ],
+      "notes": "Three prompt rules were added mid-run and frames 1-30 predate the last of them: line spans foot to foot (from 08), grounds avoid cast colours (from 11), cast colours only on jackets (from 31). No frame is wrong, but early frames carry ochre or violet grounds. Real names must never appear in a prompt - Gemini refuses, inconsistently."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1kBOLh_vl5OT1I7NWWRYfEnDLYw7L1-Wj",
+      "folder_name": "How Minho Actually Talks About His Members",
+      "parent": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC (Kpop All Day images)",
+      "files": 99,
+      "verified": "reloaded and harvested row names; 99/99 matched local by name, none missing, none extra",
+      "note": "account-b@example.com was at /u/1/ IN THIS SESSION ONLY - the index is assigned by sign-in order, so probe it again next time rather than reusing this."
+    }
+  }
+}

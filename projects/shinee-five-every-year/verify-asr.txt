@@ -1,0 +1,62 @@
+# Stage 2 verification — shinee-five-every-year (2026-09-12)
+
+VERDICT: audio is complete and correct. Ship it.
+
+Render: 02-narration.mp3, 716.24 s (11:56), 3 chunks, ~9,954 billable characters.
+
+    script words: 1729   asr words: 1677
+    similarity: 95.1%    (0 inserted, 26 deleted, 85 replaced)
+
+95.1% is inside the expected band for a clean render. Every one of the 85
+replacements is orthographic — see the list at the bottom.
+
+## The one apparent defect, and how it was settled
+
+**The entire sign-off was missing from the full-file decode.**
+26 words deleted at the tail: "thanks for watching kpop all day if this gave you
+a new way to look at it subscribe and we'll see you in the next one". This is the
+exact failure documented in docs/pronunciation.md on the Key render, so it was
+settled with the signal first and a transcript only as confirmation.
+
+**Half-second RMS over 700 s to the end of file (716.24 s).** 33 half-second
+windows. Unbroken speech-level energy from 708.5 s to 716.0 s, -11.4 to
+-22.1 dBFS, with exactly ONE dip to -61.3 dBFS at 708.0 s. That dip is the
+sentence boundary before the sign-off: the clean transcript puts the sign-off at
+708.48 s. So there are 7.5 seconds of continuous speech where the sign-off
+belongs, and the silence is one inter-sentence gap in exactly the right place.
+
+**A clip decode reproduced the defect, which is why it is not evidence.**
+703 s +13.3 s returned only "together on purpose every single year." and nothing
+for the remaining 8 seconds — the same drop as the full file, and the same
+behaviour the Key render showed. Two transcripts agreeing that content is missing
+is not two pieces of evidence; it is one model failing the same way twice near a
+boundary.
+
+**A clip starting INSIDE the sign-off returns it verbatim.** 708.3 s to EOF:
+
+    [00:00.000 --> 00:03.120]  Thanks for watching Kpop All Day.
+    [00:03.120 --> 00:07.920]  If this gave you a new way to look at it,
+                               subscribe and we'll see you in the next one.
+
+Complete, correct and in the right place. The audio was never in doubt once the
+energy was measured; this is the confirmation, not the proof.
+
+## Every other difference is orthographic, i.e. the audio was right
+
+- Numbers spoken as words, transcribed as digits: 2021, 2017, 2018, 2023, 2025,
+  4th, 9th, 18th, 25th, 30th, 6th, 10th, 16, 180 000, 20s. This is most of the
+  85 replacements and is expected — the script spells numbers out for the voice.
+- UK spellings read correctly and transcribed US: counselling/counseling,
+  crueller/crueler, realised/realized, centre/center, honour/honor,
+  practising/practicing, practised/practiced, any more/anymore.
+- `kpop` / `k pop`, `shinee` / `shiny` — both known-good, see pronunciations.json.
+- `onyu` for Onew: the Ohnyu respelling landing exactly as probed.
+- `ki` / `khi` for Key: correct, the English word.
+- `hyang` for hyung: the Hyuhng respelling working — one syllable, no "high-ung".
+- `you` for Yoo in "Yoo Quiz on the Block": correct, that is how it is said.
+- `they`/`there` and `a`/`are`: single-word function-word slips in the decoder,
+  both in positions where the script reading is the grammatical one.
+
+No name in this script was newly probed: Onew, Taemin, Minho, Jonghyun, SHINee,
+hyung and Kpop are all already adjudicated in pronunciations.json, and every one
+of them round-tripped here exactly as that file predicts.

@@ -1,0 +1,63 @@
+{
+  "video_title": "The Fit Test",
+  "created": "2026-09-26",
+  "sequel_to": "trainee-debt-three-endings",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "fact-checked 2026-09-26; both of the article's own [verify] flags cleared; one wrong number (88,000 -> 80,824) and one understated quote corrected - see 01-factcheck.md"
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 8905,
+      "duration_s": 644.2,
+      "chunks": 2,
+      "asr_similarity": "97.6% (94.2% raw; EOF hallucination)"
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 65,
+      "people_free": 25
+    },
+    "3_images": {
+      "done": true,
+      "generated": 65,
+      "expected": 65,
+      "sends": 73,
+      "rerolls": 2,
+      "thread_resets": 1,
+      "notes": "one thread reset at frame 37 for composition lock-in; see docs/automation.md"
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1lvqeKh99Ef6govjw0vToKT9zzSUYNPUh",
+      "files": 77,
+      "verified": "77/77 by name",
+      "ownership": "transfer sent to drive-owner@example.com; row reads Pending owner"
+    }
+  },
+  "scene_mode": "fixed-grid",
+  "grid_step_s": 10.0,
+  "pronunciation": {
+    "probed": [
+      "EJAE",
+      "Kim Eun-jae",
+      "Eun-jae",
+      "Andrea Bocelli",
+      "Claire Marie Lim",
+      "aespa",
+      "Le Sserafim",
+      "NMIXX",
+      "f(x)",
+      "EXO"
+    ],
+    "respelled": {
+      "EJAE": "Ejae"
+    },
+    "notes": "EJAE all-caps was being spelled out as letters. ASR was useless here (both controls decoded identically); settled by measuring spoken duration over three renders. Confirmed in the final render: ASR writes 'ej' for the name."
+  }
+}

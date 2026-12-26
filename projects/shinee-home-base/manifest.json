@@ -1,0 +1,92 @@
+{
+  "slug": "shinee-home-base",
+  "title": "Why SHINee Became Bigger After They Stopped Being One Group",
+  "source_received": "2026-10-05",
+  "scene_mode": "fixed-grid",
+  "grid_step_seconds": 10,
+  "repeat_subject": {
+    "is_repeat": true,
+    "pass_number": 4,
+    "siblings": [
+      "shinee-five-every-year",
+      "shinee-always-five",
+      "shinee-no-slot-to-fill",
+      "shinee-nobody-needed-it",
+      "shinee-reinvention-tax",
+      "key-six-month-tariff",
+      "minho-the-long-way-around"
+    ],
+    "closest_sibling": "shinee-nobody-needed-it",
+    "distinction": "nobody-needed-it asks why four self-sufficient members chose the group (motive). This asks how the March 2024 contract split structurally strengthened it, and names the industry rule it broke: the group as container for an entire career (mechanism).",
+    "note": "Second video to cover the May-June 2026 comeback and Atmos. Key's hiatus excluded entirely; four other sibling beats deliberately compressed. See DELIBERATELY EXCLUDED in 01-factcheck.md."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "script_words": 2001,
+      "script_clean_chars": 11242,
+      "estimated_runtime": "~13:47",
+      "estimated_frames": 83,
+      "corrections": 7,
+      "additions": 3,
+      "regressions_caught": 1,
+      "notes": "One regression caught against minho-the-long-way-around (2026-10-02): the draft's 'he admitted he felt pressure being the last one to go solo' inverts Minho's actual framing ('happy and excited to be the last', 'I kind of like the pressure'). Paris attendance downgraded from a reported figure to venue capacity. Onew's Paris 'Blue' performance cut as unsourceable. 'First Japanese tour in eight years' rejected as self-contradicting against the Feb 2024 Tokyo Dome dates the script opens on. Two venue names cut to avoid pronunciation risk."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Sonnet 5",
+      "duration_s": 856.6,
+      "duration_human": "14:16.6",
+      "billed_characters": 12097,
+      "chunks": 3,
+      "notes": "Probed Taeminn/Ohnyu respellings plus Coachella, Galaxy Corporation, Big Planet Made, Griffin Entertainment before render; en+ko ASR round-trip clean on all six, added to _confirmed_as_written. Full-render ASR verification found one whisper tail-hallucination at the sign-off (repeated an earlier line instead of transcribing \"Thanks for watching Kpop All Day\"), disproven via ElevenLabs character alignment + ffmpeg silencedetect; narration is complete."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Sonnet 5",
+      "scene_count": 86,
+      "scene_mode": "fixed-grid",
+      "step_s": 10,
+      "notes": "Cast colours carried over from shinee-nobody-needed-it (Taemin deep indigo, Onew warm ochre, Minho olive green, Key coral red, SM charcoal graphite grey) for continuity across the two videos covering the same comeback. New motif pair CONTAINER/HOMEBASE built for this script's own container-vs-home-base argument. Shared clause block verified byte-identical against 4 sibling projects. All audits passed on first run: no banned names, no minors, no colour clashes, full-bleed/background match on all 86 scenes."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Sonnet 5",
+      "frame_count": 86,
+      "rerolls": [
+        {
+          "scene": 14,
+          "reason": "jacket colours rendered badly desaturated (lavender/grey/tan/khaki instead of vivid deep indigo/ochre/olive/coral), likely from packing four jacket colours and four trail colours into one frame",
+          "fix": "removed the four coloured trails from the scene, kept only the four jacket colours with bold/saturated language added; rerolled in a fresh thread; clean on first send"
+        }
+      ],
+      "stalls": [
+        {
+          "scene": 77,
+          "reason": "silent non-response after ~6 minutes - no stop-response indicator, no new image, no text reply, matching the documented account-can-stop-without-saying-so failure mode",
+          "fix": "plain resend in the same thread (not a fresh thread, since this was the first dead send, not a second); succeeded immediately"
+        }
+      ],
+      "account_switches": 0,
+      "notes": "All 86 frames generated in a single Gemini thread with no quota stop encountered, well past the ~60-frame point where prior runs needed an account switch. New polling failure mode found and documented: the image-count poll includes the signed-in account avatar thumbnail, so N must be scene_number+1 or the loop reports ready one generation early and can click a stale download button. Zero duplicate frame hashes across the full set, verified by md5."
+    },
+    "5_drive": {
+      "done": true,
+      "model": "Sonnet 5",
+      "account_used": "account-b@example.com (/u/1/), rediscovered fresh this session, not assumed from prior sessions",
+      "folder_name": "Why SHINee Became Bigger After They Stopped Being One Group",
+      "folder_id": "1gEZUjfSfEPjZeauIqrXhAhMx_I8ZH90i",
+      "parent_folder_id": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC",
+      "file_count": 98,
+      "verification": "98/98 matched by name. CORRECTED 2026-10-07: the original run uploaded only 97 and reported 97/97, because the upload list was hand-built from `ls *.md *.txt *.json` (which cannot match .mp3) and the verification diffed Drive against that same list. 02-narration.mp3 was missing; the user uploaded it manually. Re-verified 2026-10-07 against bin/upload_list.py: 98/98, 0 missing, 0 extra.",
+      "ownership_transfer": {
+        "to": "drive-owner@example.com",
+        "method": "existing Editor row -> permission dropdown -> Transfer ownership -> Send Invitation (she already had inherited Editor access from the parent folder)",
+        "confirmed": "row reads Pending owner, dialog read Invitation sent"
+      },
+      "notes": "Top-level Kpop All Day images folder appears under Shared with me for this account (inherited from a different owning account), so every file inside shows as already Shared - expected, not an error. Share dialog required the documented bare-Share-opens-a-submenu workaround and the drivesharing/driveshare iframe crossing; no new UI behavior found, both already covered in docs/drive-upload.md.",
+      "known_issue_fixed": "bin/upload_list.py now builds the set by walking the project directory and refuses to emit a list at all if 02-narration.mp3 is absent. See docs/drive-upload.md."
+    }
+  }
+}

@@ -1,0 +1,447 @@
+{
+  "step": 10.0,
+  "duration_s": 550.32,
+  "count": 55,
+  "windows": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 10.0,
+      "dur": 10.0,
+      "stem": "01_0-00",
+      "text": "May, two thousand fifteen. SHINee walks onto a music show stage to perform a new single called View. Most groups at the time performed in uniforms."
+    },
+    {
+      "n": 2,
+      "start": 10.0,
+      "end": 20.0,
+      "dur": 10.0,
+      "stem": "02_0-10",
+      "text": "Matching, tailored, built for the stage. SHINee turns up in tank tops, baseball jerseys and ripped jeans. One of those jerseys"
+    },
+    {
+      "n": 3,
+      "start": 20.0,
+      "end": 30.0,
+      "dur": 10.0,
+      "stem": "03_0-20",
+      "text": "says, in big letters, girl power. The criticism came fast, and most of it landed on that jersey. And the member wearing"
+    },
+    {
+      "n": 4,
+      "start": 30.0,
+      "end": 40.0,
+      "dur": 10.0,
+      "stem": "04_0-30",
+      "text": "it was the member who had chosen all of it. Because those outfits were not a styling accident. They were Key's idea, and he was the one standing there"
+    },
+    {
+      "n": 5,
+      "start": 40.0,
+      "end": 50.0,
+      "dur": 10.0,
+      "stem": "05_0-40",
+      "text": "in the most criticised piece of the whole thing. People like to say nobody dresses like Key. That is easy to agree with. But"
+    },
+    {
+      "n": 6,
+      "start": 50.0,
+      "end": 60.0,
+      "dur": 10.0,
+      "stem": "06_0-50",
+      "text": "it leaves out the stranger part. How does one member of a K-pop group end up deciding what the whole group wears? The answer is more"
+    },
+    {
+      "n": 7,
+      "start": 60.0,
+      "end": 70.0,
+      "dur": 10.0,
+      "stem": "07_1-00",
+      "text": "interesting than good taste. Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered. Start with"
+    },
+    {
+      "n": 8,
+      "start": 70.0,
+      "end": 80.0,
+      "dur": 10.0,
+      "stem": "08_1-10",
+      "text": "a detail that most versions of this story get backwards. SHINee debuted in May two thousand eight with Replay. And almost immediately,"
+    },
+    {
+      "n": 9,
+      "start": 80.0,
+      "end": 90.0,
+      "dur": 10.0,
+      "stem": "09_1-20",
+      "text": "people were not only talking about the song. They were talking about the clothes. Colourful skinny jeans. High top trainers. Bright sweaters."
+    },
+    {
+      "n": 10,
+      "start": 90.0,
+      "end": 100.0,
+      "dur": 10.0,
+      "stem": "10_1-30",
+      "text": "Teenagers in Korea went out and bought the look, shops made more of it, and the media gave it a name. The SHINee Trend."
+    },
+    {
+      "n": 11,
+      "start": 100.0,
+      "end": 110.0,
+      "dur": 10.0,
+      "stem": "11_1-40",
+      "text": "So that is where Key's fashion reputation began. No. It is not. That look was designed by a man named Ha Sang-beg."
+    },
+    {
+      "n": 12,
+      "start": 110.0,
+      "end": 120.0,
+      "dur": 10.0,
+      "stem": "12_1-50",
+      "text": "SM had introduced SHINee as a group meant to set trends in music, fashion and dance. The SHINee Trend was the plan working. Key"
+    },
+    {
+      "n": 13,
+      "start": 120.0,
+      "end": 130.0,
+      "dur": 10.0,
+      "stem": "13_2-00",
+      "text": "wore it. He did not make it. Now, the easy explanation for everything after that is that Key is simply a clothes person. And that"
+    },
+    {
+      "n": 14,
+      "start": 130.0,
+      "end": 140.0,
+      "dur": 10.0,
+      "stem": "14_2-10",
+      "text": "is true. In December two thousand eighteen, promoting his first solo album, he described his flat. He owns several hundred pieces of clothing"
+    },
+    {
+      "n": 15,
+      "start": 140.0,
+      "end": 150.0,
+      "dur": 10.0,
+      "stem": "15_2-20",
+      "text": "and has never counted them. The biggest room in his home is the wardrobe, because the bedroom is only for sleeping. The heater in the bedroom is"
+    },
+    {
+      "n": 16,
+      "start": 150.0,
+      "end": 160.0,
+      "dur": 10.0,
+      "stem": "16_2-30",
+      "text": "broken. The wardrobe stays warm. That is not a hobby. That is a priority. But it still does not explain what happened,"
+    },
+    {
+      "n": 17,
+      "start": 160.0,
+      "end": 170.0,
+      "dur": 10.0,
+      "stem": "17_2-40",
+      "text": "because loving clothes is not rare. Plenty of idols love clothes. Almost none of them get to dress their group. In K-pop, the image"
+    },
+    {
+      "n": 18,
+      "start": 170.0,
+      "end": 180.0,
+      "dur": 10.0,
+      "stem": "18_2-50",
+      "text": "belongs to the company. Stylists, creative directors, concept teams. Idols wear what they are handed. That was true of SHINee in two thousand"
+    },
+    {
+      "n": 19,
+      "start": 180.0,
+      "end": 190.0,
+      "dur": 10.0,
+      "stem": "19_3-00",
+      "text": "eight, and the SHINee Trend is the proof, because it worked beautifully and none of them designed it. So the real question is not why Key dresses"
+    },
+    {
+      "n": 20,
+      "start": 190.0,
+      "end": 200.0,
+      "dur": 10.0,
+      "stem": "20_3-10",
+      "text": "well. It is how he got permission. Here is the part that answers it, and Key has been unusually blunt about it. Writing in two thousand"
+    },
+    {
+      "n": 21,
+      "start": 200.0,
+      "end": 210.0,
+      "dur": 10.0,
+      "stem": "21_3-20",
+      "text": "twenty-one, he said that SM made SHINee. His words. They did not create the group themselves. They were a produced group, with a set image"
+    },
+    {
+      "n": 22,
+      "start": 210.0,
+      "end": 220.0,
+      "dur": 10.0,
+      "stem": "22_3-30",
+      "text": "and songs chosen to go with it. And then he gave the date it changed. It was seven years after they debuted that the staff asked the members"
+    },
+    {
+      "n": 23,
+      "start": 220.0,
+      "end": 230.0,
+      "dur": 10.0,
+      "stem": "23_3-40",
+      "text": "for their opinion. Seven years. That lands on two thousand fifteen, and on the album Odd. The members picked View as the single."
+    },
+    {
+      "n": 24,
+      "start": 230.0,
+      "end": 240.0,
+      "dur": 10.0,
+      "stem": "24_3-50",
+      "text": "They shaped the concept. And in Key's own words, the costumes were based on his ideas. So look at what View actually was."
+    },
+    {
+      "n": 25,
+      "start": 240.0,
+      "end": 250.0,
+      "dur": 10.0,
+      "stem": "25_4-00",
+      "text": "Deep house. Closer to a European club that summer than to anything else in K-pop. Loose structure, unhurried mood. Key"
+    },
+    {
+      "n": 26,
+      "start": 250.0,
+      "end": 260.0,
+      "dur": 10.0,
+      "stem": "26_4-10",
+      "text": "looked at the plan, which was suits, and argued that suits and deep house do not go together. The music was raw. The clothes had to be"
+    },
+    {
+      "n": 27,
+      "start": 260.0,
+      "end": 270.0,
+      "dur": 10.0,
+      "stem": "27_4-20",
+      "text": "raw too. That argument is the whole thing, and it is worth naming. Call it dressing the song. Most groups dressed the idol. Make"
+    },
+    {
+      "n": 28,
+      "start": 270.0,
+      "end": 280.0,
+      "dur": 10.0,
+      "stem": "28_4-30",
+      "text": "every member look sharp, expensive and matching. Key dressed the song. Whatever the music was doing, the clothes had to do it as well. Now"
+    },
+    {
+      "n": 29,
+      "start": 280.0,
+      "end": 290.0,
+      "dur": 10.0,
+      "stem": "29_4-40",
+      "text": "think about the risk he had just taken on. If it worked, SHINee looked like the most current group on the stage. If it failed, they looked like they had forgotten to"
+    },
+    {
+      "n": 30,
+      "start": 290.0,
+      "end": 300.0,
+      "dur": 10.0,
+      "stem": "30_4-50",
+      "text": "get changed, and everyone knew exactly whose idea it had been. Both happened. The criticism was real, and Key later said the outfits"
+    },
+    {
+      "n": 31,
+      "start": 300.0,
+      "end": 310.0,
+      "dur": 10.0,
+      "stem": "31_5-00",
+      "text": "were probably too forward for the time. He also said he does not regret them. And the numbers did not punish him. Odd sold over a hundred"
+    },
+    {
+      "n": 32,
+      "start": 310.0,
+      "end": 320.0,
+      "dur": 10.0,
+      "stem": "32_5-10",
+      "text": "and sixty five thousand copies in its first month and took the top of the monthly album chart. Four years later, Billboard put View on its list of the"
+    },
+    {
+      "n": 33,
+      "start": 320.0,
+      "end": 330.0,
+      "dur": 10.0,
+      "stem": "33_5-20",
+      "text": "hundred greatest K-pop songs of the twenty tens. But the records are not the interesting result. The interesting result is that the permission did not"
+    },
+    {
+      "n": 34,
+      "start": 330.0,
+      "end": 340.0,
+      "dur": 10.0,
+      "stem": "34_5-30",
+      "text": "get taken back. Key was appointed a fashion director at SM that same year, and he has been designing SHINee's concert outfits since. The white"
+    },
+    {
+      "n": 35,
+      "start": 340.0,
+      "end": 350.0,
+      "dur": 10.0,
+      "stem": "35_5-40",
+      "text": "and gold suits from SHINee World Four are still named as one of the group's defining looks. He designed them, working with another designer to finish the members'"
+    },
+    {
+      "n": 36,
+      "start": 350.0,
+      "end": 360.0,
+      "dur": 10.0,
+      "stem": "36_5-50",
+      "text": "outfits. So that settles it. Nobody dresses like Key because Key dresses like himself. Except he says that is wrong."
+    },
+    {
+      "n": 37,
+      "start": 360.0,
+      "end": 370.0,
+      "dur": 10.0,
+      "stem": "37_6-00",
+      "text": "On his first solo tour in the United States, Key opened the show in what was essentially a suit of armour. A silver corset."
+    },
+    {
+      "n": 38,
+      "start": 370.0,
+      "end": 380.0,
+      "dur": 10.0,
+      "stem": "38_6-10",
+      "text": "Bedazzled shoulder plates buckled across his chest. Gauntlets with claws. And then he told Billboard this. I don't wear costumes to show"
+    },
+    {
+      "n": 39,
+      "start": 380.0,
+      "end": 390.0,
+      "dur": 10.0,
+      "stem": "39_6-20",
+      "text": "my identity. He said of that outfit, I cannot say it's one hundred percent my style. He called it, instead, more like strategy."
+    },
+    {
+      "n": 40,
+      "start": 390.0,
+      "end": 400.0,
+      "dur": 10.0,
+      "stem": "40_6-30",
+      "text": "So the idol everyone describes as dressing like nobody else is telling us the clothes are not him. Yes. And that is the point."
+    },
+    {
+      "n": 41,
+      "start": 400.0,
+      "end": 410.0,
+      "dur": 10.0,
+      "stem": "41_6-40",
+      "text": "It is the same rule from two thousand fifteen. The costume is not self expression. It is the song, wearing something. In"
+    },
+    {
+      "n": 42,
+      "start": 410.0,
+      "end": 420.0,
+      "dur": 10.0,
+      "stem": "42_6-50",
+      "text": "View the music was loose and raw, so the clothes were loose and raw. On that stage the story was armour, so he wore"
+    },
+    {
+      "n": 43,
+      "start": 420.0,
+      "end": 430.0,
+      "dur": 10.0,
+      "stem": "43_7-00",
+      "text": "armour, and then took it off piece by piece as the night went on. The clothes change every era. The rule underneath them does not."
+    },
+    {
+      "n": 44,
+      "start": 430.0,
+      "end": 440.0,
+      "dur": 10.0,
+      "stem": "44_7-10",
+      "text": "Here is our own observation, and we will mark it as ours rather than put it in his mouth. Watch a music show now and count the groups"
+    },
+    {
+      "n": 45,
+      "start": 440.0,
+      "end": 450.0,
+      "dur": 10.0,
+      "stem": "45_7-20",
+      "text": "performing in streetwear instead of matching suits. That argument stopped being radical. Whether any one comeback caused that is not"
+    },
+    {
+      "n": 46,
+      "start": 450.0,
+      "end": 460.0,
+      "dur": 10.0,
+      "stem": "46_7-30",
+      "text": "something anyone can measure. So what does this say about K-pop? Most idols are handed an image. A company builds it, a stylist"
+    },
+    {
+      "n": 47,
+      "start": 460.0,
+      "end": 470.0,
+      "dur": 10.0,
+      "stem": "47_7-40",
+      "text": "shapes it, the idol carries it. That is not a criticism. It is how the system is designed, and it produced the SHINee Trend, which was genuinely"
+    },
+    {
+      "n": 48,
+      "start": 470.0,
+      "end": 480.0,
+      "dur": 10.0,
+      "stem": "48_7-50",
+      "text": "good. Key's path ran the other way. He started out wearing a look somebody else designed, and he ended up being the person designing it."
+    },
+    {
+      "n": 49,
+      "start": 480.0,
+      "end": 490.0,
+      "dur": 10.0,
+      "stem": "49_8-00",
+      "text": "You can copy his clothes. A baseball jersey is not hard to find. What you cannot copy is the job. The authority to decide what a group wears,"
+    },
+    {
+      "n": 50,
+      "start": 490.0,
+      "end": 500.0,
+      "dur": 10.0,
+      "stem": "50_8-10",
+      "text": "and why. That is why nobody dresses like Key. Not because the clothes are strange, but because almost nobody in K-pop gets to make"
+    },
+    {
+      "n": 51,
+      "start": 500.0,
+      "end": 510.0,
+      "dur": 10.0,
+      "stem": "51_8-20",
+      "text": "that decision about themselves. Go back to that stage in two thousand fifteen. Minho standing there in a tank top, embarrassed, singling out"
+    },
+    {
+      "n": 52,
+      "start": 510.0,
+      "end": 520.0,
+      "dur": 10.0,
+      "stem": "52_8-30",
+      "text": "his own sleeveless vest for years afterwards. The group taking the worst press of its career for a jersey. And Key, later, remembering what"
+    },
+    {
+      "n": 53,
+      "start": 520.0,
+      "end": 530.0,
+      "dur": 10.0,
+      "stem": "53_8-40",
+      "text": "he thought as they walked out in those clothes for the first time. That this was SHINee. That they were back. In two thousand eight, SHINee wore a trend"
+    },
+    {
+      "n": 54,
+      "start": 530.0,
+      "end": 540.0,
+      "dur": 10.0,
+      "stem": "54_8-50",
+      "text": "that somebody else designed. In two thousand fifteen, one of them designed it. Let me know in the comments whether you think Key changed how K-pop dresses,"
+    },
+    {
+      "n": 55,
+      "start": 540.0,
+      "end": 550.32,
+      "dur": 10.32,
+      "stem": "55_9-00",
+      "text": "or only how SHINee does. And if you want more stories about the decisions and systems shaping K-pop careers, subscribe to Kpop All Day."
+    }
+  ]
+}

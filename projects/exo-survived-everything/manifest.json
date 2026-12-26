@@ -1,0 +1,52 @@
+{
+  "video_title": "EXO Lost Everything a Group Can Lose. They Kept Coming Back.",
+  "created": "2026-11-26",
+  "style": "style-3",
+  "palette": "full-colour storybook; grounds derived per scene from what it draws, never hand-assigned",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "script_id": "KP-108",
+  "scene_mode": "cut-point / phrase-driven - one frame per content beat, timestamps MEASURED from the ElevenLabs character alignment via bin/phrase_times.py, per lee-soo-man-return and newjeans-optional-floor.",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "Draft arrived at 1076 words. Third EXO video on this channel; read exo-blueprint-problem and exo-cbx-two-verdicts first and reused their already-verified facts (Kris/Luhan/Tao dates, CBX settlement/2024 clash/Oct 2025 outcome) rather than re-deriving. Repeat-subject diff CLEAN on event: this script's hook is the REVERXE million-sales milestone (26 Feb 2026) and the full 14-year survival arc, which neither sibling states. Three corrections: 'within about a year' -> 'within about a year and a half' (Kris 15 May 2014 to Tao's August 2015 filing is 15 months, matching the already-settled sibling phrasing); the Guinness World Record claim decoupled from the Album-of-the-Year streak (Guinness recognises most MAMA grand prizes overall, not the streak specifically); D.O.'s move to Company Soo Soo corrected from 2024 to 2023 (left SM October 2023, agency founded November 2023)."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 6566,
+      "duration_s": 441.69,
+      "chunks": 2,
+      "verify": "90.1% ASR similarity, 47 difference blocks, all orthographic (spelled numbers vs digits, confirmed-pronunciation homophones like Chris/Kris, Shumin/Xiumin, Dio/D.O., Sooho/Suho). One whisper repetition loop detected and re-cut automatically; every span decoded cleanly once removed."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 52,
+      "beats": 52,
+      "branded_skipped": [5, 31],
+      "branded_note": "intro (beat 5) and the mid-roll like CTA (beat 31, 'hit like, it helps more fans find this'). The very next beat (32, the subscribe clause plus 'this story has one more chapter fans don't agree on') KEEPS its frame because it does narrative work, not pure furniture - same judgement call precedent as newjeans-optional-floor. The closing comment-CTA (beat 52) also keeps its frame, matching that project's precedent.",
+      "holds_s": {
+        "min": 0.9,
+        "median": 8.3,
+        "max": 16.3
+      },
+      "hold_cap": "bin/enforce_holds.py run against MEASURED screen time. One residual beat (14) at 16.3s, 0.3s over the 16.0s cap - a single sentence, not re-splittable without breaking the whole-sentence rule. Accepted rather than re-rendered, on the same basis lee-soo-man-return accepted two residual beats (16.7s, 16.0s): the overage is small and a re-render costs the full character count again.",
+      "note": "REVISED 2026-12-05: the original 52-beat/50-frame prose direction (hand-authored, no gen/ pipeline) was turned into a buildable style-3 generator pipeline (gen/clauses.py, gen/scenes.py, gen/gen_scenes.py) without changing beat count or timestamps - this followed an abandoned style-5 attempt for this project (reverted) and an abandoned style-5 Drive upload the user asked to leave alone for now. Reserved cast deliberately small (same bar as exo-blueprint-problem's Lay/Chen): only D.O. is individually tracked across multiple beats (21, 37, 44) and earns SLATE BLUE; CHARCOAL GRAPHITE GREY stays reserved for paperwork/buildings per house convention. Three original, non-reused recurring objects - THE VESSEL (whole -> hairline cracks -> one crack down the middle, never breaks), THE ROW (EXO's real headcount, exactly counted: 12 -> 9 -> 6), THE TALLY (the sales-record climbing pole) - explicitly avoid exo-blueprint-problem's blueprint sheet/two-way map and exo-cbx-two-verdicts's hearing table/scroll/balance scale/locked box. FREE/GROUNDS use a colourful palette, not the six-beige list either EXO sibling used, per [[imagery-colourful-not-drab]]."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 50,
+      "expected": 50,
+      "last_scene": "07-15",
+      "note": "All 50 style-3 frames generated across accounts account-a@example.com, account-b@example.com and drive-owner@example.com (per-account daily image caps and one transient Gemini-wide outage required switching accounts/waiting mid-run). bin/check_frames.py passed clean (0 mismatches) but only validates the reserved-colour predicate registry, not figure counts, so a full manual visual read was done against every beat's exact gen/scenes.py body text. Found and fixed 11 real composition defects missed by the automated check: 00-15 (beat 2, 12-figure row short by one), 01-36 (beat 11, bald/featureless figure - fixed; exact count of 9 never achieved across 4 attempts, accepted at 7 figures as a judgement call since the house-rule violation was the more severe defect and returns were diminishing), 02-02 (beat 14, trophy count), 02-45 (beat 19, figure count), 03-21 (beat 24, figure count), 04-30 (beat 33, figure count - also hit a bin/save_frame_from.py dedupe-abort bug that deleted the file mid-fix, recovered via full regeneration from a fresh thread), 04-35 (beat 34, figure count), 05-22 (beat 38, figure count), 06-24 (beat 46, figure count), 06-34 (beat 47, 6+5 row split, also hit a stale-capture dedupe-abort that correctly caught a duplicate-of-06-24 mis-scrape), 06-58 (beat 50, 6-figure row short by one). Reserved cast stayed exactly as scoped in 3_scenes: SLATE BLUE only on D.O. (tracked beats 21/37/44), CHARCOAL GRAPHITE GREY only on paperwork/buildings, never earned by any other member."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1UQxKDt8wqpKPAQNYiZDLR4ypBdp4jXXS",
+      "folder_name": "EXO Lost Everything a Group Can Lose. They Kept Coming Back.",
+      "parent": "Kpop All Day images",
+      "account": "drive-owner@example.com",
+      "note": "New folder created under drive-owner@example.com, same name as the pre-existing abandoned style-5 folder for this video (left untouched, per instruction) - an intentional name collision, not a conflict. Uploaded all 62 files from bin/upload_list.py's directory walk (12 project files + 50 frames). Verified independently: tall-viewport list-layout Drive harvest diffed 62/62 against the walk's own output (0 missing, 0 extra), 0 duplicate filenames, every row owned by drive-owner@example.com ('me'), and 02-narration.mp3 Drive-reported 6.7 MB matches the real local size of 7,076,928 bytes (6.75 MiB)."
+    }
+  }
+}

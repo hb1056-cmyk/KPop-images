@@ -1,0 +1,41 @@
+# ASR verification — shinee-songs-keep-coming-back narration
+
+Full-length en decode of 02-narration.mp3 (801.0s) against 01-script.txt via
+whisper-large-v3-turbo (mlx).
+
+## Clean render, no tail artifact
+
+Unlike onew-longest-way-back (tail hallucination loop) and the Minho/
+shinee-home-base runs before it (single repeated line), this render's sign-off
+decoded cleanly on the first pass:
+
+    Thanks for watching K-pop all day.
+    If this gave you a new way to look at it,
+    subscribe and we will see you in the next one.
+
+ffmpeg silencedetect confirms normal 0.3-0.8s pauses through the sign-off at
+~795s, well inside the 801.0s total duration. Nothing to adjudicate.
+
+## The seven probed names, checked in running speech
+
+All seven names probed before the render (see 01-factcheck.md Pronunciation
+section) came back exactly as the probes predicted:
+
+| Written | Probed target | Full-render transcript |
+|---|---|---|
+| RIIZE | "Rise" | "Rise had debuted...", "that Rise moment" |
+| ZEROBASEONE | "zero base one" | "TXT and Zero Base One are not SM groups" |
+| TXT | letters, T-X-T | "TXT used SBS's...", "TXT chose Sherlock..." (x3) |
+| NCT | letters, N-C-T | "Rise and NCT are Shinny's juniors" |
+| Yoo Young-jin | "you young jin" | "Yoo Young Jin", "Yoo Youngjin" (x2) |
+| Lee Hyo-ri | judgement call, no clean round-trip | "Lee Hyori", "Lee Hyo-ri" (x2) |
+| Bebe Rexha | judgement call, no clean round-trip | "B.B. Rexha" - phonetically "BEE-bee", consistent with the target |
+
+No respelling was applied to any of these (see pronunciations.json
+_confirmed_as_written) and none needed one.
+
+## SHINee itself
+
+Decodes overwhelmingly as "Shiny" / "Shinny's" throughout, which is the
+already-confirmed-correct target (see the standing SHINee entry in
+pronunciations.json, probed 2026-08-31). Expected, not a defect.

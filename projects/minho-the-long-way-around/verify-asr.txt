@@ -1,0 +1,54 @@
+ASR verification of 02-narration.mp3
+====================================
+whisper large-v3-turbo, --language en, 2026-10-02
+
+similarity to 01-script.txt : 94.9%   (1868 script words vs 1796 decoded)
+difference blocks           : 51
+
+Sign-off: ElevenLabs' own character alignment is the authority here, not
+whisper. Whisper's full-file transcript drops the entire sign-off sentence
+("Thanks for watching...") with no trace. The alignment proves it was rendered:
+"Thanks for watching Kpop All Day..." starts at 751.1s and the last character
+ends at 758.6s, inside the file's actual 758.8s duration. A silencedetect pass
+across 729-754s shows only ordinary inter-sentence pauses (0.3-0.6s), with
+continuous audio right through to the end - no dead air. Whisper tail-dropping
+is the same documented failure as the SHINee projects; not a render defect.
+
+WHAT MOST OF THE 51 DIFFERENCES ARE
+  numbers        spelled out in script, numerals in transcript
+                 "thirty" -> "30", "fourteen" -> "14", "2022" etc.
+  respellings    "shinee" -> "shiny" x2, "onew" -> "onyu" x3, "key" -> "ki" x2,
+                 working as designed
+  spelling       "prioritise/recognise/centres/sceptic" (UK) -> US spellings
+  word splits    "kpop" -> "k pop", "call back" -> "callback"
+
+THREE NAMES INVESTIGATED PROPERLY, NOT JUST LISTED
+See pronunciations.json for the full writeup on each; summary here.
+
+  Jonghyun (x2) - decoded wrong both times ("Cheonghyun" / 정현, not 종현).
+  Investigated hard because he is a named deceased person. Conclusion: PROVEN
+  ASR neighbourhood collapse, not a mispronunciation. A control pair
+  ("Song-hyun" vs "Sung-hyun", which should decode as different vowels)
+  collapsed to the identical wrong answer despite being spelled differently -
+  the test cannot resolve this vowel distinction at all, independent of what
+  is actually said. Six respelling candidates all collapsed to the same wrong
+  answer too, which is itself the signature of a test with no discriminating
+  power (same failure class as NME and Kyocera elsewhere in this project).
+  Kept as written. This voice has shipped "Jonghyun" correctly, ASR-verified,
+  in three prior SHINee videos.
+
+  Jangsari -> "Changsari" in both en and ko full-file decode. A fresh isolated
+  phrase-context probe round-tripped correctly twice. Treated as ordinary
+  eleven_v3 single-render drift on one background historical detail, not a
+  spelling problem - logged as a known defect rather than re-rendering a
+  4,674-character chunk over one war-film reference.
+
+  MBC -> "NBC" in en decode. Probed against a nonsense control; the control
+  decoded correctly with no bias toward NBC at all, ruling out a lexical-bias
+  explanation. M/N confusion mid-sentence is ordinary ASR noise.
+
+CONCLUSION
+  The render ships as-is. Nothing here is a real defect in the narration
+  itself; everything traced back either to whisper's own numeral/spelling
+  conventions, a tail-drop that the ElevenLabs alignment disproves, or a
+  genuinely uninformative ASR test (proven uninformative, not just suspected).

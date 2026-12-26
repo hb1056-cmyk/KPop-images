@@ -1,0 +1,77 @@
+{
+  "slug": "jennie-borrowed-cool",
+  "title": "Jennie Doesn't Borrow Cool From Brands. They Borrow It From Her.",
+  "source_received": "2026-10-31",
+  "created": "2026-10-31",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "scene_mode": "fixed-grid",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "repeat_subject": {
+    "is_repeat": false,
+    "siblings_checked": [
+      "Grepped all 42 project folders for jennie, blackpink, chanel and calvin klein. NO project has ever been led by her or by her group. Zero hits on both fashion houses anywhere in the repo.",
+      "trainee-debt-three-endings - contains 'BLACKPINK' once, inside a venture-capital analogy about trainee economics. Names no member, no brand and no date.",
+      "ejae-the-fit-test - contains 'BLACKPINK' only inside a banned-names list in gen/gen_scenes.py."
+    ],
+    "distinction": "First pass on a new subject, so nothing is held back for a sibling and there is no palette to inherit. The three fashion-adjacent projects (key-dressed-the-song, key-second-stage, minho-shop-window) are not siblings but are kept apart by construction anyway, since all four are about clothing.",
+    "mechanised": "The diff is no longer a stage-1 habit: gen/gen_scenes.py re-runs it on EVERY build across every other project's 01-script.txt and gen_scenes.py, with the two known passing mentions listed explicitly. A third hit stops the build."
+  },
+  "branded_segments": {
+    "intro": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered.",
+    "signoff": "Let me know in the comments whether you think her cool is effortless or built. And if you want more stories about the decisions and the systems shaping careers in this industry, subscribe to Kpop All Day.",
+    "note": "The draft ended on a bare comments question with no sign-off. Folded into the sign-off, same as the previous two projects."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "script_words": 1338,
+      "estimated_runtime": "about 9:00",
+      "notes": "See 01-factcheck.md. TWO CLAIMS CUT. (1) THE HANYANG UNIVERSITY STUDY, which was the draft's only external authority for its whole thesis: researchers in Seoul supposedly measured public perception of the members before and after their ambassador deals and found Jennie read as a style icon rather than a model. Four searches, two extended, found nothing - no Hanyang paper, no before-and-after design, nothing in scholar indexes. What exists is unrelated cross-sectional purchase-intention work in Indonesian and Chinese journals. The reversal therefore had to be REBUILT rather than trimmed, and now rests on three documented things: the fan nickname, the Calvin Klein logo handover and the company she founded before her own contract was settled. The word 'reversal' is explicitly marked in the script as OUR reading, not a finding. (2) 'She later said the idea came from wanting to break free creatively' - no interview carries that wording; replaced with the label's own published self-description, which is stronger because it is the company's words. A THIRD item was considered and dropped: Wikipedia's unattributed line that Chanel chose her as House Ambassador 'after noting her sway with consumers' would have been the single best piece of evidence for the argument, which is exactly why it needed corroboration, and two searches found none. FIVE CORRECTIONS, one of which flattered: 'headlining sets on both Sundays' is wrong - Coachella 2025 was headlined by Lady Gaga, Green Day and Post Malone and she played the Outdoor Theatre. The correction is a better fact than the error, because her group HAD headlined the same festival two years earlier. Also corrected: the Chanel start date (sources conflict between 2017 and a documented January 2018 pictorial, so the script uses the interval from debut and says nothing that fails under either reading); the YG chronology (she founded the label in November, the group contracts were renewed on 6 December and the individual non-renewal was confirmed on 29 December, so she did NOT leave and then build - the draft had it backwards and the real order is sharper); the alter ego (New Zealand and childhood are supported, 'on her own to learn English' is not); and 'on the tags' (the handwritten logo ran across the collection)."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Opus 5",
+      "duration_s": 536.32,
+      "duration_human": "8:56.3",
+      "billed_characters": 7545,
+      "chunks": 2,
+      "asr_similarity": "96.9%",
+      "notes": "Zero delete blocks, so nothing was skipped, and every one of the 22 difference blocks is an orthographic artefact: numerals for number words, 'jenny' for 'Jennie' (the correct sound), 'k pop', 'theater' for 'theatre'. The script has no repeated sentence anywhere, so the skip-a-repeated-phrase failure mode has no surface in this render. PRONUNCIATION: seven names probed. All seven round-tripped correctly, but A CONTROL PROVED THE TRANSCRIPT CARRIES NO INFORMATION for three of them - deliberately misspelled 'Calvin Kleen', 'Calvin Kline', 'Odd Attelyay', 'Odd Atteleer', 'Co a chella' and 'Kotchella' ALL transcribed back as the correct brand spellings, because ASR snaps to a known proper noun whatever the audio says. Calvin Klein was then settled by MEASUREMENT rather than another decode: F2 at the onset and offset of the stressed vowel, which separates /ii/ from /ai/ grossly. Plain 'Klein' gave 1024->1448 Hz against 1647->2669 and 2472->2699 for the two forced-/ii/ poles, with a within-spelling noise floor of 110 Hz measured in the same request. It says KLINE, correctly. Coachella and Odd Atelier had NO machine answer - the syllable-nuclei measurement drowned in render noise, the same spelling scoring 1 and 3 nuclei on two renders - so both are judgement calls recorded as such in pronunciations.json, with the written target and the failure mode to listen for."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Opus 5",
+      "scene_count": 54,
+      "scene_mode": "fixed-grid",
+      "step_s": 10,
+      "notes": "Device is THE SLAB AND THE FIGURE, AND WHICH ONE IS TALLER. The script's question is the DIRECTION of borrowing, so there is one charcoal slab for the fashion house and one figure for her, and across 18 frames the only thing that changes is which is the larger object: the slab at more than twice her height before the handover, no more than half it after. THE AUDIT ENFORCES THE ORDER - it walks the slab frames and refuses to build if the height ever goes back, if the states interleave, or if the flip lands anywhere but scene 21, the window where the logo is redrawn in her handwriting. Scene 48 sets two slabs side by side. THE RATIO IS GEOMETRIC, NOT ANATOMICAL ('twice her height', not 'up to her waist'), because this is a clothing video about a woman and the handling rule forbids body words. WHY HEIGHT AND NOT A HAND: key-dressed-the-song already spent a whole video on whose hand is on an object, and reusing that spine would have made two clothing videos structurally identical. Slab frames are austere by audit - both height clauses say 'the larger of the TWO objects', so a third object would make the prompt contradict itself - which risks 18 near-identical frames, so there are SIX FIXED LAYOUTS, each used once before any repeats, and the audit refuses two slab frames in a row. The named cast are all women, which the house FIG clause contradicts in the same file, so LEAD and MEMBERS override it explicitly and the audit refuses any scene naming the cast without the override. ALL 21 PERTURBATIONS CAUGHT in negative testing, twice (the suite was re-run after the cast detector changed). One assertion, 'all six layouts in use', is NOT independently reachable and the harness says so rather than claiming a pass for it. THREE BAD TEST CASES were found and fixed rather than counted: two perturbations broke a second rule that asserted earlier, and one recoloured a clause that the colliding scene does not use, so it proved nothing while looking like a miss."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Opus 5",
+      "frame_count": 54,
+      "generated": "2026-10-31 / 2026-11-01",
+      "account": "account-a@example.com for frames 1-40, then OVERFLOW to account-b@example.com at /u/1 for the last 16 after the primary hit its daily image cap. The overflow account is the one approved for this purpose in an earlier session; the /u/N index was discovered this session, never assumed, and the account label was re-read on the page before the first send.",
+      "notes": "THE QUOTA WAS SPENT ON A WASTED SET, and the cause is the worst failure recorded in this pipeline to date. The batch bridge from the PREVIOUS session was still running and still bound to port 8731, serving the KEY project's 55 prompts. This session's server printed 'Address already in use' into a log that was never read, and every request went to the stale one. The stems did not give it away because EVERY PROJECT NUMBERS ITS WINDOWS NN_m-ss, so the /next sanity check at the start returned ['01_0-00','02_0-10'] and looked perfectly correct. Fifty-four frames were generated from the wrong project's scenes before an extra 55th file - a stem this project does not have - exposed it. Confirmed two independent ways before acting: the server's own /one endpoint returned a CORAL RED prompt, and the saved pixels measured 11.2% coral red and 0.0% deep magenta. FIXED SO IT CANNOT RECUR: the server now has a /whoami endpoint returning the prompt set's sha256, the driver asserts that sha BEFORE sending anything, and the server refuses to start - loudly, exit code 3 - when something is already LISTENING on its port. That listener probe tests by CONNECTING, not by binding: a bind probe without SO_REUSEADDR is stricter than HTTPServer and reported a fatal conflict on the TIME_WAIT socket of the server just killed. Both guards were negative-tested. THREE OTHER DRIVER BUGS fixed the same run: the composer was never cleared after a failed send, so each subsequent paste APPENDED to the last and walked 10k, 20k, 31k, 41k chars up the batch; the driver waited for the turn NODE rather than for the image, and a turn node appears minutes before the picture does; and the page cannot fetch 127.0.0.1 at all, because Chrome's Private Network Access blocks an https origin from reaching a local address, so all bridge traffic goes through page.request, which runs outside the page. ONE REAL COLOUR DEFECT, caught by bin/check_frames.py and confirmed by eye: scenes 4 and 14 drew their unnamed background figures in SLATE BLUE, the members' reserved colour. The pattern is the finding - both failing scenes paired the lead with 'exactly THREE small plain figures', which is the members' own signature, so the model was being asked for them by shape. RES() already forbade it at the end of the prompt; the ban had to move ONTO the figures, as a new PLAIN() clause, exactly as the trousers rule once did. That clause names both reserved colours in order to forbid them, which broke the audit's cast detector - the same read-the-clause-that-forbids-it bug this project's generator already carried two comments about - so cast detection now subtracts PLAIN() first, and a dedicated test proves it still catches a genuine cast mention. ALL 38 FRAMES VERIFIED: zero mismatches from check_frames, and all 38 read by eye against their own scene text on labelled contact sheets. bin/check_frames.py was extended first - CHARCOAL_OBJECTS did not know this project's emblems, so an emblem-only frame would have had its company colour unchecked - and two shipped projects were re-checked to confirm no regression. COSMETIC, NOT FIXED: the model reads 'immediately to her RIGHT' as the figure's right or the viewer's right inconsistently. It does not affect the device, which is height.",
+      "verification": "54 of 54 by bin/check_frames.py with zero mismatches and zero inconclusive, and THE CLEAN RESULT WAS NEGATIVE-TESTED by swapping frames 9 and 20, which produced both expected flags (9 MISSING deep magenta, 20 UNEXPECTED deep magenta) and cleared on restore. All 54 distinct by md5, none shared with any other project, all 1024x572. Every frame read by eye against its own scene text on labelled contact sheets.",
+      "known_defect_accepted": "SCENE 4 DRAWS FOUR BACKGROUND FIGURES WHERE THE PROMPT SAYS THREE, and it did so on two independent generations. Accepted rather than chased further. The comparison with scene 14 is the useful part: 14 asks for three unnamed figures in a ROW ON ONE SIDE and renders exactly three, while 4 asks for three arranged BEHIND the named figure and renders two on each side - a symmetric arrangement around a centred figure invites the model to balance the composition, and that beats the explicit count line. The colour rule held in both. Cosmetic for anonymous b-roll figures, so it did not justify more generations against a finite overflow quota; a future scene wanting an exact small count should put the group on ONE side."
+    },
+    "5_drive": {
+      "done": true,
+      "model": "Opus 5",
+      "uploaded": "2026-11-01",
+      "method": "DIRECT UPLOAD as drive-owner@example.com. No ownership transfer - that route was removed on 2026-10-29. Because the folder was CREATED while acting as her, she owns it outright from the moment it existed.",
+      "account": "drive-owner@example.com. NOTE THE PATH SHAPE: Drive is /drive/u/3/folders/<id>, NOT /u/3/drive/folders/<id>, which 404s. The index was discovered this session and the account label was re-read on the folder page itself before the folder was created.",
+      "folder_name": "Why JENNIE Makes Everything Look Cool",
+      "folder_id": "1E5I3ik0eueO2A9mTJiJRiH5QZXjYLjEp",
+      "parent_folder": "Kpop All Day images (1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC), in HER My Drive",
+      "file_count": 66,
+      "file_breakdown": "54 frames + 12 project files, including 02-narration.mp3 and both the raw and cleaned timed transcripts",
+      "guards": "Both create-step guards ran: the account label was re-read on the parent page, and the parent's 40 existing folders were listed and checked for a name collision before creating (none). The owner column showed the five most recent as 'me' - hers - and the older ones as 'Jeff', which is the pre-2026-10-29 transfer-era residue.",
+      "verification": "66 rows harvested from a full reload at a 9000px viewport, 66 distinct names, 66 distinct data-ids, ZERO duplicate names. Diffed against an INDEPENDENT find(1) walk of the project rather than the list that built the upload: nothing missing, nothing extra, all four required files present."
+    }
+  }
+}

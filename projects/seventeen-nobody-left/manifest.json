@@ -1,0 +1,60 @@
+{
+  "video_title": "SEVENTEEN Has Thirteen Members. So Why Has Nobody Ever Left?",
+  "created": "2026-12-11",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "KP-110 rewrite, 1,384-word raw draft (00-source.md). Fact-check 01-factcheck.md: repeat-subject diff clean vs seventeen-paid-for-gaze (KP-101); 5 corrections (military timing 'most'->'part'/'more than half'; the four absent from the tour; six years in vs seven-year curse; tour start two days earlier; Hoshi/Woozi process softened to 'how it often works'). 54 paragraphs, emotion tags per paragraph, Woozi->Woojee applied to the tagged file only. Post-render edit: July 2021 sentence reworded after a real TTS skip."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 8891,
+      "duration_s": 576.4,
+      "chunks": 2,
+      "renders": 2,
+      "verify": "verify_asr.py 92.5% similarity (1470 script / 1379 decoded words); 2 loop spans re-cut, every span decoded cleanly; 1 insert + 1 delete are segment-stitching artifacts confirmed false by fresh-context reclips; all 50 replaces orthographic (digits, Woozi->wooji, coups->coops, jeonghan->jonghan, seungkwan->sungkwan).",
+      "defect_found_and_fixed": "Render 1 (601.4s) silently dropped 'In July of two thousand twenty one,' (confirmed by two word-timestamped reclips). Sentence reworded to put the date mid-sentence and drop the back-to-back second year; full re-render; reclip confirms the line plays."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 72,
+      "frames": 71,
+      "scene_mode": "phrase-driven",
+      "branded_skipped": [
+        14
+      ],
+      "branded_note": "Beat 14 is the channel intro. This draft has no like/subscribe sign-off or mid-roll, so the closing beat 72 keeps a frame.",
+      "hold_cap": "16.0s; bin/enforce_holds.py re-split 3 rounds (beats over cap at 18.3s and 16.3s); longest hold now 14.9s",
+      "cast": {
+        "DEEP INDIGO": "Woozi",
+        "GRASS GREEN": "Hoshi",
+        "SCARLET RED": "S.Coups",
+        "CHARCOAL GRAPHITE GREY": "contract paper only"
+      },
+      "counts": "13 in full-group frames, always split into the three teams 4+5+4 (beats 1, 23, 72; beat 44 = 3+5+4 on stage + S.Coups injured); 9 on the 2025-26 tour, 5+4 (52, 57); Woozi/Hoshi not drawn from beat 48 (serving) until 72. EXPECT tables in gen/scenes.py written independently; audit perturbation-tested.",
+      "readable_text_frames": 34,
+      "prompts": ".gemini-run/prompts-seventeen-nobody-left.json (71 prompts, via gen/build_prompts.py; refuses unless audit passes)"
+    },
+    "3_images": {
+      "done": true,
+      "generated": 71,
+      "expected": 71,
+      "last_scene": "09-28",
+      "notes": "2026-12-13: all 71 frames generated on account-a@example.com (Gemini /u/0, discovered fresh, 0 conversations at start) via Create image + 16:9 + Format Image, model Auto; native 2720x1530 downscaled with sips (bin/save_frame_from.py) to the house 1024x572. 7 threads of ~10 frames, 4 frames per tool call, every thread deleted by exact conversation id + exact title check after its frames were on disk (0 conversations left). Driver .pwsend/drive.js re-pointed at this project (SHA 23a5f89a4f984c79, COUNT 71) and the bridge on 8731 restarted for it (nothing was listening beforehand; /whoami confirmed 71 prompts before any send); bridge killed afterwards. Several frames needed 1-3 driver recoveries (error/stalled) and all saved. Review: bin/check_frames.py 71/71, 0 mismatches (4 'faint' inconclusives, frames 44/52/57/72, all confirmed by eye: S.Coups red / Woozi indigo present); md5 all distinct, all 1024x572; every frame then read against its exact prompt, with 13/12/9-figure team-split counts verified by zoomed count on 00-00, 03-13, 05-56 (3+5+4 plus S.Coups on bench), 07-00, 07-28, 09-28. One defect found and fixed: 02-01 (six coat hooks, three jackets, PEACH) first came back as a thread-context bleed of the previous frame (three picture frames FRIENDS/FANS/DANCE on blue) after a driver 'stalled' recovery; regenerated once in a fresh thread, now correct (original backed up to the session scratchpad). Accepted minor deviations: realistic rather than flat rendering on some objects (01-04 duffel/pen, 06-10 boots, 02-17 CD cases drawn as books, 01-27 brick house); 08-14 marigold gate runs off the right edge; 07-39 'OFFICIAL' slightly overlapped by the JULY 2026 tag but legible; 03-47 tables carry 3-4 stools; 05-53 and 08-32 have more paper texture/vignette than the flat-ground spec. All 34 text frames spelled correctly (SEVENTEEN x2, EXIT, 7 YEARS, 7, 2021, 2026, SEPTEMBER 2025, FRIENDS/FANS/DANCE, DAY 1, 1,600, 2015, ADORE U, HIP-HOP/VOCAL/PERFORMANCE, 13 + 3 + 1 = 17, VERSE 1, MY VERSE, JULY 2021, YEAR 6, FML, 6,000,000+, FIRST WEEK, GLASTONBURY, 2024, SEPT 2024, APR 2025, SEPTEMBER 15/16, PRODUCER/CHOREOGRAPHER, WORLD TOUR, HONG KONG/SINGAPORE/BANGKOK/BULACAN, INCHEON, APRIL 5, RENEWED, OFFICIAL, JULY 2026, THE KOREA HERALD, TOGETHER, TWICE, 7 OF 13, WELCOME HOME, 30 SEATS). Reserved colours: Woozi INDIGO / Hoshi GREEN / S.Coups RED each appear once where specified and nowhere else; contract paper CHARCOAL GREY on 01-04, 04-43, 08-02."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1Wy4iTf_wnIYpHi4UNklukkM9LIIviPN8",
+      "folder_name": "SEVENTEEN Has Thirteen Members. So Why Has Nobody Ever Left?",
+      "parent": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC (Kpop All Day images)",
+      "account": "drive-owner@example.com (Drive /u/1, discovered fresh; created and uploaded directly as her, no ownership transfer)",
+      "files": 84,
+      "notes": "2026-12-13: 84 files (13 project incl. clean timed transcript from bin/clean_transcript.py + 71 frames) from bin/upload_list.py; parent (Kpop All Day images) listed first, no name collision; folder created directly as drive-owner@example.com in her Drive (/u/1, label re-read on the folder page). Verified from a fresh 1500x9000 list-layout harvest, not the toast ('84 uploads complete'): 84 rows, 84 distinct ids, name set identical to an independent os.walk of the project dir (0 missing, 0 extra, 0 duplicate names), every row owner = me, narration mp3 8.8 MB on Drive vs 9,223,567 bytes (8.80 MiB) local, 02-01 on Drive is the regenerated 1 MB version. This manifest was uploaded last as a new version of the interim manifest.json already in the folder (Manage versions > Upload new version), so no duplicate row."
+    }
+  },
+  "script_id": "KP-110"
+}

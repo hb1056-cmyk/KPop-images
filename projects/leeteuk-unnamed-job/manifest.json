@@ -1,0 +1,121 @@
+{
+  "video_title": "Super Junior Survived Two Exits. One Person Absorbed Both.",
+  "created": "2026-09-11",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "1673 words; 6 corrections + 5 additions, see 01-factcheck.md"
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 10071,
+      "duration_s": 700.6,
+      "chunks": 3,
+      "verification": "ASR round-trip; whisper repetition loop ruled out by RMS energy + isolated clip decodes, see verify-asr.txt"
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 95
+    },
+    "3_images": {
+      "done": true,
+      "generated": 95,
+      "expected": 95,
+      "last_scene": 95,
+      "accounts": {
+        "account-a@example.com": "frames 1-88 (quota hit at exactly 100 generated images)",
+        "account-b@example.com": "frames 89-95, new thread, style matched with no prompt change"
+      },
+      "audit": "95 files, no gaps, no extras, no duplicate image content, all 1024x572, 52MB; every frame read by eye as saved"
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "14fsNmGtgLPXoiJehSwTuUTJ5jLF27Iyn",
+      "parent": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC",
+      "files": 105,
+      "verified": "105 rows harvested, 105/105 matched by name, 0 missing, 0 extra",
+      "ownership_transfer": "sent to drive-owner@example.com; row reads Pending owner (completes when she accepts)"
+    }
+  },
+  "pronunciations": {
+    "entries_added": [
+      "Leeteuk -> Eetuck",
+      "Kibum -> Kee Bum (judgement call)"
+    ],
+    "confirmed_as_written": [
+      "Kangin",
+      "Sungmin",
+      "Sinsa-dong",
+      "Hangeng"
+    ]
+  },
+  "known_defects": [
+    {
+      "file": "03_0-14.png",
+      "issue": "seven figures instead of six",
+      "impact": "none - the narration never states this count"
+    },
+    {
+      "file": "06_0-30.png",
+      "issue": "no empty gap left in the row where the departing figure stood",
+      "impact": "low - the walking-away figure carries the beat"
+    },
+    {
+      "file": "26_3-04.png",
+      "issue": "four question marks instead of five",
+      "impact": "none - count not spoken"
+    },
+    {
+      "file": "37_4-07.png",
+      "issue": "twelve dots around the clock instead of eleven",
+      "impact": "low - \"eleven hours\" is spoken but a ring of dots is not countable by a viewer"
+    },
+    {
+      "file": "39_4-24.png",
+      "issue": "faint cream-on-cream inset border (full-bleed clause leak)",
+      "impact": "low - subtle, same ground colour"
+    },
+    {
+      "file": "60_6-58.png",
+      "issue": "heavy dark navy drawn border around the whole frame (full-bleed clause leak)",
+      "impact": "MEDIUM - the most visible defect in the set, conspicuous against the terracotta ground. TWO rerolls were attempted on the overflow account and BOTH were rejected as worse: the first put crossed hanbok-style collars on the whole crowd (explicitly forbidden by the style block), the second did that AND added a red and a green figure, both reserved cast colours. Kept the original deliberately: a drawn border is a presentation defect the editor can crop, whereas wrong clothing and wrong cast colours are content defects."
+    },
+    {
+      "file": "62_7-07.png",
+      "issue": "lead figure's trousers read as mustard/gold, close to the reserved warm ochre",
+      "impact": "low"
+    },
+    {
+      "file": "67_7-41.png",
+      "issue": "books and a pencil added that the scene did not ask for",
+      "impact": "none - arguably helps the job-description read"
+    },
+    {
+      "file": "91_10-44.png",
+      "issue": "roughly ten solid + three dotted rather than nine + four; one jacket reads rust/near-ochre",
+      "impact": "low - the spoken number is thirteen and the total is thirteen"
+    },
+    {
+      "file": "93_10-59.png",
+      "issue": "one crowd figure has longer hair reading feminine, one has brown hair",
+      "impact": "low"
+    }
+  ],
+  "rerolls": [
+    "1 (x2: crowd in reserved colours, then no hair)",
+    "2 (x2: ticked bar, then dotted positions)",
+    "3 (count + off-list colours)",
+    "9 (red trousers)",
+    "13 (eleven bars, needed thirteen - spoken)",
+    "14 (blank calendar cells inverted the meaning)",
+    "29 (engraving-style microphone, style outlier)",
+    "71 (seven bald heads)",
+    "78 (14/14/10, needed 12/13/9 - all three spoken)",
+    "89 (style block leaked as literal text - first send in a fresh thread)",
+    "95 (TWO figures carrying the slab, which inverts the thesis)"
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "step": 10.0,
+  "duration_s": 814.91,
+  "count": 82,
+  "windows": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 10.0,
+      "dur": 10.0,
+      "stem": "01_0-00",
+      "text": "Here's the answer right away. EXO never became the group people expected because that group only ever existed on paper. SM Entertainment"
+    },
+    {
+      "n": 2,
+      "start": 10.0,
+      "end": 20.0,
+      "dur": 10.0,
+      "stem": "02_0-10",
+      "text": "didn't just form a boy band. They drew up a blueprint: twelve members, two subunits, two countries, and one shared universe,"
+    },
+    {
+      "n": 3,
+      "start": 20.0,
+      "end": 30.0,
+      "dur": 10.0,
+      "stem": "03_0-20",
+      "text": "all moving in perfect sync. A blueprint can't plan for real people. Every time a member did something the plan never accounted for,"
+    },
+    {
+      "n": 4,
+      "start": 30.0,
+      "end": 40.0,
+      "dur": 10.0,
+      "stem": "04_0-30",
+      "text": "whether that was leaving, getting married, enlisting, or questioning their contract, the blueprint lost another piece. That's why the EXO people"
+    },
+    {
+      "n": 5,
+      "start": 40.0,
+      "end": 50.0,
+      "dur": 10.0,
+      "stem": "05_0-40",
+      "text": "expected never fully arrived. But that answer creates a strange problem. By the numbers, EXO is one of the most successful"
+    },
+    {
+      "n": 6,
+      "start": 50.0,
+      "end": 60.0,
+      "dur": 10.0,
+      "stem": "06_0-50",
+      "text": "groups K-pop has ever produced. So how does a group become the best-selling act Korea had seen in over a decade, and still feel like it never"
+    },
+    {
+      "n": 7,
+      "start": 60.0,
+      "end": 70.0,
+      "dur": 10.0,
+      "stem": "07_1-00",
+      "text": "became what it was supposed to be? And there's a more recent question. In January two thousand twenty-six, EXO came back with a new album."
+    },
+    {
+      "n": 8,
+      "start": 70.0,
+      "end": 80.0,
+      "dur": 10.0,
+      "stem": "08_1-10",
+      "text": "Six members appeared on it, fewer than that promoted it on stage, and three members weren't there at all. What happened?"
+    },
+    {
+      "n": 9,
+      "start": 80.0,
+      "end": 90.0,
+      "dur": 10.0,
+      "stem": "09_1-20",
+      "text": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered. There are four moments where EXO's blueprint broke. We'll count"
+    },
+    {
+      "n": 10,
+      "start": 90.0,
+      "end": 100.0,
+      "dur": 10.0,
+      "stem": "10_1-30",
+      "text": "them down from the smallest crack to the one that's still splitting the group today. There's also one member I need you to keep an eye on: Lay. By"
+    },
+    {
+      "n": 11,
+      "start": 100.0,
+      "end": 110.0,
+      "dur": 10.0,
+      "stem": "11_1-40",
+      "text": "the end of this video, you'll see why he might be the most important piece of this whole story. But first, you need to see how perfect"
+    },
+    {
+      "n": 12,
+      "start": 110.0,
+      "end": 120.0,
+      "dur": 10.0,
+      "stem": "12_1-50",
+      "text": "the plan looked. It's April eighth, two thousand twelve. On the same day, the same song debuts in two different countries. In Korea,"
+    },
+    {
+      "n": 13,
+      "start": 120.0,
+      "end": 130.0,
+      "dur": 10.0,
+      "stem": "13_2-00",
+      "text": "six members perform it in Korean as EXO-K. In China, six different members perform it in Mandarin as EXO-M."
+    },
+    {
+      "n": 14,
+      "start": 130.0,
+      "end": 140.0,
+      "dur": 10.0,
+      "stem": "14_2-10",
+      "text": "It's two teams with one name, singing one song, on the same day. Before that day, SM had spent months introducing"
+    },
+    {
+      "n": 15,
+      "start": 140.0,
+      "end": 150.0,
+      "dur": 10.0,
+      "stem": "15_2-20",
+      "text": "the members through more than twenty separate trailers. The concept was that these boys came from a planet called EXO, and each member had his own"
+    },
+    {
+      "n": 16,
+      "start": 150.0,
+      "end": 160.0,
+      "dur": 10.0,
+      "stem": "16_2-30",
+      "text": "superpower. It wasn't a group so much as a universe. Why would a company build something this complicated? Because on paper, it was brilliant."
+    },
+    {
+      "n": 17,
+      "start": 160.0,
+      "end": 170.0,
+      "dur": 10.0,
+      "stem": "17_2-40",
+      "text": "Korea and China were the two markets SM most wanted to win, so why choose between them? Build one group that can be in both places"
+    },
+    {
+      "n": 18,
+      "start": 170.0,
+      "end": 180.0,
+      "dur": 10.0,
+      "stem": "18_2-50",
+      "text": "at once. Twelve members also meant flexibility: if one team was busy, the other could keep promoting. It was clean, logical,"
+    },
+    {
+      "n": 19,
+      "start": 180.0,
+      "end": 190.0,
+      "dur": 10.0,
+      "stem": "19_3-00",
+      "text": "and ambitious, and for a while it worked better than anyone predicted. EXO's first full album, XOXO, sold over"
+    },
+    {
+      "n": 20,
+      "start": 190.0,
+      "end": 200.0,
+      "dur": 10.0,
+      "stem": "20_3-10",
+      "text": "a million copies, making them the first Korean act to hit that number in twelve years. Then they did it again, and again. Media started"
+    },
+    {
+      "n": 21,
+      "start": 200.0,
+      "end": 210.0,
+      "dur": 10.0,
+      "stem": "21_3-20",
+      "text": "calling them \"quadruple million sellers,\" and eventually they became the only act to debut after two thousand to pass ten million total album"
+    },
+    {
+      "n": 22,
+      "start": 210.0,
+      "end": 220.0,
+      "dur": 10.0,
+      "stem": "22_3-30",
+      "text": "sales. So where's the problem? Isn't that exactly what people expected? Here's the thing. Yes, EXO became huge. But"
+    },
+    {
+      "n": 23,
+      "start": 220.0,
+      "end": 230.0,
+      "dur": 10.0,
+      "stem": "23_3-40",
+      "text": "the success was happening to a smaller and smaller version of the plan. To see that, we have to start counting. Crack number four is the fantasy."
+    },
+    {
+      "n": 24,
+      "start": 230.0,
+      "end": 240.0,
+      "dur": 10.0,
+      "stem": "24_3-50",
+      "text": "Think about what the planet concept was really selling. Members weren't presented as ordinary young men. They were presented as something closer"
+    },
+    {
+      "n": 25,
+      "start": 240.0,
+      "end": 250.0,
+      "dur": 10.0,
+      "stem": "25_4-00",
+      "text": "to characters, perfect and a little unreal. That fantasy works on day one. But what happens when one of those characters starts living"
+    },
+    {
+      "n": 26,
+      "start": 250.0,
+      "end": 260.0,
+      "dur": 10.0,
+      "stem": "26_4-10",
+      "text": "a normal adult life? In January two thousand twenty, EXO's Chen announced in a handwritten letter that he was getting married and starting a"
+    },
+    {
+      "n": 27,
+      "start": 260.0,
+      "end": 270.0,
+      "dur": 10.0,
+      "stem": "27_4-20",
+      "text": "family. Some fans were thrilled for him. Others felt betrayed. A group of fans gathered outside SM's building holding signs demanding"
+    },
+    {
+      "n": 28,
+      "start": 270.0,
+      "end": 280.0,
+      "dur": 10.0,
+      "stem": "28_4-30",
+      "text": "he leave the group. Some even mailed his albums and merchandise back to the company in protest. The easy explanation is that a few fans overreacted."
+    },
+    {
+      "n": 29,
+      "start": 280.0,
+      "end": 290.0,
+      "dur": 10.0,
+      "stem": "29_4-40",
+      "text": "And honestly, that's part of it. Plenty of fans pushed back hard and defended him. But that doesn't explain why the reaction was so intense"
+    },
+    {
+      "n": 30,
+      "start": 290.0,
+      "end": 300.0,
+      "dur": 10.0,
+      "stem": "30_4-50",
+      "text": "in the first place. Why would a wedding feel like a threat to a group? Because Chen hadn't only changed his own life. He had broken the image the"
+    },
+    {
+      "n": 31,
+      "start": 300.0,
+      "end": 310.0,
+      "dur": 10.0,
+      "stem": "31_5-00",
+      "text": "group was built on. When an idol is sold as a fantasy, every real-life choice looks like a crack in the product. SM and the members made"
+    },
+    {
+      "n": 32,
+      "start": 310.0,
+      "end": 320.0,
+      "dur": 10.0,
+      "stem": "32_5-10",
+      "text": "it clear that Chen was staying. But the moment showed something uncomfortable: the expected version of EXO had no room for its members to grow up."
+    },
+    {
+      "n": 33,
+      "start": 320.0,
+      "end": 330.0,
+      "dur": 10.0,
+      "stem": "33_5-20",
+      "text": "Bottom line: the blueprint was designed for characters, and EXO was made of people. That was only a crack in the image, though. The next"
+    },
+    {
+      "n": 34,
+      "start": 330.0,
+      "end": 340.0,
+      "dur": 10.0,
+      "stem": "34_5-30",
+      "text": "crack hit the members themselves. Crack number three is the clock. Every Korean member of EXO had to complete mandatory"
+    },
+    {
+      "n": 35,
+      "start": 340.0,
+      "end": 350.0,
+      "dur": 10.0,
+      "stem": "35_5-40",
+      "text": "military service. Over several years, members enlisted and returned on different timelines, so the group was almost never fully in the same"
+    },
+    {
+      "n": 36,
+      "start": 350.0,
+      "end": 360.0,
+      "dur": 10.0,
+      "stem": "36_5-50",
+      "text": "place at the same time. You might think that's just normal K-pop life, since every Korean boy group goes through it. That's true."
+    },
+    {
+      "n": 37,
+      "start": 360.0,
+      "end": 370.0,
+      "dur": 10.0,
+      "stem": "37_6-00",
+      "text": "But think about what it does to a group already built around a perfect formation. In the best case, the members return, the group reunites,"
+    },
+    {
+      "n": 38,
+      "start": 370.0,
+      "end": 380.0,
+      "dur": 10.0,
+      "stem": "38_6-10",
+      "text": "and everything resumes. In the worst case, by the time the last member comes home, the group has drifted into separate solo careers,"
+    },
+    {
+      "n": 39,
+      "start": 380.0,
+      "end": 390.0,
+      "dur": 10.0,
+      "stem": "39_6-20",
+      "text": "separate fanbases, and separate plans. For EXO, the reality landed somewhere in between. When they released their seventh album,"
+    },
+    {
+      "n": 40,
+      "start": 390.0,
+      "end": 400.0,
+      "dur": 10.0,
+      "stem": "40_6-30",
+      "text": "Exist, in two thousand twenty-three, eight members took part, and seven of them promoted it, because one was in the middle of his service. The fans"
+    },
+    {
+      "n": 41,
+      "start": 400.0,
+      "end": 410.0,
+      "dur": 10.0,
+      "stem": "41_6-40",
+      "text": "had something to celebrate, but it still wasn't the full picture. Bottom line: military service didn't break EXO, but it kept"
+    },
+    {
+      "n": 42,
+      "start": 410.0,
+      "end": 420.0,
+      "dur": 10.0,
+      "stem": "42_6-50",
+      "text": "them from ever standing still long enough to become whole again. Even all of that is smaller than what happened years earlier, when the blueprint"
+    },
+    {
+      "n": 43,
+      "start": 420.0,
+      "end": 430.0,
+      "dur": 10.0,
+      "stem": "43_7-00",
+      "text": "lost something it could never replace. Crack number two is the map. Remember the two-country design, EXO-K in Korea and EXO-M"
+    },
+    {
+      "n": 44,
+      "start": 430.0,
+      "end": 440.0,
+      "dur": 10.0,
+      "stem": "44_7-10",
+      "text": "in China? That entire plan depended on the Chinese members staying. In May two thousand fourteen, Kris filed a lawsuit against"
+    },
+    {
+      "n": 45,
+      "start": 440.0,
+      "end": 450.0,
+      "dur": 10.0,
+      "stem": "45_7-20",
+      "text": "SM to leave the group. In October, Luhan followed. In two thousand fifteen, Tao did the same. Three members of EXO-M"
+    },
+    {
+      "n": 46,
+      "start": 450.0,
+      "end": 460.0,
+      "dur": 10.0,
+      "stem": "46_7-30",
+      "text": "left, one after another, each through a legal battle. Think about what that did to the original design. Half of EXO-M disappeared"
+    },
+    {
+      "n": 47,
+      "start": 460.0,
+      "end": 470.0,
+      "dur": 10.0,
+      "stem": "47_7-40",
+      "text": "within about a year and a half. After two thousand fourteen, EXO stopped promoting as two separate teams and started performing as one"
+    },
+    {
+      "n": 48,
+      "start": 470.0,
+      "end": 480.0,
+      "dur": 10.0,
+      "stem": "48_7-50",
+      "text": "group. The plan to conquer two countries at once quietly stopped existing. So was this just bad luck? Three unhappy members"
+    },
+    {
+      "n": 49,
+      "start": 480.0,
+      "end": 490.0,
+      "dur": 10.0,
+      "stem": "49_8-00",
+      "text": "leaving at the wrong time? It's easy to see it that way. But look closer. Three members made the same exit, through the same route,"
+    },
+    {
+      "n": 50,
+      "start": 490.0,
+      "end": 500.0,
+      "dur": 10.0,
+      "stem": "50_8-10",
+      "text": "against the same company, in the same short window. Is that coincidence, or is it a pattern? This is where we name the problem."
+    },
+    {
+      "n": 51,
+      "start": 500.0,
+      "end": 510.0,
+      "dur": 10.0,
+      "stem": "51_8-20",
+      "text": "Call it the blueprint problem: the more perfectly a group is designed on paper, the less room it has for anyone who wants something the paper didn't include."
+    },
+    {
+      "n": 52,
+      "start": 510.0,
+      "end": 520.0,
+      "dur": 10.0,
+      "stem": "52_8-30",
+      "text": "When the plan can't bend, people don't negotiate. They leave. Now remember Lay, the member I told you to keep an eye on. After"
+    },
+    {
+      "n": 53,
+      "start": 520.0,
+      "end": 530.0,
+      "dur": 10.0,
+      "stem": "53_8-40",
+      "text": "those departures, he became the last Chinese member of the original EXO-M. He was the last living piece of the two-country map."
+    },
+    {
+      "n": 54,
+      "start": 530.0,
+      "end": 540.0,
+      "dur": 10.0,
+      "stem": "54_8-50",
+      "text": "Bottom line: EXO didn't just lose three members. It lost the half of its identity that made it EXO. But all of these cracks are in the"
+    },
+    {
+      "n": 55,
+      "start": 540.0,
+      "end": 550.0,
+      "dur": 10.0,
+      "stem": "55_9-00",
+      "text": "past. The biggest one is happening right now. Crack number one is the contract. In June two thousand twenty-three, right before"
+    },
+    {
+      "n": 56,
+      "start": 550.0,
+      "end": 560.0,
+      "dur": 10.0,
+      "stem": "56_9-10",
+      "text": "Exist came out, three members, Chen, Baekhyun, and Xiumin, who also performed together as the subunit CBX, told SM they wanted"
+    },
+    {
+      "n": 57,
+      "start": 560.0,
+      "end": 570.0,
+      "dur": 10.0,
+      "stem": "57_9-20",
+      "text": "to end their contracts. Their argument was that the contracts were unfair and long, and that they hadn't been given transparent records of their earnings."
+    },
+    {
+      "n": 58,
+      "start": 570.0,
+      "end": 580.0,
+      "dur": 10.0,
+      "stem": "58_9-30",
+      "text": "SM's position was very different. The company argued that someone outside was trying to pull the members away. In under three weeks, both"
+    },
+    {
+      "n": 59,
+      "start": 580.0,
+      "end": 590.0,
+      "dur": 10.0,
+      "stem": "59_9-40",
+      "text": "sides reached a deal. The three would stay under SM for EXO, while handling their solo careers through a new agency. It looked like the story was"
+    },
+    {
+      "n": 60,
+      "start": 590.0,
+      "end": 600.0,
+      "dur": 10.0,
+      "stem": "60_9-50",
+      "text": "over. So why are they still fighting? In two thousand twenty-four, the dispute exploded again. The members' side said SM"
+    },
+    {
+      "n": 61,
+      "start": 600.0,
+      "end": 610.0,
+      "dur": 10.0,
+      "stem": "61_10-00",
+      "text": "hadn't honored a promised lower distribution fee. SM said the members had agreed to pay ten percent of their solo earnings and needed to keep that promise."
+    },
+    {
+      "n": 62,
+      "start": 610.0,
+      "end": 620.0,
+      "dur": 10.0,
+      "stem": "62_10-10",
+      "text": "Both sides sued. Court mediation failed. When SM announced the EXO reunion, the three CBX members weren't part of it."
+    },
+    {
+      "n": 63,
+      "start": 620.0,
+      "end": 630.0,
+      "dur": 10.0,
+      "stem": "63_10-20",
+      "text": "Who's right? The legal question is mostly answered by now, and not in the members' favor. Their claims were dismissed, the appeals"
+    },
+    {
+      "n": 64,
+      "start": 630.0,
+      "end": 640.0,
+      "dur": 10.0,
+      "stem": "64_10-30",
+      "text": "went the same way, and the regulators who looked into SM found nothing to charge. What those rulings don't settle is whether the arrangement was fair to begin"
+    },
+    {
+      "n": 65,
+      "start": 640.0,
+      "end": 650.0,
+      "dur": 10.0,
+      "stem": "65_10-40",
+      "text": "with. What they do settle is that the group's own members are now on opposite sides of a judgment. In January two thousand twenty-six,"
+    },
+    {
+      "n": 66,
+      "start": 650.0,
+      "end": 660.0,
+      "dur": 10.0,
+      "stem": "66_10-50",
+      "text": "EXO released their eighth album, Reverxe. Six members were on it. But before promotions began, SM said Lay wouldn't take part in group activities,"
+    },
+    {
+      "n": 67,
+      "start": 660.0,
+      "end": 670.0,
+      "dur": 10.0,
+      "stem": "67_11-00",
+      "text": "due to what it called \"unavoidable circumstances.\" So the album went out with six voices and was promoted by five. The last piece"
+    },
+    {
+      "n": 68,
+      "start": 670.0,
+      "end": 680.0,
+      "dur": 10.0,
+      "stem": "68_11-10",
+      "text": "of the original two-country map was on the record, but not on the stage. Think about that image. The group that once debuted in two countries on the"
+    },
+    {
+      "n": 69,
+      "start": 680.0,
+      "end": 690.0,
+      "dur": 10.0,
+      "stem": "69_11-20",
+      "text": "same day came back without its China half, and without three of its Korean members, because of a contract fight. Bottom line: the blueprint"
+    },
+    {
+      "n": 70,
+      "start": 690.0,
+      "end": 700.0,
+      "dur": 10.0,
+      "stem": "70_11-30",
+      "text": "didn't just crack this time. The contract itself became the thing keeping EXO apart. So here's the honest complication. It's easy to make"
+    },
+    {
+      "n": 71,
+      "start": 700.0,
+      "end": 710.0,
+      "dur": 10.0,
+      "stem": "71_11-40",
+      "text": "SM the villain, and the company deserves real scrutiny. Three separate departures through lawsuits, and now a years-long dispute, isn't a coincidence"
+    },
+    {
+      "n": 72,
+      "start": 710.0,
+      "end": 720.0,
+      "dur": 10.0,
+      "stem": "72_11-50",
+      "text": "anyone should ignore. But blaming one company makes this sound simpler than it is. Some fans demanded a member leave for getting married. The industry"
+    },
+    {
+      "n": 73,
+      "start": 720.0,
+      "end": 730.0,
+      "dur": 10.0,
+      "stem": "73_12-00",
+      "text": "treats military service as a pause button on adult lives. And the members themselves made choices, sometimes painful ones, to protect their own"
+    },
+    {
+      "n": 74,
+      "start": 730.0,
+      "end": 740.0,
+      "dur": 10.0,
+      "stem": "74_12-10",
+      "text": "futures. The blueprint wasn't broken by one villain. It was broken by everyone expecting real people to stay exactly where the plan put"
+    },
+    {
+      "n": 75,
+      "start": 740.0,
+      "end": 750.0,
+      "dur": 10.0,
+      "stem": "75_12-20",
+      "text": "them. So what does all of this reveal about K-pop? K-pop loves a perfect design: the right number of members, the right concept, the"
+    },
+    {
+      "n": 76,
+      "start": 750.0,
+      "end": 760.0,
+      "dur": 10.0,
+      "stem": "76_12-30",
+      "text": "right markets. Those designs can create massive success, and EXO is the proof. But a design can't anticipate people growing up, falling in"
+    },
+    {
+      "n": 77,
+      "start": 760.0,
+      "end": 770.0,
+      "dur": 10.0,
+      "stem": "77_12-40",
+      "text": "love, wanting fair pay, or wanting to go home. The more perfect the plan, the more painful every human moment becomes. Here's the question"
+    },
+    {
+      "n": 78,
+      "start": 770.0,
+      "end": 780.0,
+      "dur": 10.0,
+      "stem": "78_12-50",
+      "text": "nobody can answer yet. What happens next? In the best case, the disputes resolve and all nine members stand on one stage again. In the worst"
+    },
+    {
+      "n": 79,
+      "start": 780.0,
+      "end": 790.0,
+      "dur": 10.0,
+      "stem": "79_13-00",
+      "text": "case, partial EXO becomes the only EXO we ever get. Right now, nobody knows. Not the fans, and maybe not even the members."
+    },
+    {
+      "n": 80,
+      "start": 790.0,
+      "end": 800.0,
+      "dur": 10.0,
+      "stem": "80_13-10",
+      "text": "Bottom line: EXO never became the group people expected, because the group people expected was never built for real life. Back in two thousand twelve,"
+    },
+    {
+      "n": 81,
+      "start": 800.0,
+      "end": 810.0,
+      "dur": 10.0,
+      "stem": "81_13-20",
+      "text": "EXO debuted in two countries on the same day, and it looked like the future of K-pop. In two thousand twenty-six, the members who could be there came back"
+    },
+    {
+      "n": 82,
+      "start": 810.0,
+      "end": 814.91,
+      "dur": 4.91,
+      "stem": "82_13-30",
+      "text": "on their own. EXO didn't fail to become the plan. They outlived it."
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+duration                    : 789.36s
+similarity to 01-script.txt : 94.8%   (1926 script words vs 1932 decoded)
+difference blocks           : 54
+
+SPANS THAT LOOPED AND WERE RE-CUT: 2
+  516.0s +180.0s  6-gram x10: 'is going to be able to'
+  606.0s +92.0s  6-gram x5: 'is a new one of the'
+
+every span decoded cleanly; the figure covers the whole file
+
+  replace  script["newjeans'"] -> asr["nguyen's"]
+  replace  script['newjeans'] -> asr['nguyen']
+  replace  script['fourteen and seventeen'] -> asr['14 and 17']
+  replace  script['kpop'] -> asr['k pop']
+  replace  script['fifth'] -> asr['5th']
+  replace  script['two thousand twenty six'] -> asr['2026']
+  replace  script['two thousand twenty two'] -> asr['2022']
+  replace  script['ador'] -> asr['a door']
+  replace  script['noh'] -> asr['no']
+  replace  script['eon'] -> asr['un']
+  replace  script['two thousand nine'] -> asr['2009']
+  replace  script['thirteen'] -> asr['13']
+  replace  script['seven'] -> asr['7']
+  insert   script[''] -> asr['particularly unusual for kpop so if the money was normal wha']
+  replace  script['behaviour'] -> asr['behavior']
+  replace  script['k pop'] -> asr['kpop']
+  replace  script["hybe's"] -> asr["hive's"]
+  replace  script["a member's"] -> asr['the members']
+  replace  script['newjeans'] -> asr['new jeans']
+  replace  script['ador'] -> asr['a door']
+  replace  script["newjeans'"] -> asr['new jeans']
+  replace  script['two thousand twenty nine'] -> asr['2029']
+  replace  script['ador'] -> asr['a door']
+  replace  script["members'"] -> asr['members']
+  replace  script['chatbots'] -> asr['chat bots']
+  insert   script[''] -> asr['hit the']
+  replace  script['ninth'] -> asr['9th']
+  replace  script['won'] -> asr['one']
+  replace  script['two thousand twenty four'] -> asr['2024']
+  replace  script['thirtieth'] -> asr['30th']
+  replace  script['two thousand twenty five'] -> asr['2025']
+  replace  script['two thousand twenty nine'] -> asr['2029']
+  replace  script['ador one'] -> asr['a door 1']
+  replace  script['seven hundred thousand dollars'] -> asr['700 000']
+  replace  script['haerin and hyein'] -> asr['hedin and hiein']
+  replace  script["hanni's"] -> asr["hani's"]
+  replace  script['ador'] -> asr['adore']
+  replace  script['twenty ninth'] -> asr['29th']
+  replace  script['two thousand twenty five ador'] -> asr['2025 adore']
+  replace  script["ador's"] -> asr["adore's"]
+  replace  script['forty three point one'] -> asr['43 1']
+  replace  script['thirty three point one'] -> asr['33 1']
+  replace  script['fifteen'] -> asr['15']
+  replace  script['twenty'] -> asr['20']
+  insert   script[''] -> asr['to write the answer is']
+  replace  script['two thousand twenty two'] -> asr['2022']
+  replace  script['an ador'] -> asr['and a door']
+  insert   script[''] -> asr['hybe says']
+  replace  script['ador'] -> asr['a door']
+  replace  script['fourteen'] -> asr['14']
+  replace  script['two thousand nine'] -> asr['2009']
+  replace  script['thirteen'] -> asr['13']
+  replace  script["newjeans'"] -> asr["nguyen's"]
+  replace  script['kpop'] -> asr['k pop']
+
+================================================================
+ADJUDICATION (run 2026-11-22)
+================================================================
+94.8% similarity, 54 difference blocks, on the SECOND render. Read every
+block. The verdict is CLEAN.
+
+NOTE ON THE TWO RENDERS. The first render (771.6s) was discarded and the script
+re-cut, not because of an audio defect but because three sentences each held a
+single drawing on screen past the 16s cap and could not be split at a sentence
+boundary. They were broken in two and the file re-rendered at 789.4s. Both
+renders verified clean; this file documents the one that shipped.
+
+Almost all 54 blocks are the same three non-defects:
+
+  * NUMERAL NORMALISATION. The script spells numbers out for the voice
+    ("two thousand twenty nine", "forty three point one") and the decoder
+    writes digits ("2029", "43 1"). The decoder agreeing, not disagreeing.
+  * ORTHOGRAPHY. behaviour/behavior, skin care/skincare, chatbots/chat bots,
+    kpop/k pop.
+  * NAME HOMOPHONES, all adjudicated at probe time and recorded in
+    pronunciations.json: ADOR -> "adore" / "a door", NewJeans -> "new jeans" /
+    "new genes" / "nguyen's", Haerin -> "heading", Hanni -> "Hani",
+    Min Hee-jin -> "Minheejin", HYBE -> "hibes", Noh -> "No",
+    and "won" -> "one", which is a true homophone of the currency and must
+    never be respelled.
+
+ONE NEW HOMOPHONE, RECORDED RATHER THAN CHASED:
+
+  script['eon'] -> asr['un'], i.e. "Noh Jong-eon" transcribed as "Jong-un".
+  This is the DECODER, not the render. The probe settled the audio in Hangul:
+  the spelling "Noh Jong-eon" round-trips as 노 종언, which is correct, while
+  the spelling "Noh Jong-un" round-trips as 노 종은, which is wrong. The
+  shipped spelling is the right one. Expect "Jong-un" in any English decode of
+  this file and ignore it.
+
+FOUR APPARENT DUPLICATED PHRASES, ALL STITCH ARTIFACTS:
+
+  insert  'particularly unusual for kpop so if the money was normal wha'
+  insert  'hit the'
+  insert  'to write the answer is'
+  insert  'hybe says'
+
+  Every one is a duplication of text that genuinely appears once, immediately
+  adjacent in the script - the signature of verify_asr.py's own segment
+  stitching (--seg 180 --overlap 8), not of a TTS repetition, which is the one
+  failure the alignment file cannot see.
+
+  CONFIRMED NOT A DEFECT, independently, on the audio and on the clock:
+    - Source count: "not particularly unusual for K-pop" occurs exactly ONCE
+      in the alignment character stream.
+    - Duration: the surrounding paragraph runs 190 characters in 12.50s, which
+      is 15.20 chars/s against a file average of 14.08. A repetition would
+      make a window run SLOWER than average for its character count, not
+      faster.
+    - Fresh-context reclip (160.0s +26.0s) decodes the span exactly once:
+      "But here is what does not fit. The experts who read these contracts
+      said the money in them was not particularly unusual for K-pop. So if the
+      money was normal, what made this one different?"
+
+  Settle this class on a reclip and a duration measurement, never on the
+  full-file diff.
+
+TWO LOOP SPANS WERE RE-CUT (516.0s and 606.0s). Worth noting that the looped
+6-grams, 'is going to be able to' and 'is a new one of the', are NOT phrases
+that appear anywhere in the script - the decoder hallucinated them. That is the
+loop guard doing its job on a decoder failure, not a finding about the audio.

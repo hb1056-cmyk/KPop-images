@@ -1,0 +1,53 @@
+duration                    : 757.04s
+similarity to 01-script.txt : 92.4%   (1830 script words vs 1700 decoded)
+difference blocks           : 40
+
+SPANS THAT LOOPED AND WERE RE-CUT: 5
+  0.0s +180.0s  6-gram x24: "i don't know i don't know"
+  90.0s +92.0s  6-gram x71: 'to be able to be able'
+  172.0s +180.0s  6-gram x10: 'the group is being a member'
+  172.0s +92.0s  6-gram x24: 'the whole argument on one screen'
+  262.0s +92.0s  6-gram x54: 'their debut record their debut record'
+
+every span decoded cleanly; the figure covers the whole file
+
+  replace  script['twenty ninth of'] -> asr['29th of october parked outside high']
+  insert   script[''] -> asr["we're plenty of people who are in the world on korean forums"]
+  replace  script['metre'] -> asr['meter']
+  replace  script['sightlines'] -> asr['sight lines']
+  delete   script['instruction i am not going to read out on this channel that '] -> asr['']
+  delete   script['ticket an album years of support does not only buy you a sea'] -> asr['']
+  replace  script['two thousand twenty one'] -> asr['2021']
+  replace  script['gabee'] -> asr['gabi']
+  insert   script[''] -> asr['a regular face on variety television']
+  replace  script['two thousand twenty four'] -> asr['2024']
+  replace  script['seven'] -> asr['7']
+  replace  script['badvillain'] -> asr['bad villain']
+  replace  script['gaze walked'] -> asr['gays walk']
+  replace  script['ten'] -> asr['10']
+  replace  script['protect'] -> asr['pretend to be checked']
+  replace  script['different'] -> asr['korean']
+  replace  script['woozi'] -> asr['wooji']
+  replace  script['twenty ninth and thirtieth'] -> asr['29th and 30th']
+  replace  script['second'] -> asr['2nd']
+  replace  script['woozi'] -> asr['wooji']
+  replace  script['two thousand twenty five'] -> asr['2025']
+  replace  script['two thousand twenty seven'] -> asr['2027']
+  replace  script['two thousand twenty three'] -> asr['2023']
+  replace  script['carats'] -> asr['carrots']
+  replace  script['rumours'] -> asr['rumors']
+  replace  script['seventeen'] -> asr['17']
+  replace  script['carats'] -> asr['carrots']
+  replace  script['organised'] -> asr['organized']
+  insert   script[''] -> asr['hard to']
+  replace  script['seventeen'] -> asr['17']
+  replace  script['two thousand twenty three'] -> asr['2023']
+  replace  script['second'] -> asr['2nd']
+  replace  script["artists'"] -> asr["artist's"]
+  replace  script['two thousand twenty three'] -> asr['2023']
+  replace  script['two hundred and twenty dollars'] -> asr['220']
+  replace  script['seventeen'] -> asr['17']
+  replace  script['seventeen'] -> asr['17']
+  replace  script['ten'] -> asr['10']
+  replace  script['seventeen'] -> asr['17']
+  replace  script['kpop'] -> asr['k pop']

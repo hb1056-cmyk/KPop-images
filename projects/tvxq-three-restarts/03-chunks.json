@@ -1,0 +1,786 @@
+{
+  "count": 65,
+  "runtime_s": 508.89,
+  "mode": "phrase-driven",
+  "branded": [
+    9,
+    64
+  ],
+  "frames": 63,
+  "phrases": [
+    {
+      "n": 1,
+      "start": 0.192,
+      "end": 6.16,
+      "frame": "00-00.png",
+      "tag": null,
+      "spoken_clean": "Most K-pop groups never survive starting over. TVXQ did it three times."
+    },
+    {
+      "n": 2,
+      "start": 6.705,
+      "end": 13.44,
+      "frame": "00-06.png",
+      "tag": null,
+      "spoken_clean": "The first time, they left a country where they were already stars and moved to one where nobody knew their name."
+    },
+    {
+      "n": 3,
+      "start": 14.225,
+      "end": 19.68,
+      "frame": "00-14.png",
+      "tag": null,
+      "spoken_clean": "The second time, right at the top, they lost three of their five members."
+    },
+    {
+      "n": 4,
+      "start": 20.465,
+      "end": 26.16,
+      "frame": "00-20.png",
+      "tag": null,
+      "spoken_clean": "The third time, the two members who were left both had to leave for military service."
+    },
+    {
+      "n": 5,
+      "start": 26.995,
+      "end": 34.72,
+      "frame": "00-26.png",
+      "tag": null,
+      "spoken_clean": "Any one of those could have ended them. Instead, every single time, TVXQ came back bigger than before."
+    },
+    {
+      "n": 6,
+      "start": 35.394,
+      "end": 37.527,
+      "frame": "00-35.png",
+      "tag": null,
+      "spoken_clean": "So what makes TVXQ so great?"
+    },
+    {
+      "n": 7,
+      "start": 38.295,
+      "end": 50.727,
+      "frame": "00-38.png",
+      "tag": null,
+      "spoken_clean": "Here's the short answer. Whenever TVXQ hit rock bottom, they didn't sit around hoping their old fans would save them. They went back to work like rookies and won people over from scratch."
+    },
+    {
+      "n": 8,
+      "start": 51.337,
+      "end": 58.487,
+      "frame": "00-51.png",
+      "tag": null,
+      "spoken_clean": "And the first time they started over, it went so badly that people literally walked away while they were singing."
+    },
+    {
+      "n": 9,
+      "start": 58.972,
+      "end": 64.807,
+      "frame": "00-58.png",
+      "tag": null,
+      "spoken_clean": "Welcome to Kpop All Day — where we go beyond what happened, to understand why it mattered."
+    },
+    {
+      "n": 10,
+      "start": 65.348,
+      "end": 74.735,
+      "frame": "01-05.png",
+      "tag": null,
+      "spoken_clean": "If you're new to TVXQ, here's who they are. They're an SM Entertainment boy group that debuted in Korea in two thousand three with five members."
+    },
+    {
+      "n": 11,
+      "start": 74.895,
+      "end": 85.215,
+      "frame": "01-14.png",
+      "tag": null,
+      "spoken_clean": "Their name roughly means \"Rising Gods of the East.\" And they lived up to it fast. Within a couple of years, they were one of the biggest groups in Korea."
+    },
+    {
+      "n": 12,
+      "start": 85.914,
+      "end": 89.215,
+      "frame": "01-25.png",
+      "tag": null,
+      "spoken_clean": "So why would a group that big walk away from all that?"
+    },
+    {
+      "n": 13,
+      "start": 90.039,
+      "end": 103.375,
+      "frame": "01-30.png",
+      "tag": null,
+      "spoken_clean": "Because back then, the place every singer in Asia dreamed of making it was Japan. Japanese fans bought more music than almost anyone in the world. If you made it there, you'd really made it."
+    },
+    {
+      "n": 14,
+      "start": 104.191,
+      "end": 116.015,
+      "frame": "01-44.png",
+      "tag": null,
+      "spoken_clean": "Most Korean stars handled Japan the easy way. They flew in, sang their Korean songs, did a few shows, and flew home. Fans in Japan saw them as visiting guests."
+    },
+    {
+      "n": 15,
+      "start": 116.85,
+      "end": 124.983,
+      "frame": "01-56.png",
+      "tag": null,
+      "spoken_clean": "SM tried something much riskier with TVXQ. They moved the members to Japan. They had them learn Japanese."
+    },
+    {
+      "n": 16,
+      "start": 125.283,
+      "end": 134.743,
+      "frame": "02-05.png",
+      "tag": null,
+      "spoken_clean": "And in two thousand five, TVXQ debuted there under a Japanese name, Tohoshinki, as if they were a brand-new Japanese group."
+    },
+    {
+      "n": 17,
+      "start": 135.495,
+      "end": 147.143,
+      "frame": "02-15.png",
+      "tag": null,
+      "spoken_clean": "That meant giving up everything they'd built at home. In Japan, nobody cared that they were famous in Korea. To Japanese audiences, they were just another new group nobody had heard of."
+    },
+    {
+      "n": 18,
+      "start": 147.663,
+      "end": 149.303,
+      "frame": "02-27.png",
+      "tag": null,
+      "spoken_clean": "And at first, it showed."
+    },
+    {
+      "n": 19,
+      "start": 149.973,
+      "end": 156.423,
+      "frame": "02-29.png",
+      "tag": null,
+      "spoken_clean": "Their first Japanese song flopped. At Japan's big summer concerts, they weren't the stars."
+    },
+    {
+      "n": 20,
+      "start": 156.583,
+      "end": 162.663,
+      "frame": "02-36.png",
+      "tag": null,
+      "spoken_clean": "They were the opening act, performing in the afternoon for crowds who came to see someone else."
+    },
+    {
+      "n": 21,
+      "start": 162.883,
+      "end": 170.103,
+      "frame": "02-42.png",
+      "tag": null,
+      "spoken_clean": "And during TVXQ's set, a lot of those people simply got up and left to use the bathroom or buy food."
+    },
+    {
+      "n": 22,
+      "start": 171.118,
+      "end": 176.663,
+      "frame": "02-51.png",
+      "tag": null,
+      "spoken_clean": "Imagine being one of the biggest groups in your country, and watching people walk away while you sing."
+    },
+    {
+      "n": 23,
+      "start": 177.37,
+      "end": 178.983,
+      "frame": "02-57.png",
+      "tag": null,
+      "spoken_clean": "So what did TVXQ do?"
+    },
+    {
+      "n": 24,
+      "start": 179.687,
+      "end": 185.063,
+      "frame": "02-59.png",
+      "tag": null,
+      "spoken_clean": "They kept showing up. They sang in Japanese. They released song after song."
+    },
+    {
+      "n": 25,
+      "start": 185.223,
+      "end": 192.263,
+      "frame": "03-05.png",
+      "tag": null,
+      "spoken_clean": "They went back to those summer concerts year after year, even when they were still the act people walked past."
+    },
+    {
+      "n": 26,
+      "start": 192.439,
+      "end": 196.583,
+      "frame": "03-12.png",
+      "tag": null,
+      "spoken_clean": "They did it the slow way, the way a Japanese newcomer would."
+    },
+    {
+      "n": 27,
+      "start": 197.166,
+      "end": 202.346,
+      "frame": "03-17.png",
+      "tag": null,
+      "spoken_clean": "And slowly, Japanese fans noticed something. This group wasn't visiting."
+    },
+    {
+      "n": 28,
+      "start": 202.634,
+      "end": 208.986,
+      "frame": "03-22.png",
+      "tag": null,
+      "spoken_clean": "They had chosen Japan, learned its language, and worked their way up from the bottom like everyone else."
+    },
+    {
+      "n": 29,
+      "start": 209.226,
+      "end": 213.866,
+      "frame": "03-29.png",
+      "tag": null,
+      "spoken_clean": "That earned a kind of respect that fame from another country never could."
+    },
+    {
+      "n": 30,
+      "start": 214.752,
+      "end": 222.672,
+      "frame": "03-34.png",
+      "tag": null,
+      "spoken_clean": "Then, in January two thousand eight, it finally broke open. Their song \"Purple Line\" hit number one in Japan."
+    },
+    {
+      "n": 31,
+      "start": 223.072,
+      "end": 231.152,
+      "frame": "03-43.png",
+      "tag": null,
+      "spoken_clean": "TVXQ became the first foreign boy group ever to top Japan's singles chart. More number ones followed that same year."
+    },
+    {
+      "n": 32,
+      "start": 231.696,
+      "end": 242.516,
+      "frame": "03-51.png",
+      "tag": null,
+      "spoken_clean": "And on New Year's Eve two thousand eight, they performed on Kōhaku, Japan's biggest TV music show of the year, where only the year's top artists get invited."
+    },
+    {
+      "n": 33,
+      "start": 243.142,
+      "end": 254.122,
+      "frame": "04-03.png",
+      "tag": null,
+      "spoken_clean": "A year later, in two thousand nine, they sold out Tokyo Dome, Japan's most famous concert venue. They were the first Korean pop group ever to perform there."
+    },
+    {
+      "n": 34,
+      "start": 254.747,
+      "end": 260.282,
+      "frame": "04-14.png",
+      "tag": null,
+      "spoken_clean": "The group people used to walk away from now had fifty thousand people waiting to see them."
+    },
+    {
+      "n": 35,
+      "start": 260.938,
+      "end": 265.242,
+      "frame": "04-20.png",
+      "tag": null,
+      "spoken_clean": "They had made it. And that's exactly when everything fell apart."
+    },
+    {
+      "n": 36,
+      "start": 266.074,
+      "end": 276.522,
+      "frame": "04-26.png",
+      "tag": null,
+      "spoken_clean": "That same year, three of the five members, Jaejoong, Yoochun and Junsu, went into a contract dispute with SM Entertainment, and they eventually left the group."
+    },
+    {
+      "n": 37,
+      "start": 277.194,
+      "end": 280.202,
+      "frame": "04-37.png",
+      "tag": null,
+      "spoken_clean": "That left two members: Yunho and Changmin."
+    },
+    {
+      "n": 38,
+      "start": 280.878,
+      "end": 293.482,
+      "frame": "04-40.png",
+      "tag": null,
+      "spoken_clean": "Think about what that meant. Every song, every dance and every concert had been built for five people. Now there were two. A lot of fans believed TVXQ was finished."
+    },
+    {
+      "n": 39,
+      "start": 294.021,
+      "end": 298.288,
+      "frame": "04-54.png",
+      "tag": null,
+      "spoken_clean": "So TVXQ did what they had done in Japan. They started over."
+    },
+    {
+      "n": 40,
+      "start": 299.052,
+      "end": 309.408,
+      "frame": "04-59.png",
+      "tag": null,
+      "spoken_clean": "Yunho and Changmin took time to rebuild. They learned to carry songs and full concerts as a duo. They didn't tour Japan again until two thousand twelve."
+    },
+    {
+      "n": 41,
+      "start": 309.648,
+      "end": 316.368,
+      "frame": "05-09.png",
+      "tag": null,
+      "spoken_clean": "In a way, they had to win their fans back one more time, now as a completely different group."
+    },
+    {
+      "n": 42,
+      "start": 317.111,
+      "end": 328.4,
+      "frame": "05-17.png",
+      "tag": null,
+      "spoken_clean": "And it worked. In two thousand thirteen, TVXQ became the first Korean act ever to headline a tour of all five of Japan's giant domes."
+    },
+    {
+      "n": 43,
+      "start": 328.832,
+      "end": 338.71999999999997,
+      "frame": "05-28.png",
+      "tag": null,
+      "spoken_clean": "That tour ended at Nissan Stadium in Yokohama, the biggest stadium in Japan, where no foreign artist had ever held a concert of their own."
+    },
+    {
+      "n": 44,
+      "start": 339.78,
+      "end": 345.2,
+      "frame": "05-39.png",
+      "tag": null,
+      "spoken_clean": "Two members, doing what five members had done, and doing even more."
+    },
+    {
+      "n": 45,
+      "start": 346.426,
+      "end": 348.88599999999997,
+      "frame": "05-46.png",
+      "tag": null,
+      "spoken_clean": "But there was one more restart coming."
+    },
+    {
+      "n": 46,
+      "start": 350.033,
+      "end": 355.526,
+      "frame": "05-50.png",
+      "tag": null,
+      "spoken_clean": "Every Korean man has to do military service, and TVXQ was no exception."
+    },
+    {
+      "n": 47,
+      "start": 355.819,
+      "end": 365.526,
+      "frame": "05-55.png",
+      "tag": null,
+      "spoken_clean": "In two thousand fifteen, both Yunho and Changmin enlisted. For almost two years, TVXQ simply couldn't exist."
+    },
+    {
+      "n": 48,
+      "start": 366.358,
+      "end": 373.046,
+      "frame": "06-06.png",
+      "tag": null,
+      "spoken_clean": "That's long enough for most fans to move on. New groups debut, and people find new favorites."
+    },
+    {
+      "n": 49,
+      "start": 373.675,
+      "end": 377.686,
+      "frame": "06-13.png",
+      "tag": null,
+      "spoken_clean": "So when TVXQ came back, would anyone still be waiting?"
+    },
+    {
+      "n": 50,
+      "start": 378.865,
+      "end": 388.566,
+      "frame": "06-18.png",
+      "tag": null,
+      "spoken_clean": "In two thousand eighteen, they answered with their comeback tour in Japan, called Begin Again. More than a million people came to see them."
+    },
+    {
+      "n": 51,
+      "start": 388.993,
+      "end": 393.606,
+      "frame": "06-28.png",
+      "tag": null,
+      "spoken_clean": "No foreign artist had ever done that in a single tour in Japan."
+    },
+    {
+      "n": 52,
+      "start": 394.006,
+      "end": 403.126,
+      "frame": "06-34.png",
+      "tag": null,
+      "spoken_clean": "It ended with three nights at Nissan Stadium, a run nobody in history, Japanese or foreign, had played there before."
+    },
+    {
+      "n": 53,
+      "start": 404.339,
+      "end": 410.966,
+      "frame": "06-44.png",
+      "tag": null,
+      "spoken_clean": "Three times, TVXQ lost almost everything. And each time, they came back bigger."
+    },
+    {
+      "n": 54,
+      "start": 411.905,
+      "end": 414.006,
+      "frame": "06-51.png",
+      "tag": null,
+      "spoken_clean": "So why is TVXQ great?"
+    },
+    {
+      "n": 55,
+      "start": 414.859,
+      "end": 421.606,
+      "frame": "06-54.png",
+      "tag": null,
+      "spoken_clean": "It's not just their voices, or their stages, or their records, even though they have plenty of all three."
+    },
+    {
+      "n": 56,
+      "start": 421.873,
+      "end": 432.726,
+      "frame": "07-01.png",
+      "tag": null,
+      "spoken_clean": "It's that they never treated success like something they were owed. When they moved to Japan, they started at the bottom. When the group broke, they rebuilt it."
+    },
+    {
+      "n": 57,
+      "start": 432.902,
+      "end": 437.526,
+      "frame": "07-12.png",
+      "tag": null,
+      "spoken_clean": "When they came back from the military, they did the work all over again."
+    },
+    {
+      "n": 58,
+      "start": 438.186,
+      "end": 444.966,
+      "frame": "07-18.png",
+      "tag": null,
+      "spoken_clean": "And because they kept earning their fans instead of expecting them, their fans never stopped showing up."
+    },
+    {
+      "n": 59,
+      "start": 445.977,
+      "end": 459.84799999999996,
+      "frame": "07-25.png",
+      "tag": null,
+      "spoken_clean": "Today, TVXQ are the best-selling foreign artist in Japanese history. They opened the door for the SM groups that came after them in Japan, including Super Junior, Girls' Generation and SHINee."
+    },
+    {
+      "n": 60,
+      "start": 460.618,
+      "end": 473.528,
+      "frame": "07-40.png",
+      "tag": null,
+      "spoken_clean": "And in April two thousand twenty six, to celebrate twenty years in Japan, they went back to Nissan Stadium one more time. The whole stadium glowed red with their fans' lightsticks."
+    },
+    {
+      "n": 61,
+      "start": 473.72799999999995,
+      "end": 481.20799999999997,
+      "frame": "07-53.png",
+      "tag": null,
+      "spoken_clean": "And Yunho and Changmin talked to the crowd in Japanese, the language they had moved there to learn as teenagers."
+    },
+    {
+      "n": 62,
+      "start": 482.179,
+      "end": 486.08799999999997,
+      "frame": "08-02.png",
+      "tag": null,
+      "spoken_clean": "Twenty years ago, crowds walked away while TVXQ sang."
+    },
+    {
+      "n": 63,
+      "start": 486.96799999999996,
+      "end": 488.88800000000003,
+      "frame": "08-06.png",
+      "tag": null,
+      "spoken_clean": "Now, the crowd stays."
+    },
+    {
+      "n": 64,
+      "start": 489.90099999999995,
+      "end": 501.048,
+      "frame": "08-09.png",
+      "tag": null,
+      "spoken_clean": "If you're a fan of TVXQ, or you just found new respect for them, hit like and subscribe. We're breaking down what makes K-pop's greatest groups really great."
+    },
+    {
+      "n": 65,
+      "start": 501.59299999999996,
+      "end": 508.808,
+      "frame": "08-21.png",
+      "tag": null,
+      "spoken_clean": "And tell me in the comments: which TVXQ era do you love most, the five-member days or the duo?"
+    }
+  ],
+  "windows": [
+    {
+      "n": 1,
+      "stem": "00-00"
+    },
+    {
+      "n": 2,
+      "stem": "00-06"
+    },
+    {
+      "n": 3,
+      "stem": "00-14"
+    },
+    {
+      "n": 4,
+      "stem": "00-20"
+    },
+    {
+      "n": 5,
+      "stem": "00-26"
+    },
+    {
+      "n": 6,
+      "stem": "00-35"
+    },
+    {
+      "n": 7,
+      "stem": "00-38"
+    },
+    {
+      "n": 8,
+      "stem": "00-51"
+    },
+    {
+      "n": 10,
+      "stem": "01-05"
+    },
+    {
+      "n": 11,
+      "stem": "01-14"
+    },
+    {
+      "n": 12,
+      "stem": "01-25"
+    },
+    {
+      "n": 13,
+      "stem": "01-30"
+    },
+    {
+      "n": 14,
+      "stem": "01-44"
+    },
+    {
+      "n": 15,
+      "stem": "01-56"
+    },
+    {
+      "n": 16,
+      "stem": "02-05"
+    },
+    {
+      "n": 17,
+      "stem": "02-15"
+    },
+    {
+      "n": 18,
+      "stem": "02-27"
+    },
+    {
+      "n": 19,
+      "stem": "02-29"
+    },
+    {
+      "n": 20,
+      "stem": "02-36"
+    },
+    {
+      "n": 21,
+      "stem": "02-42"
+    },
+    {
+      "n": 22,
+      "stem": "02-51"
+    },
+    {
+      "n": 23,
+      "stem": "02-57"
+    },
+    {
+      "n": 24,
+      "stem": "02-59"
+    },
+    {
+      "n": 25,
+      "stem": "03-05"
+    },
+    {
+      "n": 26,
+      "stem": "03-12"
+    },
+    {
+      "n": 27,
+      "stem": "03-17"
+    },
+    {
+      "n": 28,
+      "stem": "03-22"
+    },
+    {
+      "n": 29,
+      "stem": "03-29"
+    },
+    {
+      "n": 30,
+      "stem": "03-34"
+    },
+    {
+      "n": 31,
+      "stem": "03-43"
+    },
+    {
+      "n": 32,
+      "stem": "03-51"
+    },
+    {
+      "n": 33,
+      "stem": "04-03"
+    },
+    {
+      "n": 34,
+      "stem": "04-14"
+    },
+    {
+      "n": 35,
+      "stem": "04-20"
+    },
+    {
+      "n": 36,
+      "stem": "04-26"
+    },
+    {
+      "n": 37,
+      "stem": "04-37"
+    },
+    {
+      "n": 38,
+      "stem": "04-40"
+    },
+    {
+      "n": 39,
+      "stem": "04-54"
+    },
+    {
+      "n": 40,
+      "stem": "04-59"
+    },
+    {
+      "n": 41,
+      "stem": "05-09"
+    },
+    {
+      "n": 42,
+      "stem": "05-17"
+    },
+    {
+      "n": 43,
+      "stem": "05-28"
+    },
+    {
+      "n": 44,
+      "stem": "05-39"
+    },
+    {
+      "n": 45,
+      "stem": "05-46"
+    },
+    {
+      "n": 46,
+      "stem": "05-50"
+    },
+    {
+      "n": 47,
+      "stem": "05-55"
+    },
+    {
+      "n": 48,
+      "stem": "06-06"
+    },
+    {
+      "n": 49,
+      "stem": "06-13"
+    },
+    {
+      "n": 50,
+      "stem": "06-18"
+    },
+    {
+      "n": 51,
+      "stem": "06-28"
+    },
+    {
+      "n": 52,
+      "stem": "06-34"
+    },
+    {
+      "n": 53,
+      "stem": "06-44"
+    },
+    {
+      "n": 54,
+      "stem": "06-51"
+    },
+    {
+      "n": 55,
+      "stem": "06-54"
+    },
+    {
+      "n": 56,
+      "stem": "07-01"
+    },
+    {
+      "n": 57,
+      "stem": "07-12"
+    },
+    {
+      "n": 58,
+      "stem": "07-18"
+    },
+    {
+      "n": 59,
+      "stem": "07-25"
+    },
+    {
+      "n": 60,
+      "stem": "07-40"
+    },
+    {
+      "n": 61,
+      "stem": "07-53"
+    },
+    {
+      "n": 62,
+      "stem": "08-02"
+    },
+    {
+      "n": 63,
+      "stem": "08-06"
+    },
+    {
+      "n": 65,
+      "stem": "08-21"
+    }
+  ]
+}

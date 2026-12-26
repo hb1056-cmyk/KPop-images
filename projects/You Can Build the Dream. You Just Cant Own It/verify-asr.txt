@@ -1,0 +1,165 @@
+ASR verification of 02-narration.mp3
+====================================
+whisper large-v3-turbo (mlx), --language en, 2026-10-25
+Run via bin/verify_asr.py, which was written this run and is now the standard
+procedure: overlapping segments, a repeated-6-gram loop check on each one, any
+looping segment re-cut in half and re-decoded, then stitched and diffed.
+
+duration                    : 715.04s (11:55.0)
+similarity to 01-script.txt : 93.0%   (1762 script words vs 1755 decoded)
+difference blocks           : 76
+delete blocks               : 0
+insert blocks               : 0
+
+NARRATION IS COMPLETE.
+
+WHY 93% IS FINE HERE, AND HOW THAT WAS ESTABLISHED
+---------------------------------------------------
+93% is lower than this channel's usual 96-97%, and that is a property of the
+script, not of the render. This is the most proper-noun-dense script the
+pipeline has produced: NewJeans, HYBE, ADOR, Min, Ooak, NJZ and ILLIT recur
+constantly, and whisper re-spells every one of them. Add the spelled-out
+numbers and dates, which are unusually frequent in a script about court rulings,
+and the orthographic noise floor simply sits higher.
+
+The figure alone therefore proves nothing either way, so it was not relied on.
+What was relied on:
+
+  * ZERO DELETE BLOCKS. A TTS skip - the failure this check exists for, see
+    tts-can-skip-a-repeated-phrase - appears as a contiguous run of script words
+    with no ASR counterpart. The differ reports none. Every one of the 76
+    differences is a SUBSTITUTION.
+  * ZERO INSERT BLOCKS.
+  * Word counts within 7 of each other across 1,762 words.
+  * silencedetect at -35dB found no gap over 1.0s anywhere in the file.
+
+ONE SEGMENT LOOPED, AND WAS HANDLED AUTOMATICALLY
+--------------------------------------------------
+  seg1 @ 172.0s  6-gram x18: 'it was a good reason for'
+
+Same mechanism as the previous project, and again next to narration containing
+internal repetition ("That kind of deal exists for a good reason"). The verifier
+detected it on the 6-gram counter, discarded that segment, re-cut the span into
+two halves, re-decoded both clean, and stitched them. No manual intervention.
+
+A COVERAGE CHECK THAT WAS WRONG, AND IS RECORDED SO IT IS NOT REBUILT
+----------------------------------------------------------------------
+Before settling on the above, a per-sentence coverage check was written: does
+every script sentence appear somewhere in the union of segment transcripts? It
+reported 45 of 140 sentences missing, including the branded intro, which is
+audibly present.
+
+The check was broken, not the audio. It scored sentences by LONGEST CONTIGUOUS
+CHARACTER MATCH, so a single orthographic difference anywhere in a sentence
+("two thousand twenty-four" vs "2024") broke contiguity and drove the score to
+~0.01. It was measuring its own normalisation mismatch. Contiguous-match
+metrics are the wrong tool against a transcript that re-spells freely; use
+opcode analysis on word lists, which is what the verifier does.
+
+WHAT THE 76 DIFFERENCES ARE
+  ~30  numbers: the script spells them out, whisper writes numerals
+       "two thousand twenty-six" -> "2026", "twelfth" -> "12th",
+       "twenty-five and a half" -> "25 5", "forty-three" -> "43"
+  ~20  NewJeans -> "new jeans" / "nugenz" / "njz" / "nujin's"
+   ~7  Min -> "mean"  (the English word, in running speech)
+    4  HYBE -> "hive"  - documented as HYBE's intended pronunciation, not a defect
+    3  ADOR -> "adore" / "a door" / "eidor"  - all correct readings
+    2  ILLIT -> "eyelit" / "eyelid"  - THE RESPELLING WORKING AS DESIGNED
+    1  Ooak -> "oak"  - correct
+    1  Bang Si-hyuk -> "siheok"  - correct Korean reading
+    1  Haerin -> "hedin", 1 Hanni -> "hany"  - ASR noise on short Korean names
+    3  US spellings: centre/center, favour/favor, sceptical/skeptical
+    2  "K-pop" vs "Kpop" spacing, in both directions
+
+Hyein does NOT appear as a difference: the "Hyeh-in" respelling was decoded back
+as "hyein", which is the best available evidence that a judgement-call
+respelling landed correctly.
+
+No re-render needed.
+
+---
+
+FULL DIFF
+duration                    : 715.04s
+similarity to 01-script.txt : 93.0%   (1762 script words vs 1755 decoded)
+difference blocks           : 76
+
+SEGMENTS THAT LOOPED AND WERE RE-CUT: 1
+  seg1 @ 172.0s  6-gram x18: 'it was a good reason for'
+
+  replace  script['min hee'] -> asr['minhee']
+  replace  script['versus'] -> asr['vs']
+  replace  script['twenty five'] -> asr['25']
+  replace  script['centre'] -> asr['center']
+  replace  script['newjeans'] -> asr['new jeans']
+  replace  script['kpop'] -> asr['k pop']
+  replace  script['twenty fifth'] -> asr['25th']
+  replace  script['two thousand twenty four'] -> asr['2024']
+  replace  script['polished'] -> asr['polish']
+  replace  script['min hee'] -> asr['minhee']
+  replace  script['ador'] -> asr['adore']
+  replace  script['min hee'] -> asr['minhee']
+  replace  script['newjeans'] -> asr['new jeans']
+  replace  script['f x bang si'] -> asr['fx bangshi']
+  replace  script['eighty percent of ador'] -> asr['80 of adore']
+  replace  script['newjeans'] -> asr['new jeans']
+  replace  script['two thousand twenty two'] -> asr['2022']
+  replace  script['newjeans'] -> asr['new jeans']
+  replace  script['ador'] -> asr['adore']
+  replace  script["min's"] -> asr['easy reading mean did want more control a court later agreed']
+  replace  script['illit'] -> asr['eyelit']
+  replace  script['newjeans'] -> asr['new jeans']
+  replace  script['min'] -> asr['mean']
+  replace  script['twelfth'] -> asr['12th']
+  replace  script['two thousand twenty six'] -> asr['2026']
+  replace  script['min'] -> asr['mean']
+  replace  script['favour'] -> asr['favor']
+  replace  script['twenty five and a half'] -> asr['25 5']
+  replace  script['eighteen'] -> asr['18']
+  replace  script['ador'] -> asr['adore']
+  replace  script['newjeans'] -> asr['new jeans']
+  replace  script['two thousand twenty nine'] -> asr['2029']
+  replace  script['min'] -> asr['mean']
+  replace  script['min'] -> asr['mean about to beat mean']
+  replace  script['newjeans'] -> asr['nugenz']
+  replace  script['thirteen'] -> asr['13']
+  replace  script['min'] -> asr['mean']
+  replace  script['twenty five'] -> asr['25']
+  replace  script['k pop'] -> asr['kpop']
+  replace  script['min'] -> asr['mean']
+  replace  script['hybe'] -> asr['hive']
+  replace  script['ador'] -> asr['a door']
+  replace  script['min'] -> asr['mean']
+  replace  script['newjeans newjeans'] -> asr['nugenz nugenz']
+  replace  script['two thousand twenty four'] -> asr['2024']
+  replace  script['hybe'] -> asr['hive']
+  replace  script['newjeans'] -> asr['new jeans']
+  replace  script['sceptical'] -> asr['skeptical']
+  replace  script['newjeans'] -> asr['new jeans']
+  replace  script['newjeans'] -> asr['new jeans']
+  replace  script['two thousand twenty four'] -> asr['2024']
+  replace  script['one'] -> asr['1']
+  replace  script['k pop'] -> asr['kpop']
+  replace  script['newjeans'] -> asr['njz']
+  replace  script['newjeans'] -> asr['njz']
+  replace  script['haerin'] -> asr['hedin']
+  replace  script['ador'] -> asr['eidor']
+  replace  script['hanni'] -> asr['hany']
+  replace  script['twenty ninth'] -> asr['29th']
+  replace  script['two thousand twenty five ador'] -> asr['2025 eidor']
+  replace  script['hee jin'] -> asr['heejin']
+  replace  script['forty three'] -> asr['43']
+  replace  script['thirty three'] -> asr['33']
+  replace  script["hee jin's"] -> asr["heejin's"]
+  replace  script['newjeans'] -> asr["new jin's"]
+  replace  script['ooak'] -> asr['oak']
+  replace  script['illit'] -> asr['eyelid']
+  replace  script['hundred'] -> asr['100']
+  replace  script['hybe'] -> asr['hive']
+  replace  script['twenty nine'] -> asr['29']
+  replace  script['twenty five'] -> asr['25']
+  replace  script["hybe's"] -> asr["hive's"]
+  replace  script['hee jin'] -> asr['heejin']
+  replace  script['si hyuk'] -> asr['siheok']
+  replace  script['newjeans'] -> asr["nujin's"]
+  replace  script['kpop'] -> asr['k pop']

@@ -1,0 +1,57 @@
+verify_asr.py projects/viviz-the-receipt — 2026-11-26
+
+Final render (third). Duration 620.08s (10:20). Raw similarity to 01-script.txt:
+80.8% (1471 script words vs 1091 decoded), 42 difference blocks.
+
+The raw number is misleadingly low. This render produced FIVE whisper loop
+spans during transcription (vs 1-2 on the earlier two renders of this same
+script), which verify_asr.py's own re-cut-and-stitch logic resolved, but the
+extra stitching left the diff alignment noisier than usual. Three "delete"
+blocks were flagged as a result:
+
+  1. "away from their contracts but what they had to prove to win" (~7-21s)
+  2. "key that works an exclusive contract is built to be hard to" (~155-175s)
+  3. "by cha ga won and producer mc mong in two thousand twenty fo[ur]" (~363-382s)
+
+Per docs/pronunciation.md ("Whisper lies at both ends: use energy, not another
+transcript" / "a clip that STARTS inside the gap"), each was checked with a
+FRESH, isolated, independent whisper decode of a clip starting inside the
+suspect window, not by trusting the stitched full-file transcript again:
+
+  - Clip 6.5-22.0s decoded cleanly: "...won the right to walk away from their
+    contracts. But what they had to prove to win is the strange part. Not
+    that they were unhappy, not that they were neglecting," — fully present.
+  - Clip 155.0-175.0s decoded cleanly: "...why money is the key that works.
+    An exclusive contract is built to be hard to break. Under Korea's
+    standard contract..." — fully present.
+  - Clip 363.0-382.0s decoded cleanly: "...Big Planet Made sat under a wider
+    group of labels called 100, co-founded by Chaga Won and producer MC
+    Mong. In 2024 and 2025, it signed a run of big names." — fully present.
+
+All three are confirmed false positives from the loop-heavy stitch, not real
+audio defects. No content is missing from this render.
+
+One real defect WAS found and fixed, on the first two render attempts: the
+sentence "Because of a rule most fans never hear about." (and, after a first
+reword, "There is a rule most fans rarely hear about.") was genuinely absent
+from the audio both times, confirmed by a fresh isolated-clip decode starting
+inside the gap (not just the stitched transcript). Merging it into the
+following sentence with a colon — "There is a rule most fans rarely hear
+about: in K-pop right now, you cannot leave because you are unhappy." — fixed
+it; verified present in a standalone pre-render test and again in this final
+full render (line at 0:45.97 in 02-transcript-timed.txt, independently
+reconfirmed by the general low-similarity investigation above, which checked
+the surrounding region as part of clip 1).
+
+Remaining diff blocks are entirely orthographic, matching this channel's usual
+pattern: digits for spelled-out numbers (338.7, 2026, 100, 14, 30...),
+SinB -> "Shinbi"/"Shin-Bee" (expected — see pronunciations.json entry),
+VIVIZ -> "Vives"/"vviz" (letter-compression, expected per the VIVIZ entry),
+GFRIEND -> "G Friend", Boyz -> "boys", Cha Ga-won -> "Chaga Won"/"Chagawan"
+(run-together, expected), ADOR -> "a door" (homophone, expected per prior
+projects), one stray "up" insertion. None are content defects.
+
+Two earlier render attempts are kept in superseded/ for reference:
+  superseded/02-narration.mp3 (first render, had the dropped-sentence defect)
+  superseded/narration-v2.mp3 / alignment-v2.json / transcript-timed-v2.txt
+    (second render, same defect persisted after an insufficient reword)

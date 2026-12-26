@@ -1,0 +1,92 @@
+{
+  "video_title": "Four Solo Careers That Didn't Need SHINee. All Four Showed Up Anyway.",
+  "created": "2026-09-09",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "words": 1371,
+      "chars_clean": 8269,
+      "paragraphs": 43,
+      "source_words": 601,
+      "notes": "Draft was an outline with bracketed placeholders. Fact-check found one paragraph that CONTRADICTED the script's own premise: the draft claimed Key 'kept his multi-hyphenate load going' mid-controversy with 'Bad Love' and 'HUNTER' performing well - but he stepped back from ALL activity, and those records are from 2021 and Aug 2025, both predating the Dec 2025 hiatus. Rewritten so Key is the EXCEPTION (career interrupted, not compounding), which is the sharper fact. Also: five months -> dates (outlets say six); Onew's EP came AFTER the tour (Mar 2026 vs tour ending Feb 2026), order fixed; Minho's HYROX win is a DOUBLES win with Hong Beom-seok; cut 'returned for the second weekend' (every Coachella act plays both). Added the load-bearing detail the draft missed: 'The Trilogy I' means Atmos is chapter one of a planned three-part arc - groups on the way out don't announce trilogies. Added the divided reception and the still-open probe (Key questioned as a suspect Aug 2026). Overlap with key-six-month-tariff and shinee-reinvention-tax managed by keeping the Key section short. Branded intro and sign-off get NO scenes."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 8269,
+      "duration_s": 547.4,
+      "chunks": 2,
+      "tags": 31,
+      "tag_density": "72%",
+      "respellings": {
+        "Onew": "Ohnyu",
+        "Taemin": "Taeminn"
+      },
+      "verified": "full-file ASR diff vs script, 95.1% similarity, 0 insertions, 0 deletions, all differences orthographic",
+      "notes": "Two new words probed 2026-09-09, both won by plain spelling and recorded in _confirmed_as_written. HYROX: all five candidates round-tripped as 'high rocks'/하이ROX. Hong Beom-seok: all five round-tripped as 홍범석 on the KOREAN decode (the sharper test, exact target hit). The English decode wrote 'Hongpum suck' for all five - the Yoo Jae-suk snap - but did so even for 'Hong Buhmsuhk', which cannot produce 'suck', so that transcript is a control coming back wrong and carries no information. Confirmed harmless in context: the full-file diff transcribed it 'hongbom sok'."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 90,
+      "avg_hold_s": 5.9,
+      "people_free": 59,
+      "branded_spans_skipped": [
+        "1:06.06-1:12.84 intro",
+        "8:59.27-end sign-off"
+      ],
+      "notes": "No cast.json - motifs written verbatim per scene, generated from one script so the repeated clauses are byte-identical across frames. Reserved: Taemin deep indigo, Onew warm ochre, Minho olive green, Key coral red, SM charcoal graphite grey, Griffin plum. KEY STAYS CORAL RED deliberately - same colour as the key-six-month-tariff set, so a viewer who saw that video does not have to relearn him. Two spines: THE FOUR TRAILS (four bands in fixed top-to-bottom order indigo/ochre/olive/coral; the three upper ones unbroken, the coral one carrying ONE clean rectangular gap - the hiatus - which is the single most important drawn thing in the video) and THE THREE-PANEL BAR (the trilogy; exactly three squares, first filled, other two empty outlines). The three-panel bar is specified 'never six' in every frame that uses it, because the six-square bar is the other Key video's motif and the two must not bleed together. The unlicensed practitioner is NEVER drawn as a person: an empty white coat with a blank badge, same treatment as the earlier set."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 90,
+      "expected": 90,
+      "last_scene": 90,
+      "notes": "IN PROGRESS. Loop verified end to end: browser_type (Playwright fill) -> poll+canvas extract to img.json -> decode. Using browser_type rather than clipboard paste sidesteps the LC_CTYPE/pbcopy mojibake trap entirely - first-paste check confirmed len 7130, 10 em-dashes, 0 mojibake. Images arrive as blob: URLs at 1024x572 already, so no downscale needed and save_frame.py is not used. Company names genericised out of the prompts before the run (SM/Griffin -> 'the tall grey company building'/'the shorter plum company building') to avoid a brand refusal; scene bodies verified to contain ZERO real names.",
+      "thread": "gemini.google.com/app/a94cf21423011f63",
+      "stalls_recovered": [
+        "scene 19 - silent stall (no image, no reply). Identical prompt resent per docs/automation.md. BUT the stalled attempt later rendered anyway, adding a 33rd image and shifting every capture from scene 20 on by one. Caught at scene 32 by reading the frame instead of trusting the counter. Repaired by deleting the duplicate scene-19 render and renaming files 21-32 down one; no regeneration needed, and scene 32's real render was already in the thread."
+      ],
+      "rerolls": [
+        "14 - captured image was scene 1's festival stage AND had skin-tone heads; regenerated correctly",
+        "13 - crowd contained coral red / ochre / olive figures, breaking the reserved-colour signal; regenerated with an explicit per-scene colour ban, clean",
+        "07 - indigo figure wore coral-red trousers; regenerated, trousers now free colours, zero coral in frame",
+        "25 - MY scene-doc error: deep indigo square specified on a deep indigo ground, illegible. Scene doc changed to a plum ground; regenerated",
+        "17, 22, 31 - drawn cream border instead of full bleed; regenerated with the emphatic '<colour> IS the page, corners must be <colour>' clause",
+        "32 - drawn border on the load-bearing gap frame; same emphatic clause, clean",
+        "48 - the two runners were drawn converging toward each other across the finish line, reading as a confrontation rather than teammates; regenerated with direction pinned (both moving right, side by side)",
+        "56, 58 - drawn cream border returned despite the emphatic clause; fixed with a stronger 'EDGE-TO-EDGE, every pixel at the outer edge is <colour>, all four corners are <colour>, do not draw it as a card on a lighter surface' form"
+      ],
+      "counter_note": "Thread image count runs AHEAD of scenes saved. Poll on (current thread count + 1) and take the last image - NEVER on scene number. Even so, ordering is not fully trustworthy: scene 14 captured a stale image with the counter aligned. EVERY frame must be read by eye; the gap check cannot catch a correctly-named wrong picture.",
+      "audited_so_far": "scenes 1-58 all read by eye and verified against the scene doc",
+      "systemic_fixes": [
+        "RESERVED-COLOUR CLAUSE NOW BINDS NAMED FIGURES. It previously only forbade CROWD figures from reserved colours, so a lead could wear another lead's colour on trousers/shoes and dilute the signal. Now: 'each reserved colour appears EXACTLY ONCE in the frame, on the one figure named as wearing it, and nowhere else at all.'",
+        "The emphatic full-bleed phrasing ('the <colour> IS the page, the very corners must be <colour>') fixed the drawn-border leak on 4 for 4 attempts. The generic clause alone does not hold."
+      ],
+      "verified": "all 90 frames present, no gaps, no duplicate images, all 1024x572, filenames match the scene doc; EVERY frame read by eye against the scene doc as it was saved",
+      "accounts": "frames 1-86 on the Workspace account (thread a94cf21423011f63); daily image quota hit at exactly 100 generated images with 'I can't create more images for you today'. Frames 87-90 generated on the personal overflow account account-b@example.com at /u/1/ (thread 94249293414c61a4) - index DISCOVERED by probing and reading the account label, not assumed. Style matched with no adjustment needed.",
+      "known_defects": [
+        "81_7-41.png and 64_5-47.png have a thin drawn border instead of full bleed (accepted; the emphatic clause fixed the severe cases, these are hairline)",
+        "74_6-51.png shows six figures where the doc says five - the count carries no argument (script says only 'plenty of fans'), so not rerolled",
+        "13_1-16.png shows 13 crowd figures where the doc says eleven - same reasoning",
+        "45_4-08.png has one crowd figure in a rust/terracotta jacket, duller than Key's coral so it does not read as him, but it is the closest call in the set",
+        "02_0-06.png drew two rows of squares where the doc says one row",
+        "41_3-47.png rendered the sheet's five ruled lines as vertical rather than horizontal"
+      ]
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1fSE9Md99Anc5sAidtYv4M32ONX4jwKIC",
+      "folder_name": "Four Solo Careers That Didn't Need SHINee. All Four Showed Up Anyway.",
+      "parent": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC (Kpop All Day images)",
+      "files": 100,
+      "contents": "10 project files + 90 frames; probes/ and verify-asr.txt deliberately excluded",
+      "verified": "reloaded, scroll-harvested 298 rows, stripped type suffixes, diffed by name: 100/100 matched, none missing",
+      "ownership": "Transferred to drive-owner@example.com - 'Send Invitation' sent, row now shows Pending owner. account-b@example.com stays owner until she accepts.",
+      "note": "Account indices DISCOVERED this session by probing: /u/0/ = account-a@example.com (Workspace), /u/1/ = account-b@example.com (personal). Drive work done as /u/1/, label re-read on the folder page itself before creating anything. clean_transcript.py re-run before upload; verified no respellings in any shipping file (the tagged script legitimately keeps them and also ships, as in previous runs).",
+      "ui_note": "The toolbar Share button and synthetic JS clicks do NOT work - JS-dispatched clicks open empty dialogs. Use a real Playwright click on the row's 'More actions' button, then Share, then the 'Share ⌥⌘A' submenu item. The share dialog renders inside an IFRAME, so document.querySelector('[role=dialog]').innerText is empty and looks like failure; query into the frame instead."
+    }
+  }
+}

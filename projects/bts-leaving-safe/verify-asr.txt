@@ -1,0 +1,35 @@
+Stage 2 verification — Why BTS Keeps Surviving Every Individual Era
+Checked 2026-10-10.
+
+Full-file ASR (whisper-large-v3-turbo, --language en) diffed word-by-word
+against 01-script.txt after normalisation (lowercase, punctuation stripped).
+
+Similarity: 98.67% (1696 script words, 1691 ASR words) — above the ~96%
+baseline for a clean render.
+
+Every real difference is orthographic or an expected pronunciation match:
+  - kpop/k pop, breakup/break up — spacing
+  - twenty five percent/25, seven/7, eighty/80, thirty four/34, etc. —
+    numerals vs spelled-out words, all over counted beats
+  - hybe/hive, hybe rushed/hive brushed — HYBE is branded to be SPOKEN as
+    the word "hive", not spelled out as letters. This is the CORRECT
+    pronunciation, not a defect — same category as "shiny" for SHINee.
+  - jin said/gene set — "Jin" rendered as "Gene" (long-ee), which is exactly
+    the respelling adjudicated in pronunciations.json ("Jeen" -> correct
+    long vowel). "said"/"set" is ASR mishearing a single consonant, not a
+    dropped word.
+
+One segment needed a second check: ASR dropped "But first, we" entirely from
+the start of "But first, we need to talk about the night everybody thought
+it was over" (timed transcript line at 1:07.25). Whole-file Whisper
+transcripts are known to clip the first word or two of a sentence right
+after a pause (docs/pronunciation.md, "Whisper lies at both ends").
+
+Settled with energy, not another decode: silencedetect over the 65-75s
+window found three normal sentence-pause gaps (~0.5-0.6s each, consistent
+with ordinary pacing) and continuous speech-level energy (-26.9 dB RMS)
+filling the ~3 seconds where "But first, we need to talk about the night
+everybody thought it was over" belongs — enough time for all eleven words.
+ASR clipped a sentence start after a pause; the audio is complete.
+
+Narration verified complete and clean. No re-render needed.

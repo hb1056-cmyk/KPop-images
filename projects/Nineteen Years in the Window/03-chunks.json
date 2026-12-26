@@ -1,0 +1,543 @@
+{
+  "step": 10.0,
+  "duration_s": 667.28,
+  "count": 67,
+  "windows": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 10.0,
+      "dur": 10.0,
+      "stem": "01_0-00",
+      "text": "In September, Minho walked onto the Inkigayo stage in an enormous fur jacket. No shirt underneath. He is thirty-four"
+    },
+    {
+      "n": 2,
+      "start": 10.0,
+      "end": 20.0,
+      "dur": 10.0,
+      "stem": "02_0-10",
+      "text": "years old. He is in his nineteenth year as an idol. And the comments said the same thing people have been saying since two thousand eight. SHINee's"
+    },
+    {
+      "n": 3,
+      "start": 20.0,
+      "end": 30.0,
+      "dur": 10.0,
+      "stem": "03_0-20",
+      "text": "visual. It sounds like a compliment. It is meant as one. But in K-pop, visual is not really a compliment. It is"
+    },
+    {
+      "n": 4,
+      "start": 30.0,
+      "end": 40.0,
+      "dur": 10.0,
+      "stem": "04_0-30",
+      "text": "a job title. And it might be the strangest job in the entire industry, because it is the only position you cannot practise, cannot"
+    },
+    {
+      "n": 5,
+      "start": 40.0,
+      "end": 50.0,
+      "dur": 10.0,
+      "stem": "05_0-40",
+      "text": "improve, and cannot keep. So how did Minho hold that title for almost two decades without getting trapped inside it?"
+    },
+    {
+      "n": 6,
+      "start": 50.0,
+      "end": 60.0,
+      "dur": 10.0,
+      "stem": "06_0-50",
+      "text": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered. Every K-pop group comes with positions."
+    },
+    {
+      "n": 7,
+      "start": 60.0,
+      "end": 70.0,
+      "dur": 10.0,
+      "stem": "07_1-00",
+      "text": "Leader. Main vocalist. Main dancer. Main rapper. And then there is one more. The visual. Look Minho"
+    },
+    {
+      "n": 8,
+      "start": 70.0,
+      "end": 80.0,
+      "dur": 10.0,
+      "stem": "08_1-10",
+      "text": "up on almost any fan profile and you will see the same three words. Main rapper. Sub vocalist. Visual. It is"
+    },
+    {
+      "n": 9,
+      "start": 80.0,
+      "end": 90.0,
+      "dur": 10.0,
+      "stem": "09_1-20",
+      "text": "worth noticing where that third one comes from. The first two are credits. The third is something the audience wrote down."
+    },
+    {
+      "n": 10,
+      "start": 90.0,
+      "end": 100.0,
+      "dur": 10.0,
+      "stem": "10_1-30",
+      "text": "And the order of events matters here. In March two thousand eight, before SHINee had debuted, Minho walked a runway at Seoul Collection,"
+    },
+    {
+      "n": 11,
+      "start": 100.0,
+      "end": 110.0,
+      "dur": 10.0,
+      "stem": "11_1-40",
+      "text": "modelling a designer's autumn and winter line. Two months later, on the twenty-second of May, SHINee debuted with Replay."
+    },
+    {
+      "n": 12,
+      "start": 110.0,
+      "end": 120.0,
+      "dur": 10.0,
+      "stem": "12_1-50",
+      "text": "So before most people had heard his voice, they had already seen his face. Hold on to that, because it comes back. The easy"
+    },
+    {
+      "n": 13,
+      "start": 120.0,
+      "end": 130.0,
+      "dur": 10.0,
+      "stem": "13_2-00",
+      "text": "explanation of the visual position goes like this. The visual is the best-looking member, judged against Korean beauty standards."
+    },
+    {
+      "n": 14,
+      "start": 130.0,
+      "end": 140.0,
+      "dur": 10.0,
+      "stem": "14_2-10",
+      "text": "And honestly, that is how almost everybody uses the word. But stop and think about it for a second. Why would a music group need an official"
+    },
+    {
+      "n": 15,
+      "start": 140.0,
+      "end": 150.0,
+      "dur": 10.0,
+      "stem": "15_2-20",
+      "text": "position for looks? Vocalists train their voices. Dancers train their bodies. Rappers write. So what does a visual"
+    },
+    {
+      "n": 16,
+      "start": 150.0,
+      "end": 160.0,
+      "dur": 10.0,
+      "stem": "16_2-30",
+      "text": "practise? There is no lesson for it. There is no trainee evaluation where you improve your face by twenty percent before debut."
+    },
+    {
+      "n": 17,
+      "start": 160.0,
+      "end": 170.0,
+      "dur": 10.0,
+      "stem": "17_2-40",
+      "text": "So why does the position exist at all? Here is the thing. It does not exist for a stupid reason. A K-pop"
+    },
+    {
+      "n": 18,
+      "start": 170.0,
+      "end": 180.0,
+      "dur": 10.0,
+      "stem": "18_2-50",
+      "text": "group can have five members. Or nine. Or thirteen. Somebody scrolling past a music video is not going to learn thirteen names."
+    },
+    {
+      "n": 19,
+      "start": 180.0,
+      "end": 190.0,
+      "dur": 10.0,
+      "stem": "19_3-00",
+      "text": "They need one way in. Think of it like a shop window. Before you go into a shop, you see the window from the street. The"
+    },
+    {
+      "n": 20,
+      "start": 190.0,
+      "end": 200.0,
+      "dur": 10.0,
+      "stem": "20_3-10",
+      "text": "window does not tell you what is in there. It only has to make you stop walking. That is the visual's job. The visual goes in the centre"
+    },
+    {
+      "n": 21,
+      "start": 200.0,
+      "end": 210.0,
+      "dur": 10.0,
+      "stem": "21_3-20",
+      "text": "of the teaser. The front of the thumbnail. The first close-up in the video. It is not vanity. It is marketing, and it works."
+    },
+    {
+      "n": 22,
+      "start": 210.0,
+      "end": 220.0,
+      "dur": 10.0,
+      "stem": "22_3-30",
+      "text": "And notice who arranges it. A shop window is not designed by the things sitting in it. So the visual is not really about who is"
+    },
+    {
+      "n": 23,
+      "start": 220.0,
+      "end": 230.0,
+      "dur": 10.0,
+      "stem": "23_3-40",
+      "text": "prettiest. It is about who the company puts in the window first. And that is where this gets uncomfortable. Because shop windows get"
+    },
+    {
+      "n": 24,
+      "start": 230.0,
+      "end": 240.0,
+      "dur": 10.0,
+      "stem": "24_3-50",
+      "text": "replaced. Every season. Every year. And in K-pop, every new generation brings new faces, and younger ones."
+    },
+    {
+      "n": 25,
+      "start": 240.0,
+      "end": 250.0,
+      "dur": 10.0,
+      "stem": "25_4-00",
+      "text": "A vocalist at thirty-four can sing better than they did at sixteen. A dancer can get sharper. A rapper can write deeper."
+    },
+    {
+      "n": 26,
+      "start": 250.0,
+      "end": 260.0,
+      "dur": 10.0,
+      "stem": "26_4-10",
+      "text": "The visual is the only position in K-pop judged by something that time can only take away. Every other job in that group is"
+    },
+    {
+      "n": 27,
+      "start": 260.0,
+      "end": 270.0,
+      "dur": 10.0,
+      "stem": "27_4-20",
+      "text": "a skill, and skills compound. This one is an asset, and assets depreciate. So think about what that means for anybody handed"
+    },
+    {
+      "n": 28,
+      "start": 270.0,
+      "end": 280.0,
+      "dur": 10.0,
+      "stem": "28_4-30",
+      "text": "the title. The best case is genuinely good. The face opens doors no other position opens. Modelling. Acting."
+    },
+    {
+      "n": 29,
+      "start": 280.0,
+      "end": 290.0,
+      "dur": 10.0,
+      "stem": "29_4-40",
+      "text": "Hosting. Endorsements. The visual gets offers the rest of the group never sees. The worst case is that people stop at the window."
+    },
+    {
+      "n": 30,
+      "start": 290.0,
+      "end": 300.0,
+      "dur": 10.0,
+      "stem": "30_4-50",
+      "text": "They look, and they move on. They never walk in. They never ask what else is in the shop. And when the next window goes up,"
+    },
+    {
+      "n": 31,
+      "start": 300.0,
+      "end": 310.0,
+      "dur": 10.0,
+      "stem": "31_5-00",
+      "text": "nobody has any reason to keep looking at this one. That is the real risk of the job. The danger was never being called beautiful."
+    },
+    {
+      "n": 32,
+      "start": 310.0,
+      "end": 320.0,
+      "dur": 10.0,
+      "stem": "32_5-10",
+      "text": "It is being called only beautiful. And most people in that position never find out which way it would have gone, because the clock runs"
+    },
+    {
+      "n": 33,
+      "start": 320.0,
+      "end": 330.0,
+      "dur": 10.0,
+      "stem": "33_5-20",
+      "text": "out first. The average K-pop group does not last long enough for anybody in it to outgrow a label. Seven years is the standard"
+    },
+    {
+      "n": 34,
+      "start": 330.0,
+      "end": 340.0,
+      "dur": 10.0,
+      "stem": "34_5-30",
+      "text": "first contract, and plenty of groups do not reach the end of one. If the only thing an audience ever learned about you"
+    },
+    {
+      "n": 35,
+      "start": 340.0,
+      "end": 350.0,
+      "dur": 10.0,
+      "stem": "35_5-40",
+      "text": "was your face, and the group stops before you get to show them anything else, then the face is the whole record. So the question for Minho"
+    },
+    {
+      "n": 36,
+      "start": 350.0,
+      "end": 360.0,
+      "dur": 10.0,
+      "stem": "36_5-50",
+      "text": "was never whether he was handsome enough to be SHINee's visual. It was whether visual would turn out to be the only word anyone remembered."
+    },
+    {
+      "n": 37,
+      "start": 360.0,
+      "end": 370.0,
+      "dur": 10.0,
+      "stem": "37_6-00",
+      "text": "Now, remember that runway. Here is what happened next. That same year, three months after the debut single, SHINee released their"
+    },
+    {
+      "n": 38,
+      "start": 370.0,
+      "end": 380.0,
+      "dur": 10.0,
+      "stem": "38_6-10",
+      "text": "first full-length album, and Minho already had lyric-writing credits on it. Nineteen years old, a few months into the job, and he"
+    },
+    {
+      "n": 39,
+      "start": 380.0,
+      "end": 390.0,
+      "dur": 10.0,
+      "stem": "39_6-20",
+      "text": "was writing. In November two thousand ten he made his acting debut, in a KBS drama special called Pianist. He played a self-taught"
+    },
+    {
+      "n": 40,
+      "start": 390.0,
+      "end": 400.0,
+      "dur": 10.0,
+      "stem": "40_6-30",
+      "text": "pianist who repairs pianos. Three years after that, he was nominated for Best New Actor at the MBC Drama Awards,"
+    },
+    {
+      "n": 41,
+      "start": 400.0,
+      "end": 410.0,
+      "dur": 10.0,
+      "stem": "41_6-40",
+      "text": "for a series called Medical Top Team. Years later he was co-leading a Netflix show. Then there is the nickname."
+    },
+    {
+      "n": 42,
+      "start": 410.0,
+      "end": 420.0,
+      "dur": 10.0,
+      "stem": "42_6-50",
+      "text": "Fans did not name him after his face. They called him Flaming Charisma, and it is a name about intensity. About turning everything into a"
+    },
+    {
+      "n": 43,
+      "start": 420.0,
+      "end": 430.0,
+      "dur": 10.0,
+      "stem": "43_7-00",
+      "text": "competition, from stages to variety show games. And in two thousand nineteen, at a point when he could have coasted, he enlisted in the Marine"
+    },
+    {
+      "n": 44,
+      "start": 430.0,
+      "end": 440.0,
+      "dur": 10.0,
+      "stem": "44_7-10",
+      "text": "Corps, one of the most physically demanding branches of the Korean military. Now, we have to be honest about something, because it would be very easy"
+    },
+    {
+      "n": 45,
+      "start": 440.0,
+      "end": 450.0,
+      "dur": 10.0,
+      "stem": "45_7-20",
+      "text": "to cheat here. We cannot know whether any of that was a strategy. Minho has never said, I did all this so that I would not just be the"
+    },
+    {
+      "n": 46,
+      "start": 450.0,
+      "end": 460.0,
+      "dur": 10.0,
+      "stem": "46_7-30",
+      "text": "visual. Maybe he simply likes competing. Maybe he just likes working. A story like this is tempting to tell backwards, where every"
+    },
+    {
+      "n": 47,
+      "start": 460.0,
+      "end": 470.0,
+      "dur": 10.0,
+      "stem": "47_7-40",
+      "text": "choice becomes part of a plan the person never actually described. So let us not claim the motive. Let us only look at the effect."
+    },
+    {
+      "n": 48,
+      "start": 470.0,
+      "end": 480.0,
+      "dur": 10.0,
+      "stem": "48_7-50",
+      "text": "Because the effect is the same either way. Each of those choices put something else inside the shop. Lyrics. Acting. A reputation"
+    },
+    {
+      "n": 49,
+      "start": 480.0,
+      "end": 490.0,
+      "dur": 10.0,
+      "stem": "49_8-00",
+      "text": "for effort. A nickname about how hard he goes at things rather than how he looks. So by the time somebody stopped at the window,"
+    },
+    {
+      "n": 50,
+      "start": 490.0,
+      "end": 500.0,
+      "dur": 10.0,
+      "stem": "50_8-10",
+      "text": "there was a reason to walk in. But hold on. If the point is that Minho got out from under the visual label, then why is his comeback a shirtless"
+    },
+    {
+      "n": 51,
+      "start": 500.0,
+      "end": 510.0,
+      "dur": 10.0,
+      "stem": "51_8-20",
+      "text": "fur jacket on a music show? Is that not the visual position winning in the end? It is a completely fair question, and it is the most"
+    },
+    {
+      "n": 52,
+      "start": 510.0,
+      "end": 520.0,
+      "dur": 10.0,
+      "stem": "52_8-30",
+      "text": "interesting part of this. Look at what the choreography for Make it hot actually does. It builds in a hand gesture shaped like flames."
+    },
+    {
+      "n": 53,
+      "start": 520.0,
+      "end": 530.0,
+      "dur": 10.0,
+      "stem": "53_8-40",
+      "text": "That is a direct callback to Flaming Charisma. To the nickname. To the thing the fans named him for instead of his face. The comeback"
+    },
+    {
+      "n": 54,
+      "start": 530.0,
+      "end": 540.0,
+      "dur": 10.0,
+      "stem": "54_8-50",
+      "text": "is not selling Minho's looks. It is selling his reputation, and using his looks to do it. At nineteen, the window was something a company"
+    },
+    {
+      "n": 55,
+      "start": 540.0,
+      "end": 550.0,
+      "dur": 10.0,
+      "stem": "55_9-00",
+      "text": "built around him. At thirty-four, the window is showing you what is already inside. Same body. Same stage. Completely"
+    },
+    {
+      "n": 56,
+      "start": 550.0,
+      "end": 560.0,
+      "dur": 10.0,
+      "stem": "56_9-10",
+      "text": "different meaning. And that points at the rule underneath every position chart in K-pop. Positions are genuinely useful. They"
+    },
+    {
+      "n": 57,
+      "start": 560.0,
+      "end": 570.0,
+      "dur": 10.0,
+      "stem": "57_9-20",
+      "text": "let a new fan learn a group in about forty seconds. But they also turn people into functions. The vocalist is the voice. The dancer is the"
+    },
+    {
+      "n": 58,
+      "start": 570.0,
+      "end": 580.0,
+      "dur": 10.0,
+      "stem": "58_9-30",
+      "text": "movement. The visual is the face. Idols are asked to be the shop window. They are also, eventually, expected to be worth walking into."
+    },
+    {
+      "n": 59,
+      "start": 580.0,
+      "end": 590.0,
+      "dur": 10.0,
+      "stem": "59_9-40",
+      "text": "And almost nobody is given enough time to prove the second part. Groups disband. Contracts end. New faces arrive."
+    },
+    {
+      "n": 60,
+      "start": 590.0,
+      "end": 600.0,
+      "dur": 10.0,
+      "stem": "60_9-50",
+      "text": "Minho got the time. Nineteen years of it. And what he did with it was make the label smaller than the person wearing it. Which brings"
+    },
+    {
+      "n": 61,
+      "start": 600.0,
+      "end": 610.0,
+      "dur": 10.0,
+      "stem": "61_10-00",
+      "text": "back that small thing from the beginning. Main rapper and sub vocalist are credits. Somebody assigned them. Visual is not. It"
+    },
+    {
+      "n": 62,
+      "start": 610.0,
+      "end": 620.0,
+      "dur": 10.0,
+      "stem": "62_10-10",
+      "text": "is the one position on that list the audience hands out, and keeps handing out, and can take back at any time. That cuts both ways."
+    },
+    {
+      "n": 63,
+      "start": 620.0,
+      "end": 630.0,
+      "dur": 10.0,
+      "stem": "63_10-20",
+      "text": "A label an audience gives you is a label an audience can get bored of. But it is also the only one they can decide to mean something different."
+    },
+    {
+      "n": 64,
+      "start": 630.0,
+      "end": 640.0,
+      "dur": 10.0,
+      "stem": "64_10-30",
+      "text": "So at first glance, visual looks like the easiest job in K-pop. You simply have to be good-looking. But it is the only one that comes"
+    },
+    {
+      "n": 65,
+      "start": 640.0,
+      "end": 650.0,
+      "dur": 10.0,
+      "stem": "65_10-40",
+      "text": "with an expiry date. Minho has held it for nineteen years. Not because his face never changed. Because he made sure his face"
+    },
+    {
+      "n": 66,
+      "start": 650.0,
+      "end": 660.0,
+      "dur": 10.0,
+      "stem": "66_10-50",
+      "text": "was never the only thing in the window. Let me know in the comments which idol you think proved they were more than their group's visual. And if you want"
+    },
+    {
+      "n": 67,
+      "start": 660.0,
+      "end": 667.28,
+      "dur": 7.28,
+      "stem": "67_11-00",
+      "text": "more stories about the decisions and systems shaping K-pop careers, subscribe to Kpop All Day."
+    }
+  ]
+}

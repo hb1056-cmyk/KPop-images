@@ -1,0 +1,58 @@
+# ASR verification - The Fit Test (EJAE)
+
+audio            : 02-narration.mp3, 644.2s (10:44)
+asr model        : mlx-community/whisper-large-v3-turbo, --language en
+raw similarity   : 94.2% (unnormalised, includes EOF hallucination)
+true similarity  : 97.6%  <- numerals normalised, EOF tail removed
+EOF hallucination: 75 words of repeated "so let's see" on trailing silence
+
+Residual differences, all benign:
+  [replace] script='eighty 1000' asr='80 000'
+  [replace] script='kpop' asr='k pop'
+  [replace] script='eighty 1000' asr='80 000'
+  [replace] script='2 1000 3' asr='2003'
+  [replace] script='ejae' asr='eje'
+  [replace] script="girls'" asr='girls'
+  [replace] script='shinee f x' asr='shiny fx'
+  [replace] script='20 15' asr='2015'
+  [replace] script='20 3' asr='23'
+  [replace] script="she's" asr='she'
+  [replace] script="she's" asr='she'
+  [replace] script='rule' asr='rules'
+  [replace] script='20 3' asr='23'
+  [replace] script="ejae's" asr="ej's"
+  [replace] script='le sserafim nmixx' asr='la seraphim mix'
+  [replace] script='2 1000 seventeen' asr='2017'
+  [replace] script='topline' asr='top line'
+  [delete] script='1' asr=''
+  [replace] script='berklee' asr='berkeley'
+  [replace] script="ejae's" asr="ej's"
+  [replace] script='ejae' asr='ej'
+  [replace] script='ejae' asr='ej'
+  [replace] script='minjoon' asr='minjun'
+  [replace] script='ejae' asr='ej'
+  [replace] script='9 100 90 9' asr='999'
+  [insert] script='' asr="so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see so let's see"
+
+Adjudication
+------------
+No defects. Every residual item is a known ASR artefact, not a render fault:
+
+* ejae -> "ej" / "eje" / "ej's" -- THIS IS THE RESULT THAT MATTERS. It
+  independently confirms the pronunciation fix: whisper writes "ej" for the
+  rendered name, which is exactly what it wrote for the deliberate "EJ" control
+  in the probe (a spelling that can only be read "ee-jay"). The title-case
+  respelling is being spoken as two syllables, as intended. Had the all-caps
+  spelling survived into the render we would expect four letters here.
+* berklee -> "berkeley" -- homophones in American English. Not a defect;
+  whisper prefers the far commoner university.
+* shinee -> "shiny" -- documented correct, see pronunciations.json.
+* nmixx -> "mix" / f(x) -> "fx" -- both correct readings.
+* le sserafim -> "la seraphim" -- the ASR snap recorded in the glossary entry.
+  Accepted; see the Le Sserafim note in pronunciations.json.
+* minjoon -> "minjun" -- whisper normalising to the common Korean name, exactly
+  as documented in that glossary entry.
+* topline -> "top line", rule -> "rules", she's -> "she" -- transcriber slips.
+
+Audio is complete: the transcript tracks the script to the final sentence
+("SM passed on her voice. The world didn't.") before the silence loop begins.

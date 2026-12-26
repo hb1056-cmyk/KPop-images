@@ -1,0 +1,744 @@
+{
+  "count": 62,
+  "runtime_s": 520.42,
+  "mode": "phrase-driven",
+  "branded": [
+    6,
+    40,
+    41,
+    62
+  ],
+  "frames": 58,
+  "phrases": [
+    {
+      "n": 1,
+      "start": 0.087,
+      "end": 9.28,
+      "frame": "00-00.png",
+      "tag": null,
+      "spoken_clean": "When a new girl group debuts today, they want a chorus the whole country can sing, faces on billboards, a spot on variety television, and fans overseas."
+    },
+    {
+      "n": 2,
+      "start": 9.504,
+      "end": 15.36,
+      "frame": "00-09.png",
+      "tag": null,
+      "spoken_clean": "That is the goal. And almost nobody remembers who wrote it down first."
+    },
+    {
+      "n": 3,
+      "start": 16.56,
+      "end": 26.719,
+      "frame": "00-16.png",
+      "tag": null,
+      "spoken_clean": "Girls' Generation did. Back in two thousand nine, they turned a girl group into something K-pop had never really had before. Not just a music act. A national brand."
+    },
+    {
+      "n": 4,
+      "start": 26.861,
+      "end": 32.616,
+      "frame": "00-26.png",
+      "tag": null,
+      "spoken_clean": "And nearly twenty years later, every girl group is still building from that blueprint."
+    },
+    {
+      "n": 5,
+      "start": 33.312,
+      "end": 46.109,
+      "frame": "00-33.png",
+      "tag": null,
+      "spoken_clean": "And one of their records from two thousand nine stood for three years, until a song that changed the entire world finally broke it. Stay with me, because that record tells you exactly how big they got."
+    },
+    {
+      "n": 6,
+      "start": 46.369,
+      "end": 52.649,
+      "frame": "00-46.png",
+      "tag": null,
+      "spoken_clean": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered."
+    },
+    {
+      "n": 7,
+      "start": 53.467,
+      "end": 59.897,
+      "frame": "00-53.png",
+      "tag": null,
+      "spoken_clean": "So what exactly is the blueprint? It has five parts. And the first one is the song everybody knows."
+    },
+    {
+      "n": 8,
+      "start": 60.942,
+      "end": 70.969,
+      "frame": "01-00.png",
+      "tag": null,
+      "spoken_clean": "In January of two thousand nine, Girls' Generation released Gee. Within days, it was everywhere. It did not just win with fans. It won with everyone."
+    },
+    {
+      "n": 9,
+      "start": 71.129,
+      "end": 78.855,
+      "frame": "01-11.png",
+      "tag": null,
+      "spoken_clean": "Gee spent nine consecutive weeks at number one on KBS's Music Bank, breaking the previous record of seven weeks."
+    },
+    {
+      "n": 10,
+      "start": 78.969,
+      "end": 86.349,
+      "frame": "01-18.png",
+      "tag": null,
+      "spoken_clean": "It went on to become the most popular song of the entire two thousands on Melon, Korea's biggest music platform."
+    },
+    {
+      "n": 11,
+      "start": 86.469,
+      "end": 93.129,
+      "frame": "01-26.png",
+      "tag": null,
+      "spoken_clean": "And in two thousand twenty three, Rolling Stone named it the greatest song in the history of Korean pop music."
+    },
+    {
+      "n": 12,
+      "start": 94.089,
+      "end": 100.971,
+      "frame": "01-34.png",
+      "tag": null,
+      "spoken_clean": "That is the first rule of the blueprint. Do not make a hit for your fandom. Make a hit for the whole country."
+    },
+    {
+      "n": 13,
+      "start": 101.651,
+      "end": 106.56,
+      "frame": "01-41.png",
+      "tag": null,
+      "spoken_clean": "But a hit song fades. So how do you stay in the public eye when you are not on stage?"
+    },
+    {
+      "n": 14,
+      "start": 107.189,
+      "end": 109.056,
+      "frame": "01-47.png",
+      "tag": null,
+      "spoken_clean": "That is part two. Be everywhere."
+    },
+    {
+      "n": 15,
+      "start": 110.656,
+      "end": 117.382,
+      "frame": "01-50.png",
+      "tag": null,
+      "spoken_clean": "By two thousand ten, Girls' Generation had won the Best Advertising Models award at the Korea Advertising Awards."
+    },
+    {
+      "n": 16,
+      "start": 117.542,
+      "end": 126.315,
+      "frame": "01-57.png",
+      "tag": null,
+      "spoken_clean": "In two thousand eleven, Intel chose them as the face of a new processor line, with a marketing campaign covering seven Asian countries."
+    },
+    {
+      "n": 17,
+      "start": 126.422,
+      "end": 132.782,
+      "frame": "02-06.png",
+      "tag": null,
+      "spoken_clean": "Their faces were on products people used every day, even people who had never bought an album."
+    },
+    {
+      "n": 18,
+      "start": 133.515,
+      "end": 143.342,
+      "frame": "02-13.png",
+      "tag": null,
+      "spoken_clean": "And that changes what a girl group is. Once a company trusts you to sell its products to the whole country, you are not only a music act anymore. You are a national brand."
+    },
+    {
+      "n": 19,
+      "start": 144.084,
+      "end": 148.424,
+      "frame": "02-24.png",
+      "tag": null,
+      "spoken_clean": "And that is why the honorific nickname stuck. The Nation's Girl Group."
+    },
+    {
+      "n": 20,
+      "start": 149.464,
+      "end": 152.392,
+      "frame": "02-29.png",
+      "tag": null,
+      "spoken_clean": "But how did they get the whole country to feel like they knew them?"
+    },
+    {
+      "n": 21,
+      "start": 153.0,
+      "end": 155.706,
+      "frame": "02-33.png",
+      "tag": null,
+      "spoken_clean": "Part three. Let people see who you are off stage."
+    },
+    {
+      "n": 22,
+      "start": 156.446,
+      "end": 161.239,
+      "frame": "02-36.png",
+      "tag": null,
+      "spoken_clean": "Second generation idols were the ones who made variety shows a core part of the job."
+    },
+    {
+      "n": 23,
+      "start": 161.386,
+      "end": 168.768,
+      "frame": "02-41.png",
+      "tag": null,
+      "spoken_clean": "Instead of only polished stages, viewers saw them joking, failing, and being themselves on entertainment shows."
+    },
+    {
+      "n": 24,
+      "start": 168.879,
+      "end": 178.126,
+      "frame": "02-48.png",
+      "tag": null,
+      "spoken_clean": "Girls' Generation had a string of their own reality programs from their earliest years. The stage made them stars. The variety shows made them familiar."
+    },
+    {
+      "n": 25,
+      "start": 179.002,
+      "end": 184.426,
+      "frame": "02-59.png",
+      "tag": null,
+      "spoken_clean": "And there is a reason that worked so well for this group in particular. Which brings us to part four."
+    },
+    {
+      "n": 26,
+      "start": 185.386,
+      "end": 186.966,
+      "frame": "03-05.png",
+      "tag": null,
+      "spoken_clean": "There were nine of them."
+    },
+    {
+      "n": 27,
+      "start": 187.466,
+      "end": 197.128,
+      "frame": "03-07.png",
+      "tag": null,
+      "spoken_clean": "Fans and critics have pointed to a simple reason why that mattered. Being a nine member girl group meant almost anybody could find someone they related to. One member was the voice."
+    },
+    {
+      "n": 28,
+      "start": 197.315,
+      "end": 206.855,
+      "frame": "03-17.png",
+      "tag": null,
+      "spoken_clean": "One was the dancer. One was the face of the ads. One was the funny one on variety. The group was not one image. It was nine ways in."
+    },
+    {
+      "n": 29,
+      "start": 208.075,
+      "end": 217.726,
+      "frame": "03-28.png",
+      "tag": null,
+      "spoken_clean": "Today that sounds normal. A clear center, a main vocalist, a variety star. But Girls' Generation is one of the groups that made it the standard."
+    },
+    {
+      "n": 30,
+      "start": 218.307,
+      "end": 220.915,
+      "frame": "03-38.png",
+      "tag": null,
+      "spoken_clean": "Which brings us back to that record from the start."
+    },
+    {
+      "n": 31,
+      "start": 221.498,
+      "end": 234.435,
+      "frame": "03-41.png",
+      "tag": null,
+      "spoken_clean": "Gee's nine consecutive weeks at number one on Music Bank was not broken by another girl group. It was not broken by a boy group either. It stood until two thousand twelve, when PSY's Gangnam Style finally took it."
+    },
+    {
+      "n": 32,
+      "start": 235.048,
+      "end": 245.636,
+      "frame": "03-55.png",
+      "tag": null,
+      "spoken_clean": "Think about that. The record Girls' Generation set was only beaten by the song that made the whole planet do the horse dance. That is how far past normal fandom they went."
+    },
+    {
+      "n": 33,
+      "start": 246.425,
+      "end": 254.085,
+      "frame": "04-06.png",
+      "tag": null,
+      "spoken_clean": "But a national brand only proves it is real when it works outside the nation. So what happened when they took the blueprint overseas?"
+    },
+    {
+      "n": 34,
+      "start": 254.573,
+      "end": 256.277,
+      "frame": "04-14.png",
+      "tag": null,
+      "spoken_clean": "Part five. Export it."
+    },
+    {
+      "n": 35,
+      "start": 256.605,
+      "end": 261.174,
+      "frame": "04-16.png",
+      "tag": null,
+      "spoken_clean": "In two thousand eleven, Girls' Generation released their first Japanese album."
+    },
+    {
+      "n": 36,
+      "start": 261.263,
+      "end": 270.189,
+      "frame": "04-21.png",
+      "tag": null,
+      "spoken_clean": "In two thousand twelve, it became the first album by a Korean girl group to be certified a million by the Recording Industry Association of Japan."
+    },
+    {
+      "n": 37,
+      "start": 270.317,
+      "end": 283.222,
+      "frame": "04-30.png",
+      "tag": null,
+      "spoken_clean": "In two thousand thirteen, their song I Got a Boy won Video of the Year at the very first YouTube Music Awards in New York, beating nominees that included Justin Bieber, Demi Lovato, and Selena Gomez."
+    },
+    {
+      "n": 38,
+      "start": 283.359,
+      "end": 289.825,
+      "frame": "04-43.png",
+      "tag": null,
+      "spoken_clean": "And in two thousand seventeen, Billboard named them the Top K-pop Girl Group of the Past Decade."
+    },
+    {
+      "n": 39,
+      "start": 290.701,
+      "end": 305.44,
+      "frame": "04-50.png",
+      "tag": null,
+      "spoken_clean": "A hit the whole country knows. Faces everywhere. A personality people feel they know. Roles that give every fan a way in. And a model that travels. That is the blueprint."
+    },
+    {
+      "n": 40,
+      "start": 305.787,
+      "end": 314.8,
+      "frame": "05-05.png",
+      "tag": null,
+      "spoken_clean": "If you are a SONE, or you just learned why your favorite girl group works the way it does, hit like. It helps more fans find this."
+    },
+    {
+      "n": 41,
+      "start": 315.04,
+      "end": 327.2,
+      "frame": "05-15.png",
+      "tag": null,
+      "spoken_clean": "And subscribe, because we are going to keep breaking down how K-pop's longest lasting groups actually last. Next, the part of this story that is not so simple."
+    },
+    {
+      "n": 42,
+      "start": 328.45,
+      "end": 334.56,
+      "frame": "05-28.png",
+      "tag": null,
+      "spoken_clean": "Because here is the complication. Girls' Generation did not build this alone."
+    },
+    {
+      "n": 43,
+      "start": 335.479,
+      "end": 346.242,
+      "frame": "05-35.png",
+      "tag": null,
+      "spoken_clean": "They debuted in two thousand seven, the same year as Wonder Girls, whose song Nobody had set the record for the longest running number one on Mnet's chart."
+    },
+    {
+      "n": 44,
+      "start": 346.842,
+      "end": 358.722,
+      "frame": "05-46.png",
+      "tag": null,
+      "spoken_clean": "Gee tied that record, then broke it. The two groups rose together, and it is fair to say the second generation of girl groups was built by more than one team."
+    },
+    {
+      "n": 45,
+      "start": 359.892,
+      "end": 369.842,
+      "frame": "05-59.png",
+      "tag": null,
+      "spoken_clean": "And being the nation's girl group came with weight. In two thousand fourteen, the group went from nine members to eight, after Jessica's departure."
+    },
+    {
+      "n": 46,
+      "start": 370.402,
+      "end": 381.04200000000003,
+      "frame": "06-10.png",
+      "tag": null,
+      "spoken_clean": "In an industry where female idols in their mid twenties have been written off as too old, the pressure to stay the nation's favorite never really lets up."
+    },
+    {
+      "n": 47,
+      "start": 381.98900000000003,
+      "end": 386.402,
+      "frame": "06-21.png",
+      "tag": null,
+      "spoken_clean": "So if the blueprint was so demanding, why are they still standing?"
+    },
+    {
+      "n": 48,
+      "start": 387.669,
+      "end": 395.602,
+      "frame": "06-27.png",
+      "tag": null,
+      "spoken_clean": "Because the last part of the blueprint is the one most groups cannot copy. They never let the group end."
+    },
+    {
+      "n": 49,
+      "start": 396.935,
+      "end": 406.007,
+      "frame": "06-36.png",
+      "tag": null,
+      "spoken_clean": "Over the years, several members left SM Entertainment, the company that created them. But Girls' Generation never disbanded."
+    },
+    {
+      "n": 50,
+      "start": 406.279,
+      "end": 411.847,
+      "frame": "06-46.png",
+      "tag": null,
+      "spoken_clean": "They came back together for their fifteenth anniversary album in two thousand twenty two."
+    },
+    {
+      "n": 51,
+      "start": 412.427,
+      "end": 427.847,
+      "frame": "06-52.png",
+      "tag": null,
+      "spoken_clean": "And now, as their twentieth anniversary approaches in two thousand twenty seven, all eight members have reunited for a two thousand twenty seven Season's Greetings package, their first as a full group in years."
+    },
+    {
+      "n": 52,
+      "start": 428.057,
+      "end": 434.16700000000003,
+      "frame": "07-08.png",
+      "tag": null,
+      "spoken_clean": "Members have said a full group comeback for the anniversary is already in the works."
+    },
+    {
+      "n": 53,
+      "start": 435.082,
+      "end": 439.60699999999997,
+      "frame": "07-15.png",
+      "tag": null,
+      "spoken_clean": "And they are not the only SM group from that era still standing."
+    },
+    {
+      "n": 54,
+      "start": 440.14,
+      "end": 448.807,
+      "frame": "07-20.png",
+      "tag": null,
+      "spoken_clean": "SHINee debuted just one year later, in two thousand eight, and they are still performing together almost two decades on."
+    },
+    {
+      "n": 55,
+      "start": 449.38300000000004,
+      "end": 456.48699999999997,
+      "frame": "07-29.png",
+      "tag": null,
+      "spoken_clean": "That last generation before K-pop went fully global built groups that refused to expire."
+    },
+    {
+      "n": 56,
+      "start": 457.59000000000003,
+      "end": 462.087,
+      "frame": "07-37.png",
+      "tag": null,
+      "spoken_clean": "So why does every girl group still follow Girls' Generation's blueprint?"
+    },
+    {
+      "n": 57,
+      "start": 463.03499999999997,
+      "end": 466.48699999999997,
+      "frame": "07-43.png",
+      "tag": null,
+      "spoken_clean": "Because before them, a girl group was a music act."
+    },
+    {
+      "n": 58,
+      "start": 466.635,
+      "end": 477.608,
+      "frame": "07-46.png",
+      "tag": null,
+      "spoken_clean": "After them, it was a national brand, with a song for everyone, a face on every screen, and a model the rest of the industry still uses."
+    },
+    {
+      "n": 59,
+      "start": 478.148,
+      "end": 487.048,
+      "frame": "07-58.png",
+      "tag": null,
+      "spoken_clean": "New groups change the sound, the styling, the platforms. But the shape of the dream is still the one Girls' Generation drew."
+    },
+    {
+      "n": 60,
+      "start": 487.976,
+      "end": 495.29499999999996,
+      "frame": "08-07.png",
+      "tag": null,
+      "spoken_clean": "Right now it is Girls' Generation. And for every girl group that debuts after them, it still is."
+    },
+    {
+      "n": 61,
+      "start": 495.676,
+      "end": 506.096,
+      "frame": "08-15.png",
+      "tag": null,
+      "spoken_clean": "Now I want to hear from you. Which girl group today do you think follows Girls' Generation's blueprint the closest? Tell me in the comments."
+    },
+    {
+      "n": 62,
+      "start": 506.416,
+      "end": 520.256,
+      "frame": "08-26.png",
+      "tag": null,
+      "spoken_clean": "And if you want to see the SM group that debuted right after them and became the idol world's role model, watch this video next. I will see you there. Thanks for watching Kpop All Day."
+    }
+  ],
+  "windows": [
+    {
+      "n": 1,
+      "stem": "00-00"
+    },
+    {
+      "n": 2,
+      "stem": "00-09"
+    },
+    {
+      "n": 3,
+      "stem": "00-16"
+    },
+    {
+      "n": 4,
+      "stem": "00-26"
+    },
+    {
+      "n": 5,
+      "stem": "00-33"
+    },
+    {
+      "n": 7,
+      "stem": "00-53"
+    },
+    {
+      "n": 8,
+      "stem": "01-00"
+    },
+    {
+      "n": 9,
+      "stem": "01-11"
+    },
+    {
+      "n": 10,
+      "stem": "01-18"
+    },
+    {
+      "n": 11,
+      "stem": "01-26"
+    },
+    {
+      "n": 12,
+      "stem": "01-34"
+    },
+    {
+      "n": 13,
+      "stem": "01-41"
+    },
+    {
+      "n": 14,
+      "stem": "01-47"
+    },
+    {
+      "n": 15,
+      "stem": "01-50"
+    },
+    {
+      "n": 16,
+      "stem": "01-57"
+    },
+    {
+      "n": 17,
+      "stem": "02-06"
+    },
+    {
+      "n": 18,
+      "stem": "02-13"
+    },
+    {
+      "n": 19,
+      "stem": "02-24"
+    },
+    {
+      "n": 20,
+      "stem": "02-29"
+    },
+    {
+      "n": 21,
+      "stem": "02-33"
+    },
+    {
+      "n": 22,
+      "stem": "02-36"
+    },
+    {
+      "n": 23,
+      "stem": "02-41"
+    },
+    {
+      "n": 24,
+      "stem": "02-48"
+    },
+    {
+      "n": 25,
+      "stem": "02-59"
+    },
+    {
+      "n": 26,
+      "stem": "03-05"
+    },
+    {
+      "n": 27,
+      "stem": "03-07"
+    },
+    {
+      "n": 28,
+      "stem": "03-17"
+    },
+    {
+      "n": 29,
+      "stem": "03-28"
+    },
+    {
+      "n": 30,
+      "stem": "03-38"
+    },
+    {
+      "n": 31,
+      "stem": "03-41"
+    },
+    {
+      "n": 32,
+      "stem": "03-55"
+    },
+    {
+      "n": 33,
+      "stem": "04-06"
+    },
+    {
+      "n": 34,
+      "stem": "04-14"
+    },
+    {
+      "n": 35,
+      "stem": "04-16"
+    },
+    {
+      "n": 36,
+      "stem": "04-21"
+    },
+    {
+      "n": 37,
+      "stem": "04-30"
+    },
+    {
+      "n": 38,
+      "stem": "04-43"
+    },
+    {
+      "n": 39,
+      "stem": "04-50"
+    },
+    {
+      "n": 42,
+      "stem": "05-28"
+    },
+    {
+      "n": 43,
+      "stem": "05-35"
+    },
+    {
+      "n": 44,
+      "stem": "05-46"
+    },
+    {
+      "n": 45,
+      "stem": "05-59"
+    },
+    {
+      "n": 46,
+      "stem": "06-10"
+    },
+    {
+      "n": 47,
+      "stem": "06-21"
+    },
+    {
+      "n": 48,
+      "stem": "06-27"
+    },
+    {
+      "n": 49,
+      "stem": "06-36"
+    },
+    {
+      "n": 50,
+      "stem": "06-46"
+    },
+    {
+      "n": 51,
+      "stem": "06-52"
+    },
+    {
+      "n": 52,
+      "stem": "07-08"
+    },
+    {
+      "n": 53,
+      "stem": "07-15"
+    },
+    {
+      "n": 54,
+      "stem": "07-20"
+    },
+    {
+      "n": 55,
+      "stem": "07-29"
+    },
+    {
+      "n": 56,
+      "stem": "07-37"
+    },
+    {
+      "n": 57,
+      "stem": "07-43"
+    },
+    {
+      "n": 58,
+      "stem": "07-46"
+    },
+    {
+      "n": 59,
+      "stem": "07-58"
+    },
+    {
+      "n": 60,
+      "stem": "08-07"
+    },
+    {
+      "n": 61,
+      "stem": "08-15"
+    }
+  ]
+}

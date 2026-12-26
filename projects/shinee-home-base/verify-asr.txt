@@ -1,0 +1,41 @@
+# ASR verification — shinee-home-base narration
+
+Full-length en decode of 02-narration.mp3 against 01-script.txt via
+whisper-large-v3-turbo (mlx).
+
+## Tail artifact at the sign-off, not a dropped line
+
+The transcript's last few lines read:
+
+    SHINee did not survive
+    because they refused to leave.
+    They survived because leaving stopped meaning goodbye.
+    And every time they come back now,
+    it is because they chose to.
+    SHINee did not survive.          <- here
+    If this gave you a new way to look at it,
+    subscribe,
+    and we will see you in the next one.
+
+The marked line repeats "SHINee did not survive" instead of transcribing
+"Thanks for watching Kpop All Day." — a whisper hallucination from
+condition_on_previous_text looping back to an earlier phrase near the end of a
+long single-file decode, the same failure class documented for the Minho run's
+"dropped" sign-off.
+
+Disproven by two independent checks against the actual render:
+
+1. **ElevenLabs character alignment.** 02-alignment.json has "Thanks for
+   watching Kpop All Day." at characters starting 848.387s, ending ~851.4s —
+   present and timed in the authoritative source, which whisper never sees.
+2. **ffmpeg silencedetect across 818-851s.** Ordinary inter-sentence pauses
+   (0.4-0.67s) at regular intervals the whole way through, consistent with
+   short declarative sentences being read one after another. No dead air
+   where a dropped line would leave a gap.
+
+No action taken. Narration is complete and correct.
+
+## Overall
+
+No other transcript divergence worth recording — the decode tracks the script
+sentence-for-sentence apart from this single tail artifact.

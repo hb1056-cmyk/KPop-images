@@ -1,0 +1,45 @@
+{
+  "video_title": "The Job Nobody Warned Onew About",
+  "created": "2026-08-23",
+  "style": "style-2",
+  "palette": "industry-cool",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "2 date errors corrected (Feb 2018 mic stand, Dec 2018 enlistment); 4 attributions softened"
+    },
+    "2_audio": {
+      "done": true,
+      "chars_sent": 8566,
+      "credits_billed": 4711,
+      "duration_s": 625.8,
+      "chunks": 2,
+      "notes": "re-rendered: pronunciation Ohnew -> Ohnyu. First render discarded."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 82,
+      "avg_hold_s": 7.6,
+      "style": "style-2",
+      "palette": "industry-cool"
+    },
+    "3_images": {
+      "done": true,
+      "generated": 82,
+      "expected": 82,
+      "last_scene": "82_10-22",
+      "notes": "Complete: 82/82 frames, all 1024x572. 89 Gemini generations for 82 frames \u2014 scenes 15 and 16 regenerated (female-reading figure, missing gap), 71 regenerated (five stages drawn instead of six), 80 regenerated three times until exactly one slate blue figure per row. One known soft defect left: a faceless figure on the top-right stage of scene 71."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1zvW5Zg3yaM24ydn0hbhxt3s36PRqBAAb",
+      "folder_name": "The Job Nobody Warned Onew About",
+      "parent": "Kpop All Day images (shared)",
+      "account": "account-b@example.com",
+      "files": 82,
+      "verified": "all 82 filenames matched, no duplicates, no extras"
+    }
+  }
+}

@@ -1,0 +1,583 @@
+{
+  "step": 10.0,
+  "duration_s": 715.04,
+  "count": 72,
+  "windows": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 10.0,
+      "dur": 10.0,
+      "stem": "01_0-00",
+      "text": "When you hear Min Hee-jin versus HYBE, you probably picture a feud. Two powerful people. Two egos. One very"
+    },
+    {
+      "n": 2,
+      "start": 10.0,
+      "end": 20.0,
+      "dur": 10.0,
+      "stem": "02_0-10",
+      "text": "messy breakup. And that is part of it. But if this were only a feud, it would have ended a long time ago. It did not. Two"
+    },
+    {
+      "n": 3,
+      "start": 20.0,
+      "end": 30.0,
+      "dur": 10.0,
+      "stem": "03_0-20",
+      "text": "and a half years later, the lawsuits are still running in Seoul courtrooms. One side won twenty-five and a half billion won, and then"
+    },
+    {
+      "n": 4,
+      "start": 30.0,
+      "end": 40.0,
+      "dur": 10.0,
+      "stem": "04_0-30",
+      "text": "offered to give all of it back. And the young women at the centre of it never got to decide how any of it ended. So what were they actually fighting over?"
+    },
+    {
+      "n": 5,
+      "start": 40.0,
+      "end": 50.0,
+      "dur": 10.0,
+      "stem": "05_0-40",
+      "text": "Not money. Not even NewJeans. They were fighting over a question K-pop has never answered. When somebody builds an idol group, who"
+    },
+    {
+      "n": 6,
+      "start": 50.0,
+      "end": 60.0,
+      "dur": 10.0,
+      "stem": "06_0-50",
+      "text": "actually owns it? Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered. The twenty-fifth"
+    },
+    {
+      "n": 7,
+      "start": 60.0,
+      "end": 70.0,
+      "dur": 10.0,
+      "stem": "07_1-00",
+      "text": "of April, two thousand twenty-four. A woman walks into a press conference in Seoul wearing a baseball cap and a striped shirt. No polished styling."
+    },
+    {
+      "n": 8,
+      "start": 70.0,
+      "end": 80.0,
+      "dur": 10.0,
+      "stem": "08_1-10",
+      "text": "No corporate script. For more than two hours, Min Hee-jin talks. She gets emotional. She swears. She jokes."
+    },
+    {
+      "n": 9,
+      "start": 80.0,
+      "end": 90.0,
+      "dur": 10.0,
+      "stem": "09_1-20",
+      "text": "She calls out executives at the company that owns her label. Within hours the clips are everywhere. Memes. Reaction videos."
+    },
+    {
+      "n": 10,
+      "start": 90.0,
+      "end": 100.0,
+      "dur": 10.0,
+      "stem": "10_1-30",
+      "text": "People who had never heard her name are suddenly quoting her. Days earlier, HYBE, the company behind BTS, had launched an audit"
+    },
+    {
+      "n": 11,
+      "start": 100.0,
+      "end": 110.0,
+      "dur": 10.0,
+      "stem": "11_1-40",
+      "text": "of ADOR, the label Min ran. HYBE accused her of trying to take that label independent. The press conference was her answer."
+    },
+    {
+      "n": 12,
+      "start": 110.0,
+      "end": 120.0,
+      "dur": 10.0,
+      "stem": "12_1-50",
+      "text": "Keep that moment in mind, because almost everything that follows is a reaction to it. Some quick context. Min Hee-jin is the creative director"
+    },
+    {
+      "n": 13,
+      "start": 120.0,
+      "end": 130.0,
+      "dur": 10.0,
+      "stem": "13_2-00",
+      "text": "who built NewJeans. Before that she spent years at SM, shaping the visual identity of groups like SHINee and f(x)."
+    },
+    {
+      "n": 14,
+      "start": 130.0,
+      "end": 140.0,
+      "dur": 10.0,
+      "stem": "14_2-10",
+      "text": "Bang Si-hyuk is the founder and chairman of HYBE, the man who took BTS from a small agency to the top of the industry. HYBE owned about"
+    },
+    {
+      "n": 15,
+      "start": 140.0,
+      "end": 150.0,
+      "dur": 10.0,
+      "stem": "15_2-20",
+      "text": "eighty percent of ADOR. Min ran it. For a while the arrangement looked perfect. NewJeans debuted in two thousand twenty-two and became"
+    },
+    {
+      "n": 16,
+      "start": 150.0,
+      "end": 160.0,
+      "dur": 10.0,
+      "stem": "16_2-30",
+      "text": "one of the fastest-rising groups of their generation. So why does a partnership that successful fall apart in public? The easy explanation"
+    },
+    {
+      "n": 17,
+      "start": 160.0,
+      "end": 170.0,
+      "dur": 10.0,
+      "stem": "17_2-40",
+      "text": "is the one HYBE gave. Min wanted out, and she wanted to take NewJeans with her. HYBE said it had her messages to prove it. And"
+    },
+    {
+      "n": 18,
+      "start": 170.0,
+      "end": 180.0,
+      "dur": 10.0,
+      "stem": "18_2-50",
+      "text": "honestly, that is not a crazy reading. Min did want more control. A court later agreed she had looked into ways to make ADOR independent."
+    },
+    {
+      "n": 19,
+      "start": 180.0,
+      "end": 190.0,
+      "dur": 10.0,
+      "stem": "19_3-00",
+      "text": "Min's version was different. She said HYBE only came after her once she complained that another HYBE group, ILLIT, looked too much like NewJeans."
+    },
+    {
+      "n": 20,
+      "start": 190.0,
+      "end": 200.0,
+      "dur": 10.0,
+      "stem": "20_3-10",
+      "text": "In her telling the audit was not an investigation. It was payback. Two stories. The same messages. Opposite"
+    },
+    {
+      "n": 21,
+      "start": 200.0,
+      "end": 210.0,
+      "dur": 10.0,
+      "stem": "21_3-20",
+      "text": "meanings. For almost two years, fans picked a side and stayed there. But both explanations share a problem. They treat this as"
+    },
+    {
+      "n": 22,
+      "start": 210.0,
+      "end": 220.0,
+      "dur": 10.0,
+      "stem": "22_3-30",
+      "text": "a fight between two people. And the people with the most to lose were never Min or Bang. Here is the part that gets lost. On the twelfth"
+    },
+    {
+      "n": 23,
+      "start": 220.0,
+      "end": 230.0,
+      "dur": 10.0,
+      "stem": "23_3-40",
+      "text": "of February, two thousand twenty-six, the Seoul Central District Court ruled in Min Hee-jin's favour. HYBE was ordered to pay her about twenty-five and"
+    },
+    {
+      "n": 24,
+      "start": 230.0,
+      "end": 240.0,
+      "dur": 10.0,
+      "stem": "24_3-50",
+      "text": "a half billion won. That is roughly eighteen million dollars. And it was not only her. The same ruling threw out HYBE's own claim"
+    },
+    {
+      "n": 25,
+      "start": 240.0,
+      "end": 250.0,
+      "dur": 10.0,
+      "stem": "25_4-00",
+      "text": "that it had lawfully torn up their shareholders' agreement, and awarded money to two other former ADOR executives as well. But three and a half months"
+    },
+    {
+      "n": 26,
+      "start": 250.0,
+      "end": 260.0,
+      "dur": 10.0,
+      "stem": "26_4-10",
+      "text": "before that, the same courthouse had ruled against NewJeans. Their contracts were valid, through two thousand twenty-nine. They had to go"
+    },
+    {
+      "n": 27,
+      "start": 260.0,
+      "end": 270.0,
+      "dur": 10.0,
+      "stem": "27_4-20",
+      "text": "back to the company Min was about to beat. Min won. NewJeans lost. How do both of those happen in the same fight?"
+    },
+    {
+      "n": 28,
+      "start": 270.0,
+      "end": 280.0,
+      "dur": 10.0,
+      "stem": "28_4-30",
+      "text": "Then it gets stranger. Thirteen days after winning, Min stood in front of the cameras again and offered to give the entire twenty-five billion"
+    },
+    {
+      "n": 29,
+      "start": 280.0,
+      "end": 290.0,
+      "dur": 10.0,
+      "stem": "29_4-40",
+      "text": "back. Why would somebody who just won walk away from the money? One rule explains this whole fight, and once you see it, you"
+    },
+    {
+      "n": 30,
+      "start": 290.0,
+      "end": 300.0,
+      "dur": 10.0,
+      "stem": "30_4-50",
+      "text": "will see it everywhere in K-pop. Start with the money, because it is simpler than it sounds. When Min joined HYBE to launch ADOR, she got"
+    },
+    {
+      "n": 31,
+      "start": 300.0,
+      "end": 310.0,
+      "dur": 10.0,
+      "stem": "31_5-00",
+      "text": "shares in the label and something called a put option. Think of it as a promise. If you build this and later want to leave, we will buy your shares back"
+    },
+    {
+      "n": 32,
+      "start": 310.0,
+      "end": 320.0,
+      "dur": 10.0,
+      "stem": "32_5-10",
+      "text": "at a price based on the value you created. That kind of deal exists for a good reason. It tells a creator she is not just an employee."
+    },
+    {
+      "n": 33,
+      "start": 320.0,
+      "end": 330.0,
+      "dur": 10.0,
+      "stem": "33_5-20",
+      "text": "If this works, she gets rewarded like a founder. Min built NewJeans. NewJeans worked. In November two thousand twenty-four,"
+    },
+    {
+      "n": 34,
+      "start": 330.0,
+      "end": 340.0,
+      "dur": 10.0,
+      "stem": "34_5-30",
+      "text": "after being removed as chief executive, she resigned from ADOR's board and used that option. HYBE refused to pay."
+    },
+    {
+      "n": 35,
+      "start": 340.0,
+      "end": 350.0,
+      "dur": 10.0,
+      "stem": "35_5-40",
+      "text": "Its argument was that Min had broken the agreement, so the promise no longer counted. The court disagreed. It accepted that Min had explored"
+    },
+    {
+      "n": 36,
+      "start": 350.0,
+      "end": 360.0,
+      "dur": 10.0,
+      "stem": "36_5-50",
+      "text": "making ADOR independent, but said that on its own did not amount to a serious enough breach to cancel the deal. And on the bigger claim,"
+    },
+    {
+      "n": 37,
+      "start": 360.0,
+      "end": 370.0,
+      "dur": 10.0,
+      "stem": "37_6-00",
+      "text": "that she tried to walk out with NewJeans, the court said there was not enough evidence. Now, a sceptical viewer might say, hold"
+    },
+    {
+      "n": 38,
+      "start": 370.0,
+      "end": 380.0,
+      "dur": 10.0,
+      "stem": "38_6-10",
+      "text": "on. The court admitted she explored independence. Does that not prove HYBE right? Not quite. Wanting more freedom is not"
+    },
+    {
+      "n": 39,
+      "start": 380.0,
+      "end": 390.0,
+      "dur": 10.0,
+      "stem": "39_6-20",
+      "text": "the same as stealing the company. The court drew a line between ambition and betrayal, and it put her on the ambition side."
+    },
+    {
+      "n": 40,
+      "start": 390.0,
+      "end": 400.0,
+      "dur": 10.0,
+      "stem": "40_6-30",
+      "text": "So on the business question, Min built the value, and the court said she was owed for it. Then why did NewJeans lose? Because"
+    },
+    {
+      "n": 41,
+      "start": 400.0,
+      "end": 410.0,
+      "dur": 10.0,
+      "stem": "41_6-40",
+      "text": "NewJeans were never part of that deal. Their contracts were with ADOR, the label. Not with Min. In November two thousand twenty-four the"
+    },
+    {
+      "n": 42,
+      "start": 410.0,
+      "end": 420.0,
+      "dur": 10.0,
+      "stem": "42_6-50",
+      "text": "members announced they were ending those contracts. Their reasoning was that removing the person who created them had broken their trust. They even started"
+    },
+    {
+      "n": 43,
+      "start": 420.0,
+      "end": 430.0,
+      "dur": 10.0,
+      "stem": "43_7-00",
+      "text": "performing under a new name, NJZ. The court did not accept it. It ruled the contracts valid, and that Min's dismissal was"
+    },
+    {
+      "n": 44,
+      "start": 430.0,
+      "end": 440.0,
+      "dur": 10.0,
+      "stem": "44_7-10",
+      "text": "not enough on its own to break them. And then it added something that tells you exactly where the power sits. It approved a penalty of one billion"
+    },
+    {
+      "n": 45,
+      "start": 440.0,
+      "end": 450.0,
+      "dur": 10.0,
+      "stem": "45_7-20",
+      "text": "won, from each member, every single time she worked without the company's approval. That is the rule underneath this whole story. Let us"
+    },
+    {
+      "n": 46,
+      "start": 450.0,
+      "end": 460.0,
+      "dur": 10.0,
+      "stem": "46_7-30",
+      "text": "give it a name. The ownership gap. In K-pop, the person who creates a group's identity does not own the group. The company does."
+    },
+    {
+      "n": 47,
+      "start": 460.0,
+      "end": 470.0,
+      "dur": 10.0,
+      "stem": "47_7-40",
+      "text": "And the idols, the people whose faces and voices and best years are on the line, do not own it either. Min could be paid for what she"
+    },
+    {
+      "n": 48,
+      "start": 470.0,
+      "end": 480.0,
+      "dur": 10.0,
+      "stem": "48_7-50",
+      "text": "built. She could not take it with her. NewJeans could trust the person who made them. They could not choose her over the contract. That is"
+    },
+    {
+      "n": 49,
+      "start": 480.0,
+      "end": 490.0,
+      "dur": 10.0,
+      "stem": "49_8-00",
+      "text": "how Min wins and NewJeans loses in the same war. They were never fighting the same case. And the consequences landed on the members, not"
+    },
+    {
+      "n": 50,
+      "start": 490.0,
+      "end": 500.0,
+      "dur": 10.0,
+      "stem": "50_8-10",
+      "text": "on the executives. Haerin and Hyein went back to ADOR first. Hanni followed. Minji's discussions dragged on for months."
+    },
+    {
+      "n": 51,
+      "start": 500.0,
+      "end": 510.0,
+      "dur": 10.0,
+      "stem": "51_8-20",
+      "text": "The members had said they would appeal. One by one, they returned anyway. Then, on the twenty-ninth of December two thousand twenty-five,"
+    },
+    {
+      "n": 52,
+      "start": 510.0,
+      "end": 520.0,
+      "dur": 10.0,
+      "stem": "52_8-30",
+      "text": "ADOR ended Danielle's contract altogether, and sued her, a member of her family, and Min Hee-jin for forty-three billion won."
+    },
+    {
+      "n": 53,
+      "start": 520.0,
+      "end": 530.0,
+      "dur": 10.0,
+      "stem": "53_8-40",
+      "text": "A group that debuted as five became, at least for now, four. That case is still going. This June, ADOR quietly cut what it was"
+    },
+    {
+      "n": 54,
+      "start": 530.0,
+      "end": 540.0,
+      "dur": 10.0,
+      "stem": "54_8-50",
+      "text": "asking for, down to about thirty-three billion, after a new legal team came in and rebuilt the claim. And listen to what they have actually been arguing"
+    },
+    {
+      "n": 55,
+      "start": 540.0,
+      "end": 550.0,
+      "dur": 10.0,
+      "stem": "55_9-00",
+      "text": "about in those hearings. They have been arguing over how to put a price on Min Hee-jin's creative contribution. How much of what NewJeans would have earned was hers."
+    },
+    {
+      "n": 56,
+      "start": 550.0,
+      "end": 560.0,
+      "dur": 10.0,
+      "stem": "56_9-10",
+      "text": "Think about that. The thing nobody can own is being assigned a number, by lawyers, in a filing. Meanwhile the two most"
+    },
+    {
+      "n": 57,
+      "start": 560.0,
+      "end": 570.0,
+      "dur": 10.0,
+      "stem": "57_9-20",
+      "text": "powerful people in this fight are both still standing. Min registered a new company, Ooak. Bang Si-hyuk still runs the biggest agency in"
+    },
+    {
+      "n": 58,
+      "start": 570.0,
+      "end": 580.0,
+      "dur": 10.0,
+      "stem": "58_9-30",
+      "text": "K-pop. The person who lost her place in the group was one of the artists caught in the middle. And the ILLIT accusation, the one that started her version of this"
+    },
+    {
+      "n": 59,
+      "start": 580.0,
+      "end": 590.0,
+      "dur": 10.0,
+      "stem": "59_9-40",
+      "text": "story, has not been settled either way. In August a court threw out a hundred-million-won defamation claim against her over those remarks."
+    },
+    {
+      "n": 60,
+      "start": 590.0,
+      "end": 600.0,
+      "dur": 10.0,
+      "stem": "60_9-50",
+      "text": "But it threw it out because the person suing could not be specifically identified in what she said. The court deliberately did not rule on whether she"
+    },
+    {
+      "n": 61,
+      "start": 600.0,
+      "end": 610.0,
+      "dur": 10.0,
+      "stem": "61_10-00",
+      "text": "was right. A second suit over the same remarks is still waiting on a decision. And this month, prosecutors were handed the case, to consider defamation"
+    },
+    {
+      "n": 62,
+      "start": 610.0,
+      "end": 620.0,
+      "dur": 10.0,
+      "stem": "62_10-10",
+      "text": "and obstruction of business charges against her. So where does this go? Honestly, nobody knows. HYBE appealed, and put up around"
+    },
+    {
+      "n": 63,
+      "start": 620.0,
+      "end": 630.0,
+      "dur": 10.0,
+      "stem": "63_10-20",
+      "text": "twenty-nine billion won in security to freeze the payment while that runs. There is a hearing in the Danielle case next month, and a ruling due the day after"
+    },
+    {
+      "n": 64,
+      "start": 630.0,
+      "end": 640.0,
+      "dur": 10.0,
+      "stem": "64_10-30",
+      "text": "it. Which brings us back to the offer. Why give up twenty-five billion won? Her condition was simple. Drop every lawsuit,"
+    },
+    {
+      "n": 65,
+      "start": 640.0,
+      "end": 650.0,
+      "dur": 10.0,
+      "stem": "65_10-40",
+      "text": "including the ones touching the members, and she would walk away from the money. HYBE's response was brief, and non-committal. You can read that offer"
+    },
+    {
+      "n": 66,
+      "start": 650.0,
+      "end": 660.0,
+      "dur": 10.0,
+      "stem": "66_10-50",
+      "text": "as generosity. You can read it as strategy, a public move that leaves the other side looking like the one keeping the war going. It is probably"
+    },
+    {
+      "n": 67,
+      "start": 660.0,
+      "end": 670.0,
+      "dur": 10.0,
+      "stem": "67_11-00",
+      "text": "both. Either way, it shows what Min understood. Money was the only thing she could win. The thing she actually built was never hers"
+    },
+    {
+      "n": 68,
+      "start": 670.0,
+      "end": 680.0,
+      "dur": 10.0,
+      "stem": "68_11-10",
+      "text": "to keep. At first, Min Hee-jin against Bang Si-hyuk looked like a feud between two powerful people. But the real fight was never only between"
+    },
+    {
+      "n": 69,
+      "start": 680.0,
+      "end": 690.0,
+      "dur": 10.0,
+      "stem": "69_11-20",
+      "text": "them. It was between the people who create K-pop, the people who perform it, and the companies that own both. Min proved a creator can be paid for"
+    },
+    {
+      "n": 70,
+      "start": 690.0,
+      "end": 700.0,
+      "dur": 10.0,
+      "stem": "70_11-30",
+      "text": "her work. NewJeans learned that idols cannot leave with the person who made them. And HYBE showed that whoever wins in court, the group still belongs to the label."
+    },
+    {
+      "n": 71,
+      "start": 700.0,
+      "end": 710.0,
+      "dur": 10.0,
+      "stem": "71_11-40",
+      "text": "In K-pop, you can build the dream. You just cannot own it. Let me know what you think in the comments. And if you want more stories about the decisions and"
+    },
+    {
+      "n": 72,
+      "start": 710.0,
+      "end": 715.04,
+      "dur": 5.04,
+      "stem": "72_11-50",
+      "text": "systems shaping K-pop careers, subscribe to Kpop All Day."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "count": 14,
+  "runtime_s": 54.81,
+  "mode": "phrase-driven",
+  "phrases": [
+    {
+      "n": 1,
+      "start": 0.28,
+      "end": 3.6,
+      "frame": "00-00.png",
+      "tag": null,
+      "spoken_clean": "Every piece of gold on Earth was here before the Earth was."
+    },
+    {
+      "n": 2,
+      "start": 4.649,
+      "end": 6.24,
+      "frame": "00-04.png",
+      "tag": null,
+      "spoken_clean": "Ordinary stars can't make gold."
+    },
+    {
+      "n": 3,
+      "start": 7.01,
+      "end": 9.282,
+      "frame": "00-07.png",
+      "tag": null,
+      "spoken_clean": "Even our Sun isn't powerful enough."
+    },
+    {
+      "n": 4,
+      "start": 10.498,
+      "end": 13.443,
+      "frame": "00-10.png",
+      "tag": null,
+      "spoken_clean": "Scientists believe much of it was created in kilonovas:"
+    },
+    {
+      "n": 5,
+      "start": 14.238,
+      "end": 19.763,
+      "frame": "00-14.png",
+      "tag": null,
+      "spoken_clean": "rare, violent collisions between neutron stars, the collapsed cores of dead stars,"
+    },
+    {
+      "n": 6,
+      "start": 20.31,
+      "end": 22.723,
+      "frame": "00-20.png",
+      "tag": null,
+      "spoken_clean": "so dense a spoonful would outweigh a mountain."
+    },
+    {
+      "n": 7,
+      "start": 23.57,
+      "end": 26.083,
+      "frame": "00-23.png",
+      "tag": null,
+      "spoken_clean": "Those collisions scattered gold across space."
+    },
+    {
+      "n": 8,
+      "start": 26.925,
+      "end": 28.163,
+      "frame": "00-26.png",
+      "tag": null,
+      "spoken_clean": "Billions of years later,"
+    },
+    {
+      "n": 9,
+      "start": 28.531,
+      "end": 33.363,
+      "frame": "00-28.png",
+      "tag": null,
+      "spoken_clean": "some of it ended up in the cloud of dust that formed our solar system, and our planet."
+    },
+    {
+      "n": 10,
+      "start": 34.291,
+      "end": 39.607,
+      "frame": "00-34.png",
+      "tag": null,
+      "spoken_clean": "In 2017, astronomers watched one of these collisions happen for the first time."
+    },
+    {
+      "n": 11,
+      "start": 40.546,
+      "end": 43.847,
+      "frame": "00-40.png",
+      "tag": null,
+      "spoken_clean": "So the gold you wear every day was made by dying stars,"
+    },
+    {
+      "n": 12,
+      "start": 44.583,
+      "end": 46.727,
+      "frame": "00-44.png",
+      "tag": null,
+      "spoken_clean": "long before there was an Earth to find it on."
+    },
+    {
+      "n": 13,
+      "start": 47.66,
+      "end": 51.287,
+      "frame": "00-47.png",
+      "tag": null,
+      "spoken_clean": "We like to think that makes everyday gold a little less ordinary."
+    },
+    {
+      "n": 14,
+      "start": 52.391,
+      "end": 54.727,
+      "frame": "00-52.png",
+      "tag": null,
+      "spoken_clean": "Save this for your next dinner-party fact."
+    }
+  ]
+}

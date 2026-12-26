@@ -1,0 +1,95 @@
+{
+  "video_title": "Minho Went Solo Last. He Was Taking the Long Way Around.",
+  "created": "2026-10-02",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "words": 1834,
+      "billed_chars": 10137,
+      "notes": "Second Minho video; the first was about his relationships with the members, this is about his work. 10 corrections. The big one: the draft calls the Ace/Base/Face/Voice/Chase rhyme series something nobody announced, when the members coordinated it openly and Jonghyun publicly agreed he had 'plagiarised' Taemin. One invented quote cut ('Taemin had opened the door'). One REGRESSION caught: the HYROX line repeats wording the 2026-09-09 fact-check already corrected - it was a doubles win with Hong Beom-seok. Wrong play: it is 'Waiting for Waiting for Godot', not Beckett. 4 additions, chief of them the IOC Olympic Friends appointment. Draft's closing world-tour quote could not be sourced and is not used. See 01-factcheck.md."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 10874,
+      "duration_s": 758.8,
+      "chunks": 3,
+      "asr_similarity": "94.9%",
+      "notes": "Every numeral/spelling difference orthographic. Sign-off dropped by whisper's transcript but proven present by ElevenLabs' own character alignment (ends 758.6s, file is 758.8s) plus a silencedetect pass showing continuous speech with only ordinary pauses right to the end. Three names investigated hard rather than just logged: Jonghyun (x2) proven to be an ASR neighbourhood-collapse artifact via a Song-hyun/Sung-hyun control that failed the identical way regardless of spelling - kept as written, this voice has shipped the name correctly three times before. Jangsari drift traced to single-render stochastic noise, re-probed clean. MBC->NBC traced to ordinary M/N ASR confusion, re-probed clean against a nonsense control. See verify-asr.txt and pronunciations.json."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 76,
+      "notes": "Fixed grid, 10s. Eight audits, all negative-tested live: grid arithmetic, chunk-count match, shared-clause-block byte-identity (3 siblings), no-real-names (word-boundary matched after Ace/Face/Base/Voice caused false positives against required style-block vocabulary - Face and Base removed, since both are unavoidable in the shared clauses and never leak as the album title in context), no-minors, colour clash, RES/NOCAST exclusivity, and a bookend-reconstruction check on the puzzle motif (scenes 1/71 identical gap, scene 75 the completed five-piece set). Cast colours are new to this project rather than inherited - this is a solo biography, not a sequel to either existing Minho-adjacent video, and those two already disagree with each other on his colour anyway."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 76,
+      "expected": 76,
+      "sends": 95,
+      "accounts": {
+        "/u/0/ account-a@example.com": "all 76 frames across one long-running thread plus three fresh-thread restarts, 95 sends, no quota stop"
+      },
+      "threads": 4,
+      "rerolls": [
+        {
+          "frame": 1,
+          "reason": "the puzzle gap (the video's central motif) was missing entirely - four interlocking pieces drawn snugly together with no empty space for a fifth",
+          "outcome": "clean on one resend"
+        },
+        {
+          "frame": 17,
+          "reason": "a visible darker border/vignette around all four edges, violating the full-bleed clause",
+          "outcome": "clean on one resend"
+        },
+        {
+          "frame": 52,
+          "reason": "SVG code returned instead of an image (thread contamination); a fresh thread then returned 'I was not able to generate an image' on the same scene - the scene itself was the problem, not the thread. Rewrote the X-mark-over-a-sheet diagram as a cracked sheet (reusing the already-proven CRACK motif)",
+          "outcome": "fixed by rewriting the scene; clean on first send in the fresh thread"
+        },
+        {
+          "frame": 59,
+          "reason": "returned scene 57's exact composition (a stage platform with a record sleeve) instead of scene 59's two-bar chart - reproduced identically on a same-thread resend, proving thread drift rather than one-off noise",
+          "outcome": "fixed by a fresh thread, clean on first send"
+        },
+        {
+          "frame": 68,
+          "reason": "'I cannot generate or output images, I am a text-based AI' (contamination)",
+          "outcome": "clean on one same-thread resend"
+        },
+        {
+          "frame": 71,
+          "reason": "the closing puzzle bookend (must match frame 1 exactly) came back as a 2x4 grid of eight pieces, twice in the same thread, then as four pieces fully joined with no gap in a fresh thread - three wrong layouts before the fourth attempt matched frame 1's single-row five-position format",
+          "outcome": "fixed on the fourth attempt, in a fresh thread"
+        }
+      ],
+      "known_defects": [
+        {
+          "frame": 43,
+          "defect": "the 'generic group of people' silhouette reads a little more figure-like than intended (bottle/vase-shaped outlines with rounded tops); acceptable - no face, no reserved colour, no real person depicted"
+        }
+      ],
+      "notes": "Every frame read by eye as it was saved. Mechanical audit clean: 76 files, no gaps, no extras, 0 repeated md5, all 1024x572, 54.2MB. The puzzle-piece bookend (frames 1, 71, 75) cost the most rerolls of any single motif in this channel's history - four attempts to get frame 71 to match frame 1's layout - which argues for verifying a bookend's SECOND occurrence by eye even when the generator's text-identity assertion passes, since the assertion only proves the PROMPT matched, not that two independent generations rendered the same image. Frame 59's thread-drift failure (reproducing a DIFFERENT scene's exact composition, not a code-shaped reply) is a new failure mode for docs/fixed-grid-mode.md."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1Nnu6PcuUq2EKWyPZbyUnqHyxk38sls8P",
+      "parent": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC",
+      "files": 87,
+      "verified": "87/87 by name, 0 missing, 0 extra",
+      "ownership_transfer": "sent to drive-owner@example.com; row reads \"Pending owner\", dialog confirmed \"Invitation sent\" (completes only on acceptance)",
+      "account": "/u/1/ account-b@example.com (index discovered this session, not assumed)",
+      "notes": "the Drive owner already held Editor by inheritance; role change via her row, not a new invite."
+    }
+  },
+  "scene_mode": "fixed-grid",
+  "grid_step_s": 10.0,
+  "related": [
+    "minho-four-relationships",
+    "shinee-nobody-needed-it",
+    "shinee-no-slot-to-fill"
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "step": 10.0,
+  "duration_s": 641.05,
+  "count": 64,
+  "windows": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 10.0,
+      "dur": 10.0,
+      "stem": "01_0-00",
+      "text": "Every K-pop trainee signs up for the same basic deal: train until your body forgets what a day off feels like, and maybe, maybe, you"
+    },
+    {
+      "n": 2,
+      "start": 10.0,
+      "end": 20.0,
+      "dur": 10.0,
+      "stem": "02_0-10",
+      "text": "debut. Everyone assumes the losing version of that deal is simple. You don't make it, you go home. Heartbroken, sure. But home. Free."
+    },
+    {
+      "n": 3,
+      "start": 20.0,
+      "end": 30.0,
+      "dur": 10.0,
+      "stem": "03_0-20",
+      "text": "Nobody tells you there's a version where you do make it, and you still walk out owing half a million dollars. Welcome to Kpop All Day,"
+    },
+    {
+      "n": 4,
+      "start": 30.0,
+      "end": 40.0,
+      "dur": 10.0,
+      "stem": "04_0-30",
+      "text": "where we go beyond what happened, to understand why it mattered. A trainee who goes by the pseudonym Minjun signed with an agency at sixteen,"
+    },
+    {
+      "n": 5,
+      "start": 40.0,
+      "end": 50.0,
+      "dur": 10.0,
+      "stem": "05_0-40",
+      "text": "after the CEO told him, more or less, that he'd debut as soon as he joined. It took eight years. He did eventually debut."
+    },
+    {
+      "n": 6,
+      "start": 50.0,
+      "end": 60.0,
+      "dur": 10.0,
+      "stem": "06_0-50",
+      "text": "And when he finally left that company, he wasn't just empty-handed. By his own account, he walked out owing around six hundred million won. At"
+    },
+    {
+      "n": 7,
+      "start": 60.0,
+      "end": 70.0,
+      "dur": 10.0,
+      "stem": "07_1-00",
+      "text": "the time, that was more than five hundred thousand dollars. Sit with that shape for a second, because it's the opposite of what everyone expects. Debuting"
+    },
+    {
+      "n": 8,
+      "start": 70.0,
+      "end": 80.0,
+      "dur": 10.0,
+      "stem": "08_1-10",
+      "text": "was supposed to be the moment the bet paid off. For him, it wasn't the finish line. It was just the thing that happened on the way to the bill. And"
+    },
+    {
+      "n": 9,
+      "start": 80.0,
+      "end": 90.0,
+      "dur": 10.0,
+      "stem": "09_1-20",
+      "text": "here's the part I want you to hold onto for the rest of this video, because we're coming back to it at the end. Minjun says that in eight years as a trainee, he never"
+    },
+    {
+      "n": 10,
+      "start": 90.0,
+      "end": 100.0,
+      "dur": 10.0,
+      "stem": "10_1-30",
+      "text": "once received any training. Not once. Hold onto that. It gets worse before it makes sense. The easy explanation"
+    },
+    {
+      "n": 11,
+      "start": 100.0,
+      "end": 110.0,
+      "dur": 10.0,
+      "stem": "11_1-40",
+      "text": "is the one everyone reaches for first: he gambled on fame, and it didn't pay off. That's just the price of admission, right? You knew the odds going in."
+    },
+    {
+      "n": 12,
+      "start": 110.0,
+      "end": 120.0,
+      "dur": 10.0,
+      "stem": "12_1-50",
+      "text": "Yes, but that explanation assumes every trainee is gambling under the same rules. They're not. What you owe your agency, and when, depends entirely"
+    },
+    {
+      "n": 13,
+      "start": 120.0,
+      "end": 130.0,
+      "dur": 10.0,
+      "stem": "13_2-00",
+      "text": "on what your specific contract says. And a sixteen-year-old signing his first professional contract has roughly the same negotiating leverage as"
+    },
+    {
+      "n": 14,
+      "start": 130.0,
+      "end": 140.0,
+      "dur": 10.0,
+      "stem": "14_2-10",
+      "text": "a golden retriever signing a mortgage. So let's name the thing everybody signs without reading, because it deserves a name. Call it the shared-bet"
+    },
+    {
+      "n": 15,
+      "start": 140.0,
+      "end": 150.0,
+      "dur": 10.0,
+      "stem": "15_2-20",
+      "text": "myth. Agencies love to frame training as a bet you're taking together. They front the coaching, the housing, the styling, the vocal lessons, and"
+    },
+    {
+      "n": 16,
+      "start": 150.0,
+      "end": 160.0,
+      "dur": 10.0,
+      "stem": "16_2-30",
+      "text": "if you debut, everybody wins. Sounds fair. Sounds like a partnership. Except a contract can quietly write that partnership so only one"
+    },
+    {
+      "n": 17,
+      "start": 160.0,
+      "end": 170.0,
+      "dur": 10.0,
+      "stem": "17_2-40",
+      "text": "side is ever actually on the hook. Normally the mechanism is something called recoupment: the company recovers what it spent out of your future earnings."
+    },
+    {
+      "n": 18,
+      "start": 170.0,
+      "end": 180.0,
+      "dur": 10.0,
+      "stem": "18_2-50",
+      "text": "Annoying, but at least there are earnings to recover it from. What Minjun ran into was cruder than that. His contract was handwritten. It"
+    },
+    {
+      "n": 19,
+      "start": 180.0,
+      "end": 190.0,
+      "dur": 10.0,
+      "stem": "19_3-00",
+      "text": "said he'd owe a penalty of six hundred million won if he caused any harm to the team through his own fault. The company then said that figure"
+    },
+    {
+      "n": 20,
+      "start": 190.0,
+      "end": 200.0,
+      "dur": 10.0,
+      "stem": "20_3-10",
+      "text": "covered its investment costs, including those life lessons, and the company's monthly rent. Read that again. He wasn't repaying a hit song, or"
+    },
+    {
+      "n": 21,
+      "start": 200.0,
+      "end": 210.0,
+      "dur": 10.0,
+      "stem": "21_3-20",
+      "text": "a music video budget. He was repaying somebody else's rent. And this is where it stops being abstract, because the debt wasn't the only thing he left"
+    },
+    {
+      "n": 22,
+      "start": 210.0,
+      "end": 220.0,
+      "dur": 10.0,
+      "stem": "22_3-30",
+      "text": "with. He's described a mild depression that got worse, and panic attacks that started, in that environment. He's described being told to lose ten"
+    },
+    {
+      "n": 23,
+      "start": 220.0,
+      "end": 230.0,
+      "dur": 10.0,
+      "stem": "23_3-40",
+      "text": "kilos in a month. He's described having his face traced with a pair of glasses while somebody explained which parts needed fixing. That's not a footnote to the"
+    },
+    {
+      "n": 24,
+      "start": 230.0,
+      "end": 240.0,
+      "dur": 10.0,
+      "stem": "24_3-50",
+      "text": "financial story. For him it is the story. The money is just the part you can put a number on. Here's the system underneath all of it, and it's less"
+    },
+    {
+      "n": 25,
+      "start": 240.0,
+      "end": 250.0,
+      "dur": 10.0,
+      "stem": "25_4-00",
+      "text": "a K-pop thing than a Silicon-Valley-with-worse-lighting thing. An agency signs dozens of trainees knowing full well most of them won't debut."
+    },
+    {
+      "n": 26,
+      "start": 250.0,
+      "end": 260.0,
+      "dur": 10.0,
+      "stem": "26_4-10",
+      "text": "It's the exact logic of a venture capital fund: spread the risk across a lot of long shots, and let the one that becomes BTS or BLACKPINK cover every"
+    },
+    {
+      "n": 27,
+      "start": 260.0,
+      "end": 270.0,
+      "dur": 10.0,
+      "stem": "27_4-20",
+      "text": "loss underneath it. Great model if you're the fund. Considerably less fun if you're the failed startup with a curfew and a dance schedule. So what did"
+    },
+    {
+      "n": 28,
+      "start": 270.0,
+      "end": 280.0,
+      "dur": 10.0,
+      "stem": "28_4-30",
+      "text": "Minjun actually come out with? Eight years he can't get back. A debut that arrived too late to mean what it was supposed to mean. A lawsuit, which the company"
+    },
+    {
+      "n": 29,
+      "start": 280.0,
+      "end": 290.0,
+      "dur": 10.0,
+      "stem": "29_4-40",
+      "text": "filed after he left and posted his account publicly. And a number with eight zeros in it attached to his name before he'd really started."
+    },
+    {
+      "n": 30,
+      "start": 290.0,
+      "end": 300.0,
+      "dur": 10.0,
+      "stem": "30_4-50",
+      "text": "Now, before you write the whole industry off as one giant scam, here's the complication, because it isn't that simple. Multiple accounts from people"
+    },
+    {
+      "n": 31,
+      "start": 300.0,
+      "end": 310.0,
+      "dur": 10.0,
+      "stem": "31_5-00",
+      "text": "inside the system suggest a lot of the bigger agencies treat training costs as a sunk investment rather than a personal debt. Complete your contract,"
+    },
+    {
+      "n": 32,
+      "start": 310.0,
+      "end": 320.0,
+      "dur": 10.0,
+      "stem": "32_5-10",
+      "text": "don't debut, and the bill quietly gets written off. Minjun's situation sits much closer to the small-agency end of that spectrum,"
+    },
+    {
+      "n": 33,
+      "start": 320.0,
+      "end": 330.0,
+      "dur": 10.0,
+      "stem": "33_5-20",
+      "text": "where there's far less oversight, and far more room for a contract to go badly for you specifically. And the system is moving."
+    },
+    {
+      "n": 34,
+      "start": 330.0,
+      "end": 340.0,
+      "dur": 10.0,
+      "stem": "34_5-30",
+      "text": "Slowly, but it's moving, and it's worth noticing who's doing the moving. The seven-year contract cap that fans know as"
+    },
+    {
+      "n": 35,
+      "start": 340.0,
+      "end": 350.0,
+      "dur": 10.0,
+      "stem": "35_5-40",
+      "text": "the seven-year curse exists because three members of TVXQ sued SM Entertainment in two thousand nine over a thirteen-year"
+    },
+    {
+      "n": 36,
+      "start": 350.0,
+      "end": 360.0,
+      "dur": 10.0,
+      "stem": "36_5-50",
+      "text": "contract, and won an injunction. After that, the Fair Trade Commission introduced standard contracts saying a deal shouldn't run"
+    },
+    {
+      "n": 37,
+      "start": 360.0,
+      "end": 370.0,
+      "dur": 10.0,
+      "stem": "37_6-00",
+      "text": "past seven years. But that only ever protected people who had already debuted. It did nothing for the years before that,"
+    },
+    {
+      "n": 38,
+      "start": 370.0,
+      "end": 380.0,
+      "dur": 10.0,
+      "stem": "38_6-10",
+      "text": "which is exactly the gap Minjun spent his teens inside. Then, seventeen years later, a different body went after that"
+    },
+    {
+      "n": 39,
+      "start": 380.0,
+      "end": 390.0,
+      "dur": 10.0,
+      "stem": "39_6-20",
+      "text": "gap. On the first of January, twenty twenty-six, Korea's Ministry of Culture rolled out revised standard contracts aimed specifically"
+    },
+    {
+      "n": 40,
+      "start": 390.0,
+      "end": 400.0,
+      "dur": 10.0,
+      "stem": "40_6-30",
+      "text": "at trainees. Verbal abuse named as prohibited. Payment deadlines after a contract ends given an actual number instead"
+    },
+    {
+      "n": 41,
+      "start": 400.0,
+      "end": 410.0,
+      "dur": 10.0,
+      "stem": "41_6-40",
+      "text": "of a shrug. And a ban on pressuring a trainee to skip school or drop out, plus a required youth protection officer. Read that"
+    },
+    {
+      "n": 42,
+      "start": 410.0,
+      "end": 420.0,
+      "dur": 10.0,
+      "stem": "42_6-50",
+      "text": "list next to Minjun's story and it's almost a point-by-point response. Which tells you his outcome was never a rare freak exception."
+    },
+    {
+      "n": 43,
+      "start": 420.0,
+      "end": 430.0,
+      "dur": 10.0,
+      "stem": "43_7-00",
+      "text": "It was common enough to become a policy problem. Here's the honest caveat, though: these are standard contracts. They're"
+    },
+    {
+      "n": 44,
+      "start": 430.0,
+      "end": 440.0,
+      "dur": 10.0,
+      "stem": "44_7-10",
+      "text": "recommended templates, not binding law. Nobody goes to prison for using a different one. Which is precisely how a handwritten contract"
+    },
+    {
+      "n": 45,
+      "start": 440.0,
+      "end": 450.0,
+      "dur": 10.0,
+      "stem": "45_7-20",
+      "text": "with a six-hundred-million-won penalty clause was possible in the first place. And here's the thing. Most people who don't debut"
+    },
+    {
+      "n": 46,
+      "start": 450.0,
+      "end": 460.0,
+      "dur": 10.0,
+      "stem": "46_7-30",
+      "text": "don't get Minjun's ending. They also don't get a redemption arc. Most of them end up more like a man named Park Hae-wan."
+    },
+    {
+      "n": 47,
+      "start": 460.0,
+      "end": 470.0,
+      "dur": 10.0,
+      "stem": "47_7-40",
+      "text": "He made it onto a debut team at one of Korea's top three agencies, the trainees considered basically ready to go, and trained at least eight"
+    },
+    {
+      "n": 48,
+      "start": 470.0,
+      "end": 480.0,
+      "dur": 10.0,
+      "stem": "48_7-50",
+      "text": "hours a day from fourteen to eighteen. Then he left. Not because it collapsed, but because he worked something out: every"
+    },
+    {
+      "n": 49,
+      "start": 480.0,
+      "end": 490.0,
+      "dur": 10.0,
+      "stem": "49_8-00",
+      "text": "year the industry seems to want a particular type, and talent was only part of what decided who got picked. So he decided to move on"
+    },
+    {
+      "n": 50,
+      "start": 490.0,
+      "end": 500.0,
+      "dur": 10.0,
+      "stem": "50_8-10",
+      "text": "before it got too late. He went to university. Coached other people's trainees for a couple of years. He's a merchandiser at a food company"
+    },
+    {
+      "n": 51,
+      "start": 500.0,
+      "end": 510.0,
+      "dur": 10.0,
+      "stem": "51_8-20",
+      "text": "now. Completely ordinary life. No viral comeback story. And honestly, that's the most common ending in this entire story,"
+    },
+    {
+      "n": 52,
+      "start": 510.0,
+      "end": 520.0,
+      "dur": 10.0,
+      "stem": "52_8-30",
+      "text": "and it's the one nobody makes a video about, because \"he's fine, he works in merchandising\" doesn't exactly trend."
+    },
+    {
+      "n": 53,
+      "start": 520.0,
+      "end": 530.0,
+      "dur": 10.0,
+      "stem": "53_8-40",
+      "text": "Which brings us back to the detail I asked you to hold onto. Minjun says that across eight full years, he never received training."
+    },
+    {
+      "n": 54,
+      "start": 530.0,
+      "end": 540.0,
+      "dur": 10.0,
+      "stem": "54_8-50",
+      "text": "Not once. So what was he being billed for? The president's life lessons. Which were, by Minjun's account, preaching."
+    },
+    {
+      "n": 55,
+      "start": 540.0,
+      "end": 550.0,
+      "dur": 10.0,
+      "stem": "55_9-00",
+      "text": "The man reportedly told them he charged a million won an hour when he lectured at colleges, and he preached up to ten hours a"
+    },
+    {
+      "n": 56,
+      "start": 550.0,
+      "end": 560.0,
+      "dur": 10.0,
+      "stem": "56_9-10",
+      "text": "week, and he charged the trainees that rate to sit there. Do that arithmetic across eight years and you stop wondering where six"
+    },
+    {
+      "n": 57,
+      "start": 560.0,
+      "end": 570.0,
+      "dur": 10.0,
+      "stem": "57_9-20",
+      "text": "hundred million won came from. So the debt wasn't the price of an opportunity. It wasn't even the price of failed coaching. It was the price"
+    },
+    {
+      "n": 58,
+      "start": 570.0,
+      "end": 580.0,
+      "dur": 10.0,
+      "stem": "58_9-30",
+      "text": "of being kept on a roster, just in case, for eight years, by a system with no obligation to ever cash that option in,"
+    },
+    {
+      "n": 59,
+      "start": 580.0,
+      "end": 590.0,
+      "dur": 10.0,
+      "stem": "59_9-40",
+      "text": "and a bill for the privilege of being lectured at. The real reason this story matters isn't that Minjun's debut came late. It's that"
+    },
+    {
+      "n": 60,
+      "start": 590.0,
+      "end": 600.0,
+      "dur": 10.0,
+      "stem": "60_9-50",
+      "text": "nobody sat a sixteen-year-old down and told him there were several completely different ways this could end, and that the version he'd get wasn't"
+    },
+    {
+      "n": 61,
+      "start": 600.0,
+      "end": 610.0,
+      "dur": 10.0,
+      "stem": "61_10-00",
+      "text": "the one he'd been promised. Minjun left with a debt. Park Hae-wan left with an ordinary life. But there's a third ending, and"
+    },
+    {
+      "n": 62,
+      "start": 610.0,
+      "end": 620.0,
+      "dur": 10.0,
+      "stem": "62_10-10",
+      "text": "it's the one the industry loves to point to. A girl joined one of the biggest agencies in K-pop at eleven years old. She trained for"
+    },
+    {
+      "n": 63,
+      "start": 620.0,
+      "end": 630.0,
+      "dur": 10.0,
+      "stem": "63_10-20",
+      "text": "over a decade. And what she kept hearing, in her own words, was, \"You're not good enough. You're not good enough.\" When her contract"
+    },
+    {
+      "n": 64,
+      "start": 630.0,
+      "end": 641.05,
+      "dur": 11.05,
+      "stem": "64_10-30",
+      "text": "ran out, the company let her walk without ever putting her in a group. Years later, she co-wrote the first K-pop song ever to win a Grammy."
+    }
+  ]
+}

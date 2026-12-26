@@ -1,0 +1,85 @@
+{
+  "slug": "min-ownership-gap",
+  "title": "You Can Build the Dream. You Just Can't Own It.",
+  "source_received": "2026-10-25",
+  "created": "2026-10-25",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "scene_mode": "fixed-grid",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "repeat_subject": {
+    "is_repeat": false,
+    "note": "Min Hee-jin, NewJeans, ADOR, Bang Si-hyuk and ILLIT appear in NO shipped script. HYBE appears only incidentally in four. This is the first genuinely new subject in several runs.",
+    "closest_sibling": "projects/exo-cbx-two-verdicts (shipped 2026-10-17)",
+    "adjacency": "Thematic, not factual: that project is also built on contradictory court rulings in a K-pop contract dispute.",
+    "distinction": "exo-cbx-two-verdicts has the SAME THREE PEOPLE win one ruling and lose another; its axis is one party's two verdicts. This has TWO DIFFERENT PARTIES get opposite results in the same war - the creator is paid, the artists stay bound - and its axis is the gap between who builds, who performs and who owns.",
+    "stage3_enforcement": "The sibling's spine was THE TABLE AND THE EMPTY CHAIR, an argument about who turns up to answer. TABLE, CHAIR, AGREEMENT, GAVEL, DOORWAY and CHART are undefined in gen/clauses.py and raise NameError; the audit proves each absent as a constant AND unreferenced in scenes.py. No SM/EXO-CBX material appears anywhere."
+  },
+  "branded_segments": {
+    "intro": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered.",
+    "signoff": "Let me know what you think in the comments. And if you want more stories about the decisions and systems shaping K-pop careers, subscribe to Kpop All Day.",
+    "note": "The draft supplied no sign-off; this is the current channel standard, used by the five most recent projects. Scenes 6 and 72 are the branded windows and are drawn generic with no named cast, which the audit asserts."
+  },
+  "open_question": {
+    "placeholder": "[Optional commentary: what this did to how fans see NewJeans.]",
+    "status": "REMOVED from narration; not rendered; nothing fabricated in its place",
+    "position": "after the Danielle termination beat, before 'Think about how strange that is'",
+    "note": "bts-leaving-safe precedent."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "script_words": 1724,
+      "script_clean_chars": 9753,
+      "paragraphs": 71,
+      "notes": "Almost every claim postdates general knowledge, so everything was verified against reporting rather than recalled. The draft's spine and thesis survive intact and are genuinely good. THE MATERIAL FINDING IS A ONE-SIDEDNESS, NOT AN ERROR: the draft leaves the ILLIT copycat allegation sitting as Min's half of a two-story standoff, and since it was written that thread has moved BOTH ways. A BELIFT LAB director's 100m-won defamation suit against her was dismissed (21 Aug 2026, final) - but expressly on the ground that the plaintiff was not specifically identifiable, with the court declining to rule on whether her remarks were false. Meanwhile a second 2bn-won suit is pending with a ruling due 13 Nov, and on 14 Oct 2026, ELEVEN DAYS before this draft arrived, Min was referred to prosecutors over the same claims. Reporting only the dismissal would hand the viewer a conclusion the court refused to reach, so the script states all three. Also: the 43.1bn Danielle suit figure is right AS FILED but ADOR cut it to ~33.09bn in June 2026 after new counsel rebuilt the claim, so the script gives both and the reduction is the more interesting fact; 'a different court' corrected to a different case, since both rulings came from the Seoul Central District Court; the dollar figure raised from 'roughly 17 million' to 'about eighteen million', which is where the sources actually sit. ONE NEAR-MISS WORTH RECORDING: an aggregator reported HYBE had REJECTED Min's settlement offer, which would have made the draft's 'brief and non-committal' an error. Better-sourced reporting shows no HYBE response at all, so the draft's cautious wording was right and was kept. Two verified additions the draft lacks: the same February ruling also threw out HYBE's own claim and paid two other ADOR executives, and the NewJeans ruling approved indirect compulsory execution of 1bn won per member per violation - the sharpest single illustration of the thesis. The four-way best-case/worst-case block was replaced with the same 'nobody knows' beat attached to the real pending dates."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Opus 5",
+      "duration_s": 715.04,
+      "duration_human": "11:55.0",
+      "billed_characters": 10511,
+      "chunks": 3,
+      "asr_similarity": "93.0%",
+      "notes": "Probed seven new names. Five clean as written: Min Hee-jin, Bang Si-hyuk ('Pangshihuk', the correct Korean reading), ADOR ('adore'), NJZ (letters), Ooak ('oak'). f(x) needed no probe - it shipped in ejae-the-fit-test and is documented as reading 'fx'. TWO RESPELLINGS. ILLIT -> Eyelit, settled by MINIMAL PAIR: bare 'Illit' round-tripped as 'illet' (short i, wrong) while 'Eyelit' round-tripped as 'islet', a real word pronounced EYE-let, which is the onset the group's name actually has. That took three probe rounds because the second round was contaminated - an earlier option had been spelled out letter by letter, whisper dropped into spelling mode, and transcribed ALL candidates as letters; re-probing with the respelling FIRST fixed it. Hyein -> Hyeh-in is a JUDGEMENT CALL and is recorded as one: the bare spelling demonstrably collapses to one syllable ('hain') on a clean probe, but ASR could not discriminate between the respellings, and it mangled the control 'Haerin' into 'heading' in the same round, so the probe was measuring the carrier rather than the name. Chosen from Korean phonology. Haerin was left as written because its probe failed and there was no evidence to act on. The full render then decoded Hyein back as 'hyein', which is the best available evidence the judgement call landed."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Opus 5",
+      "scene_count": 72,
+      "scene_mode": "fixed-grid",
+      "step_s": 10,
+      "notes": "Device is THE TOKEN AND THE STACK: the group is a blank lozenge nobody can hold, the money is three gold discs that can be held, and the asymmetry IS the thesis. 18 token frames, 20 money frames. The audit enforces it rather than trusting the prose: the untouched invariant must travel with every token and appear nowhere else; the authored text is grepped for any figure holding the lozenge, keyed on the OBJECT rather than on verbs and reading only the text before the invariant, since the invariant uses those words in order to forbid them; and at least two frames must show hands closed around the money while the untouchable token sits in the same image, so the contrast is drawn and not merely asserted. NEW CAST, no palette inherited, none owed. RES() AND NOCAST() WERE DELIBERATELY NOT INHERITED, and the audit caught why: the sibling's versions are parameterised in places and hardcoded in others, naming FOREST GREEN as a second company colour. Inheriting them byte-for-byte is exactly how shinee-home-base ended up reserving 'scarlet red' while its cast wore 'coral red'. They are rewritten here as genuine functions of this cast, and the audit asserts they name all six colours in use, none of six other projects' stale ones, and do NOT claim each reserved colour appears once - false here, since four figures wear MUTED TEAL. Three guards were corrected after firing on themselves or on innocent prose: a hold-verb grep that fired on 'sleeve lifted' (the reaching gesture the device requires), a proximity grep that called 'pointing from the lozenge toward the discs' a conflation, and a damage scan that fired on 'the row is broken into two clusters' - the last was fixed by rewording the scene rather than weakening the guard. ALL 17 AUDITS NEGATIVE-TESTED LIVE. The harness must clear gen/__pycache__ between runs; a stale .pyc made a restored file look broken."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Opus 5",
+      "frame_count": 72,
+      "account": "account-a@example.com (/u/0/), no quota stop",
+      "dimensions": "1024x572, uniform across all 72 frames",
+      "rerolls": 1,
+      "regenerated_for_mis_assignment": 8,
+      "notes": "THE IMPORTANT FINDING THIS RUN: Gemini's turn-scoped download saved EIGHT frames holding an EARLIER scene's image, and it happened in batches that reported no failures at all. Scene 24 came back as scene 20's two sheets of paper; scene 55 came back as scene 51's row of figures. Position in the download order proves nothing and a contact sheet does not catch it, because every frame looks like a valid frame - just the wrong one. ROOT CAUSE: the driver took page.locator('model-response').last(), which can resolve to an earlier turn while the new one is still rendering. Fixed by indexing the NEW turn explicitly, .nth(before), where before is the turn count captured prior to sending. A second, separate bug was fixed first: one stalled send left the composer wedged and every later send in that batch died on 'Send message' never appearing, which read as six broken scenes when it was really one - the driver now starts a fresh thread after any failure, and checks for quota language before continuing. HOW THE MIS-ASSIGNMENT WAS CAUGHT, since nothing else would have: bin/check_frames.py was written this run. It reads each scene's prompt for which reserved colours it REQUIRES and which cast colours it forbids, then tests the saved PNG for each. A required colour absent, or a cast colour present that the scene never named, means the frame belongs to a different scene. It flagged 8 frames, all 8 confirmed wrong on inspection, all 8 regenerated clean. The predicates needed one retune first: MUTED GOLD and WARM OCHRE are close enough to be confused, and separating them on r-g dropped 23 raw flags to 11 real ones - a reminder that a failing check is as likely to be wrong as the thing it checks. One true render defect was also found and rerolled: scene 72 came back with five faded duplicate heads floating above the row, fixed with a targeted clause. Mechanical checks all pass: filenames matched entry-for-entry against 03-chunks.json, uniform 1024x572, no duplicate md5 across the set, and all three contact sheets read end to end."
+    },
+    "5_drive": {
+      "done": true,
+      "model": "Opus 5",
+      "account": "account-b@example.com (u/1, index re-discovered this session, never assumed)",
+      "folder_name": "You Can Build the Dream. You Just Cant Own It",
+      "folder_id": "18wnhgruuIqFK8_DZYtNMjiA-J9zqhZTj",
+      "parent_folder": "Kpop All Day images (1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC)",
+      "file_count": 83,
+      "file_breakdown": "72 frames + 11 project files, including 02-narration.mp3 (11 MB)",
+      "upload_list_source": "bin/upload_list.py walking the project directory, per the standing rule",
+      "verification": "Drive's own row list harvested BY FILE ID using the tall-viewport method recorded yesterday, and diffed against a FRESH os.walk rather than against the upload list that built it: 83 drive / 83 local, MISSING none, EXTRA none, no duplicate names, mp3 confirmed present. No scrolling was attempted; yesterday's run established that scrolling a virtualized Drive list returns a stale partial window that reads as a confident report of missing files.",
+      "ownership_transfer_to": "drive-owner@example.com",
+      "ownership_status": "Pending owner",
+      "ownership_method": "Two stages per the standing rule: shared as Editor first ('Access updated'), then the dialog REOPENED, her role menu opened, 'Transfer ownership' chosen and exactly 'Send Invitation' clicked. Every click inside the drivesharing iframe was a real page.mouse.click() at frame coordinates offset by the iframe element's box, and the coordinates were re-read each time rather than carried over, since the dialog's layout shifts between states.",
+      "ownership_verification": "'Pending owner' re-read after a FULL fresh load - navigated away to my-drive, back to the parent, reselected the folder, reopened Share. It survived.",
+      "note": "The folder name drops the apostrophe from \"Can't\" because Drive folder names and downstream tooling handle it inconsistently; the video title in this manifest keeps it."
+    }
+  }
+}

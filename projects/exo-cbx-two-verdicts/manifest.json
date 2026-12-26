@@ -1,0 +1,101 @@
+{
+  "slug": "exo-cbx-two-verdicts",
+  "title": "EXO-CBX vs. SM: How a Contract Dispute Put EXO's Future at Risk",
+  "source_received": "2026-10-17",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "scene_mode": "fixed-grid",
+  "scene_mode_note": "The editor did not specify a mode this time. docs/fixed-grid-mode.md still calls cut-point the default, but every Kpop All Day project since 2026-10-05 has been fixed-grid at 10s, including both EXO siblings, so the grid was taken as the house standard. The doc is the thing that is now stale.",
+  "repeat_subject": {
+    "is_repeat": true,
+    "pass_number": 3,
+    "siblings": [
+      "prompts/05-exo-cbx.md (The Paperwork Wall, 91 frames, 11:48, generated 2026-08-22, frames in images-exo/)",
+      "projects/exo-blueprint-problem (Why EXO Never Fully Became the Group People Expected, 82 frames, shipped 2026-10-12)"
+    ],
+    "sibling_not_in_projects": "Pass 1 predates the projects/ layout. A repeat check that greps projects/ alone misses it. This is the second time that trap has been live on an EXO draft.",
+    "distinction": "Pass 1 asks whether they could ever have proven their claim and answers with the machinery of disclosure. Pass 2 asks why the designed group never arrived and answers across fourteen years. This asks why two near-identical contract fights ended in opposite verdicts eleven months apart, and answers that the difference was evidentiary and procedural rather than moral - who held the paperwork, and who turned up.",
+    "only_possible_now": "The whole spine rests on events after both siblings: the suit filed 7 September 2026, the injunction granted 15 September 2026, and the first criminal hearing on 13 October 2026.",
+    "owner_decision_needed": "Whether a third EXO video should ship five days after the second. Same compression as shinee-two-addresses -> taemin-left-without-leaving two days apart. Pipeline proceeded per the run-unattended rule; this is a programming call."
+  },
+  "branded_segments": {
+    "intro": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered.",
+    "signoff": "Let me know what you think in the comments. And subscribe to Kpop All Day for more stories examining the business decisions, contracts, and conflicts that shape the K-pop industry.",
+    "note": "Fixed-grid mode gives the intro window (scene 6) and the sign-off window (scene 67) frames anyway, per docs/fixed-grid-mode.md. Scene 6 is a generic question mark; scene 67 is the closing half of the bookend."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "source_words": 2717,
+      "script_words": 1533,
+      "script_clean_chars": 8193,
+      "paragraphs": 74,
+      "corrections": 7,
+      "research": "Live web search. The central event postdates the model's training data and could not be verified from memory.",
+      "notes": "Two corrections are load-bearing. (1) The draft presents the SM case as unresolved - 'ongoing legal proceedings', 'competing positions', 'we should not treat an unresolved legal dispute as if every allegation has already been proven'. It is not unresolved: in October 2025 the court ordered SM to produce only materials tied to the new contract and dismissed the rest including the ledger inspection, higher courts left that standing, and the Fair Trade Commission and Ministry of Culture complaints were dismissed without charges. THIS IS THE THIRD TIME THIS ERROR HAS COME THROUGH THE PIPELINE and the second in five days - exo-blueprint-problem's draft said 'the courts are still working through that' and was corrected on 2026-10-12. It is a property of the source material, not a one-off. (2) The draft says Baekhyun established INB100 and then, with no bridge, that in 2026 the trio were in dispute with INB100 - which reads as three men falling out with their own label. In May 2024 INB100 was folded into One Hundred Label, founded by Cha Ga-won, who became largest shareholder. Without that the draft's own 'uncomfortable irony' does not parse. Also corrected: the draft's both-sides framing misapplied to the second dispute, where the respondent appointed no counsel, filed nothing and did not appear; the unsupported claim that the main lawsuit begins in November 2026 (no date had been set - November 3 is the next hearing in the separate criminal case); date precision on the second dispute (April 2026 notice, 7 September filing, 15 September injunction); 'unpaid signing fees' narrowed to the unpaid settlement payments reporting actually centres on; and the draft never naming the outcome it builds to - the December 2025 fan events and the 19 January 2026 eighth album both went ahead with six members. The criminal matter is handled under explicit rules recorded in 01-factcheck.md: allegation and denial in the same sentence, labelled separate from the contract case, an explicit line that an indictment is not a verdict, and used for exactly one inference."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Opus 5",
+      "duration_s": 671.0,
+      "duration_human": "11:11",
+      "billed_characters": 9671,
+      "chunks": 3,
+      "asr_similarity_raw": "98.08%",
+      "asr_similarity_adjusted": "99.31%",
+      "notes": "Two new names probed before rendering. INB100 REQUIRED a respelling: the transcript snapped all four candidates to the same token, so the probe was settled by duration against a fully spelled control - 'I N B one hundred' matched the control to within 0.20s while the plain spelling ran about 0.57s short per occurrence, i.e. compressing rather than spelling. Cha Ga-won kept as written: all four candidates clustered within 0.27s per occurrence with nothing standing apart, and the glossary already carries five hyphenated Korean personal names confirmed on that basis. No tail hallucination this time, which both prior EXO renders had. Three hazards removed in-script rather than by glossary entries: no regulator initialisms, no EXO'verse, percentages as words."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Opus 5",
+      "scene_count": 67,
+      "scene_mode": "fixed-grid",
+      "step_s": 10,
+      "table_scenes": 10,
+      "cast": {
+        "the three members": "DEEP PLUM (a ROLE colour, not a person colour - see below)",
+        "the first company": "CHARCOAL GRAPHITE GREY",
+        "the second company": "FOREST GREEN"
+      },
+      "notes": "Central object is THE TABLE - two hearings, one with both sides present and one with an empty chair and nothing opposite, taken from the script's own words. Scene 52 puts both tables in one frame. DEEP PLUM is a deliberate extension of the one-colour-one-figure convention: this script names the three members once, together, and treats them as a unit in every beat after, so the colour marks the trio rather than a person. The two companies never share a colour and the audit asserts it, because a viewer who cannot tell them apart cannot follow the video. FIG and SPARSE asserted byte-identical against three Style 3 siblings; eight objects (BUILDING, GAVEL, CONTRACT, CHART, RECORD, STAGE, ENVELOPE, DOORWAY) asserted byte-identical against exo-blueprint-problem. FREE deliberately not inherited - pale honey off, pale stone on, because this cast reserves green and plum instead of teal and rose.",
+      "banned_motif_enforcement": "01-factcheck.md forbids reusing Pass 1's grey brick wall, long scroll, balance scale and locked box, and Pass 2's twelve-slot blueprint sheet and two-way map. exo-blueprint-problem recorded the SAME ban in its own manifest and then used a balance scale in two scenes, which nobody caught until stage 4. Here the banned constants are NOT DEFINED IN clauses.py AT ALL, so a scene reaching for one raises NameError at build time, and the audit additionally greps scenes.py for their names. The rule is enforced by the interpreter rather than by intention.",
+      "safety_prophylaxis": "docs/fixed-grid-mode.md records two runs lost to safety refusals on an isolated torn sheet and then on an isolated INTACT one. Every sheet in this doc is whole, every sheet shares its frame with another object, and the audit greps the whole doc for tear/crack vocabulary.",
+      "audit": "AUDIT PASSED: 67 scenes, 6 shared-clause comparisons, 8 inherited objects, the table in 10 scenes, 35 banned terms scanned. Also asserted: backgrounds picked rather than typed so no object matches its own ground and no two consecutive frames share one, and scene 1 and scene 67 proved to be the same composition (the bookend a grid will not produce unless written as one)."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Gemini (gemini.google.com, browser automation)",
+      "frame_count": 67,
+      "dimensions": "1024x572",
+      "accounts": [
+        "account-a@example.com (/u/0) - scenes 1-48, then hit the daily image cap",
+        "account-b@example.com (/u/1) - scenes 49-67 plus the scene 67 re-roll"
+      ],
+      "notes": "67 Style 3 prompts built with --style=3 passed explicitly and verified before generating: zero Style 2 markers, ARMS ARE SLEEVED and the full-colour palette clause present in all 67. Prompts were served over a local HTTP server and fetched inside the Playwright script with page.request.get, so the ~10k-character prompts never entered the agent transcript. End-of-stage audit: 67 frames, no gaps, uniform 1024x572, 67 distinct MD5s, and zero hash matches against every other project's images. Visual checks on 1, 47, 52, 59 and 67 confirmed the two-company colour grammar (charcoal vs forest green buildings), the plum trio, the empty-chair device and the bookend.",
+      "blocking_defect_found_and_fixed": "THE INHERITED CONTRACT OBJECT COULD NOT BE GENERATED. Scene 2 failed six times across two threads with escalating refusal language. Diagnosis by correlation then by control: all four early failures (2, 7, 9, 10) contained exo-blueprint-problem's CONTRACT clause - a sheet of paper carrying ruled lines standing in for text and a squiggle standing in for a signature - and all seven early successes did not; a control send of a known-good scene in the same FRESH thread succeeded immediately after a CONTRACT scene failed in it, ruling out the account and the thread. Twenty scenes, 30% of the video, used that object and not one had ever succeeded. Per docs/fixed-grid-mode.md the remedy for that class is to change the visual idea rather than reword it, so CONTRACT was replaced by AGREEMENT, a plain blank card modelled on taemin-left-without-leaving's CREDIT, which had rendered without trouble. Scenes 2, 7 and 9 then succeeded first time, and the remaining 56 frames ran at an 8-for-8 rate. CONTRACT is still defined and still asserted byte-identical against the sibling, and the audit now additionally asserts it is used in NO scene so it cannot drift back.",
+      "contamination_incident": "FIVE TAEMIN FRAMES WERE BRIEFLY SAVED INTO THIS SET AND WERE CAUGHT BY HASH. The run saved downloads to deterministic paths named Gemini-Generated-Image-<scene>.jpeg - the same scheme taemin-left-without-leaving used - and that project's leftover files were still sitting in .playwright-mcp. A batch drain globbed them and wrote Taemin's frames 65, 66, 68, 69 and 70 into this project as scenes 10, 20, 30, 40 and 50. Detected by MD5-diffing the whole set against every other project's images, which is now a standing end-of-stage check rather than an incident response. The five were deleted and regenerated, all stale numeric sources were purged, and the download prefix was changed to cbx- so the collision cannot recur.",
+      "other_mechanical_fixes": "Two download defects, both costing frames before they were understood. (1) Clicking the last download button the instant the button count rises races the UI and re-downloads the PREVIOUS frame - it produced a byte-identical copy of frame 6 under frame 8's name, which save_frame_from.py's md5 guard refused. Fixed with a 4s settle and an explicit button index. (2) A download event can time out and still land, so the event is no longer trusted as proof; every frame is reconciled from disk afterwards. A per-scene try/catch was added so one failure no longer aborts a whole batch, which is how the first batch lost its results.",
+      "quota": "The /u/0 account stopped at 48 frames with 'I can't create more images for you today', consistent with docs/fixed-grid-mode.md's warning that the ceiling is neither documented nor stable. Switched to /u/1, which completed the remaining 19 plus a re-roll without trouble.",
+      "reroll": "Scene 67, the closing half of the bookend, was re-rolled once. The first render gave the three figures terracotta, teal and GREEN trousers - green being the second company's reserved colour, so it was a reserved-colour violation on a figure rather than cosmetic drift. docs/fixed-grid-mode.md says to read a bookend's second occurrence by eye every time, which is exactly what caught it. The re-roll came back with cream and taupe trousers and matches frame 1."
+    },
+    "5_drive": {
+      "done": true,
+      "model": "Opus 5",
+      "account": "account-b@example.com (/u/1)",
+      "folder_name": "EXO-CBX vs. SM - How a Contract Dispute Put EXO's Future at Risk",
+      "folder_id": "1NYwGhlJGM4SWDdT-i2PXamoOshfZiLLD",
+      "parent_folder": "Kpop All Day images (1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC)",
+      "file_count": 79,
+      "file_breakdown": "67 frames + 12 project files, including 02-narration.mp3",
+      "upload_list_source": "bin/upload_list.py walking the project directory, per the standing rule - never hand-built",
+      "verification": "The '79 uploads complete' toast was treated as a hint, not proof. Verified by reloading the folder fresh and harvesting the row names off the grid itself (tr[data-id], paged through the virtualised list until the set stopped growing), then diffing that against a SECOND, independent run of bin/upload_list.py: 79 drive / 79 local, 0 missing, 0 extra, and 02-narration.mp3 confirmed present by name.",
+      "ownership_transfer": "drive-owner@example.com, inherited as Editor from the parent. Role dropdown -> Transfer ownership -> Send Invitation, all in one browser call because the menus dismiss between tool calls.",
+      "first_attempt_failed_silently": "The first transfer attempt reported success and had not worked. The confirmation step needs the button labelled exactly 'Send Invitation'; a looser matcher picked up a different button, the script returned 'sent', and the dialog still read 'Editor' with no 'Pending owner'. Caught only because the post-action dialog text was read rather than the script's own return value. Second attempt matched the exact label and the row changed to 'Pending owner'.",
+      "ownership_confirmation": "Confirmed independently, per the standing rule that the transfer dialog lies. Escape, fresh navigation to my-drive and back to the parent folder, Share re-opened from the row's More actions menu, and the Drive owner's row read again from the drivesharing iframe on that fresh load: 'Editor / Pending owner'.",
+      "note": "The parent folder already contains a separate 'EXO-CBX vs SM' folder (1jlvCbk0b_1_Ia9jrPT7WDtLexh9gekX7) from the August Paperwork Wall video. Different name, no collision, but worth knowing there are now two EXO-CBX folders side by side."
+    }
+  }
+}

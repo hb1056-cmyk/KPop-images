@@ -1,0 +1,79 @@
+{
+  "count": 9,
+  "runtime_s": 29.69,
+  "mode": "phrase-driven",
+  "phrases": [
+    {
+      "n": 1,
+      "start": 0.197,
+      "end": 5.28,
+      "frame": "00-00.png",
+      "tag": null,
+      "spoken_clean": "Long before gold was called \"investment jewelry,\" it was simply how Filipinos dressed."
+    },
+    {
+      "n": 2,
+      "start": 5.983,
+      "end": 9.844,
+      "frame": "00-05.png",
+      "tag": null,
+      "spoken_clean": "When Magellan's expedition reached the Philippines in 1521,"
+    },
+    {
+      "n": 3,
+      "start": 10.284,
+      "end": 13.844,
+      "frame": "00-10.png",
+      "tag": null,
+      "spoken_clean": "his chronicler Antonio Pigafetta wrote about a local king"
+    },
+    {
+      "n": 4,
+      "start": 14.3,
+      "end": 17.364,
+      "frame": "00-14.png",
+      "tag": null,
+      "spoken_clean": "who wore large gold earrings and had gold-dotted teeth."
+    },
+    {
+      "n": 5,
+      "start": 18.212,
+      "end": 20.324,
+      "frame": "00-18.png",
+      "tag": null,
+      "spoken_clean": "Gold wasn't saved for special occasions here."
+    },
+    {
+      "n": 6,
+      "start": 20.953,
+      "end": 22.164,
+      "frame": "00-20.png",
+      "tag": null,
+      "spoken_clean": "It was worn every day."
+    },
+    {
+      "n": 7,
+      "start": 22.955,
+      "end": 24.404,
+      "frame": "00-22.png",
+      "tag": null,
+      "spoken_clean": "We didn't start wearing gold."
+    },
+    {
+      "n": 8,
+      "start": 24.859,
+      "end": 25.846,
+      "frame": "00-24.png",
+      "tag": null,
+      "spoken_clean": "We came back to it."
+    },
+    {
+      "n": 9,
+      "start": 26.772,
+      "end": 29.526,
+      "frame": "00-26.png",
+      "tag": null,
+      "spoken_clean": "Follow for more stories about gold, told properly."
+    }
+  ]
+}

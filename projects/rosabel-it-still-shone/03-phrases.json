@@ -1,0 +1,95 @@
+{
+  "count": 11,
+  "runtime_s": 38.27,
+  "mode": "phrase-driven",
+  "phrases": [
+    {
+      "n": 1,
+      "start": 0.14,
+      "end": 3.76,
+      "frame": "00-00.png",
+      "tag": null,
+      "spoken_clean": "Tutankhamun was an Egyptian pharaoh who became king as a boy"
+    },
+    {
+      "n": 2,
+      "start": 3.86,
+      "end": 5.76,
+      "frame": "00-03.png",
+      "tag": null,
+      "spoken_clean": "and died at around nineteen."
+    },
+    {
+      "n": 3,
+      "start": 6.342,
+      "end": 9.046,
+      "frame": "00-06.png",
+      "tag": null,
+      "spoken_clean": "When he was buried in 1323 BC,"
+    },
+    {
+      "n": 4,
+      "start": 9.346,
+      "end": 13.206,
+      "frame": "00-09.png",
+      "tag": null,
+      "spoken_clean": "his face was covered with a mask made of over ten kilos of gold."
+    },
+    {
+      "n": 5,
+      "start": 14.146,
+      "end": 16.966,
+      "frame": "00-14.png",
+      "tag": null,
+      "spoken_clean": "His tomb was rediscovered in 1922,"
+    },
+    {
+      "n": 6,
+      "start": 17.591,
+      "end": 22.566,
+      "frame": "00-17.png",
+      "tag": null,
+      "spoken_clean": "and when the mask was uncovered in 1925, more than three thousand years later,"
+    },
+    {
+      "n": 7,
+      "start": 22.924,
+      "end": 23.857,
+      "frame": "00-22.png",
+      "tag": null,
+      "spoken_clean": "it still shone."
+    },
+    {
+      "n": 8,
+      "start": 24.873,
+      "end": 26.659,
+      "frame": "00-24.png",
+      "tag": null,
+      "spoken_clean": "Gold doesn't rust or flake."
+    },
+    {
+      "n": 9,
+      "start": 27.588,
+      "end": 30.18,
+      "frame": "00-27.png",
+      "tag": null,
+      "spoken_clean": "That isn't a brand promise; it's chemistry."
+    },
+    {
+      "n": 10,
+      "start": 31.201,
+      "end": 33.868,
+      "frame": "00-31.png",
+      "tag": null,
+      "spoken_clean": "It's the reason we only work in solid gold."
+    },
+    {
+      "n": 11,
+      "start": 35.137,
+      "end": 38.108,
+      "frame": "00-35.png",
+      "tag": null,
+      "spoken_clean": "Follow for more stories about gold, told properly."
+    }
+  ]
+}

@@ -1,0 +1,714 @@
+{
+  "count": 59,
+  "runtime_s": 542.34,
+  "mode": "phrase-driven",
+  "branded": [
+    11,
+    58
+  ],
+  "frames": 57,
+  "phrases": [
+    {
+      "n": 1,
+      "start": 0.48,
+      "end": 2.56,
+      "frame": "00-00.png",
+      "tag": null,
+      "spoken_clean": "Twenty-one years."
+    },
+    {
+      "n": 2,
+      "start": 3.408,
+      "end": 16.08,
+      "frame": "00-03.png",
+      "tag": null,
+      "spoken_clean": "That's how long Super Junior has been a group. They debuted in November two thousand five, before YouTube was a household name, back when people still bought music on flip phones."
+    },
+    {
+      "n": 3,
+      "start": 16.853,
+      "end": 28.96,
+      "frame": "00-16.png",
+      "tag": null,
+      "spoken_clean": "In that time, they've lost members, changed lineups and watched their agency split up their contracts. By K-pop's usual rules, they should have ended a long time ago."
+    },
+    {
+      "n": 4,
+      "start": 30.118,
+      "end": 38.56,
+      "frame": "00-30.png",
+      "tag": null,
+      "spoken_clean": "Instead, in two thousand twenty five, they released a new album and sold out three nights in Seoul for their twentieth anniversary."
+    },
+    {
+      "n": 5,
+      "start": 39.64,
+      "end": 44.0,
+      "frame": "00-39.png",
+      "tag": null,
+      "spoken_clean": "So why did Super Junior simply refuse to end?"
+    },
+    {
+      "n": 6,
+      "start": 45.088,
+      "end": 58.4,
+      "frame": "00-45.png",
+      "tag": null,
+      "spoken_clean": "Here's the short answer. Music was never their only stage. From the very beginning, the members built careers on their own, on TV, on the radio and in smaller groups."
+    },
+    {
+      "n": 7,
+      "start": 58.773,
+      "end": 72.88,
+      "frame": "00-58.png",
+      "tag": null,
+      "spoken_clean": "So when a member left, or the music slowed down, or the contracts changed, the group never collapsed. Super Junior was never carrying everyone. Everyone was carrying Super Junior."
+    },
+    {
+      "n": 8,
+      "start": 73.706,
+      "end": 75.446,
+      "frame": "01-13.png",
+      "tag": null,
+      "spoken_clean": "But here's the strange part."
+    },
+    {
+      "n": 9,
+      "start": 76.074,
+      "end": 81.046,
+      "frame": "01-16.png",
+      "tag": null,
+      "spoken_clean": "The thing that kept Super Junior alive was originally designed to end it."
+    },
+    {
+      "n": 10,
+      "start": 82.273,
+      "end": 94.806,
+      "frame": "01-22.png",
+      "tag": null,
+      "spoken_clean": "SM Entertainment never planned for this group to last twenty years. In fact, it wasn't even meant to make it to two. And the company already had a list of members it planned to replace."
+    },
+    {
+      "n": 11,
+      "start": 95.426,
+      "end": 101.846,
+      "frame": "01-35.png",
+      "tag": null,
+      "spoken_clean": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered."
+    },
+    {
+      "n": 12,
+      "start": 102.776,
+      "end": 112.728,
+      "frame": "01-42.png",
+      "tag": null,
+      "spoken_clean": "Most people explain Super Junior's long life the easy way. The fans are loyal. The members are close. \"Sorry, Sorry\" was a massive hit."
+    },
+    {
+      "n": 13,
+      "start": 113.714,
+      "end": 122.254,
+      "frame": "01-53.png",
+      "tag": null,
+      "spoken_clean": "All of that is true. But plenty of groups had loyal fans, close members and a giant hit, and they still ended."
+    },
+    {
+      "n": 14,
+      "start": 123.334,
+      "end": 133.134,
+      "frame": "02-03.png",
+      "tag": null,
+      "spoken_clean": "So why didn't Super Junior? To answer that, you need to know how the group started. Because it started in a really unusual way."
+    },
+    {
+      "n": 15,
+      "start": 134.227,
+      "end": 144.494,
+      "frame": "02-14.png",
+      "tag": null,
+      "spoken_clean": "In two thousand five, SM announced a brand-new kind of boy group. It would have twelve members. But it wasn't meant to stay the same twelve."
+    },
+    {
+      "n": 16,
+      "start": 145.334,
+      "end": 156.894,
+      "frame": "02-25.png",
+      "tag": null,
+      "spoken_clean": "Every year, some members would \"graduate\" and leave. New, younger members would take their place. The group would keep going forever. The people in it wouldn't."
+    },
+    {
+      "n": 17,
+      "start": 157.95,
+      "end": 169.854,
+      "frame": "02-37.png",
+      "tag": null,
+      "spoken_clean": "That's why their name had a year in it. They debuted as Super Junior oh-five. The next version was going to be Super Junior oh-six, with different faces."
+    },
+    {
+      "n": 18,
+      "start": 170.474,
+      "end": 183.854,
+      "frame": "02-50.png",
+      "tag": null,
+      "spoken_clean": "And this wasn't just an idea on paper. Within months of their debut, SM started picking members for Super Junior oh-six. The company even had a list of who would be the first to go."
+    },
+    {
+      "n": 19,
+      "start": 185.064,
+      "end": 194.974,
+      "frame": "03-05.png",
+      "tag": null,
+      "spoken_clean": "Imagine being one of those twelve. You finally debut after years of training, and from day one, you know your spot has an expiration date."
+    },
+    {
+      "n": 20,
+      "start": 196.121,
+      "end": 197.374,
+      "frame": "03-16.png",
+      "tag": null,
+      "spoken_clean": "So what saved them?"
+    },
+    {
+      "n": 21,
+      "start": 197.519,
+      "end": 209.054,
+      "frame": "03-17.png",
+      "tag": null,
+      "spoken_clean": "The fans. By two thousand six, people had fallen for the original members and pushed back hard against replacing any of them. So SM changed course."
+    },
+    {
+      "n": 22,
+      "start": 209.234,
+      "end": 220.654,
+      "frame": "03-29.png",
+      "tag": null,
+      "spoken_clean": "Instead of swapping anyone out, it added one new member, Kyuhyun. His first song with the group gave Super Junior its first-ever music show win."
+    },
+    {
+      "n": 23,
+      "start": 221.771,
+      "end": 233.374,
+      "frame": "03-41.png",
+      "tag": null,
+      "spoken_clean": "After that, the replacement plan was quietly dropped. The \"oh-five\" disappeared from the name. They were simply Super Junior, thirteen members, for good."
+    },
+    {
+      "n": 24,
+      "start": 234.231,
+      "end": 240.741,
+      "frame": "03-54.png",
+      "tag": null,
+      "spoken_clean": "But here's what most people miss. The plan disappeared. Its effect on the group never did."
+    },
+    {
+      "n": 25,
+      "start": 241.531,
+      "end": 251.781,
+      "frame": "04-01.png",
+      "tag": null,
+      "spoken_clean": "A group built for members to come and go needs people who can do something after they leave. So SM had picked entertainers, not just singers."
+    },
+    {
+      "n": 26,
+      "start": 252.208,
+      "end": 260.501,
+      "frame": "04-12.png",
+      "tag": null,
+      "spoken_clean": "Heechul and Kibum were already acting before debut. Most of the others had been on TV in some way too."
+    },
+    {
+      "n": 27,
+      "start": 261.277,
+      "end": 264.181,
+      "frame": "04-21.png",
+      "tag": null,
+      "spoken_clean": "And that turned out to be Super Junior's secret."
+    },
+    {
+      "n": 28,
+      "start": 264.888,
+      "end": 275.381,
+      "frame": "04-24.png",
+      "tag": null,
+      "spoken_clean": "In a group that big, there's never enough to go around. Every song gets split thirteen ways. So does the camera time. So does the money."
+    },
+    {
+      "n": 29,
+      "start": 276.154,
+      "end": 280.101,
+      "frame": "04-36.png",
+      "tag": null,
+      "spoken_clean": "Their answer was to send members out to shine somewhere else."
+    },
+    {
+      "n": 30,
+      "start": 280.891,
+      "end": 288.821,
+      "frame": "04-40.png",
+      "tag": null,
+      "spoken_clean": "Leeteuk and Eunhyuk hosted their own radio show. Members became regular faces on TV variety shows."
+    },
+    {
+      "n": 31,
+      "start": 289.029,
+      "end": 296.901,
+      "frame": "04-49.png",
+      "tag": null,
+      "spoken_clean": "Some of them sang in smaller sub-groups. Super Junior even had a trot group and a Chinese-language unit."
+    },
+    {
+      "n": 32,
+      "start": 297.763,
+      "end": 301.301,
+      "frame": "04-57.png",
+      "tag": null,
+      "spoken_clean": "Heechul became one of the funniest people on Korean TV."
+    },
+    {
+      "n": 33,
+      "start": 301.541,
+      "end": 314.421,
+      "frame": "05-01.png",
+      "tag": null,
+      "spoken_clean": "Years later, he said he made more money from the variety show Knowing Bros than he ever did from music, because on TV, he wasn't splitting his pay thirteen ways."
+    },
+    {
+      "n": 34,
+      "start": 315.342,
+      "end": 327.866,
+      "frame": "05-15.png",
+      "tag": null,
+      "spoken_clean": "Think about what that means. The group wasn't the only way for the members to make a living. Each of them could build his own career and his own fans, and still come back to Super Junior."
+    },
+    {
+      "n": 35,
+      "start": 328.726,
+      "end": 332.906,
+      "frame": "05-28.png",
+      "tag": null,
+      "spoken_clean": "And all that TV time paid off in a way nobody expected."
+    },
+    {
+      "n": 36,
+      "start": 333.453,
+      "end": 341.306,
+      "frame": "05-33.png",
+      "tag": null,
+      "spoken_clean": "In two thousand nine, Super Junior released \"Sorry, Sorry.\" Its easy hand-rubbing dance spread across Asia."
+    },
+    {
+      "n": 37,
+      "start": 341.523,
+      "end": 352.506,
+      "frame": "05-41.png",
+      "tag": null,
+      "spoken_clean": "People did flash mobs and dance covers from Malaysia to Indonesia to the Philippines. The album became the best-selling album in Korea that year."
+    },
+    {
+      "n": 38,
+      "start": 353.436,
+      "end": 362.08,
+      "frame": "05-53.png",
+      "tag": null,
+      "spoken_clean": "Why did it explode like that? Part of it was the song. But part of it was that people already felt like they knew these guys."
+    },
+    {
+      "n": 39,
+      "start": 362.25600000000003,
+      "end": 374.72,
+      "frame": "06-02.png",
+      "tag": null,
+      "spoken_clean": "They'd watched them joke around on variety shows and heard them on the radio every week. So when the song came out, fans weren't just cheering for a group. They were cheering for people they knew."
+    },
+    {
+      "n": 40,
+      "start": 375.48,
+      "end": 384.08,
+      "frame": "06-15.png",
+      "tag": null,
+      "spoken_clean": "But a group built this way has a weakness. If every member has a life outside the group, some of them will eventually leave."
+    },
+    {
+      "n": 41,
+      "start": 384.666,
+      "end": 399.926,
+      "frame": "06-24.png",
+      "tag": null,
+      "spoken_clean": "And over the years, Super Junior lost members. Hangeng left in two thousand eleven. Kibum in two thousand fifteen. Kangin in two thousand nineteen. The group of thirteen got smaller and smaller."
+    },
+    {
+      "n": 42,
+      "start": 400.619,
+      "end": 409.529,
+      "frame": "06-40.png",
+      "tag": null,
+      "spoken_clean": "For most groups, that's how it ends. Fans split up. The members who are left drift apart. The company moves on."
+    },
+    {
+      "n": 43,
+      "start": 410.293,
+      "end": 416.48900000000003,
+      "frame": "06-50.png",
+      "tag": null,
+      "spoken_clean": "And then came two thousand twenty three, the year everyone thought it was finally over."
+    },
+    {
+      "n": 44,
+      "start": 417.107,
+      "end": 423.534,
+      "frame": "06-57.png",
+      "tag": null,
+      "spoken_clean": "In July, SM announced its new contracts with the members. Six members renewed."
+    },
+    {
+      "n": 45,
+      "start": 423.754,
+      "end": 433.054,
+      "frame": "07-03.png",
+      "tag": null,
+      "spoken_clean": "But three of the most popular members, Donghae, Eunhyuk and Kyuhyun, were leaving the company they'd been with since before debut."
+    },
+    {
+      "n": 46,
+      "start": 433.759,
+      "end": 440.814,
+      "frame": "07-13.png",
+      "tag": null,
+      "spoken_clean": "The headlines made it sound like the end. Three big names walking out of SM in the same week."
+    },
+    {
+      "n": 47,
+      "start": 441.519,
+      "end": 449.61400000000003,
+      "frame": "07-21.png",
+      "tag": null,
+      "spoken_clean": "But read the rest of the announcement. All three would keep doing Super Junior. They were leaving the company, not the group."
+    },
+    {
+      "n": 48,
+      "start": 450.302,
+      "end": 455.694,
+      "frame": "07-30.png",
+      "tag": null,
+      "spoken_clean": "This is the moment from the start of the video. The old plan was built around members leaving."
+    },
+    {
+      "n": 49,
+      "start": 455.85400000000004,
+      "end": 469.774,
+      "frame": "07-35.png",
+      "tag": null,
+      "spoken_clean": "And in two thousand twenty three, members did leave, but only the company. The careers they'd built outside the group meant they didn't need SM anymore. And they still chose to stay in Super Junior."
+    },
+    {
+      "n": 50,
+      "start": 470.682,
+      "end": 471.935,
+      "frame": "07-50.png",
+      "tag": null,
+      "spoken_clean": "So, did it work?"
+    },
+    {
+      "n": 51,
+      "start": 472.724,
+      "end": 482.575,
+      "frame": "07-52.png",
+      "tag": null,
+      "spoken_clean": "In two thousand twenty five, Super Junior released their twentieth-anniversary album. Nine members sang on it, including the three who had left SM."
+    },
+    {
+      "n": 52,
+      "start": 482.943,
+      "end": 491.69500000000005,
+      "frame": "08-02.png",
+      "tag": null,
+      "spoken_clean": "Then they started a new world tour and opened it with three sold-out nights in Seoul, in front of thirty thousand fans."
+    },
+    {
+      "n": 53,
+      "start": 492.24,
+      "end": 494.98,
+      "frame": "08-12.png",
+      "tag": null,
+      "spoken_clean": "And the name of that album says everything."
+    },
+    {
+      "n": 54,
+      "start": 495.52700000000004,
+      "end": 498.5,
+      "frame": "08-15.png",
+      "tag": null,
+      "spoken_clean": "They called it Super Junior twenty-five."
+    },
+    {
+      "n": 55,
+      "start": 499.329,
+      "end": 506.82000000000005,
+      "frame": "08-19.png",
+      "tag": null,
+      "spoken_clean": "Twenty years earlier, they debuted as Super Junior oh-five, a group that was supposed to be replaced in a year."
+    },
+    {
+      "n": 56,
+      "start": 507.06,
+      "end": 514.5,
+      "frame": "08-27.png",
+      "tag": null,
+      "spoken_clean": "Now they put the year back in the name, not as an expiration date, but as proof they'd outlasted it."
+    },
+    {
+      "n": 57,
+      "start": 514.772,
+      "end": 526.58,
+      "frame": "08-34.png",
+      "tag": null,
+      "spoken_clean": "That's why Super Junior is great. They were built to be temporary. Every member was given a way out. And twenty years later, they keep choosing to come back to each other anyway."
+    },
+    {
+      "n": 58,
+      "start": 527.329,
+      "end": 537.542,
+      "frame": "08-47.png",
+      "tag": null,
+      "spoken_clean": "If you're an E.L.F., or you just found new respect for this group, hit like and subscribe. We're breaking down what makes K-pop's greatest groups really great."
+    },
+    {
+      "n": 59,
+      "start": 538.167,
+      "end": 542.182,
+      "frame": "08-58.png",
+      "tag": null,
+      "spoken_clean": "And tell me in the comments: who was your first Super Junior bias?"
+    }
+  ],
+  "windows": [
+    {
+      "n": 1,
+      "stem": "00-00"
+    },
+    {
+      "n": 2,
+      "stem": "00-03"
+    },
+    {
+      "n": 3,
+      "stem": "00-16"
+    },
+    {
+      "n": 4,
+      "stem": "00-30"
+    },
+    {
+      "n": 5,
+      "stem": "00-39"
+    },
+    {
+      "n": 6,
+      "stem": "00-45"
+    },
+    {
+      "n": 7,
+      "stem": "00-58"
+    },
+    {
+      "n": 8,
+      "stem": "01-13"
+    },
+    {
+      "n": 9,
+      "stem": "01-16"
+    },
+    {
+      "n": 10,
+      "stem": "01-22"
+    },
+    {
+      "n": 12,
+      "stem": "01-42"
+    },
+    {
+      "n": 13,
+      "stem": "01-53"
+    },
+    {
+      "n": 14,
+      "stem": "02-03"
+    },
+    {
+      "n": 15,
+      "stem": "02-14"
+    },
+    {
+      "n": 16,
+      "stem": "02-25"
+    },
+    {
+      "n": 17,
+      "stem": "02-37"
+    },
+    {
+      "n": 18,
+      "stem": "02-50"
+    },
+    {
+      "n": 19,
+      "stem": "03-05"
+    },
+    {
+      "n": 20,
+      "stem": "03-16"
+    },
+    {
+      "n": 21,
+      "stem": "03-17"
+    },
+    {
+      "n": 22,
+      "stem": "03-29"
+    },
+    {
+      "n": 23,
+      "stem": "03-41"
+    },
+    {
+      "n": 24,
+      "stem": "03-54"
+    },
+    {
+      "n": 25,
+      "stem": "04-01"
+    },
+    {
+      "n": 26,
+      "stem": "04-12"
+    },
+    {
+      "n": 27,
+      "stem": "04-21"
+    },
+    {
+      "n": 28,
+      "stem": "04-24"
+    },
+    {
+      "n": 29,
+      "stem": "04-36"
+    },
+    {
+      "n": 30,
+      "stem": "04-40"
+    },
+    {
+      "n": 31,
+      "stem": "04-49"
+    },
+    {
+      "n": 32,
+      "stem": "04-57"
+    },
+    {
+      "n": 33,
+      "stem": "05-01"
+    },
+    {
+      "n": 34,
+      "stem": "05-15"
+    },
+    {
+      "n": 35,
+      "stem": "05-28"
+    },
+    {
+      "n": 36,
+      "stem": "05-33"
+    },
+    {
+      "n": 37,
+      "stem": "05-41"
+    },
+    {
+      "n": 38,
+      "stem": "05-53"
+    },
+    {
+      "n": 39,
+      "stem": "06-02"
+    },
+    {
+      "n": 40,
+      "stem": "06-15"
+    },
+    {
+      "n": 41,
+      "stem": "06-24"
+    },
+    {
+      "n": 42,
+      "stem": "06-40"
+    },
+    {
+      "n": 43,
+      "stem": "06-50"
+    },
+    {
+      "n": 44,
+      "stem": "06-57"
+    },
+    {
+      "n": 45,
+      "stem": "07-03"
+    },
+    {
+      "n": 46,
+      "stem": "07-13"
+    },
+    {
+      "n": 47,
+      "stem": "07-21"
+    },
+    {
+      "n": 48,
+      "stem": "07-30"
+    },
+    {
+      "n": 49,
+      "stem": "07-35"
+    },
+    {
+      "n": 50,
+      "stem": "07-50"
+    },
+    {
+      "n": 51,
+      "stem": "07-52"
+    },
+    {
+      "n": 52,
+      "stem": "08-02"
+    },
+    {
+      "n": 53,
+      "stem": "08-12"
+    },
+    {
+      "n": 54,
+      "stem": "08-15"
+    },
+    {
+      "n": 55,
+      "stem": "08-19"
+    },
+    {
+      "n": 56,
+      "stem": "08-27"
+    },
+    {
+      "n": 57,
+      "stem": "08-34"
+    },
+    {
+      "n": 59,
+      "stem": "08-58"
+    }
+  ]
+}

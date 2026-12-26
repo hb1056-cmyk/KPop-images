@@ -1,0 +1,543 @@
+{
+  "step": 10.0,
+  "duration_s": 671.04,
+  "count": 67,
+  "windows": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 10.0,
+      "dur": 10.0,
+      "stem": "01_0-00",
+      "text": "Here's the answer up front. Inside eleven months, these three men stood on opposite ends of two contract rulings. In October"
+    },
+    {
+      "n": 2,
+      "start": 10.0,
+      "end": 20.0,
+      "dur": 10.0,
+      "stem": "02_0-10",
+      "text": "2025, a court declined to open SM Entertainment's books to them. They had asked to inspect thirteen years of settlement records."
+    },
+    {
+      "n": 3,
+      "start": 20.0,
+      "end": 30.0,
+      "dur": 10.0,
+      "stem": "03_0-20",
+      "text": "They were told they had not shown enough to justify it. In September 2026, a different court suspended their contract"
+    },
+    {
+      "n": 4,
+      "start": 30.0,
+      "end": 40.0,
+      "dur": 10.0,
+      "stem": "04_0-30",
+      "text": "with their own label. That label had not paid them what it owed, and when the hearing came, it did not send anyone to argue."
+    },
+    {
+      "n": 5,
+      "start": 40.0,
+      "end": 50.0,
+      "dur": 10.0,
+      "stem": "05_0-40",
+      "text": "Same three artists. Same kind of fight. Opposite results, eleven months apart. The difference between those two outcomes is"
+    },
+    {
+      "n": 6,
+      "start": 50.0,
+      "end": 60.0,
+      "dur": 10.0,
+      "stem": "06_0-50",
+      "text": "not who was right. It is something a lot less satisfying than that. Welcome to Kpop All Day, where we go beyond what happened, to"
+    },
+    {
+      "n": 7,
+      "start": 60.0,
+      "end": 70.0,
+      "dur": 10.0,
+      "stem": "07_1-00",
+      "text": "understand why it mattered. Start with the thing both fights grew out of, because it was supposed to be the solution. On June 1st,"
+    },
+    {
+      "n": 8,
+      "start": 70.0,
+      "end": 80.0,
+      "dur": 10.0,
+      "stem": "08_1-10",
+      "text": "2023, Chen, Baekhyun and Xiumin told SM Entertainment they were terminating their exclusive contracts. They raised two"
+    },
+    {
+      "n": 9,
+      "start": 80.0,
+      "end": 90.0,
+      "dur": 10.0,
+      "stem": "09_1-20",
+      "text": "things. The length and fairness of the contracts themselves. And whether they could actually see how their own money was being counted."
+    },
+    {
+      "n": 10,
+      "start": 90.0,
+      "end": 100.0,
+      "dur": 10.0,
+      "stem": "10_1-30",
+      "text": "That second one matters more than it sounds. A settlement record is the document that shows how revenue from an artist's work is calculated,"
+    },
+    {
+      "n": 11,
+      "start": 100.0,
+      "end": 110.0,
+      "dur": 10.0,
+      "stem": "11_1-40",
+      "text": "what gets deducted, and what is left to pay the artist. Without it, an artist is told what they earned rather than shown it."
+    },
+    {
+      "n": 12,
+      "start": 110.0,
+      "end": 120.0,
+      "dur": 10.0,
+      "stem": "12_1-50",
+      "text": "SM disputed their account. The company said the contracts were valid, and raised the possibility that outside parties were influencing the members."
+    },
+    {
+      "n": 13,
+      "start": 120.0,
+      "end": 130.0,
+      "dur": 10.0,
+      "stem": "13_2-00",
+      "text": "Eighteen days later, it was over. On June 19th, 2023, both sides announced a settlement. And the shape of that"
+    },
+    {
+      "n": 14,
+      "start": 130.0,
+      "end": 140.0,
+      "dur": 10.0,
+      "stem": "14_2-10",
+      "text": "settlement is the whole story. The group stayed at SM. EXO's activities would continue under the company that had always run them."
+    },
+    {
+      "n": 15,
+      "start": 140.0,
+      "end": 150.0,
+      "dur": 10.0,
+      "stem": "15_2-20",
+      "text": "The solo work went somewhere else. Baekhyun had set up a label, INB100, and the trio's individual and subunit"
+    },
+    {
+      "n": 16,
+      "start": 150.0,
+      "end": 160.0,
+      "dur": 10.0,
+      "stem": "16_2-30",
+      "text": "work would be handled there. One career, split across two roofs. In exchange, the three agreed to pay SM ten percent"
+    },
+    {
+      "n": 17,
+      "start": 160.0,
+      "end": 170.0,
+      "dur": 10.0,
+      "stem": "17_2-40",
+      "text": "of the revenue from their individual activities. Read as a headline, that looks like a win. Three artists negotiated their way to running"
+    },
+    {
+      "n": 18,
+      "start": 170.0,
+      "end": 180.0,
+      "dur": 10.0,
+      "stem": "18_2-50",
+      "text": "their own company without leaving their group. Read as a structure, it is something else. They now had two counterparties"
+    },
+    {
+      "n": 19,
+      "start": 180.0,
+      "end": 190.0,
+      "dur": 10.0,
+      "stem": "19_3-00",
+      "text": "instead of one. And a second counterparty is also a second way to lose. At the time, this was written up as a template."
+    },
+    {
+      "n": 20,
+      "start": 190.0,
+      "end": 200.0,
+      "dur": 10.0,
+      "stem": "20_3-10",
+      "text": "A way for established members to take their solo work elsewhere without blowing up the group. Other artists were expected to follow it."
+    },
+    {
+      "n": 21,
+      "start": 200.0,
+      "end": 210.0,
+      "dur": 10.0,
+      "stem": "21_3-20",
+      "text": "Almost none have. What happened next is a reasonable explanation of why. The first crack showed up in under a year."
+    },
+    {
+      "n": 22,
+      "start": 210.0,
+      "end": 220.0,
+      "dur": 10.0,
+      "stem": "22_3-30",
+      "text": "In June 2024, the trio said publicly that SM was collecting its ten percent without delivering its side of the arrangement."
+    },
+    {
+      "n": 23,
+      "start": 220.0,
+      "end": 230.0,
+      "dur": 10.0,
+      "stem": "23_3-40",
+      "text": "Their representatives said the ten percent had been tied to securing a reduced distribution commission, five and a half percent, on music released through"
+    },
+    {
+      "n": 24,
+      "start": 230.0,
+      "end": 240.0,
+      "dur": 10.0,
+      "stem": "24_3-50",
+      "text": "their own label. SM rejected that reading. The company said it had never had the authority to set a distributor's rate, and that the"
+    },
+    {
+      "n": 25,
+      "start": 240.0,
+      "end": 250.0,
+      "dur": 10.0,
+      "stem": "25_4-00",
+      "text": "provision in question had been taken out of the written agreement before it was signed. So the argument was not really about whether ten percent"
+    },
+    {
+      "n": 26,
+      "start": 250.0,
+      "end": 260.0,
+      "dur": 10.0,
+      "stem": "26_4-10",
+      "text": "was fair. It was about whether one promise had been conditional on another, and about which version of the document counted."
+    },
+    {
+      "n": 27,
+      "start": 260.0,
+      "end": 270.0,
+      "dur": 10.0,
+      "stem": "27_4-20",
+      "text": "That question went to court. And in October 2025, it was answered. The court ordered SM to hand over materials connected"
+    },
+    {
+      "n": 28,
+      "start": 270.0,
+      "end": 280.0,
+      "dur": 10.0,
+      "stem": "28_4-30",
+      "text": "to the new contract, and dismissed the rest. The request to inspect the accounting ledgers was refused. Higher courts left that standing."
+    },
+    {
+      "n": 29,
+      "start": 280.0,
+      "end": 290.0,
+      "dur": 10.0,
+      "stem": "29_4-40",
+      "text": "Two regulators looked as well. The complaints to the Fair Trade Commission and to the Ministry of Culture, Sports and Tourism were"
+    },
+    {
+      "n": 30,
+      "start": 290.0,
+      "end": 300.0,
+      "dur": 10.0,
+      "stem": "30_4-50",
+      "text": "both dismissed without charges. Now, read that carefully, because it is easy to get wrong, and most retellings do."
+    },
+    {
+      "n": 31,
+      "start": 300.0,
+      "end": 310.0,
+      "dur": 10.0,
+      "stem": "31_5-00",
+      "text": "No court found that SM's numbers were fair. That was never tested. What the rulings found was that the three members had not"
+    },
+    {
+      "n": 32,
+      "start": 310.0,
+      "end": 320.0,
+      "dur": 10.0,
+      "stem": "32_5-10",
+      "text": "produced enough to justify opening thirteen years of records. Which is a difficult position to be in, because the thing that would have justified"
+    },
+    {
+      "n": 33,
+      "start": 320.0,
+      "end": 330.0,
+      "dur": 10.0,
+      "stem": "33_5-20",
+      "text": "it was inside the records. That is the first verdict. They lost, on the evidence. And the consequences landed"
+    },
+    {
+      "n": 34,
+      "start": 330.0,
+      "end": 340.0,
+      "dur": 10.0,
+      "stem": "34_5-30",
+      "text": "on nine other people. Mediation between the two sides failed. SM's position was that the dispute had to be settled and trust"
+    },
+    {
+      "n": 35,
+      "start": 340.0,
+      "end": 350.0,
+      "dur": 10.0,
+      "stem": "35_5-40",
+      "text": "rebuilt before the three could rejoin group activities. In October 2025, their label said the trio would accept"
+    },
+    {
+      "n": 36,
+      "start": 350.0,
+      "end": 360.0,
+      "dur": 10.0,
+      "stem": "36_5-50",
+      "text": "SM's conditions, and had cleared their schedules to make full-group work possible. It did not land. In December"
+    },
+    {
+      "n": 37,
+      "start": 360.0,
+      "end": 370.0,
+      "dur": 10.0,
+      "stem": "37_6-00",
+      "text": "2025, SM ran EXO's fan events with six members. On January 19th, 2026, EXO released"
+    },
+    {
+      "n": 38,
+      "start": 370.0,
+      "end": 380.0,
+      "dur": 10.0,
+      "stem": "38_6-10",
+      "text": "its eighth album, Reverxe, with six members. The group did not wait. It went ahead without a third of itself. Now the second"
+    },
+    {
+      "n": 39,
+      "start": 380.0,
+      "end": 390.0,
+      "dur": 10.0,
+      "stem": "39_6-20",
+      "text": "fight, and this is the part the usual telling gets backwards. It is normally described as the trio falling out with Baekhyun's own label,"
+    },
+    {
+      "n": 40,
+      "start": 390.0,
+      "end": 400.0,
+      "dur": 10.0,
+      "stem": "40_6-30",
+      "text": "which makes it sound like a family argument. By then it was not his label in any meaningful sense. In May 2024,"
+    },
+    {
+      "n": 41,
+      "start": 400.0,
+      "end": 410.0,
+      "dur": 10.0,
+      "stem": "41_6-40",
+      "text": "INB100 was folded into One Hundred Label, a company founded by Cha Ga-won, who became its largest shareholder."
+    },
+    {
+      "n": 42,
+      "start": 410.0,
+      "end": 420.0,
+      "dur": 10.0,
+      "stem": "42_6-50",
+      "text": "So within a year of the settlement, the agency built to give them independence had been absorbed, and somebody else was holding the controls."
+    },
+    {
+      "n": 43,
+      "start": 420.0,
+      "end": 430.0,
+      "dur": 10.0,
+      "stem": "43_7-00",
+      "text": "In April 2026, the three notified that company that they were terminating, citing settlement money they said had never been paid. The"
+    },
+    {
+      "n": 44,
+      "start": 430.0,
+      "end": 440.0,
+      "dur": 10.0,
+      "stem": "44_7-10",
+      "text": "company did not accept the termination. In September, the trio went to court. On September 15th, 2026, the Seoul"
+    },
+    {
+      "n": 45,
+      "start": 440.0,
+      "end": 450.0,
+      "dur": 10.0,
+      "stem": "45_7-20",
+      "text": "Central District Court suspended their exclusive contracts until the main case is decided. The court's reasoning was blunt. Revenue"
+    },
+    {
+      "n": 46,
+      "start": 450.0,
+      "end": 460.0,
+      "dur": 10.0,
+      "stem": "46_7-30",
+      "text": "had been generated. The obligation to settle had been triggered. Nothing had been paid. And the trust the contract depended on had collapsed."
+    },
+    {
+      "n": 47,
+      "start": 460.0,
+      "end": 470.0,
+      "dur": 10.0,
+      "stem": "47_7-40",
+      "text": "Here is the detail that separates this verdict from the first one. The other side did not appear. No counsel was appointed, no written response"
+    },
+    {
+      "n": 48,
+      "start": 470.0,
+      "end": 480.0,
+      "dur": 10.0,
+      "stem": "48_7-50",
+      "text": "was filed, and the hearing was over in under ten minutes. There is a separate matter around that company, and it needs saying carefully."
+    },
+    {
+      "n": 49,
+      "start": 480.0,
+      "end": 490.0,
+      "dur": 10.0,
+      "stem": "49_8-00",
+      "text": "Its chief executive was detained in August 2026 and indicted over alleged fraud of roughly thirty billion won. The first hearing was"
+    },
+    {
+      "n": 50,
+      "start": 490.0,
+      "end": 500.0,
+      "dur": 10.0,
+      "stem": "50_8-10",
+      "text": "held on October 13th, where she denied all of the charges. That case is reported as separate from the artists' contract dispute, nothing in"
+    },
+    {
+      "n": 51,
+      "start": 500.0,
+      "end": 510.0,
+      "dur": 10.0,
+      "stem": "51_8-20",
+      "text": "it has been proven, and this video is not going to treat an indictment as a verdict. What it does explain is why no lawyer turned up."
+    },
+    {
+      "n": 52,
+      "start": 510.0,
+      "end": 520.0,
+      "dur": 10.0,
+      "stem": "52_8-30",
+      "text": "So: two rulings, opposite directions. Put them side by side and the pattern is not moral. In the first, they made a claim and could not prove"
+    },
+    {
+      "n": 53,
+      "start": 520.0,
+      "end": 530.0,
+      "dur": 10.0,
+      "stem": "53_8-40",
+      "text": "it, because the proof sat in filing cabinets they were not allowed to open. In the second, they made a claim and nobody contested it."
+    },
+    {
+      "n": 54,
+      "start": 530.0,
+      "end": 540.0,
+      "dur": 10.0,
+      "stem": "54_8-50",
+      "text": "Both times, the outcome was decided by who held the paperwork and who showed up to defend it. Not by who had been treated fairly."
+    },
+    {
+      "n": 55,
+      "start": 540.0,
+      "end": 550.0,
+      "dur": 10.0,
+      "stem": "55_9-00",
+      "text": "That is the uncomfortable thing about contract disputes in this industry. They are not arguments about fairness. They are arguments about evidence, and the evidence"
+    },
+    {
+      "n": 56,
+      "start": 550.0,
+      "end": 560.0,
+      "dur": 10.0,
+      "stem": "56_9-10",
+      "text": "lives with the company. Which brings us back to what the 2023 settlement actually achieved. It is usually filed as a victory. Three"
+    },
+    {
+      "n": 57,
+      "start": 560.0,
+      "end": 570.0,
+      "dur": 10.0,
+      "stem": "57_9-20",
+      "text": "idols won the right to run their own careers. What they got was a second contract, with a second company, that could be sold to a third party inside a year,"
+    },
+    {
+      "n": 58,
+      "start": 570.0,
+      "end": 580.0,
+      "dur": 10.0,
+      "stem": "58_9-30",
+      "text": "and that stopped paying them inside two. Independence did not mean fewer people holding something of theirs. It meant more. And the half they still"
+    },
+    {
+      "n": 59,
+      "start": 580.0,
+      "end": 590.0,
+      "dur": 10.0,
+      "stem": "59_9-40",
+      "text": "cannot move is the half that was never theirs to begin with. Their solo contracts are suspended, and they are free to work. Their place in EXO"
+    },
+    {
+      "n": 60,
+      "start": 590.0,
+      "end": 600.0,
+      "dur": 10.0,
+      "stem": "60_9-50",
+      "text": "sits on the other side of a dispute a court has already closed against them. They can leave a company. They have done it twice now. What they cannot do"
+    },
+    {
+      "n": 61,
+      "start": 600.0,
+      "end": 610.0,
+      "dur": 10.0,
+      "stem": "61_10-00",
+      "text": "on their own is get back on a stage with the other six. That is the part no ruling has addressed, because no ruling was asked to. And there is"
+    },
+    {
+      "n": 62,
+      "start": 610.0,
+      "end": 620.0,
+      "dur": 10.0,
+      "stem": "62_10-10",
+      "text": "no court that can fix it. A judge can void a contract. A judge cannot order a company to put three people on a stage, or on an album,"
+    },
+    {
+      "n": 63,
+      "start": 620.0,
+      "end": 630.0,
+      "dur": 10.0,
+      "stem": "63_10-20",
+      "text": "or in a group photograph. Which leaves exactly one party able to give them the group back. The one that already won. A group is"
+    },
+    {
+      "n": 64,
+      "start": 630.0,
+      "end": 640.0,
+      "dur": 10.0,
+      "stem": "64_10-30",
+      "text": "not only a set of signatures. But it turns out a group cannot assemble without them either. Three men spent eighteen years building something,"
+    },
+    {
+      "n": 65,
+      "start": 640.0,
+      "end": 650.0,
+      "dur": 10.0,
+      "stem": "65_10-40",
+      "text": "and what decides whether they can stand inside it is a document about percentages. So here's the question. When an artist's individual contract"
+    },
+    {
+      "n": 66,
+      "start": 650.0,
+      "end": 660.0,
+      "dur": 10.0,
+      "stem": "66_10-50",
+      "text": "is in dispute, should that be allowed to keep them out of their group? Or should the two be kept separate by default? Let me know what you think in the comments."
+    },
+    {
+      "n": 67,
+      "start": 660.0,
+      "end": 671.04,
+      "dur": 11.04,
+      "stem": "67_11-00",
+      "text": "And subscribe to Kpop All Day for more stories examining the business decisions, contracts, and conflicts that shape the K-pop industry."
+    }
+  ]
+}

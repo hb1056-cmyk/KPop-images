@@ -1,0 +1,17 @@
+{
+  "text": "This is a sentence about KATSEYE in the middle of a line. This is a sentence about Cats-Eye in the middle of a line. This is a sentence about Kat-Say in the middle of a line.",
+  "spans": {
+    "KATSEYE": [
+      1.48,
+      2.24
+    ],
+    "Cats-Eye": [
+      5.856,
+      6.64
+    ],
+    "Kat-Say": [
+      10.34,
+      11.2
+    ]
+  }
+}

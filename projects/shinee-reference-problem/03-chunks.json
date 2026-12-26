@@ -1,0 +1,751 @@
+{
+  "step": 10.0,
+  "duration_s": 929.61,
+  "count": 93,
+  "windows": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 10.0,
+      "dur": 10.0,
+      "stem": "01_0-00",
+      "text": "It is the second week of November, and all over Korea teenagers are sharing a list. Not a study guide. A list of songs"
+    },
+    {
+      "n": 2,
+      "start": 10.0,
+      "end": 20.0,
+      "dur": 10.0,
+      "stem": "02_0-10",
+      "text": "to avoid. Korea's college entrance exam, the suneung, is sat on the fourteenth of November, and the folklore around it is very"
+    },
+    {
+      "n": 3,
+      "start": 20.0,
+      "end": 30.0,
+      "dur": 10.0,
+      "stem": "03_0-20",
+      "text": "specific. Certain songs are too catchy to risk. Get one of them stuck in your head and it will still be playing during the reading comprehension"
+    },
+    {
+      "n": 4,
+      "start": 30.0,
+      "end": 40.0,
+      "dur": 10.0,
+      "stem": "04_0-30",
+      "text": "section. The list has no official status. Nobody administers it. Students compile it themselves, every year,"
+    },
+    {
+      "n": 5,
+      "start": 40.0,
+      "end": 50.0,
+      "dur": 10.0,
+      "stem": "05_0-40",
+      "text": "and it changes as new songs arrive. One song keeps arriving back on it. Ring Ding Dong came out in two thousand nine. It has been"
+    },
+    {
+      "n": 6,
+      "start": 50.0,
+      "end": 60.0,
+      "dur": 10.0,
+      "stem": "06_0-50",
+      "text": "named the number one song to avoid more than once, and it was still being listed last year. So a song from two thousand nine"
+    },
+    {
+      "n": 7,
+      "start": 60.0,
+      "end": 70.0,
+      "dur": 10.0,
+      "stem": "07_1-00",
+      "text": "is still the measuring stick for catchiness, held up by seventeen year olds who were not born when it came out. Now hold that next"
+    },
+    {
+      "n": 8,
+      "start": 70.0,
+      "end": 80.0,
+      "dur": 10.0,
+      "stem": "08_1-10",
+      "text": "to a different number. SHINee's best selling week in their entire career came in two thousand twenty-three, with an album called"
+    },
+    {
+      "n": 9,
+      "start": 80.0,
+      "end": 90.0,
+      "dur": 10.0,
+      "stem": "09_1-20",
+      "text": "Hard. Just over two hundred thousand copies, a record for them, nearly double their previous best. In the same era,"
+    },
+    {
+      "n": 10,
+      "start": 90.0,
+      "end": 100.0,
+      "dur": 10.0,
+      "stem": "10_1-30",
+      "text": "their own junior groups at the same company were moving albums by the tens of millions. Across one decade of counting,"
+    },
+    {
+      "n": 11,
+      "start": 100.0,
+      "end": 110.0,
+      "dur": 10.0,
+      "stem": "11_1-40",
+      "text": "NCT sold about fifteen and a half million. EXO sold about fourteen and a half million. EXO debuted four years"
+    },
+    {
+      "n": 12,
+      "start": 110.0,
+      "end": 120.0,
+      "dur": 10.0,
+      "stem": "12_1-50",
+      "text": "after SHINee. NCT debuted eight years after. So the juniors won. On sales, clearly and repeatedly."
+    },
+    {
+      "n": 13,
+      "start": 120.0,
+      "end": 130.0,
+      "dur": 10.0,
+      "stem": "13_2-00",
+      "text": "Which leaves a strange question. If the groups that came after SHINee beat them on the numbers, why has nobody replaced them?"
+    },
+    {
+      "n": 14,
+      "start": 130.0,
+      "end": 140.0,
+      "dur": 10.0,
+      "stem": "14_2-10",
+      "text": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered. The easy explanation"
+    },
+    {
+      "n": 15,
+      "start": 140.0,
+      "end": 150.0,
+      "dur": 10.0,
+      "stem": "15_2-20",
+      "text": "is talent. SHINee can sing live. They dance at a level most groups cannot reach. They have hits people still"
+    },
+    {
+      "n": 16,
+      "start": 150.0,
+      "end": 160.0,
+      "dur": 10.0,
+      "stem": "16_2-30",
+      "text": "recognise nearly two decades on. All of that is true. Nobody stays relevant this long by accident. But talent"
+    },
+    {
+      "n": 17,
+      "start": 160.0,
+      "end": 170.0,
+      "dur": 10.0,
+      "stem": "17_2-40",
+      "text": "cannot be the whole answer. Korean pop has never been short of talented groups. Every generation has extraordinary vocalists and"
+    },
+    {
+      "n": 18,
+      "start": 170.0,
+      "end": 180.0,
+      "dur": 10.0,
+      "stem": "18_2-50",
+      "text": "extraordinary dancers. Most of them still get replaced. The era ends, a younger group takes the lane, and the industry moves on"
+    },
+    {
+      "n": 19,
+      "start": 180.0,
+      "end": 190.0,
+      "dur": 10.0,
+      "stem": "19_3-00",
+      "text": "without pausing. So talent explains why SHINee were good. It does not explain why their position never transferred"
+    },
+    {
+      "n": 20,
+      "start": 190.0,
+      "end": 200.0,
+      "dur": 10.0,
+      "stem": "20_3-10",
+      "text": "to anybody else. To see that, you have to look at what kind of position it actually is. Because there are two different things"
+    },
+    {
+      "n": 21,
+      "start": 200.0,
+      "end": 210.0,
+      "dur": 10.0,
+      "stem": "21_3-20",
+      "text": "people mean by the top of this industry. The first is the top spot. Biggest group. Most sales, most"
+    },
+    {
+      "n": 22,
+      "start": 210.0,
+      "end": 220.0,
+      "dur": 10.0,
+      "stem": "22_3-30",
+      "text": "streams, most trophies. That one is defined entirely by numbers, and a number can always be beaten by a bigger number."
+    },
+    {
+      "n": 23,
+      "start": 220.0,
+      "end": 230.0,
+      "dur": 10.0,
+      "stem": "23_3-40",
+      "text": "Which is exactly why it changes hands every few years. The second kind is rarer, and it has no chart. Call it the"
+    },
+    {
+      "n": 24,
+      "start": 230.0,
+      "end": 240.0,
+      "dur": 10.0,
+      "stem": "24_3-50",
+      "text": "reference spot. It belongs to the group other artists measure themselves against. The group trainees study. The group a junior names when"
+    },
+    {
+      "n": 25,
+      "start": 240.0,
+      "end": 250.0,
+      "dur": 10.0,
+      "stem": "25_4-00",
+      "text": "somebody asks who made them want to do this. And here is the mechanism that makes it different. You cannot take the reference spot by"
+    },
+    {
+      "n": 26,
+      "start": 250.0,
+      "end": 260.0,
+      "dur": 10.0,
+      "stem": "26_4-10",
+      "text": "copying the group that holds it. Every time somebody studies them, performs their choreography, or names them in an interview, that"
+    },
+    {
+      "n": 27,
+      "start": 260.0,
+      "end": 270.0,
+      "dur": 10.0,
+      "stem": "27_4-20",
+      "text": "person has just cast a vote for the thing they were hoping to replace. Call it the reference problem. Imitation is the one strategy"
+    },
+    {
+      "n": 28,
+      "start": 270.0,
+      "end": 280.0,
+      "dur": 10.0,
+      "stem": "28_4-30",
+      "text": "that cannot possibly work, and it is the only strategy on offer. SHINee have been sitting inside that problem for"
+    },
+    {
+      "n": 29,
+      "start": 280.0,
+      "end": 290.0,
+      "dur": 10.0,
+      "stem": "29_4-40",
+      "text": "eighteen years. So what does it look like from the outside? We already started with the smallest version of it. That exam list,"
+    },
+    {
+      "n": 30,
+      "start": 290.0,
+      "end": 300.0,
+      "dur": 10.0,
+      "stem": "30_4-50",
+      "text": "where SHINee are doing nothing at all. Nobody is promoting. Nobody is campaigning. Plenty of the students doing the listing could"
+    },
+    {
+      "n": 31,
+      "start": 300.0,
+      "end": 310.0,
+      "dur": 10.0,
+      "stem": "31_5-00",
+      "text": "not name a member. And in two thousand twenty-four, when a genuinely enormous new earworm arrived, that song joined the list"
+    },
+    {
+      "n": 32,
+      "start": 310.0,
+      "end": 320.0,
+      "dur": 10.0,
+      "stem": "32_5-10",
+      "text": "too. But Ring Ding Dong did not leave it. The new entry got added next to the old one, and the old one is the example"
+    },
+    {
+      "n": 33,
+      "start": 320.0,
+      "end": 330.0,
+      "dur": 10.0,
+      "stem": "33_5-20",
+      "text": "people reach for when they explain what the list is for. That is the reference spot working with nobody operating it. New"
+    },
+    {
+      "n": 34,
+      "start": 330.0,
+      "end": 340.0,
+      "dur": 10.0,
+      "stem": "34_5-30",
+      "text": "songs do not replace it. They get filed beside it. The bigger version happened on stage. Lucifer, in two thousand ten,"
+    },
+    {
+      "n": 35,
+      "start": 340.0,
+      "end": 350.0,
+      "dur": 10.0,
+      "stem": "35_5-40",
+      "text": "choreographed by Rino Nakasone and Shim Jae Won, turned tightly synchronised group movement into a signature rather than a difficulty,"
+    },
+    {
+      "n": 36,
+      "start": 350.0,
+      "end": 360.0,
+      "dur": 10.0,
+      "stem": "36_5-50",
+      "text": "and those stages are still being studied. But I do not want to spend long there, because the strongest evidence for a reference spot"
+    },
+    {
+      "n": 37,
+      "start": 360.0,
+      "end": 370.0,
+      "dur": 10.0,
+      "stem": "37_6-00",
+      "text": "is never the group talking about itself. It is what other performers say when nobody asked them to be generous. So let me introduce"
+    },
+    {
+      "n": 38,
+      "start": 370.0,
+      "end": 380.0,
+      "dur": 10.0,
+      "stem": "38_6-10",
+      "text": "you to the best example in the industry. Hoshi is one of Seventeen's dancers, and he has spent his whole career being open about where he got it from."
+    },
+    {
+      "n": 39,
+      "start": 380.0,
+      "end": 390.0,
+      "dur": 10.0,
+      "stem": "39_6-20",
+      "text": "He has said the records that made him want to be an idol were SHINee's first album and the repackage that followed it. He announced on a Saturday"
+    },
+    {
+      "n": 40,
+      "start": 390.0,
+      "end": 400.0,
+      "dur": 10.0,
+      "stem": "40_6-30",
+      "text": "morning variety show that he was a serious SHINee fan, and when they asked him to pick a member, he said Key, with Key sitting in the room."
+    },
+    {
+      "n": 41,
+      "start": 400.0,
+      "end": 410.0,
+      "dur": 10.0,
+      "stem": "41_6-40",
+      "text": "His own fans turn up to his fan signings carrying SHINee light sticks as presents, which tells you this is not one anecdote"
+    },
+    {
+      "n": 42,
+      "start": 410.0,
+      "end": 420.0,
+      "dur": 10.0,
+      "stem": "42_6-50",
+      "text": "but a known fact about him. Korean coverage has a title for him: the most successful Shawol, Shawol being what SHINee's"
+    },
+    {
+      "n": 43,
+      "start": 420.0,
+      "end": 430.0,
+      "dur": 10.0,
+      "stem": "43_7-00",
+      "text": "fandom calls itself. And in two thousand twenty-three, when SHINee released Hard, Hoshi joined the dance challenge for it, performing their"
+    },
+    {
+      "n": 44,
+      "start": 430.0,
+      "end": 440.0,
+      "dur": 10.0,
+      "stem": "44_7-10",
+      "text": "choreography next to Taemin. Look at the shape of that story. A boy studies a group. He says so publicly, for"
+    },
+    {
+      "n": 45,
+      "start": 440.0,
+      "end": 450.0,
+      "dur": 10.0,
+      "stem": "45_7-20",
+      "text": "years. He trains, he debuts, he becomes successful enough to be in the room with them. And the finished career looks like him dancing their"
+    },
+    {
+      "n": 46,
+      "start": 450.0,
+      "end": 460.0,
+      "dur": 10.0,
+      "stem": "46_7-30",
+      "text": "steps, beside the man who originated them, with the whole industry watching and finding it delightful. Studying them did"
+    },
+    {
+      "n": 47,
+      "start": 460.0,
+      "end": 470.0,
+      "dur": 10.0,
+      "stem": "47_7-40",
+      "text": "not transfer the position. It confirmed it. In public, by the person who tried hardest. Bottom line. The reference spot"
+    },
+    {
+      "n": 48,
+      "start": 470.0,
+      "end": 480.0,
+      "dur": 10.0,
+      "stem": "48_7-50",
+      "text": "is not taken by the people who learn from it. It is reinforced by them. And Hoshi is not unusual. He is just the loudest."
+    },
+    {
+      "n": 49,
+      "start": 480.0,
+      "end": 490.0,
+      "dur": 10.0,
+      "stem": "49_8-00",
+      "text": "Taemin gets named as a role model by junior idols so often that Korean fans compressed it into a nickname. Three syllables."
+    },
+    {
+      "n": 50,
+      "start": 490.0,
+      "end": 500.0,
+      "dur": 10.0,
+      "stem": "50_8-10",
+      "text": "It is a contraction of a sentence meaning Taemin, once again, the role model. Think about what has to happen for a phrase to get shortened"
+    },
+    {
+      "n": 51,
+      "start": 500.0,
+      "end": 510.0,
+      "dur": 10.0,
+      "stem": "51_8-20",
+      "text": "like that. Nothing gets abbreviated the first time. It gets abbreviated once people are tired of typing it out. Taemin has said it"
+    },
+    {
+      "n": 52,
+      "start": 510.0,
+      "end": 520.0,
+      "dur": 10.0,
+      "stem": "52_8-30",
+      "text": "is his favourite of his nicknames. And the naming runs across generations. NCT's Ten said there are a lot of respectable seniors,"
+    },
+    {
+      "n": 53,
+      "start": 520.0,
+      "end": 530.0,
+      "dur": 10.0,
+      "stem": "53_8-40",
+      "text": "but his role model is Taemin. NCT's Haechan has said he loved Taemin from the group's debut. Earlier this year a segment put"
+    },
+    {
+      "n": 54,
+      "start": 530.0,
+      "end": 540.0,
+      "dur": 10.0,
+      "stem": "54_8-50",
+      "text": "the question to rookies, and one of the newest idols in the country answered without needing a second to think. There is one answer I like even better,"
+    },
+    {
+      "n": 55,
+      "start": 540.0,
+      "end": 550.0,
+      "dur": 10.0,
+      "stem": "55_9-00",
+      "text": "from a member of NCT called Taeil, on the radio years ago. Asked about seniors he looked up to, he said SHINee were the"
+    },
+    {
+      "n": 56,
+      "start": 550.0,
+      "end": 560.0,
+      "dur": 10.0,
+      "stem": "56_9-10",
+      "text": "only idol group he had ever liked, despite not being interested in idol groups. That is not flattery. That is somebody describing an"
+    },
+    {
+      "n": 57,
+      "start": 560.0,
+      "end": 570.0,
+      "dur": 10.0,
+      "stem": "57_9-20",
+      "text": "exception they did not plan to make. And in April of this year, Taemin walked onto the Mojave stage at Coachella and became the first"
+    },
+    {
+      "n": 58,
+      "start": 570.0,
+      "end": 580.0,
+      "dur": 10.0,
+      "stem": "58_9-30",
+      "text": "Korean male soloist with his own set there. But this is where the argument hits a real problem, and I am not going to skip it. If"
+    },
+    {
+      "n": 59,
+      "start": 580.0,
+      "end": 590.0,
+      "dur": 10.0,
+      "stem": "59_9-40",
+      "text": "SHINee set the standard, why did they never become the biggest group in the world? It is a fair question, and the honest answer is uncomfortable."
+    },
+    {
+      "n": 60,
+      "start": 590.0,
+      "end": 600.0,
+      "dur": 10.0,
+      "stem": "60_9-50",
+      "text": "Being the reference usually means being early. And being early is almost never paid at full price. The group that proves something is"
+    },
+    {
+      "n": 61,
+      "start": 600.0,
+      "end": 610.0,
+      "dur": 10.0,
+      "stem": "61_10-00",
+      "text": "possible is rarely the group that collects on it. Later groups walk into a market already warmed up for them. The styles are established,"
+    },
+    {
+      "n": 62,
+      "start": 610.0,
+      "end": 620.0,
+      "dur": 10.0,
+      "stem": "62_10-10",
+      "text": "the performance standard is set, and the audience already knows how to be a fan of this kind of act, because somebody taught them. Then the later"
+    },
+    {
+      "n": 63,
+      "start": 620.0,
+      "end": 630.0,
+      "dur": 10.0,
+      "stem": "63_10-20",
+      "text": "group takes all of that somewhere much bigger. That does not shrink SHINee's role. It explains the gap between respect and receipts."
+    },
+    {
+      "n": 64,
+      "start": 630.0,
+      "end": 640.0,
+      "dur": 10.0,
+      "stem": "64_10-30",
+      "text": "SHINee got the respect. Other groups got the numbers. And it turns out respect is much harder to take off somebody. There is one more"
+    },
+    {
+      "n": 65,
+      "start": 640.0,
+      "end": 650.0,
+      "dur": 10.0,
+      "stem": "65_10-40",
+      "text": "reason the spot never moved, and it has nothing to do with talent. It has to do with time. In two thousand nine, Korea's Fair Trade Commission"
+    },
+    {
+      "n": 66,
+      "start": 650.0,
+      "end": 660.0,
+      "dur": 10.0,
+      "stem": "66_10-50",
+      "text": "introduced a standard contract for entertainers, after a lawsuit over a thirteen year deal. Its rules say an exclusive contract should not"
+    },
+    {
+      "n": 67,
+      "start": 660.0,
+      "end": 670.0,
+      "dur": 10.0,
+      "stem": "67_11-00",
+      "text": "run longer than seven years. The intention was protective, and it worked. It also created something fans named the seven year curse."
+    },
+    {
+      "n": 68,
+      "start": 670.0,
+      "end": 680.0,
+      "dur": 10.0,
+      "stem": "68_11-10",
+      "text": "A group reaches that mark, the contracts come up, and it loses members or stops existing. The clearest case is also the plainest."
+    },
+    {
+      "n": 69,
+      "start": 680.0,
+      "end": 690.0,
+      "dur": 10.0,
+      "stem": "69_11-20",
+      "text": "2NE1 debuted in May two thousand nine. By May two thousand sixteen their contracts had expired. One member had left that April."
+    },
+    {
+      "n": 70,
+      "start": 690.0,
+      "end": 700.0,
+      "dur": 10.0,
+      "stem": "70_11-30",
+      "text": "In November the company announced the group was finished, and in its own statement it called them its signature girl group of the past seven years."
+    },
+    {
+      "n": 71,
+      "start": 700.0,
+      "end": 710.0,
+      "dur": 10.0,
+      "stem": "71_11-40",
+      "text": "The company said the number out loud. Now put SHINee against that clock. They debuted in May two thousand eight. They are releasing music"
+    },
+    {
+      "n": 72,
+      "start": 710.0,
+      "end": 720.0,
+      "dur": 10.0,
+      "stem": "72_11-50",
+      "text": "in two thousand twenty-six. Concerts in Seoul at the end of May. A record called Atmos on the first of June, timed to their eighteenth"
+    },
+    {
+      "n": 73,
+      "start": 720.0,
+      "end": 730.0,
+      "dur": 10.0,
+      "stem": "73_12-00",
+      "text": "anniversary. They did not just clear the seven year mark. They cleared it more than twice. And they did it through things most groups never"
+    },
+    {
+      "n": 74,
+      "start": 730.0,
+      "end": 740.0,
+      "dur": 10.0,
+      "stem": "74_12-10",
+      "text": "have to survive. Members served in the military. Members built separate solo careers. In December two thousand seventeen the"
+    },
+    {
+      "n": 75,
+      "start": 740.0,
+      "end": 750.0,
+      "dur": 10.0,
+      "stem": "75_12-20",
+      "text": "group lost Jonghyun, and the four who remained continued under the same name. Now, to be fair, survival on its own is not the rarity"
+    },
+    {
+      "n": 76,
+      "start": 750.0,
+      "end": 760.0,
+      "dur": 10.0,
+      "stem": "76_12-30",
+      "text": "it used to be. The seven year curse has genuinely been fading. More groups renew early now, and more of them stay together into a second decade."
+    },
+    {
+      "n": 77,
+      "start": 760.0,
+      "end": 770.0,
+      "dur": 10.0,
+      "stem": "77_12-40",
+      "text": "If longevity were the whole explanation, there would be a queue of groups with the same claim. So longevity by itself does not explain"
+    },
+    {
+      "n": 78,
+      "start": 770.0,
+      "end": 780.0,
+      "dur": 10.0,
+      "stem": "78_12-50",
+      "text": "SHINee either. What makes them different is the combination of the two things. They set a standard early, and then they stayed in the"
+    },
+    {
+      "n": 79,
+      "start": 780.0,
+      "end": 790.0,
+      "dur": 10.0,
+      "stem": "79_13-00",
+      "text": "building long enough to keep performing it themselves. That is rarer than it sounds. Most reference points become history. The"
+    },
+    {
+      "n": 80,
+      "start": 790.0,
+      "end": 800.0,
+      "dur": 10.0,
+      "stem": "80_13-10",
+      "text": "influence survives and the group does not, so younger artists study footage of people who no longer appear anywhere. The standard becomes archive"
+    },
+    {
+      "n": 81,
+      "start": 800.0,
+      "end": 810.0,
+      "dur": 10.0,
+      "stem": "81_13-20",
+      "text": "material. SHINee never left the room. Every few years, the group that set the standard comes back and demonstrates it again,"
+    },
+    {
+      "n": 82,
+      "start": 810.0,
+      "end": 820.0,
+      "dur": 10.0,
+      "stem": "82_13-30",
+      "text": "in front of the people who learned it secondhand. And that makes them very difficult to retire. Now, I do not want to make"
+    },
+    {
+      "n": 83,
+      "start": 820.0,
+      "end": 830.0,
+      "dur": 10.0,
+      "stem": "83_13-40",
+      "text": "SHINee's present sound simpler than it is. The four of them are spread across different companies. Solo schedules take up far more of the calendar"
+    },
+    {
+      "n": 84,
+      "start": 830.0,
+      "end": 840.0,
+      "dur": 10.0,
+      "stem": "84_13-50",
+      "text": "than group activity. Key was away from work for six months and came back this May. The group does not operate the way it did ten"
+    },
+    {
+      "n": 85,
+      "start": 840.0,
+      "end": 850.0,
+      "dur": 10.0,
+      "stem": "85_14-00",
+      "text": "years ago, and it is not going to. But the reference spot has never depended on a busy schedule. It depends on the standard still having"
+    },
+    {
+      "n": 86,
+      "start": 850.0,
+      "end": 860.0,
+      "dur": 10.0,
+      "stem": "86_14-10",
+      "text": "their name attached to it. So, bottom line. At first, nobody has replaced SHINee sounds like something only a fan would say."
+    },
+    {
+      "n": 87,
+      "start": 860.0,
+      "end": 870.0,
+      "dur": 10.0,
+      "stem": "87_14-20",
+      "text": "Other groups have bigger numbers, so how can it possibly be true? But SHINee were never holding the spot that numbers decide. They"
+    },
+    {
+      "n": 88,
+      "start": 870.0,
+      "end": 880.0,
+      "dur": 10.0,
+      "stem": "88_14-30",
+      "text": "were holding the other one. The standard other performers learned from. The song students still avoid in November. The name juniors keep"
+    },
+    {
+      "n": 89,
+      "start": 880.0,
+      "end": 890.0,
+      "dur": 10.0,
+      "stem": "89_14-40",
+      "text": "giving when somebody asks who taught them. And you cannot replace a reference point by beating it on a chart. You can only measure yourself"
+    },
+    {
+      "n": 90,
+      "start": 890.0,
+      "end": 900.0,
+      "dur": 10.0,
+      "stem": "90_14-50",
+      "text": "against it, which is the one move that keeps it exactly where it is. Future groups will sell more. Some will travel further,"
+    },
+    {
+      "n": 91,
+      "start": 900.0,
+      "end": 910.0,
+      "dur": 10.0,
+      "stem": "91_15-00",
+      "text": "trend faster, and win more awards. But when they get described as great performers, there is a decent chance the comparison will already"
+    },
+    {
+      "n": 92,
+      "start": 910.0,
+      "end": 920.0,
+      "dur": 10.0,
+      "stem": "92_15-10",
+      "text": "have a name sitting inside it. That is why nobody has replaced SHINee in eighteen years. And it is why the attempt is what"
+    },
+    {
+      "n": 93,
+      "start": 920.0,
+      "end": 929.61,
+      "dur": 9.61,
+      "stem": "93_15-20",
+      "text": "keeps them there. Thanks for watching Kpop All Day. If this gave you a new way to look at it, subscribe, and we will see you in the next one."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "bts-leaving-safe",
+  "title": "Why BTS Keeps Surviving Every Individual Era",
+  "source_received": "2026-10-10",
+  "scene_mode": "fixed-grid",
+  "repeat_subject": {
+    "is_repeat": true,
+    "pass_number": 2,
+    "siblings": [
+      "jhope-unofficial-leader"
+    ],
+    "closest_sibling": "jhope-unofficial-leader",
+    "distinction": "jhope asks WHO holds BTS together day to day and answers with a person. This asks WHY the structure survives solo eras and answers with the two contract votes. Different question, different unit of analysis, different evidence.",
+    "shared_beats": [
+      "the 2022 stop",
+      "military service",
+      "Arirang March 2026"
+    ],
+    "stage3_instruction": "Do NOT re-use the J-Hope-as-glue framing or the White House formation anecdote from jhope-unofficial-leader. J-Hope appears here only as the member who asked Suga for tour-structure advice."
+  },
+  "branded_segments": {
+    "intro": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered.",
+    "signoff": null,
+    "note": "Intro gets NO b-roll frame at stage 3. There is no branded sign-off - the script ends on its own line, which DOES get a frame."
+  },
+  "open_question": {
+    "placeholder": "[Add personal take here]",
+    "status": "REMOVED from narration; not rendered; nothing fabricated in its place",
+    "position": "after 'Honestly, nobody knows. Not the fans, and not HYBE.' and before 'But maybe that's the real answer.'",
+    "decision_needed": "Write the line and re-render with everything else (cleanest - a later insert shifts alignment and every downstream timestamp), or cut permanently - the surrounding paragraphs already flow without it."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "script_words": 1637,
+      "script_clean_chars": 9340,
+      "estimated_runtime": "~10:40",
+      "estimated_frames": "~64 at a 10s fixed grid",
+      "paragraphs": 68,
+      "corrections": 2,
+      "flags": 2,
+      "notes": "Two overstatements corrected: BTS revenue share 'overwhelming majority' -> 'about two-thirds' (HYBE guided 60-65%, analyst put 2021 at ~60%); 'the members are in their thirties' -> 'most of them are' (Jungkook is 29 in 2026). Everything else verified, including the J-Hope/Suga tour-advice line (Rolling Stone direct quote) and the tricky 'two members already in uniform' detail, which is exactly right - Jin and J-Hope were serving, and Suga enlisted two days AFTER the 20 Sept 2023 announcement. One line kept with a caveat: Jin finding solo performance strange is in character and low-stakes but not pinned to a sourced quote. Emotion tags assigned by content, not rotation - all four 'Reason number' beats [emphatic], all four 'Bottom line' beats [measured]."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Sonnet 5",
+      "duration_s": 665.6,
+      "duration_human": "11:05.6",
+      "billed_characters": 10098,
+      "chunks": 3,
+      "notes": "Probed RM, Jin, MAMA, Suga, Jungkook before rendering (the stage-1 manifest's claim that RM/Jin were already confirmed was wrong - checked pronunciations.json directly and neither was present, so both were actually probed). RM, MAMA, Jungkook confirmed as written - clean stable EN+KO round-trips. Jin -> 'Jeen': plain spelling was unstable across two render rounds (came back correct long-ee once, wrong short-i 'gin' once); the respelling was correct every time, chosen for reliability rather than a single clean round-trip. Suga -> 'Shuga': ASR could not discriminate between candidates (classic snap-to-famous-spelling, same trap as Kibum/Showterview in docs/pronunciation.md) - judgement call from the written target, since both Korean phonology (\uc288 palatalises to sh) and the artist's own 'always cool like sugar' naming story point to an sh onset. Also fixed two accidental emotion-tag collisions before rendering: the opening thesis line and a neutral military-timing beat both tripped a 'home'/'leaving safe' warm-keyword match by accident, not by content. Full-render ASR diff against the clean script: 98.67% similarity, every real difference orthographic or an expected pronunciation match (hybe/hive is HYBE's intended pronunciation, not a defect; jin/gene confirms the Jeen respelling worked). One dropped-looking segment ('But first, we') resolved via silencedetect + RMS energy, not a second ASR guess - continuous speech energy fills the gap, Whisper clipped the sentence start after a pause. Narration complete, no re-render needed."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Sonnet 5",
+      "scene_count": 67,
+      "scene_mode": "fixed-grid",
+      "step_s": 10,
+      "notes": "Style 3 (full-colour storybook), consistent with the three most recent projects on this channel. New reserved-colour cast - no sibling to carry over from, this is the channel's first BTS video at this scale: RM deep indigo, Jin coral red, Suga olive green, J-Hope warm ochre, Jungkook deep plum, HYBE charcoal graphite grey. Jimin and V are never individually named in the script, so they get no reserved colour and appear only inside the SEVENROW group shots, same as any other crowd figure. Central metaphor is CAGE vs HOME, lifted directly from the script's own closing language ('They didn't build a cage. They built a home') rather than invented. Corrected a stage-1 claim before building: the fixed-grid doc's own stated exception to no-b-roll-for-branded-segments ('every window gets a frame, including under the intro') actually held in the most recent fixed-grid project (shinee-home-base scene 6), contradicting what the stage-1 handoff said. The intro span (scenes 4-5) gets a frame, drawn generic with no named cast, per that precedent. Did not copy the inherited RES/NOCAST clause boilerplate forward: shinee-home-base's version hardcodes colour names ('scarlet red', 'grass green') that don't match its own actual cast ('coral red', 'olive green') - a drift from an earlier sibling that was never caught because FB() is parameterised by colour and RES/NOCAST were not. Wrote RES()/NOCAST() as functions of this project's own reserved-colour list instead, extending the pattern FB() already uses. FIG, SPARSE and NOWORDS verified byte-identical against three siblings (shinee-home-base, onew-longest-way-back, shinee-songs-keep-coming-back) by the generator's own assertion, since those three carry no cast-specific content and hold across any subject. Full audit pipeline run and passed: banned-name scan (every member/company/song/place name), minor-depiction scan, figure/colour-clause presence check, reserved-colour CLASH table against scene backgrounds, a self-clash check, and a new reserved-as-background check that flags a reserved colour used as an unrelated scene background. That last check caught six scenes using DEEP PLUM (Jungkook's colour) as a generic 'no people' background with no connection to him - fixed by moving those six to other free backgrounds, since a reserved colour appearing without its figure undermines the whole point of reserving it. Also caught and fixed: one scene with a named figure (Jungkook) on a background (dusty lavender) that clashes with his jacket colour, and one scene where a clause was misordered before rather than after the scene's own description, which would have hidden that scene from the audit's own banned-name/colour checks even though the actual prompt content was unaffected. Mechanical gap check: all 67 scene numbers present, none missing, none duplicated. Header's own motif-recurrence and load-bearing-count claims were verified against the actual generated scene bodies (not just asserted) and corrected twice where they didn't match."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Sonnet 5",
+      "frame_count": 67,
+      "account": "Workspace Gemini (personal account switch not needed this run)",
+      "dimensions": "1024x572, uniform across all 67 frames",
+      "notes": "Generated sequentially via Gemini browser automation (Playwright), one blob-count poll per scene, no account image-gen quota limits hit across the full set. Two scenes stalled mid-generation past 90s ('Creating your image' hung with no error) and were resolved by resending the identical prompt rather than waiting further: scene 47 (seven-figure wide-spaced row) and scene 54 (seven-figure row with sleeves raised inward) - both succeeded on the resend with no further issue. One reserved-colour violation caught on visual read-through and fixed before finalizing: scene 66 (the closing dinner-table echo, seven unnamed figures around the oval tabletop) rendered one figure's trousers in a visible plum/purple that reads as Jungkook's reserved DEEP PLUM even though the scene names no cast member; the existing CLOSED-list wording in the prompt wasn't explicit enough to stop it. Rerolled with an explicitly expanded prompt banning the whole purple/plum/mauve/lilac family by name on TROUSERS specifically (not just jackets), which produced a clean result (olive, sky blue, cream, beige, grey - all free colours). All other exact-figure-count scenes (the seven SEVENROW variants at scenes 2, 42, 47, 54, 57, 66) spot-checked individually by pixel count: all landed on exactly seven, no off-by-one. Full set verified via two full-coverage contact sheets (36 + 31 frames) read end to end, plus individual full-resolution reads of every scene judged higher-risk (exact counts, the cage/house metaphor pairing at scene 64, the final closing image at scene 67). Mechanical checks passed: ls|sed|sort shows scenes 1-67 present with no gaps or duplicates; PIL dimension check confirms all 67 frames at uniform 1024x572."
+    },
+    "5_drive": {
+      "done": true,
+      "parent": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC (Kpop All Day images)",
+      "project_folder": "1PWni1h3nMmi3w0_Ti8ZGXCBVRt-whRyB (Why BTS Keeps Surviving Every Individual Era)",
+      "files_uploaded": 80,
+      "upload_set": "13 project files + 67 image frames, built via bin/upload_list.py (directory walk, not hand-assembled)",
+      "verification": "80/80 confirmed via independent harvested-listing diff (scrolled the virtualized file list to completion, extracted filenames from the accessibility tree, diffed against the local upload_list.py output by basename) - not just the upload-complete toast",
+      "ownership_transfer_to": "drive-owner@example.com",
+      "ownership_status": "Pending owner - invitation sent via Share > Editor role dropdown > Transfer ownership > Send Invitation, confirmed by the row reading 'Pending owner' before closing the dialog"
+    }
+  }
+}

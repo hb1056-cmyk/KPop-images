@@ -1,0 +1,831 @@
+{
+  "count": 69,
+  "runtime_s": 619.23,
+  "mode": "phrase-driven",
+  "branded": [
+    5,
+    42,
+    69
+  ],
+  "frames": 66,
+  "phrases": [
+    {
+      "n": 1,
+      "start": 0.133,
+      "end": 6.56,
+      "frame": "00-00.png",
+      "tag": null,
+      "spoken_clean": "In November, three women who were once half of GFRIEND beat their agency in court."
+    },
+    {
+      "n": 2,
+      "start": 7.04,
+      "end": 18.48,
+      "frame": "00-07.png",
+      "tag": null,
+      "spoken_clean": "Eunha, SinB, and Umji, now the trio VIVIZ, won the right to walk away from their contracts. But what they had to prove to win is the strange part."
+    },
+    {
+      "n": 3,
+      "start": 18.78,
+      "end": 25.6,
+      "frame": "00-18.png",
+      "tag": null,
+      "spoken_clean": "Not that they were unhappy. Not that they were neglected. Just that they were not paid."
+    },
+    {
+      "n": 4,
+      "start": 26.145,
+      "end": 33.6,
+      "frame": "00-26.png",
+      "tag": null,
+      "spoken_clean": "And they were not the only ones trying to leave that company. One of the others was a member of SHINee. We will get to him."
+    },
+    {
+      "n": 5,
+      "start": 33.99,
+      "end": 39.92,
+      "frame": "00-33.png",
+      "tag": null,
+      "spoken_clean": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered."
+    },
+    {
+      "n": 6,
+      "start": 40.673,
+      "end": 45.046,
+      "frame": "00-40.png",
+      "tag": null,
+      "spoken_clean": "So why does unpaid money matter more than anything else?"
+    },
+    {
+      "n": 7,
+      "start": 45.973,
+      "end": 57.126,
+      "frame": "00-45.png",
+      "tag": null,
+      "spoken_clean": "There is a rule most fans rarely hear about: in K-pop right now, you cannot leave because you are unhappy. You can leave because you were not paid."
+    },
+    {
+      "n": 8,
+      "start": 57.986,
+      "end": 71.293,
+      "frame": "00-57.png",
+      "tag": null,
+      "spoken_clean": "An idol can feel unsupported, sidelined, ignored for years. But, \"I am unhappy\" is almost impossible to win on in court. Unpaid money is different."
+    },
+    {
+      "n": 9,
+      "start": 71.72,
+      "end": 76.813,
+      "frame": "01-11.png",
+      "tag": null,
+      "spoken_clean": "It is a number on a statement. Either the payment arrived, or it did not."
+    },
+    {
+      "n": 10,
+      "start": 77.678,
+      "end": 82.573,
+      "frame": "01-17.png",
+      "tag": null,
+      "spoken_clean": "And that is exactly the case VIVIZ built. But how did it get this far?"
+    },
+    {
+      "n": 11,
+      "start": 83.647,
+      "end": 91.86,
+      "frame": "01-23.png",
+      "tag": null,
+      "spoken_clean": "On the fourth of March, two thousand twenty six, VIVIZ sent their agency, Big Planet Made Entertainment, a termination notice."
+    },
+    {
+      "n": 12,
+      "start": 92.02,
+      "end": 105.54,
+      "frame": "01-32.png",
+      "tag": null,
+      "spoken_clean": "According to the members, the company had not paid three hundred thirty eight point seven million won, about two hundred fifty thousand dollars, in settlements for the last quarter of two thousand twenty five."
+    },
+    {
+      "n": 13,
+      "start": 106.052,
+      "end": 109.94,
+      "frame": "01-46.png",
+      "tag": null,
+      "spoken_clean": "Then it stopped preparing their next comeback without their agreement."
+    },
+    {
+      "n": 14,
+      "start": 110.74,
+      "end": 119.22,
+      "frame": "01-50.png",
+      "tag": null,
+      "spoken_clean": "In June, a court suspended the contract while the case played out, and found each member was owed more than one hundred million won."
+    },
+    {
+      "n": 15,
+      "start": 119.892,
+      "end": 131.06,
+      "frame": "01-59.png",
+      "tag": null,
+      "spoken_clean": "Then, on the third of November, the first ruling: the contracts were legally over as of the fourth of March, and the company had to pay everything, plus interest."
+    },
+    {
+      "n": 16,
+      "start": 131.904,
+      "end": 143.78,
+      "frame": "02-11.png",
+      "tag": null,
+      "spoken_clean": "Now, it is easy to call this one bad company. Big Planet Made's head, Cha Ga-won, has been indicted on fraud charges of roughly thirty billion won and is on trial."
+    },
+    {
+      "n": 17,
+      "start": 144.2,
+      "end": 147.7,
+      "frame": "02-24.png",
+      "tag": null,
+      "spoken_clean": "She has not been convicted, and that is a separate case."
+    },
+    {
+      "n": 18,
+      "start": 148.288,
+      "end": 160.828,
+      "frame": "02-28.png",
+      "tag": null,
+      "spoken_clean": "But if this were just one bad company, why does the same complaint keep showing up at other agencies? We will get there. First, you need to know why money is the key that works."
+    },
+    {
+      "n": 19,
+      "start": 161.424,
+      "end": 171.637,
+      "frame": "02-41.png",
+      "tag": null,
+      "spoken_clean": "An exclusive contract is built to be hard to break. Under Korea's standard contract, an artist who thinks the agency broke the deal has to put it in writing."
+    },
+    {
+      "n": 20,
+      "start": 171.877,
+      "end": 182.917,
+      "frame": "02-51.png",
+      "tag": null,
+      "spoken_clean": "The company then gets a correction period, often fourteen days, to fix it. If it does, the contract stands. If it does not, the artist can terminate."
+    },
+    {
+      "n": 21,
+      "start": 183.137,
+      "end": 189.477,
+      "frame": "03-03.png",
+      "tag": null,
+      "spoken_clean": "And walking away without a valid reason can mean penalty claims big enough to end a career."
+    },
+    {
+      "n": 22,
+      "start": 190.33,
+      "end": 196.277,
+      "frame": "03-10.png",
+      "tag": null,
+      "spoken_clean": "So every idol's lawyer asks one question. What breach can we actually prove?"
+    },
+    {
+      "n": 23,
+      "start": 197.114,
+      "end": 199.078,
+      "frame": "03-17.png",
+      "tag": null,
+      "spoken_clean": "Which brings us to the SHINee member."
+    },
+    {
+      "n": 24,
+      "start": 199.699,
+      "end": 207.486,
+      "frame": "03-19.png",
+      "tag": null,
+      "spoken_clean": "In two thousand twenty four, Taemin left SM Entertainment after sixteen years and signed with Big Planet Made."
+    },
+    {
+      "n": 25,
+      "start": 207.966,
+      "end": 218.846,
+      "frame": "03-27.png",
+      "tag": null,
+      "spoken_clean": "Less than two years later, in February of two thousand twenty six, the agency announced his contract had ended. It called it a mutual agreement and gave no reason."
+    },
+    {
+      "n": 26,
+      "start": 219.126,
+      "end": 225.886,
+      "frame": "03-39.png",
+      "tag": null,
+      "spoken_clean": "But reports said Taemin had pushed for an early exit, and that unpaid settlements were part of the dispute."
+    },
+    {
+      "n": 27,
+      "start": 226.113,
+      "end": 231.486,
+      "frame": "03-46.png",
+      "tag": null,
+      "spoken_clean": "Weeks later, he signed with Galaxy Corporation, home to G-Dragon."
+    },
+    {
+      "n": 28,
+      "start": 232.179,
+      "end": 238.526,
+      "frame": "03-52.png",
+      "tag": null,
+      "spoken_clean": "Taemin got out without a public court fight. VIVIZ had to go before a judge. Why?"
+    },
+    {
+      "n": 29,
+      "start": 239.226,
+      "end": 252.612,
+      "frame": "03-59.png",
+      "tag": null,
+      "spoken_clean": "We do not know the private terms of Taemin's exit. But VIVIZ's case shows what happens when there is no negotiated way out. The only route left is a judge. And a judge needs proof."
+    },
+    {
+      "n": 30,
+      "start": 252.841,
+      "end": 257.413,
+      "frame": "04-12.png",
+      "tag": null,
+      "spoken_clean": "And for VIVIZ, this was not the first time a contract decided their future."
+    },
+    {
+      "n": 31,
+      "start": 258.259,
+      "end": 266.935,
+      "frame": "04-18.png",
+      "tag": null,
+      "spoken_clean": "In May of two thousand twenty one, GFRIEND's contracts with Source Music, by then part of HYBE, expired, and the group was over."
+    },
+    {
+      "n": 32,
+      "start": 267.415,
+      "end": 275.495,
+      "frame": "04-27.png",
+      "tag": null,
+      "spoken_clean": "SinB later said they learned about the disbandment only about a month before the public. She called it the hardest time of her life."
+    },
+    {
+      "n": 33,
+      "start": 276.122,
+      "end": 287.255,
+      "frame": "04-36.png",
+      "tag": null,
+      "spoken_clean": "In two thousand twenty one, a contract ended them, and they had no say. In two thousand twenty six, three of them ended a contract themselves, and the court agreed."
+    },
+    {
+      "n": 34,
+      "start": 287.535,
+      "end": 291.575,
+      "frame": "04-47.png",
+      "tag": null,
+      "spoken_clean": "The same women, on the other side of the same piece of paper."
+    },
+    {
+      "n": 35,
+      "start": 292.44,
+      "end": 297.735,
+      "frame": "04-52.png",
+      "tag": null,
+      "spoken_clean": "But feelings do not win court cases. So what does the system actually reward?"
+    },
+    {
+      "n": 36,
+      "start": 298.487,
+      "end": 302.615,
+      "frame": "04-58.png",
+      "tag": null,
+      "spoken_clean": "Look at what happened when artists tried to leave without a countable breach."
+    },
+    {
+      "n": 37,
+      "start": 302.908,
+      "end": 311.255,
+      "frame": "05-02.png",
+      "tag": null,
+      "spoken_clean": "In two thousand twenty four, NewJeans declared their contracts with ADOR terminated, arguing the agency had broken their trust."
+    },
+    {
+      "n": 38,
+      "start": 311.682,
+      "end": 316.455,
+      "frame": "05-11.png",
+      "tag": null,
+      "spoken_clean": "In late two thousand twenty five, a court ruled their notice had no effect."
+    },
+    {
+      "n": 39,
+      "start": 316.802,
+      "end": 325.015,
+      "frame": "05-16.png",
+      "tag": null,
+      "spoken_clean": "It warned that if one side could create the appearance of a breach and use it to exit, contracts could be escaped without consequence."
+    },
+    {
+      "n": 40,
+      "start": 325.705,
+      "end": 336.32,
+      "frame": "05-25.png",
+      "tag": null,
+      "spoken_clean": "Now compare VIVIZ. Their court also found that trust had broken down. But it got there through something it could measure: money that was owed and never paid."
+    },
+    {
+      "n": 41,
+      "start": 337.536,
+      "end": 343.84000000000003,
+      "frame": "05-37.png",
+      "tag": null,
+      "spoken_clean": "Same argument. Broken trust. Opposite results. The difference was the receipt."
+    },
+    {
+      "n": 42,
+      "start": 344.45300000000003,
+      "end": 358.24,
+      "frame": "05-44.png",
+      "tag": null,
+      "spoken_clean": "If that just changed how you read K-pop contract news, hit like. It helps this reach more fans. And subscribe, because the next part shows how far this goes, and it is not just one company."
+    },
+    {
+      "n": 43,
+      "start": 359.493,
+      "end": 364.08000000000004,
+      "frame": "05-59.png",
+      "tag": null,
+      "spoken_clean": "So remember that question: why does the same complaint keep showing up?"
+    },
+    {
+      "n": 44,
+      "start": 365.235,
+      "end": 373.92,
+      "frame": "06-05.png",
+      "tag": null,
+      "spoken_clean": "Big Planet Made sat under a wider group of labels called One Hundred, co-founded by Cha Ga-won and producer MC Mong."
+    },
+    {
+      "n": 45,
+      "start": 374.37300000000005,
+      "end": 384.08000000000004,
+      "frame": "06-14.png",
+      "tag": null,
+      "spoken_clean": "In two thousand twenty four and two thousand twenty five, it signed a run of big names. In two thousand twenty six, they started leaving."
+    },
+    {
+      "n": 46,
+      "start": 384.31100000000004,
+      "end": 399.20000000000005,
+      "frame": "06-24.png",
+      "tag": null,
+      "spoken_clean": "In February, nine members of The Boyz told One Hundred they were terminating, saying settlements had not been paid since July of two thousand twenty five and they had been refused access to settlement records."
+    },
+    {
+      "n": 47,
+      "start": 399.70000000000005,
+      "end": 404.48,
+      "frame": "06-39.png",
+      "tag": null,
+      "spoken_clean": "The agency disputed that, saying the payments were delayed, not withheld."
+    },
+    {
+      "n": 48,
+      "start": 405.79,
+      "end": 412.887,
+      "frame": "06-45.png",
+      "tag": null,
+      "spoken_clean": "Singer Lee Mu-jin sued Big Planet Made to recover around two billion won in unpaid settlements."
+    },
+    {
+      "n": 49,
+      "start": 413.954,
+      "end": 427.84700000000004,
+      "frame": "06-53.png",
+      "tag": null,
+      "spoken_clean": "EXO's Chen, Baekhyun, and Xiumin, known as CBX, told their label INB100, by then folded into the same One Hundred group, they were terminating over unpaid fees."
+    },
+    {
+      "n": 50,
+      "start": 428.087,
+      "end": 438.807,
+      "frame": "07-08.png",
+      "tag": null,
+      "spoken_clean": "In September, a court suspended their contracts. If you have seen our CBX video, you know it is not their first fight over settlements."
+    },
+    {
+      "n": 51,
+      "start": 439.51700000000005,
+      "end": 453.76700000000005,
+      "frame": "07-19.png",
+      "tag": null,
+      "spoken_clean": "And it is not just one company. In September, singer Younha ended her contract with the agency she had been with for fourteen years, after it failed to fix long-running unpaid settlements."
+    },
+    {
+      "n": 52,
+      "start": 455.111,
+      "end": 458.96700000000004,
+      "frame": "07-35.png",
+      "tag": null,
+      "spoken_clean": "Different agencies. Different generations. One complaint."
+    },
+    {
+      "n": 53,
+      "start": 460.19500000000005,
+      "end": 463.12800000000004,
+      "frame": "07-40.png",
+      "tag": null,
+      "spoken_clean": "So winning in court should be the happy ending, right?"
+    },
+    {
+      "n": 54,
+      "start": 464.15600000000006,
+      "end": 474.496,
+      "frame": "07-44.png",
+      "tag": null,
+      "spoken_clean": "Not quite. Winning is not the same as getting paid. A judge can order a company to pay three hundred thirty eight point seven million won."
+    },
+    {
+      "n": 55,
+      "start": 475.096,
+      "end": 484.81600000000003,
+      "frame": "07-55.png",
+      "tag": null,
+      "spoken_clean": "A judge cannot make a collapsing company find the money. This is also a first ruling, so Big Planet Made can still appeal."
+    },
+    {
+      "n": 56,
+      "start": 485.116,
+      "end": 492.096,
+      "frame": "08-05.png",
+      "tag": null,
+      "spoken_clean": "For VIVIZ, the win means freedom. Whether the money ever arrives is a separate question."
+    },
+    {
+      "n": 57,
+      "start": 493.41100000000006,
+      "end": 506.096,
+      "frame": "08-13.png",
+      "tag": null,
+      "spoken_clean": "And there is a harder catch. The money door only opens after the damage is done. To prove an agency did not pay you, you first have to not get paid. Often for months."
+    },
+    {
+      "n": 58,
+      "start": 507.189,
+      "end": 509.696,
+      "frame": "08-27.png",
+      "tag": null,
+      "spoken_clean": "So what does that say about the system itself?"
+    },
+    {
+      "n": 59,
+      "start": 510.70900000000006,
+      "end": 522.496,
+      "frame": "08-30.png",
+      "tag": null,
+      "spoken_clean": "It says K-pop contracts are built on one assumption: the agency carries the risk. It funds years of training, the debut, the production, the promotion."
+    },
+    {
+      "n": 60,
+      "start": 523.029,
+      "end": 528.416,
+      "frame": "08-43.png",
+      "tag": null,
+      "spoken_clean": "In exchange, it gets long, exclusive control. That is the deal."
+    },
+    {
+      "n": 61,
+      "start": 529.638,
+      "end": 537.8580000000001,
+      "frame": "08-49.png",
+      "tag": null,
+      "spoken_clean": "But the deal only holds if the company keeps its side. When the money stops, the logic of the whole contract collapses."
+    },
+    {
+      "n": 62,
+      "start": 538.114,
+      "end": 548.818,
+      "frame": "08-58.png",
+      "tag": null,
+      "spoken_clean": "That is why courts take unpaid settlements so seriously. It is not just a late payment. It is proof the agency stopped holding up its end."
+    },
+    {
+      "n": 63,
+      "start": 549.846,
+      "end": 557.618,
+      "frame": "09-09.png",
+      "tag": null,
+      "spoken_clean": "And when idols cannot see the books, as The Boyz said they could not, the settlement statement is the only window they have."
+    },
+    {
+      "n": 64,
+      "start": 558.565,
+      "end": 569.543,
+      "frame": "09-18.png",
+      "tag": null,
+      "spoken_clean": "In two thousand twenty one, GFRIEND learned what it means when a contract decides for you. In two thousand twenty six, three of them made a contract answer to them."
+    },
+    {
+      "n": 65,
+      "start": 569.883,
+      "end": 574.023,
+      "frame": "09-29.png",
+      "tag": null,
+      "spoken_clean": "Not by proving they were hurt. By proving what they were owed."
+    },
+    {
+      "n": 66,
+      "start": 575.244,
+      "end": 585.868,
+      "frame": "09-35.png",
+      "tag": null,
+      "spoken_clean": "That is why idols keep suing over unpaid money. Not because money is the only thing that goes wrong. Because it is the one thing a court can always count."
+    },
+    {
+      "n": 67,
+      "start": 587.281,
+      "end": 596.748,
+      "frame": "09-47.png",
+      "tag": null,
+      "spoken_clean": "So the next time you see \"unpaid settlement\" in a headline, it might not be the whole story. It might just be the only part anyone can prove."
+    },
+    {
+      "n": 68,
+      "start": 598.1880000000001,
+      "end": 608.828,
+      "frame": "09-58.png",
+      "tag": null,
+      "spoken_clean": "Now I want to hear from you. Should idols be able to leave an agency over broken trust alone, or should courts keep demanding proof? Tell me in the comments."
+    },
+    {
+      "n": 69,
+      "start": 609.258,
+      "end": 618.988,
+      "frame": "10-09.png",
+      "tag": null,
+      "spoken_clean": "And if you want to see what is actually inside a K-pop contract, watch our breakdown of NewJeans' leaked contracts next. I will see you there."
+    }
+  ],
+  "windows": [
+    {
+      "n": 1,
+      "stem": "00-00"
+    },
+    {
+      "n": 2,
+      "stem": "00-07"
+    },
+    {
+      "n": 3,
+      "stem": "00-18"
+    },
+    {
+      "n": 4,
+      "stem": "00-26"
+    },
+    {
+      "n": 6,
+      "stem": "00-40"
+    },
+    {
+      "n": 7,
+      "stem": "00-45"
+    },
+    {
+      "n": 8,
+      "stem": "00-57"
+    },
+    {
+      "n": 9,
+      "stem": "01-11"
+    },
+    {
+      "n": 10,
+      "stem": "01-17"
+    },
+    {
+      "n": 11,
+      "stem": "01-23"
+    },
+    {
+      "n": 12,
+      "stem": "01-32"
+    },
+    {
+      "n": 13,
+      "stem": "01-46"
+    },
+    {
+      "n": 14,
+      "stem": "01-50"
+    },
+    {
+      "n": 15,
+      "stem": "01-59"
+    },
+    {
+      "n": 16,
+      "stem": "02-11"
+    },
+    {
+      "n": 17,
+      "stem": "02-24"
+    },
+    {
+      "n": 18,
+      "stem": "02-28"
+    },
+    {
+      "n": 19,
+      "stem": "02-41"
+    },
+    {
+      "n": 20,
+      "stem": "02-51"
+    },
+    {
+      "n": 21,
+      "stem": "03-03"
+    },
+    {
+      "n": 22,
+      "stem": "03-10"
+    },
+    {
+      "n": 23,
+      "stem": "03-17"
+    },
+    {
+      "n": 24,
+      "stem": "03-19"
+    },
+    {
+      "n": 25,
+      "stem": "03-27"
+    },
+    {
+      "n": 26,
+      "stem": "03-39"
+    },
+    {
+      "n": 27,
+      "stem": "03-46"
+    },
+    {
+      "n": 28,
+      "stem": "03-52"
+    },
+    {
+      "n": 29,
+      "stem": "03-59"
+    },
+    {
+      "n": 30,
+      "stem": "04-12"
+    },
+    {
+      "n": 31,
+      "stem": "04-18"
+    },
+    {
+      "n": 32,
+      "stem": "04-27"
+    },
+    {
+      "n": 33,
+      "stem": "04-36"
+    },
+    {
+      "n": 34,
+      "stem": "04-47"
+    },
+    {
+      "n": 35,
+      "stem": "04-52"
+    },
+    {
+      "n": 36,
+      "stem": "04-58"
+    },
+    {
+      "n": 37,
+      "stem": "05-02"
+    },
+    {
+      "n": 38,
+      "stem": "05-11"
+    },
+    {
+      "n": 39,
+      "stem": "05-16"
+    },
+    {
+      "n": 40,
+      "stem": "05-25"
+    },
+    {
+      "n": 41,
+      "stem": "05-37"
+    },
+    {
+      "n": 43,
+      "stem": "05-59"
+    },
+    {
+      "n": 44,
+      "stem": "06-05"
+    },
+    {
+      "n": 45,
+      "stem": "06-14"
+    },
+    {
+      "n": 46,
+      "stem": "06-24"
+    },
+    {
+      "n": 47,
+      "stem": "06-39"
+    },
+    {
+      "n": 48,
+      "stem": "06-45"
+    },
+    {
+      "n": 49,
+      "stem": "06-53"
+    },
+    {
+      "n": 50,
+      "stem": "07-08"
+    },
+    {
+      "n": 51,
+      "stem": "07-19"
+    },
+    {
+      "n": 52,
+      "stem": "07-35"
+    },
+    {
+      "n": 53,
+      "stem": "07-40"
+    },
+    {
+      "n": 54,
+      "stem": "07-44"
+    },
+    {
+      "n": 55,
+      "stem": "07-55"
+    },
+    {
+      "n": 56,
+      "stem": "08-05"
+    },
+    {
+      "n": 57,
+      "stem": "08-13"
+    },
+    {
+      "n": 58,
+      "stem": "08-27"
+    },
+    {
+      "n": 59,
+      "stem": "08-30"
+    },
+    {
+      "n": 60,
+      "stem": "08-43"
+    },
+    {
+      "n": 61,
+      "stem": "08-49"
+    },
+    {
+      "n": 62,
+      "stem": "08-58"
+    },
+    {
+      "n": 63,
+      "stem": "09-09"
+    },
+    {
+      "n": 64,
+      "stem": "09-18"
+    },
+    {
+      "n": 65,
+      "stem": "09-29"
+    },
+    {
+      "n": 66,
+      "stem": "09-35"
+    },
+    {
+      "n": 67,
+      "stem": "09-47"
+    },
+    {
+      "n": 68,
+      "stem": "09-58"
+    }
+  ]
+}

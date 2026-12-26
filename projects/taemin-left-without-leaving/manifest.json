@@ -1,0 +1,88 @@
+{
+  "slug": "taemin-left-without-leaving",
+  "title": "How Taemin Left SM Without Leaving SHINee",
+  "source_received": "2026-10-16",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "scene_mode": "fixed-grid",
+  "repeat_subject": {
+    "is_repeat": true,
+    "axes": 2,
+    "note": "Repeats shipped work on TWO axes at once, which is a first for this pipeline. Third pass on the Taemin label journey, and the third video built on the March 2024 SM contract split. Arrived with no indication it repeats anything.",
+    "closest_siblings": [
+      "projects/taemin-borrowed-identity (Taemin Finally Left SM. He Still Hasn't Found Home, shipped 2026-08-23) - identical events, identical dates, inverse thesis",
+      "projects/shinee-two-addresses (The K-pop Group Split Across Three Companies, shipped 2026-10-14, TWO DAYS before this draft arrived) - same March 2024 split, same SM clarification, read from the group's side instead of the artist's"
+    ],
+    "distinction": "borrowed-identity reads the three companies as a search that keeps failing; this reads the 2024 split as the one thing that worked and the Feb 2026 exit as proof of its limits. two-addresses asks why the GROUP survived and answers with a worked control case; this asks what the ARTIST gained and answers with his own catalogue. New evidence used by no shipped script: Eternal (19 Aug 2024), the fact that it was the first project in a decade-long solo career with substantial creative input, the co-writing credit, the August 2024 NME interview, and the ten-year-anniversary framing.",
+    "owner_decision_needed": "Whether a third video on this material should ship two days after the second. Pipeline proceeded per the run-unattended rule; this is a programming call."
+  },
+  "branded_segments": {
+    "intro": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered.",
+    "signoff": "Let me know what you think in the comments. And if you want more stories about the decisions and systems shaping K-pop careers, subscribe to Kpop All Day.",
+    "note": "Unlike shinee-two-addresses, this source HAS a sign-off and it was kept. Fixed-grid mode gives the intro window (scene 6) and the two sign-off windows (scenes 69-70) frames anyway, all three drawn generic with no named cast, per docs/fixed-grid-mode.md."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "source_words": 1983,
+      "script_words": 1611,
+      "script_clean_chars": 9125,
+      "paragraphs": 80,
+      "corrections": 5,
+      "notes": "Main correction: the draft wrote the February 2026 exit as passive (a company announcing a contract had ended, no reason given) and omitted that Korean outlets reported Taemin had asked to be released early. That omission guts the draft's own argument, which is that an established artist can reassess the arrangement - an argument that only works if he initiated it. Added, attributed to reporting, with the company's public dispute of that reporting alongside it and an explicit refusal to treat the allegations as settled. Also: ACE set to title case Ace (all-caps is a live TTS hazard), the April signing dated precisely to 1 April 2024, the Eternal claim converted from a vague assertion about creative involvement into the checkable fact that it was the first project in a decade-long solo career with substantial creative input and that he co-wrote two of its songs, and section 4's detailed paraphrase of the NME interview narrowed to what is safely attributable. Material deliberately left out to keep this from retelling a sibling is listed in 01-factcheck.md."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Opus 5",
+      "duration_s": 694.5,
+      "duration_human": "11:34.5",
+      "billed_characters": 10106,
+      "chunks": 3,
+      "asr_similarity_raw": "97.99%",
+      "asr_similarity_adjusted": "99.54%",
+      "notes": "No pronunciation probes needed - every proper noun was already settled in pronunciations.json. Taemin carries the existing Taeminn respelling and scored 12/12 in the ASR check. Three hazards removed by the script rather than by new glossary entries: Ace in title case rather than all-caps, N M E spaced in the tagged script only, and no track from Eternal named. Raw ASR similarity 97.99%; 99.54% after normalising two transcription-orthography classes that are not audio defects (Whisper writing digits for number words, and writing SHINee as 'shiny', which is what a CORRECT shy-nee pronunciation looks like in a transcript). The full-file decode appended one hallucinated 'Okay.' after the final line; an isolated decode of 678-698s returned the closing lines word-perfect with nothing after them, so the audio is clean. See verify-asr.txt."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Opus 5",
+      "scene_count": 70,
+      "scene_mode": "fixed-grid",
+      "step_s": 10,
+      "group_door_scenes": 23,
+      "notes": "clauses.py inherited VERBATIM from shinee-two-addresses - same cast, same company building, same two-address doorway device - because this video draws the same two contracts from the artist's side and the standing rule is that the same object drawn twice must be the same object. Generator audit passed first run: 70 scenes, 9 shared-clause comparisons, 2 inherited objects (BUILDING and GAVEL from exo-blueprint-problem; GAVEL goes unused here), group-door clause byte-identical in all 23 of its scenes. What this project adds is the contract as a drawn object: ONEDOC (the single sheet covering both careers), SPLITDOC (that sheet cut in two) and CRACKEDDOC (the counterfactual in scene 49, the dispute reaching the group because the cut never happened). The group door never cracks in this video - CRACKEDGROUP is defined only because the invariant audit requires the constant to exist, and is used in no scene. Every crack in the 70 frames is on a solo door or on the contract.",
+      "cast_colour_decision": "Two shipped siblings contradict each other on Taemin's reserved colour: taemin-came-back-different says WARM OCHRE, shinee-two-addresses and shinee-home-base say DEEP INDIGO with WARM OCHRE on Onew. Resolved as two separate palettes rather than one drifting convention - the older Style-2 'five' set uses Taemin warm ochre, the Style 3 full-colour set uses Taemin deep indigo. This project takes the Style 3 set, matching its nearest sibling by subject and by two days of recency. See 01-factcheck.md."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Gemini (Pro, browser)",
+      "account": "Workspace workspace account",
+      "frame_count": 70,
+      "dimensions": "1024x572",
+      "threads": [
+        "https://gemini.google.com/app/1699ff307322dbaf - scenes 1-51",
+        "https://gemini.google.com/app/32b633dffb9b2bc2 - scenes 52-70, opened after the first thread degraded"
+      ],
+      "notes": "70 Style 3 prompts built with --style=3 passed explicitly. Verified before generating: DEEP INDIGO present, no style-2 slate-blue outside the banned-colour guard. End-of-stage audit: 70 frames, no gaps (01-70), all uniformly 1024x572, all 70 MD5 hashes distinct. Visual spot-checks (1, 7, 18, 68) confirmed the reserved-colour discipline, the free-list-only crowd colours, the SPLITDOC contract device and the group-door invariant (warm cream + threshold) against the solo door (coloured, no threshold).",
+      "automation_notes": "Prompts were served over a local HTTP server and fetched inside the Playwright script via page.request.get rather than pasted, so the ~10k-character prompts never entered the agent transcript. Two mechanical failures were diagnosed and fixed mid-run: (1) Playwright reports a download BEFORE persisting it, so save_frame.py's newest-file pick raced it and two frames were lost; switched to page.waitForEvent('download') + download.saveAs() to a deterministic path, after which no download was lost. (2) 'Creating your image' is a sticky element in some threads and never clears, so completion must be detected by the download-button COUNT increasing, not by that text disappearing.",
+      "stalls": "Three classes seen. Empty 'Gemini said' responses with no image (scenes 2, 11), fixed by reload + Redo. Slow generations exceeding a 240s poll budget, twice misdiagnosed as stalls before the budget was raised to ~330s - scene 37 was still generating when first declared stalled and succeeded on a plain resubmit. Thread degradation: from about scene 50 the first thread began failing persistently (scene 52 failed a resubmit, a reload-and-redo, and a second redo); a fresh thread generated the same prompt first time, and scenes 52-70 ran clean there. No prompt was ever the cause - scene 38 uses the same contract-sheet object as the scene-37 'failure' and worked immediately.",
+      "cosmetic_deviation_accepted": "Unnamed crowd figures sometimes render with chin-length rather than short flat hair, which reads slightly feminine against the style block's 'every figure is male, no long hair'. Colours, counts and all audit-relevant constraints are correct, so these were not re-rolled, consistent with prior projects' tolerance for directional/cosmetic drift."
+    },
+    "5_drive": {
+      "done": true,
+      "model": "Opus 5",
+      "account": "account-b@example.com (u/1)",
+      "folder_name": "How Taemin Left SM Without Leaving SHINee",
+      "folder_id": "1GpVCu0v4crHNiB6IDo546uGQqDI0TjYE",
+      "parent_folder": "Kpop All Day images (1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC)",
+      "file_count": 82,
+      "file_breakdown": "70 frames + 12 project files, including 02-narration.mp3 (10.6 MB)",
+      "upload_list_source": "bin/upload_list.py walking the project directory, per the standing rule - never hand-built",
+      "verification": "Independent harvest of the Drive folder's own row list, diffed against the upload_list.py output: 82 drive / 82 local, MISSING none, EXTRA none. The mp3 was confirmed present by name and size, since that is the file that historically goes missing.",
+      "ownership_transfer": "Sent to the Drive owner (drive-owner@example.com) via role dropdown -> Transfer ownership -> Send Invitation, executed in a single browser call because the menus dismiss between tool calls.",
+      "ownership_confirmation": "Confirmed independently, per docs/the standing rule that the transfer dialog lies. The post-send dialog's own 'Pending owner' / 'Invitation sent' was NOT accepted. Escape, fresh navigation to my-drive and then back to the parent folder, Share re-opened from the row's More actions menu, and the Drive owner's row read again from the drivesharing iframe on that fresh load: still 'Editor / Pending owner'. The invitation genuinely reached the server."
+    }
+  }
+}

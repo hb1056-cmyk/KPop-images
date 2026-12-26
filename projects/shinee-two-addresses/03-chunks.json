@@ -1,0 +1,591 @@
+{
+  "step": 10.0,
+  "duration_s": 725.37,
+  "count": 73,
+  "windows": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 10.0,
+      "dur": 10.0,
+      "stem": "01_0-00",
+      "text": "Here's the answer up front. SHINee is split across three different companies and hasn't broken up because its members figured out something most of K-pop still hasn't:"
+    },
+    {
+      "n": 2,
+      "start": 10.0,
+      "end": 20.0,
+      "dur": 10.0,
+      "stem": "02_0-10",
+      "text": "the company isn't the group. When their contracts ended, they let their solo careers move out and kept the group exactly where it was. Leaving"
+    },
+    {
+      "n": 3,
+      "start": 20.0,
+      "end": 30.0,
+      "dur": 10.0,
+      "stem": "03_0-20",
+      "text": "the company never had to mean leaving SHINee, so nobody had to choose. That sounds almost too simple. Here's the problem. Another"
+    },
+    {
+      "n": 4,
+      "start": 30.0,
+      "end": 40.0,
+      "dur": 10.0,
+      "stem": "04_0-30",
+      "text": "group tried the exact same arrangement, and it tore them apart. So what did SHINee do differently? There's one member I need you to watch closely:"
+    },
+    {
+      "n": 5,
+      "start": 40.0,
+      "end": 50.0,
+      "dur": 10.0,
+      "stem": "05_0-40",
+      "text": "Taemin. In just two years, he has changed companies twice, and the second time it was not friendly. If anyone's career should have pulled SHINee apart,"
+    },
+    {
+      "n": 6,
+      "start": 50.0,
+      "end": 60.0,
+      "dur": 10.0,
+      "stem": "06_0-50",
+      "text": "it's his. By the end of this video, you'll see why it didn't. Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered."
+    },
+    {
+      "n": 7,
+      "start": 60.0,
+      "end": 70.0,
+      "dur": 10.0,
+      "stem": "07_1-00",
+      "text": "The reason SHINee survived has three parts: a quiet exit, a shared calendar, and a rule that changes how you think about what a group even"
+    },
+    {
+      "n": 8,
+      "start": 70.0,
+      "end": 80.0,
+      "dur": 10.0,
+      "stem": "08_1-10",
+      "text": "is. We'll start with the smallest and build to the one that matters most. But first, the day it looked like SHINee might be ending. March fifth, two thousand"
+    },
+    {
+      "n": 9,
+      "start": 80.0,
+      "end": 90.0,
+      "dur": 10.0,
+      "stem": "09_1-20",
+      "text": "twenty-four. Korean outlets report that two SHINee members, Taemin and Onew, are leaving SM Entertainment, the only company they've known since"
+    },
+    {
+      "n": 10,
+      "start": 90.0,
+      "end": 100.0,
+      "dur": 10.0,
+      "stem": "10_1-30",
+      "text": "they debuted in two thousand eight. Taemin's contract ends that same month. For fans, that's a terrifying sentence. In K-pop, members leaving"
+    },
+    {
+      "n": 11,
+      "start": 100.0,
+      "end": 110.0,
+      "dur": 10.0,
+      "stem": "11_1-40",
+      "text": "the company usually comes right before members leaving the group. SHINee had been a four-member group since two thousand seventeen, after the passing of member Jonghyun."
+    },
+    {
+      "n": 12,
+      "start": 110.0,
+      "end": 120.0,
+      "dur": 10.0,
+      "stem": "12_1-50",
+      "text": "Now two of the four were walking out the door at SM. So was this the end? SM responded the same day. Its statement said SHINee's"
+    },
+    {
+      "n": 13,
+      "start": 120.0,
+      "end": 130.0,
+      "dur": 10.0,
+      "stem": "13_2-00",
+      "text": "group activities would continue without change, and that each member's solo contract would be decided according to his own wishes. Within a month, the split"
+    },
+    {
+      "n": 14,
+      "start": 130.0,
+      "end": 140.0,
+      "dur": 10.0,
+      "stem": "14_2-10",
+      "text": "was official. On April first, Taemin signed with a company called Big Planet Made. Two days later, Onew signed somewhere new as well, with a company"
+    },
+    {
+      "n": 15,
+      "start": 140.0,
+      "end": 150.0,
+      "dur": 10.0,
+      "stem": "15_2-20",
+      "text": "called Griffin Entertainment that had only just been created. Key and Minho renewed with SM. That's one group, with its members suddenly living at"
+    },
+    {
+      "n": 16,
+      "start": 150.0,
+      "end": 160.0,
+      "dur": 10.0,
+      "stem": "16_2-30",
+      "text": "different companies. So why didn't it fall apart? The easy explanation is that SM still controls the group. The company kept the SHINee name and"
+    },
+    {
+      "n": 17,
+      "start": 160.0,
+      "end": 170.0,
+      "dur": 10.0,
+      "stem": "17_2-40",
+      "text": "the group contract, so of course SHINee continues. And honestly, that's part of it. A company holding the group side of the contract matters. But here's"
+    },
+    {
+      "n": 18,
+      "start": 170.0,
+      "end": 180.0,
+      "dur": 10.0,
+      "stem": "18_2-50",
+      "text": "the problem with that answer. It's not a SHINee invention. When this happened, Korean media pointed out that SM groups like Girls' Generation, Super"
+    },
+    {
+      "n": 19,
+      "start": 180.0,
+      "end": 190.0,
+      "dur": 10.0,
+      "stem": "19_3-00",
+      "text": "Junior, and EXO had taken similar paths, with members going elsewhere for solo work while the group stayed at SM. If you've watched our EXO video, you"
+    },
+    {
+      "n": 20,
+      "start": 190.0,
+      "end": 200.0,
+      "dur": 10.0,
+      "stem": "20_3-10",
+      "text": "know how that went for EXO. Three members ended up in a years-long fight with the company, and when EXO came back in two thousand twenty-six, those three weren't"
+    },
+    {
+      "n": 21,
+      "start": 200.0,
+      "end": 210.0,
+      "dur": 10.0,
+      "stem": "21_3-20",
+      "text": "on the album. And here's the part that should stop you. Look at what EXO's settlement actually said back in two thousand twenty-three. Those three members would"
+    },
+    {
+      "n": 22,
+      "start": 210.0,
+      "end": 220.0,
+      "dur": 10.0,
+      "stem": "22_3-30",
+      "text": "stay under SM for EXO, and handle their solo careers through a different agency. The group at one address, the solo work at another."
+    },
+    {
+      "n": 23,
+      "start": 220.0,
+      "end": 230.0,
+      "dur": 10.0,
+      "stem": "23_3-40",
+      "text": "That is the same arrangement SHINee has. EXO didn't lack the structure. EXO had the structure, and lost the group anyway. So the paperwork can't"
+    },
+    {
+      "n": 24,
+      "start": 230.0,
+      "end": 240.0,
+      "dur": 10.0,
+      "stem": "24_3-50",
+      "text": "be the answer. Why did one group crack while the other held? Part three is the quiet exit. Look at how the break with SM actually happened."
+    },
+    {
+      "n": 25,
+      "start": 240.0,
+      "end": 250.0,
+      "dur": 10.0,
+      "stem": "25_4-00",
+      "text": "There were no press conferences, no accusations, and no lawsuits. Taemin's contract simply reached its end, and both sides chose not to"
+    },
+    {
+      "n": 26,
+      "start": 250.0,
+      "end": 260.0,
+      "dur": 10.0,
+      "stem": "26_4-10",
+      "text": "renew it. Onew's expired weeks later and he let it go. Key and Minho chose to stay. That might sound boring. It's actually the whole point."
+    },
+    {
+      "n": 27,
+      "start": 260.0,
+      "end": 270.0,
+      "dur": 10.0,
+      "stem": "27_4-20",
+      "text": "Now compare it to EXO. Their split started with a public dispute over contracts and money, then a settlement, and then a second, bigger fight. Both"
+    },
+    {
+      "n": 28,
+      "start": 270.0,
+      "end": 280.0,
+      "dur": 10.0,
+      "stem": "28_4-30",
+      "text": "sides sued each other. Court mediation failed. Every step happened in front of the fans. When an exit starts as a fight, everything after it"
+    },
+    {
+      "n": 29,
+      "start": 280.0,
+      "end": 290.0,
+      "dur": 10.0,
+      "stem": "29_4-40",
+      "text": "becomes a battlefield, including the group. When an exit is quiet, there's nothing to fight over. Bottom line: SHINee didn't survive the split because it was painless."
+    },
+    {
+      "n": 30,
+      "start": 290.0,
+      "end": 300.0,
+      "dur": 10.0,
+      "stem": "30_4-50",
+      "text": "They survived it because nobody had to burn a bridge to cross it. But a calm exit only gets you out the door. How do four people at different companies"
+    },
+    {
+      "n": 31,
+      "start": 300.0,
+      "end": 310.0,
+      "dur": 10.0,
+      "stem": "31_5-00",
+      "text": "actually keep making music together? Part two is the shared calendar. Here's what should have happened. Think about the worst-case"
+    },
+    {
+      "n": 32,
+      "start": 310.0,
+      "end": 320.0,
+      "dur": 10.0,
+      "stem": "32_5-10",
+      "text": "scenario. Each member now has a separate company with its own plans and its own priorities. Solo tours run on different"
+    },
+    {
+      "n": 33,
+      "start": 320.0,
+      "end": 330.0,
+      "dur": 10.0,
+      "stem": "33_5-20",
+      "text": "schedules, and every company wants its artist's time. The group gets squeezed until there's no room left for it. That's how a lot of groups"
+    },
+    {
+      "n": 34,
+      "start": 330.0,
+      "end": 340.0,
+      "dur": 10.0,
+      "stem": "34_5-30",
+      "text": "fade. Nobody quits. The calendar just never lines up again. The best case is that the members keep making room for each other anyway."
+    },
+    {
+      "n": 35,
+      "start": 340.0,
+      "end": 350.0,
+      "dur": 10.0,
+      "stem": "35_5-40",
+      "text": "So which one happened? In February two thousand twenty-five, Taemin, by then signed to a completely different company, sat down"
+    },
+    {
+      "n": 36,
+      "start": 350.0,
+      "end": 360.0,
+      "dur": 10.0,
+      "stem": "36_5-50",
+      "text": "with Billboard in the middle of his first American tour. He talked about what was coming next, and he gave it in order. Finish the tour. Then"
+    },
+    {
+      "n": 37,
+      "start": 360.0,
+      "end": 370.0,
+      "dur": 10.0,
+      "stem": "37_6-00",
+      "text": "an encore show at home. Then new SHINee music. Then a SHINee concert. Think about that. A member at another"
+    },
+    {
+      "n": 38,
+      "start": 370.0,
+      "end": 380.0,
+      "dur": 10.0,
+      "stem": "38_6-10",
+      "text": "company was publicly putting the group into his own queue, and putting it ahead of whatever he might have done next on his own. Then he kept"
+    },
+    {
+      "n": 39,
+      "start": 380.0,
+      "end": 390.0,
+      "dur": 10.0,
+      "stem": "39_6-20",
+      "text": "to it. His tour closed in Seoul at the end of April. Four weeks later, on May twenty-fifth, two thousand twenty-five, SHINee's debut anniversary,"
+    },
+    {
+      "n": 40,
+      "start": 390.0,
+      "end": 400.0,
+      "dur": 10.0,
+      "stem": "40_6-30",
+      "text": "they released a new single album through SM. And they played three nights in Seoul that same week, with the last show landing on the anniversary"
+    },
+    {
+      "n": 41,
+      "start": 400.0,
+      "end": 410.0,
+      "dur": 10.0,
+      "stem": "41_6-40",
+      "text": "itself. Remember Taemin? This is where he gets interesting. In February two thousand twenty-six, his contract with"
+    },
+    {
+      "n": 42,
+      "start": 410.0,
+      "end": 420.0,
+      "dur": 10.0,
+      "stem": "42_6-50",
+      "text": "Big Planet Made ended early, and that one was not quiet. Reporting at the time said he had asked to get out over settlement money he was owed."
+    },
+    {
+      "n": 43,
+      "start": 420.0,
+      "end": 430.0,
+      "dur": 10.0,
+      "stem": "43_7-00",
+      "text": "The company said it couldn't confirm that account, and said the contract had ended by agreement. Nobody sued, and no figure was ever confirmed."
+    },
+    {
+      "n": 44,
+      "start": 430.0,
+      "end": 440.0,
+      "dur": 10.0,
+      "stem": "44_7-10",
+      "text": "But it was a mess, and it was public, and it was happening at the same company that would soon lose other artists too. Then, on"
+    },
+    {
+      "n": 45,
+      "start": 440.0,
+      "end": 450.0,
+      "dur": 10.0,
+      "stem": "45_7-20",
+      "text": "March eleventh, two thousand twenty-six, he signed with Galaxy Corporation, the same agency as G-Dragon. That made two company changes"
+    },
+    {
+      "n": 46,
+      "start": 450.0,
+      "end": 460.0,
+      "dur": 10.0,
+      "stem": "46_7-30",
+      "text": "in two years, and the second one came out of a dispute. So this is the real test. Not a tidy move. A member's solo"
+    },
+    {
+      "n": 47,
+      "start": 460.0,
+      "end": 470.0,
+      "dur": 10.0,
+      "stem": "47_7-40",
+      "text": "career coming apart in public, three months before the group was due. What happened next? Less than three months later, on June first,"
+    },
+    {
+      "n": 48,
+      "start": 470.0,
+      "end": 480.0,
+      "dur": 10.0,
+      "stem": "48_7-50",
+      "text": "two thousand twenty-six, SHINee released a new mini album called Atmos, with all four members on it. The fight was at Taemin's address."
+    },
+    {
+      "n": 49,
+      "start": 480.0,
+      "end": 490.0,
+      "dur": 10.0,
+      "stem": "49_8-00",
+      "text": "It never reached the group's. Bottom line: SHINee didn't wait for their schedules to line up. They treated the group like a date that every"
+    },
+    {
+      "n": 50,
+      "start": 490.0,
+      "end": 500.0,
+      "dur": 10.0,
+      "stem": "50_8-10",
+      "text": "company has to work around. That leads to the real question. Why would four men at different companies keep protecting that date at all?"
+    },
+    {
+      "n": 51,
+      "start": 500.0,
+      "end": 510.0,
+      "dur": 10.0,
+      "stem": "51_8-20",
+      "text": "Part one is the rule. Here's how K-pop normally works. A group lives inside a company. The company owns the schedule,"
+    },
+    {
+      "n": 52,
+      "start": 510.0,
+      "end": 520.0,
+      "dur": 10.0,
+      "stem": "52_8-30",
+      "text": "the name, and the plan. In that system the company is the building and the members are tenants. So when a member moves out of the company,"
+    },
+    {
+      "n": 53,
+      "start": 520.0,
+      "end": 530.0,
+      "dur": 10.0,
+      "stem": "53_8-40",
+      "text": "it looks like he's moving out of the group. SHINee broke that logic. Let's name it the two-address rule. Every member has two"
+    },
+    {
+      "n": 54,
+      "start": 530.0,
+      "end": 540.0,
+      "dur": 10.0,
+      "stem": "54_8-50",
+      "text": "addresses. One is his solo address, and that one can change as often as it needs to. The other is the group address, and that"
+    },
+    {
+      "n": 55,
+      "start": 540.0,
+      "end": 550.0,
+      "dur": 10.0,
+      "stem": "55_9-00",
+      "text": "one never moves. Onew's solo address is Griffin. Taemin's has changed twice. Key's and Minho's are still SM."
+    },
+    {
+      "n": 56,
+      "start": 550.0,
+      "end": 560.0,
+      "dur": 10.0,
+      "stem": "56_9-10",
+      "text": "The group address hasn't moved once. Once you see it that way, Taemin's moves stop looking scary. He wasn't leaving SHINee."
+    },
+    {
+      "n": 57,
+      "start": 560.0,
+      "end": 570.0,
+      "dur": 10.0,
+      "stem": "57_9-20",
+      "text": "He was changing his solo address. Now, a skeptical viewer might say: isn't this just SM protecting its most valuable brand? Of"
+    },
+    {
+      "n": 58,
+      "start": 570.0,
+      "end": 580.0,
+      "dur": 10.0,
+      "stem": "58_9-30",
+      "text": "course the company wants the group to continue. That's fair, and it's true. SM benefits from SHINee continuing. But a company can want a group to"
+    },
+    {
+      "n": 59,
+      "start": 580.0,
+      "end": 590.0,
+      "dur": 10.0,
+      "stem": "59_9-40",
+      "text": "continue all it likes. It can't make four people show up. EXO's members had the same arrangement on paper, and wanting it wasn't enough."
+    },
+    {
+      "n": 60,
+      "start": 590.0,
+      "end": 600.0,
+      "dur": 10.0,
+      "stem": "60_9-50",
+      "text": "The difference is that SHINee's members kept choosing the group address on their own. Taemin put the album in his own queue before anyone"
+    },
+    {
+      "n": 61,
+      "start": 600.0,
+      "end": 610.0,
+      "dur": 10.0,
+      "stem": "61_10-00",
+      "text": "asked him to. The group kept showing up on its anniversary. Nobody was forced back into the room. Bottom line: SHINee"
+    },
+    {
+      "n": 62,
+      "start": 610.0,
+      "end": 620.0,
+      "dur": 10.0,
+      "stem": "62_10-10",
+      "text": "doesn't hold together because of where the members work. It holds together because of where they agree to meet. Now, here's where we have to be honest."
+    },
+    {
+      "n": 63,
+      "start": 620.0,
+      "end": 630.0,
+      "dur": 10.0,
+      "stem": "63_10-20",
+      "text": "We haven't seen these contracts. We don't know the terms SHINee's members agreed to, or whether money moved between three companies to keep one calendar"
+    },
+    {
+      "n": 64,
+      "start": 630.0,
+      "end": 640.0,
+      "dur": 10.0,
+      "stem": "64_10-30",
+      "text": "working. It's possible SHINee simply got a better deal than other groups did. There's also a simpler factor. SHINee is four people. EXO"
+    },
+    {
+      "n": 65,
+      "start": 640.0,
+      "end": 650.0,
+      "dur": 10.0,
+      "stem": "65_10-40",
+      "text": "is nine. Fewer members means fewer schedules, fewer companies, and fewer interests to balance. Some of SHINee's success may just come"
+    },
+    {
+      "n": 66,
+      "start": 650.0,
+      "end": 660.0,
+      "dur": 10.0,
+      "stem": "66_10-50",
+      "text": "down to size. And nobody knows what happens next. Taemin's new company has big plans for him. Every solo address keeps growing,"
+    },
+    {
+      "n": 67,
+      "start": 660.0,
+      "end": 670.0,
+      "dur": 10.0,
+      "stem": "67_11-00",
+      "text": "and the group address only works as long as all four keep choosing it. So what does all of this reveal about K-pop? The industry has always"
+    },
+    {
+      "n": 68,
+      "start": 670.0,
+      "end": 680.0,
+      "dur": 10.0,
+      "stem": "68_11-10",
+      "text": "treated the company and the group as the same thing. If you leave one, you're assumed to be leaving the other. Across our last three stories, you can"
+    },
+    {
+      "n": 69,
+      "start": 680.0,
+      "end": 690.0,
+      "dur": 10.0,
+      "stem": "69_11-20",
+      "text": "watch that assumption break in three different ways. BTS stayed with their company and chose each other inside it. Some of EXO's members tried to leave the"
+    },
+    {
+      "n": 70,
+      "start": 690.0,
+      "end": 700.0,
+      "dur": 10.0,
+      "stem": "70_11-30",
+      "text": "company, and the fight split the group. SHINee left the company and stayed together anyway. Bottom line: a company can host a group,"
+    },
+    {
+      "n": 71,
+      "start": 700.0,
+      "end": 710.0,
+      "dur": 10.0,
+      "stem": "71_11-40",
+      "text": "but it can't hold one together. Only the members can do that. Back in March two thousand twenty-four, fans read that two members were leaving"
+    },
+    {
+      "n": 72,
+      "start": 710.0,
+      "end": 720.0,
+      "dur": 10.0,
+      "stem": "72_11-50",
+      "text": "SM and braced for the end. Two years later, SHINee lives at three different companies and has released two more records. SHINee didn't"
+    },
+    {
+      "n": 73,
+      "start": 720.0,
+      "end": 725.37,
+      "dur": 5.37,
+      "stem": "73_12-00",
+      "text": "need one home. They needed one place to meet, and they never stopped showing up to it."
+    }
+  ]
+}

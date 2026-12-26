@@ -1,0 +1,76 @@
+{
+  "video_title": "Super Junior Was Built to Be Replaced. They Refused to End.",
+  "created": "2026-12-11",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "Rewritten KP-113 script (new slug; old super-junior-built-to-graduate prep discarded in 633c03f), fact-checked 2026-12-11 (01-factcheck.md). 1 factual correction ('Right after their first promotions ended' -> 'Within months of their debut'); 2 TTS-driven rewrites after real skips (see 01-factcheck.md 'TTS rewrites'). Repeat-subject diff vs leeteuk-unnamed-job: different subject and event. Fan-opposition cause flagged, kept as phrased."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 7504,
+      "duration_s": 542.8,
+      "chunks": 2,
+      "verify": "verify-asr.txt (render 3): 94.7% similarity, only homophone/orthographic diffs (Kibum->keebum, Leeteuk->'e tuck', Hangeng->'hanggang', subgroups). Both rewritten lines and both 'Sorry, Sorry' confirmed by fresh-context reclips.",
+      "defects_fixed": "3 renders. Render 1: 'When SM Entertainment created this group, it wasn't supposed to last twenty years' collapsed to 'SM to last 20 years' (reclip-confirmed). Render 2: same sentence dropped again, plus new skip 'And that turned out to be Super Junior's secret' (next para also opened 'Super Junior's answer'). Both rewritten; render 3 clean.",
+      "pronunciations": "Eetuck, Kee Bum, Ryuh-wook and as-written SJ names reused from glossary; E.L.F. -> 'Elf' added (probe-sj113b-elf, duration evidence), hand-applied in the tagged file because apply_pronunciations' edge() regex cannot match a key ending in '.'"
+    },
+    "3_scenes": {
+      "done": true,
+      "beats": 59,
+      "scene_count": 57,
+      "scene_mode": "cut-point",
+      "branded": [
+        11,
+        58
+      ],
+      "branded_note": "11 = channel intro, 58 = like/subscribe sign-off; re-verified against 03-cuts.txt",
+      "holds_s": {
+        "min": 1.4,
+        "median": 9.5,
+        "max": 16.0
+      },
+      "hold_cap": "enforce_holds split beat 30 (58 -> 59 beats), longest 16.0s",
+      "reserved_colours": {
+        "DEEP MAGENTA": "Heechul (26, 32, 33, 51)",
+        "MUTED TEAL": "Kyuhyun (22, 23, 45, 47, 49, 51)",
+        "CHARCOAL GRAPHITE GREY": "paperwork/contracts/newspaper/SM building only"
+      },
+      "expect_counts": {
+        "7": "9 figures",
+        "15": "12 figures (6+6 rows)",
+        "23": "13 figures (7+6 rows)",
+        "41": "13 hooks (10 jackets, 3 empty with tags)",
+        "44": "6 contracts",
+        "45": "3 figures",
+        "47": "3 figures",
+        "49": "3 figures",
+        "51": "9 figures (5+4 rows)",
+        "57": "9 figures (circle)"
+      },
+      "readable_text_frames": 39,
+      "notes": "gen/ pipeline (clauses.py, scenes.py, gen_scenes.py audit with hand-stated cast/count tables, build_prompts.py). Audit perturbed 8 ways, all caught. Prompts: gen/prompts-sj113.json (57, stems 00-00..08-58); copy to .gemini-run/prompts-sj113.json for the bridge."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 57,
+      "expected": 57,
+      "last_scene": "08-58",
+      "notes": "2026-12-21 (partial, now COMPLETE): 56 of 57 frames generated and read; 03-41 (13 figures, Kyuhyun teal centre, SUPER JUNIOR banner + fallen 05 tag) MISSING - the first capture was a redraw of 03-29's trophy figure (thread-context bleed, caught on the contact-sheet read; backed up out of images/), and ~10 regeneration attempts on both account-a@example.com and account-b@example.com (original, tag reworded, tag dropped, compact prompt) all failed with 'encountering an error'/'not able to generate that image'; by then even previously-good prompts (03-29) failed on both accounts, i.e. a soft quota/throttle with no cap message. 2026-12-22: 03-41 regenerated first try on account-a@example.com /u/0 in a fresh thread (original prompt, sent as first message; the earlier failures were a transient throttle), read OK: 13 figures 7+6, Kyuhyun teal in front row, SUPER JUNIOR banner, fallen 05 tag, not a 03-29 redraw. check_frames 57/57, 57 distinct md5. 08-58 sign reads MY FAVE? not MY BIAS? (deviation kept)."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1RKy35LqVTvQ_iL0Ito0Hc5tYeCKr_9o9",
+      "uploaded": "2026-12-22",
+      "account": "drive-owner@example.com (/u/1)",
+      "parent": "Kpop All Day images (1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC)",
+      "files": 70,
+      "notes": "70 files (13 project + 57 frames) created and uploaded as drive-owner@example.com; 70 rows harvested in list layout, 70 distinct, diffed against an independent upload_list.py directory walk: 0 missing, 0 extra, 0 duplicate names; all rows owner 'me'; mp3 8,686,071 bytes local = 8.3 MB on Drive. manifest.json uploaded first with 3_images done, then replaced with this copy as a new version."
+    }
+  },
+  "script_id": "KP-113"
+}

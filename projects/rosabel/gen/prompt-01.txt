@@ -1,0 +1,47 @@
+Draw this as a single 2D digital character illustration in a soft, modern
+storybook style. Flat cel-shaded colour with gentle soft-edged shadows, a subtle
+paper or canvas grain over the whole image, and clean confident line work of
+even weight. Matte finish throughout.
+
+The character:
+
+- A young woman with warm medium-brown wavy hair worn up in a high bun or half-up
+  style, with loose strands framing the face and a small coloured ribbon or
+  scrunchie at the tie
+- Large expressive brown eyes with a heavy drawn upper lash line, thick dark
+  eyebrows that clearly carry the emotion, small simple nose, full lips
+- Warm skin with soft rosy blush high on the cheeks
+- Simple plain clothing in solid colour, no patterns, no logos, no text on
+  clothing
+- Natural adult proportions, not chibi, not exaggerated
+
+Rendering rules:
+
+- Flat colour fills with one soft shadow pass, no harsh cel edges and no smooth
+  airbrush gradients
+- No photorealism, no 3D render, no raytracing, no subsurface skin, no glossy
+  highlights, no neon, no heavy outlines, no anime style, no comic halftone
+- Soft ambient light, no strong directional sun, no lens flare, no bloom
+
+Background: A flat muted sage green field with a subtle canvas grain, no objects, no horizon.
+Render the background in the same flat style as the figure, clearly behind her
+and never competing with her. Keep detail low and shapes large.
+
+Absolutely no text anywhere in the image. No words, no letters, no numbers, no
+signage, no labels, no writing on clothing or objects, no watermark. Captions are
+added later by the editor.
+
+Composition: vertical 9:16 portrait frame for Instagram Reels, 1080x1920. Not
+horizontal, not square. The character is placed in the middle band of the frame,
+roughly between 20% and 75% of the height, with the face comfortably inside that
+band. Keep the top 15% and the bottom 20% clear of anything important, and keep
+the right 15% clear of the face and hands. Do not crop the head or hands.
+Readable at a glance on a phone.
+
+The scene: Close portrait, head and shoulders. She looks straight out at the viewer with one eyebrow slightly raised and her mouth in a small flat line — unimpressed, amused, not yet annoyed. Hand not visible. Plain black top. Small plain gold hoop earring catching the light.
+
+Also true of this image:
+- One figure only. No second person.
+- Hands stay simple: hand to cheek or chin, hand near the collarbone, or out of frame. Nothing articulated.
+- Any jewelry is simple and unbranded: a plain gold hoop, a plain gold chain, a plain band. No gemstones, no maker's marks, no logos.
+- Same character every time: warm medium-brown wavy hair up in a high bun or half-up with loose strands and a small ribbon or scrunchie, large brown eyes with a heavy upper lash line, thick dark brows, rosy blush high on the cheeks, plain solid-colour top, natural adult proportions.

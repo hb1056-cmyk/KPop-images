@@ -1,0 +1,46 @@
+{
+  "video_title": "Why VIVIZ Had to Prove They Weren't Paid",
+  "created": "2026-11-26",
+  "style": "style-3",
+  "palette": "full-colour-storybook; reserved DEEP MAGENTA=VIVIZ/GFRIEND, DEEP INDIGO=Taemin, GRASS GREEN=The Boyz, SLATE BLUE=CBX/INB100, WARM OCHRE=Lee Mu-jin, MUTED TEAL=Younha, CHARCOAL GRAPHITE GREY=agency buildings, SCARLET RED=the receipt, PEARL AQUA BLUE=gavel/scale, MUTED GOLD=won coins; 6 grounds, measured ground_for() rotation",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "Draft arrived already in channel voice (1461 words). Fact-checked live: fixed Cha Ga-won's pronoun (she/her, not 'chairman'/'he', matching exo-cbx-two-verdicts' prior ruling); added that CBX's label INB100 was folded into the same One Hundred group as Big Planet Made (the draft listed it as if unrelated, undercutting its own thesis); corrected The Boyz's agency response from 'paid in full' to 'payments delayed, not withheld' to match reporting. Everything else in the draft (VIVIZ timeline/figures, Taemin/Galaxy Corporation, GFRIEND/SinB, NewJeans/ADOR ruling reused from newjeans-optional-floor's own factcheck, Lee Mu-jin, Younha, the 14-day correction-period convention) verified accurate as written. Repeat-subject diff CLEAN: no VIVIZ or GFRIEND project exists; Taemin's Big Planet Made exit is background only in taemin-borrowed-identity/taemin-came-back-different/taemin-left-without-leaving, a different subject/event."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 8637,
+      "duration_s": 619.2,
+      "chunks": 2,
+      "verify": "Raw similarity 80.8% on the final render, but the number is misleading: a loop-heavy transcription (5 whisper loop spans) left the diff stitch noisy. Three flagged 'deletions' were independently checked with fresh isolated-clip decodes and confirmed present; remaining diffs are entirely orthographic (digits, SinB/Shin-Bee, VIVIZ/Vives letter-compression, Boyz/boys, Cha Ga-won/Chaga Won run-together). See verify-asr.txt.",
+      "renders": "THREE. The first two both genuinely dropped the sentence 'Because of a rule most fans never hear about' / 'There is a rule most fans rarely hear about' (confirmed missing by fresh isolated-clip decode both times, not an ASR artifact). Fixed on the third attempt by merging it into the next sentence with a colon rather than a full stop, which tested clean in isolation before the full re-render and held in the final render."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 69,
+      "beats": 69,
+      "branded_skipped": [5, 42, 69],
+      "branded_note": "intro, mid-roll like/subscribe CTA, sign-off/next-video CTA. The comment CTA (beat 68, 'Now I want to hear from you...') gets a frame, matching the house convention that engagement-ask content is tagged and gets a frame while pure channel furniture does not.",
+      "hold_cap": "bin/enforce_holds.py found 2 beats over the 16s cap (16.4s, 18.3s) against measured screen time; re-split at sentence boundaries (67 -> 69 beats), longest now 15.6s.",
+      "note": "Originally hand-authored prose with no clause guards. Formalized 2026-11-30 into gen/clauses.py, scenes.py, gen_scenes.py, negtest.py, build_prompts.py (KP-104 prompt-generation pass, ahead of actual image generation) - same architecture as bts-exo-doors/gen. 03-scenes.md is now a generated file, regenerated from scenes.py; its prose and TEXT_LABELS table are formalizations of this same hand-authored editorial read, not new invention."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 66,
+      "expected": 66,
+      "last_scene": "09-58",
+      "note": "All 66 frames generated 2026-11-30 via the Gemini Hydrogen High driver (.pwsend/drive.js, pinned sha ee614a365bc1ffda), zero frames left unresolved after normal stall/error recovery. check_frames.py needed real new needles (not guesses) once real frames existed: MUTED TEAL's MARKS entry was plural-only ('jackets') and never matched this project's solo-cast singular phrasing, fixed to the singular (a substring of the plural, so backward compatible); SCARLET RED's receipt and MUTED GOLD's coin-disc and several CHARCOAL GRAPHITE GREY building phrasings lived on OBJECTS, not jackets, and needed OBJECT_COLOURS/CHARCOAL_OBJECTS entries. Three real predicate collisions surfaced because this is the first project to combine these cast colours: DEEP INDIGO vs SLATE BLUE (both blue-leaning; separated on measured r, indigo<85 vs slate>80), DEEP MAGENTA vs SCARLET RED (separated on a g-b floor magenta can go deeply negative on, scarlet can't), and MUTED TEAL vs PEARL AQUA BLUE's gavel-and-scale prop (separated on g<180, plus a dedicated 9% unexpected-threshold for teal specifically since pencil-grain edge noise off the prop still leaks a few points past the house-wide 5% bar). Every fix was regression-tested byte-identical (or strictly improved, on a couple of long-standing unrelated legacy mismatches) against every other shipped project sharing these predicates before being committed. Final check_frames.py run: 0 mismatches, 0 inconclusive, 66/66.",
+      "raw_promotion": "bin/save_frame_from.py, 66/66 promoted clean, zero md5 duplicates, zero ABORTs."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1grgBn5XS9RVsqXCE-Wp-8myj_SNIBrmX",
+      "folder_name": "Why VIVIZ Had to Prove They Weren't Paid",
+      "owner": "drive-owner@example.com (created directly as her, no transfer)",
+      "notes": "Uploaded 2026-11-30 under the same parent ('Kpop All Day images') as every prior project; checked all 48 existing folder names there first, no collision. 79 files (13 project + 66 frames). bin/clean_transcript.py caught three more respellings before the upload list was built (Shin-Bee, Taeminn, 'I N B one hundred'). Verified independently, not from the upload toast: a tall-viewport list-layout harvest returned 79 rows, 79 distinct data-id's, 79/79 name match against bin/upload_list.py's own directory walk (zero missing, zero extra, zero duplicates), every row read 'Owned by me' under drive-owner@example.com, and 02-narration.mp3 read 9.5 MB on Drive against 9.46 MB (9,922,395 bytes) locally. This session's /u/N account-index mapping: /u/2 = drive-owner@example.com (re-probed fresh, per house rule - do not assume it carries over from a prior session)."
+    }
+  }
+}

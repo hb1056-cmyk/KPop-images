@@ -1,0 +1,56 @@
+Stage 2 verification — Why EXO Never Fully Became the Group People Expected
+Checked 2026-10-12.
+
+Full-file ASR (whisper-large-v3-turbo, --language en) diffed word-by-word
+against 01-script.txt after normalisation (lowercase, punctuation stripped).
+
+First render (814.9s after a re-render, see below) similarity: 98.38%
+(1920 script words, 1914 ASR words) — above the ~96% baseline for a clean
+render, in line with the 98.67% figure on the BTS project.
+
+Every remaining difference is orthographic or an expected pronunciation
+match:
+  - twelve/12, two/2, one/1, six/6, three/3, four/4, twenty/20, ten/10 —
+    numerals vs spelled-out words, all over counted beats ("crack number
+    four", "twelve members", "ten percent", etc.)
+  - kpop/k pop, fanbases/fan bases — spacing
+  - exo k/xok, exo m/xom — the probed-and-confirmed EXO-K / EXO-M reading
+    (EXO + the letter spoken as a letter) written as one token by Whisper
+  - kris/chris, lay/lei, xiumin/shumin — exactly the spelling variants
+    adjudicated in pronunciations.json on 2026-10-12 (homophone spellings
+    chosen by Whisper, not mispronunciations)
+  - ten percent/10 — Whisper wrote "10%" and the % symbol is stripped by
+    normalisation along with the word "percent"; the audio says the words
+
+RE-RENDER REQUIRED ONCE. The first pass (830.4s) had two issues:
+
+1. A whole-file hallucination loop at the very end: Whisper's full-file
+   decode ran off the rails after "EXO didn't fail to become the plan,"
+   into ~200 repetitions of "the person who was not the person...". Isolated
+   decode of just the last 20.4s of that render gave the exact correct text
+   ("EXO didn't fail to become the plan, they outlived it.") with clean
+   segment boundaries and no silence gap before it — the audio was fine;
+   this was a known whole-file Whisper failure mode (docs/pronunciation.md,
+   "Whisper lies"), not a defect in the narration. Would not by itself have
+   justified a re-render.
+
+2. The real issue: Reverxe, the album title and this script's one load-
+   bearing proper noun for crack number one's payoff, rendered as "Reverks"
+   (X read literally as /ks/) rather than "reverse" — even though a
+   same-day three-way pronunciation probe ('Reverxe', 'Reverse', 'Rih-verz')
+   had round-tripped IDENTICALLY as 'reverse' on all three candidates.
+   This is eleven_v3 single-render stochastic drift on the stylised X (same
+   class as the Jangsari drift noted elsewhere in pronunciations.json), but
+   unlike Jangsari — "one background historical detail" — Reverxe is the
+   album the fourth crack is about, so it got a respelling rather than being
+   logged as an accepted defect: added to pronunciations.json as a real
+   entry ("say": "Reverse"), applied to 01-script-tagged.txt only, and the
+   full narration was re-rendered from scratch rather than attempting a
+   manual chunk splice. The re-render fixed it (reverxe/reverse in the diff
+   above) and introduced no new issues — no hallucination loop this time,
+   similarity held at 98.38%, and the one borderline artifact from the first
+   pass (members'/member, a plural-possessive-before-s elision) did not
+   recur.
+
+Narration verified complete and clean on the second render. No further
+re-render needed.

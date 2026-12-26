@@ -1,0 +1,66 @@
+{
+  "video_title": "Two KATSEYE Members Are Gone. The Group Won't Call It Permanent.",
+  "created": "2026-09-02",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "words": 1545,
+      "chars_clean": 8973,
+      "paragraphs": 51,
+      "source_words": 865,
+      "notes": "6 corrections, 3 major additions, 1 unverified claim dropped. Biggest: the draft omitted the race conversation around Manon's hiatus entirely, and the June 2026 backlash when members appeared to deny racial motivation. Also fixed: 'six months ago they were six' (they were five; use the 1 Feb Grammys, 19 days before Manon), and the internal contradiction between 'six months apart' and 'eighteen months'. April-August chronology was out of order. Branded intro and sign-off get NO scenes at stage 3 - editor supplies visuals. Also removed a meta-reference ('the draft version of this story') that leaked from the fact-check into narration."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 9338,
+      "duration_s": 651.1,
+      "chunks": 2,
+      "tags": 31,
+      "tag_density": "60%",
+      "respellings": {
+        "Manon": "mah-NAWn (19 occurrences)"
+      },
+      "verified": "full-file ASR diff vs script, 97.0% similarity, all differences orthographic",
+      "notes": "Whisper hallucinated a duplicate 'Manon said she was healthy' into paragraph 25 on the full-file pass. Re-transcribing that 20s window in isolation gives the passage correctly, and the alignment ends at 650.68s against a 651.1s file - an extra spoken sentence would have forced a drift. The render is clean; the long-file transcript is what lied. Incidentally the render transcribed KATSEYE's as \"cat's eyes\", independently confirming the probe verdict."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 92,
+      "avg_hold_s": 7.0,
+      "people_free": 50,
+      "branded_spans_skipped": [
+        "0:16.66-0:23.35 intro",
+        "10:40.91-end sign-off"
+      ],
+      "notes": "No cast.json - motifs written verbatim per scene. Reserved: first to step back ochre yellow, the leader plum purple, the remaining four muted teal, company charcoal grey. Two spines: the dashed empty outline (never softened) and the notice-vs-message distinction (even ruled lines = company, uneven wavy lines = the member's own words). RACE SECTION: no frame depicts skin tone - the style has no vocabulary for it and one differently-drawn head would read as caricature. The beats are carried by discourse motifs instead; scene 41 is the 'Manon is Black' frame and shows the swarm turned toward an empty outline. That frame is a 2.0s beat and was silently dropped by hold-based thinning on the first pass - it is now pinned alongside the staccato block. Header cross-references are COMPUTED from the scene bodies, not hand-written, because thinning renumbers everything."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 92,
+      "expected": 92,
+      "last_scene": 92,
+      "verified": "all 92 frames present, no gaps, no duplicates, all 1024x572, filenames match the scene doc",
+      "rerolls": [
+        "01 x4 - plum read as dusty rose, teal as sage, audience drawn on the platform, blush, then two ochre figures",
+        "02 03 04 05 15 - reserved colours on crowd figures and wrong outline counts",
+        "16 21 24 26 30 - six-figure scenes had no cast colours pinned at all",
+        "59 - three teal figures instead of four, bubble above the outline"
+      ],
+      "notes": "Two systemic doc gaps, not model failures: ten people-scenes never named the cast colours so Gemini invented them and kept reaching for purple, putting reserved colours on crowd figures; and several counts were stated once instead of twice. Both fixed in the doc. THE OPERATIONAL LESSON: verify the paste in the page before every send. The clipboard is shared with the user's other apps - it was overwritten mid-run and two prompts went to Gemini as unrelated text, once into a fresh thread, before the cause was found. copy_prompt.py says to do this check; it was done at frame 1 and then dropped. Also: a thread stops generating images after roughly 40 and starts replying in prose - start a new one, which costs nothing since the full style block rides in every prompt."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1p1Ag4ZngS13k-7Vwyf26sWw7KDyppbOg",
+      "folder_name": "Two KATSEYE Members Are Gone. The Group Won't Call It Permanent.",
+      "parent": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC (Kpop All Day images)",
+      "files": 102,
+      "contents": "10 project files + 92 frames; probe artifacts deliberately excluded",
+      "verified": "reloaded, scroll-harvested 139 rows, stripped type suffixes, diffed by name: 102/102 matched, none missing",
+      "note": "account-b@example.com was at /u/1/ IN THIS SESSION ONLY - probed both indices rather than reusing a mapping, and re-read the account label on the parent folder page itself before creating anything, since Google redirects between indices silently."
+    }
+  }
+}

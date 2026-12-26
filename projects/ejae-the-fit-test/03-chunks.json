@@ -1,0 +1,527 @@
+{
+  "step": 10.0,
+  "duration_s": 643.63,
+  "count": 65,
+  "windows": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 10.0,
+      "dur": 10.0,
+      "stem": "01_0-00",
+      "text": "This June, a singer stood in a stadium in Mexico City, next to Andrea Bocelli, and sang the official World Cup anthem in front of more than"
+    },
+    {
+      "n": 2,
+      "start": 10.0,
+      "end": 20.0,
+      "dur": 10.0,
+      "stem": "02_0-10",
+      "text": "eighty thousand people. More than twenty years earlier, one of the most powerful agencies in K-pop trained her for twelve years."
+    },
+    {
+      "n": 3,
+      "start": 20.0,
+      "end": 30.0,
+      "dur": 10.0,
+      "stem": "03_0-20",
+      "text": "And then it decided not to debut her. So what was wrong with her? Welcome to Kpop All Day, where we go"
+    },
+    {
+      "n": 4,
+      "start": 30.0,
+      "end": 40.0,
+      "dur": 10.0,
+      "stem": "04_0-30",
+      "text": "beyond what happened, to understand why it mattered. The answer is her voice. Not her dancing. Not her looks."
+    },
+    {
+      "n": 5,
+      "start": 40.0,
+      "end": 50.0,
+      "dur": 10.0,
+      "stem": "05_0-40",
+      "text": "Her voice was the problem. And that's the strange part. Because the same voice that got her passed over is the reason eighty thousand people"
+    },
+    {
+      "n": 6,
+      "start": 50.0,
+      "end": 60.0,
+      "dur": 10.0,
+      "stem": "06_0-50",
+      "text": "were listening to her this summer. So how does a voice go from not good enough to world-famous without ever changing? To understand"
+    },
+    {
+      "n": 7,
+      "start": 60.0,
+      "end": 70.0,
+      "dur": 10.0,
+      "stem": "07_1-00",
+      "text": "that, you have to go back to two thousand three. Her name is EJAE. Kim Eun-jae. She joined SM Entertainment when she was eleven"
+    },
+    {
+      "n": 8,
+      "start": 70.0,
+      "end": 80.0,
+      "dur": 10.0,
+      "stem": "08_1-10",
+      "text": "years old, training at the same time as Super Junior, Girls' Generation, SHINee, f(x), and EXO. She was the first one"
+    },
+    {
+      "n": 9,
+      "start": 80.0,
+      "end": 90.0,
+      "dur": 10.0,
+      "stem": "09_1-20",
+      "text": "in, at seven in the morning, to turn the practice room lights on. She was the last one out, at eleven at night. She'd book a studio and stay"
+    },
+    {
+      "n": 10,
+      "start": 90.0,
+      "end": 100.0,
+      "dur": 10.0,
+      "stem": "10_1-30",
+      "text": "in it six, eight hours, dancing by herself. At thirteen, she fainted. And for twelve years, she watched the people"
+    },
+    {
+      "n": 11,
+      "start": 100.0,
+      "end": 110.0,
+      "dur": 10.0,
+      "stem": "11_1-40",
+      "text": "around her debut. One group after another. Then in twenty fifteen her contract ended. She was twenty-three,"
+    },
+    {
+      "n": 12,
+      "start": 110.0,
+      "end": 120.0,
+      "dur": 10.0,
+      "stem": "12_1-50",
+      "text": "which is already old for a trainee. No debut. No group. Just twelve years of \"not yet.\" So why did SM keep saying"
+    },
+    {
+      "n": 13,
+      "start": 120.0,
+      "end": 130.0,
+      "dur": 10.0,
+      "stem": "13_2-00",
+      "text": "no? The easy answer is the one she heard for years: she just wasn't good enough. And she's said something close to that herself."
+    },
+    {
+      "n": 14,
+      "start": 130.0,
+      "end": 140.0,
+      "dur": 10.0,
+      "stem": "14_2-10",
+      "text": "She's talked about failing internal competitions, about hearing \"you're not good enough\" so often it turned into background noise. Her own summary"
+    },
+    {
+      "n": 15,
+      "start": 140.0,
+      "end": 150.0,
+      "dur": 10.0,
+      "stem": "15_2-20",
+      "text": "of those twelve years is heartbreakingly modest. \"I worked hard. I tried my best to make sure my voice sounded cleaner, or dance"
+    },
+    {
+      "n": 16,
+      "start": 150.0,
+      "end": 160.0,
+      "dur": 10.0,
+      "stem": "16_2-30",
+      "text": "better, and to look a certain way. But I think I just didn't make my mark.\" Case closed, right? Talented kid, brutal"
+    },
+    {
+      "n": 17,
+      "start": 160.0,
+      "end": 170.0,
+      "dur": 10.0,
+      "stem": "17_2-40",
+      "text": "competition, didn't quite have it. Except look again at what she actually said she was trying to do. Make her voice sound cleaner."
+    },
+    {
+      "n": 18,
+      "start": 170.0,
+      "end": 180.0,
+      "dur": 10.0,
+      "stem": "18_2-50",
+      "text": "Cleaner than what? Here's what she's said about her own instrument. \"My vocals are very low and husky, and it was a big insecurity of mine,"
+    },
+    {
+      "n": 19,
+      "start": 180.0,
+      "end": 190.0,
+      "dur": 10.0,
+      "stem": "19_3-00",
+      "text": "because they weren't clean and pretty like the voices they wanted.\" The voices they wanted. That's the whole thing, right there."
+    },
+    {
+      "n": 20,
+      "start": 190.0,
+      "end": 200.0,
+      "dur": 10.0,
+      "stem": "20_3-10",
+      "text": "SM had a house sound: clean, light, polished. Hers was low and rough. So she spent years trying to sand herself"
+    },
+    {
+      "n": 21,
+      "start": 200.0,
+      "end": 210.0,
+      "dur": 10.0,
+      "stem": "21_3-20",
+      "text": "down into the shape of it. And this is the part that should stop you, because it's much worse than \"it didn't work.\" In her words: \"I"
+    },
+    {
+      "n": 22,
+      "start": 210.0,
+      "end": 220.0,
+      "dur": 10.0,
+      "stem": "22_3-30",
+      "text": "kept trying to change my voice to suit them, which caused a lot of issues with my vocal cords and led to my voice cracking, or my not being able to"
+    },
+    {
+      "n": 23,
+      "start": 220.0,
+      "end": 230.0,
+      "dur": 10.0,
+      "stem": "23_3-40",
+      "text": "sing at all.\" Read that again. Trying to pass the test damaged the instrument. There were stretches where she couldn't sing."
+    },
+    {
+      "n": 24,
+      "start": 230.0,
+      "end": 240.0,
+      "dur": 10.0,
+      "stem": "24_3-50",
+      "text": "Not because she lacked something, but because she was busy trying to become something else. So let's name the rule she was failing, because K-pop almost"
+    },
+    {
+      "n": 25,
+      "start": 240.0,
+      "end": 250.0,
+      "dur": 10.0,
+      "stem": "25_4-00",
+      "text": "never says it out loud. Call it the fit test. Trainees aren't only judged on whether they're good. They're judged on whether they match what the company"
+    },
+    {
+      "n": 26,
+      "start": 250.0,
+      "end": 260.0,
+      "dur": 10.0,
+      "stem": "26_4-10",
+      "text": "is planning to sell next. The sound. The concept. The age. The specific group they'd have to slot into. And to be fair,"
+    },
+    {
+      "n": 27,
+      "start": 260.0,
+      "end": 270.0,
+      "dur": 10.0,
+      "stem": "27_4-20",
+      "text": "that isn't an evil rule. If you're building a group, the voices genuinely do have to work together. Nobody's being a cartoon villain here."
+    },
+    {
+      "n": 28,
+      "start": 270.0,
+      "end": 280.0,
+      "dur": 10.0,
+      "stem": "28_4-30",
+      "text": "But the fit test has a feature nobody mentions, which is that you can fail it by doing everything right for long enough. Listen to how she explains"
+    },
+    {
+      "n": 29,
+      "start": 280.0,
+      "end": 290.0,
+      "dur": 10.0,
+      "stem": "29_4-40",
+      "text": "the ending. \"It's an exceptional case when agencies do debut older idols, and I didn't meet that exception.\" She aged"
+    },
+    {
+      "n": 30,
+      "start": 290.0,
+      "end": 300.0,
+      "dur": 10.0,
+      "stem": "30_4-50",
+      "text": "out. Twelve years of turning the lights on at seven in the morning, and the compliance itself is what disqualified her. There is no version of"
+    },
+    {
+      "n": 31,
+      "start": 300.0,
+      "end": 310.0,
+      "dur": 10.0,
+      "stem": "31_5-00",
+      "text": "trying harder that fixes being twenty-three. And here's the scary part. From inside a practice room, failing on skill and failing on"
+    },
+    {
+      "n": 32,
+      "start": 310.0,
+      "end": 320.0,
+      "dur": 10.0,
+      "stem": "32_5-10",
+      "text": "fit sound exactly the same. Both of them just sound like \"not yet.\" Nobody sits you down and says, \"you're good, you're simply"
+    },
+    {
+      "n": 33,
+      "start": 320.0,
+      "end": 330.0,
+      "dur": 10.0,
+      "stem": "33_5-20",
+      "text": "not what we're ordering this year.\" You just don't get picked, again, and you draw the obvious conclusion about yourself. So how"
+    },
+    {
+      "n": 34,
+      "start": 330.0,
+      "end": 340.0,
+      "dur": 10.0,
+      "stem": "34_5-30",
+      "text": "many trainees walked away certain they weren't good enough, when the truth was they didn't fit? We can't know that. But we do know what happened to EJAE's"
+    },
+    {
+      "n": 35,
+      "start": 340.0,
+      "end": 350.0,
+      "dur": 10.0,
+      "stem": "35_5-40",
+      "text": "talent once SM let go of it. And it's more ironic than you'd expect. SM rejected her voice."
+    },
+    {
+      "n": 36,
+      "start": 350.0,
+      "end": 360.0,
+      "dur": 10.0,
+      "stem": "36_5-50",
+      "text": "K-pop never rejected her talent. She became a songwriter. And the same industry that passed on her started quietly running on her"
+    },
+    {
+      "n": 37,
+      "start": 360.0,
+      "end": 370.0,
+      "dur": 10.0,
+      "stem": "37_6-00",
+      "text": "work: Red Velvet, aespa, Twice, Le Sserafim, NMIXX. Including this. In two thousand"
+    },
+    {
+      "n": 38,
+      "start": 370.0,
+      "end": 380.0,
+      "dur": 10.0,
+      "stem": "38_6-10",
+      "text": "seventeen, at an SM songwriting camp, she wrote and demoed a topline that became Red Velvet's \"Psycho.\" An SM song."
+    },
+    {
+      "n": 39,
+      "start": 380.0,
+      "end": 390.0,
+      "dur": 10.0,
+      "stem": "39_6-20",
+      "text": "The company that had no room for her voice ended up with one of her melodies as a signature hit. But there's a catch, and it's the same"
+    },
+    {
+      "n": 40,
+      "start": 390.0,
+      "end": 400.0,
+      "dur": 10.0,
+      "stem": "40_6-30",
+      "text": "catch. As a songwriter, her voice stayed hidden. Other people sang her songs. She was the sound of K-pop without ever being"
+    },
+    {
+      "n": 41,
+      "start": 400.0,
+      "end": 410.0,
+      "dur": 10.0,
+      "stem": "41_6-40",
+      "text": "a voice in it. So what finally put her voice in front of the world? A cartoon. A Netflix animated film needed a singing voice"
+    },
+    {
+      "n": 42,
+      "start": 410.0,
+      "end": 420.0,
+      "dur": 10.0,
+      "stem": "42_6-50",
+      "text": "for the lead of its fictional girl group. And what it needed was a voice with edge. Power. Something a little rough around the edges."
+    },
+    {
+      "n": 43,
+      "start": 420.0,
+      "end": 430.0,
+      "dur": 10.0,
+      "stem": "43_7-00",
+      "text": "Which is, precisely, the thing SM spent twelve years trying to get rid of. She poured those trainee years into writing \"Golden.\""
+    },
+    {
+      "n": 44,
+      "start": 430.0,
+      "end": 440.0,
+      "dur": 10.0,
+      "stem": "44_7-10",
+      "text": "And the thing everybody ended up talking about wasn't the animation. It was the vocal. Those enormous, raw high notes that singers"
+    },
+    {
+      "n": 45,
+      "start": 440.0,
+      "end": 450.0,
+      "dur": 10.0,
+      "stem": "45_7-20",
+      "text": "all over the world tried to copy on their phones, and mostly couldn't. \"Golden\" held number one on the Billboard Hot One Hundred for eight"
+    },
+    {
+      "n": 46,
+      "start": 450.0,
+      "end": 460.0,
+      "dur": 10.0,
+      "stem": "46_7-30",
+      "text": "weeks. Then it became the first K-pop song ever to win a Grammy. And then, in March, it won the Oscar for Best Original Song."
+    },
+    {
+      "n": 47,
+      "start": 460.0,
+      "end": 470.0,
+      "dur": 10.0,
+      "stem": "47_7-40",
+      "text": "Bottom line: the voice never changed. The room did. So does that mean SM was just wrong about her?"
+    },
+    {
+      "n": 48,
+      "start": 470.0,
+      "end": 480.0,
+      "dur": 10.0,
+      "stem": "48_7-50",
+      "text": "Not exactly. And this is the part that keeps it from being a tidy revenge story. SM was right that her voice didn't fit their groups at the"
+    },
+    {
+      "n": 49,
+      "start": 480.0,
+      "end": 490.0,
+      "dur": 10.0,
+      "stem": "49_8-00",
+      "text": "time. The fit test did its job. It answered the question it was built to answer. It just could never answer the bigger one: does this"
+    },
+    {
+      "n": 50,
+      "start": 490.0,
+      "end": 500.0,
+      "dur": 10.0,
+      "stem": "50_8-10",
+      "text": "voice matter somewhere else? And for most trainees, there is no somewhere else. Claire Marie Lim, a Berklee professor who trained in the same era,"
+    },
+    {
+      "n": 51,
+      "start": 500.0,
+      "end": 510.0,
+      "dur": 10.0,
+      "stem": "51_8-20",
+      "text": "says most of the people she knew who didn't debut left the professional music world completely. She also calls EJAE's route, going from trainee"
+    },
+    {
+      "n": 52,
+      "start": 510.0,
+      "end": 520.0,
+      "dur": 10.0,
+      "stem": "52_8-30",
+      "text": "to songwriter, \"super rare.\" Which is worth sitting with, because \"super rare\" is doing a lot of work in a story we want to be"
+    },
+    {
+      "n": 53,
+      "start": 520.0,
+      "end": 530.0,
+      "dur": 10.0,
+      "stem": "53_8-40",
+      "text": "inspiring. EJAE didn't pass the fit test. She found a room where the test didn't exist. That's the difference between her and almost"
+    },
+    {
+      "n": 54,
+      "start": 530.0,
+      "end": 540.0,
+      "dur": 10.0,
+      "stem": "54_8-50",
+      "text": "everyone else, and it isn't a difference you can copy. And even for her, the happy ending came with a bill. When she launched her solo career"
+    },
+    {
+      "n": 55,
+      "start": 540.0,
+      "end": 550.0,
+      "dur": 10.0,
+      "stem": "55_9-00",
+      "text": "last October, she said something you would not expect from someone who spent twelve years training to be a star. \"I never really saw myself"
+    },
+    {
+      "n": 56,
+      "start": 550.0,
+      "end": 560.0,
+      "dur": 10.0,
+      "stem": "56_9-10",
+      "text": "as an artist.\" Not stopped seeing herself that way. Never. Twelve years of working toward a thing she says she never actually believed"
+    },
+    {
+      "n": 57,
+      "start": 560.0,
+      "end": 570.0,
+      "dur": 10.0,
+      "stem": "57_9-20",
+      "text": "she was. What changed her mind wasn't the agency, or the awards. It was people telling her they wanted to hear more of her songs."
+    },
+    {
+      "n": 58,
+      "start": 570.0,
+      "end": 580.0,
+      "dur": 10.0,
+      "stem": "58_9-30",
+      "text": "And her first solo single was built out of, in her own phrase, songs that \"never found the right home.\" Songs that didn't fit. Released"
+    },
+    {
+      "n": 59,
+      "start": 580.0,
+      "end": 590.0,
+      "dur": 10.0,
+      "stem": "59_9-40",
+      "text": "by a singer who didn't fit. So which is it? Is EJAE proof the system works, or proof of how much it throws away?"
+    },
+    {
+      "n": 60,
+      "start": 590.0,
+      "end": 600.0,
+      "dur": 10.0,
+      "stem": "60_9-50",
+      "text": "Honestly, it's both. And that's the uncomfortable answer. The system did exactly what it was built to do. It picked the voices"
+    },
+    {
+      "n": 61,
+      "start": 600.0,
+      "end": 610.0,
+      "dur": 10.0,
+      "stem": "61_10-00",
+      "text": "that fit. It just has no plan at all for the ones that don't. Remember Minjun from our last video? He's the worst-case ending."
+    },
+    {
+      "n": 62,
+      "start": 610.0,
+      "end": 620.0,
+      "dur": 10.0,
+      "stem": "62_10-10",
+      "text": "The guy working in merchandising is the most common one. EJAE is the best case, the one-in-a-thousand story the industry gets to point at,"
+    },
+    {
+      "n": 63,
+      "start": 620.0,
+      "end": 630.0,
+      "dur": 10.0,
+      "stem": "63_10-20",
+      "text": "so the other nine hundred and ninety-nine don't have to be counted as losses. At first, this looks like a story about a girl who wasn't good"
+    },
+    {
+      "n": 64,
+      "start": 630.0,
+      "end": 640.0,
+      "dur": 10.0,
+      "stem": "64_10-30",
+      "text": "enough, until she was. But her voice was always good. She just had to leave K-pop before K-pop could hear it."
+    },
+    {
+      "n": 65,
+      "start": 640.0,
+      "end": 643.63,
+      "dur": 3.63,
+      "stem": "65_10-40",
+      "text": "SM passed on her voice. The world didn't."
+    }
+  ]
+}

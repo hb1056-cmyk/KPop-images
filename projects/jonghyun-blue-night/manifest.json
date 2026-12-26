@@ -1,0 +1,40 @@
+{
+  "video_title": "The K-pop Industry Wasn't Built to Hear This",
+  "created": "2026-08-29",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "6 corrections + 4 additions; see 01-factcheck.md. 1614 words / 9376 chars clean, 9762 tagged. Hard date error fixed: Blue Night began 2014-02-03, not 2015, and ended 2017-04-02 after 1,155 broadcasts - eight months before his death, which the draft blurred. Added the 'Written by Blue Night, Composed by Him' segment and Story Op.1, which prove the draft's central claim instead of asserting it. Dropped an unverifiable blog-posts claim. No pronunciation respellings applied; 'Jonghyun' has never been probed."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 9761,
+      "duration_s": 728.81,
+      "chunks": 3,
+      "notes": "9761 tagged chars in 3 stitched requests; 728.81s (12:08.8). Alignment reconstructs 01-script.txt exactly modulo whitespace, timings monotonic across both seams, no emotion tag leaked. No pronunciation respellings applied, so 02-transcript-timed.txt is already the clean transcript and needs no reversal pass. 'Jonghyun' rendered unprobed - first occurrence 1:03.77."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 80,
+      "notes": "80 scenes over 728.8s, average hold 9.1s, shortest 2.2s, longest 13.5s. 41 scenes have no people. One mid-sentence cut (56, inside the KOCCA line); every other cut is a sentence start. Three reserved colours: cornflower blue = the host, charcoal grey = the companies, coral red = the on-air lamp when lit. The lamp is the spine - lit in 5/8/44/78, unlit in 49, and that single colour going out carries the change. Handling rules for a video about a suicide are written into the top of the doc and repeated over frames 49-52; frame 50 carries his death and contains no figure by design."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 80,
+      "expected": 80,
+      "last_scene": "80_11-59",
+      "notes": "80/80 frames, all 1024x572, no gaps and no duplicate bytes. 82 generations: only two re-rolls, both on frame 49. Re-asserting the face/hair clause in every single prompt held the style for the whole run - no drift at all, against 11 re-rolls last time. Frame 49 was re-rolled because the on-air lamp came back as a large hanging panel instead of the small wall-mounted box used in 5 and 8; that lamp going from coral red to grey is the only thing carrying his leaving, so it has to be the same object."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1D6_3Wzx8aigyPmSZD2eE4oip3ls9wlrq",
+      "folder_name": "The K-pop Industry Wasn't Built to Hear This",
+      "files": 90,
+      "notes": "80 frames + 10 project files, uploaded to account-b@example.com, which was at index /u/1/ in this session (account read off the page before uploading - the index is assigned by sign-in order and is not stable between sessions). Verified 90/90 by name. First harvest returned only the last 50 with a contiguous MISSING HEAD - the doc only warned about a missing tail. Cause was scrolling in 70%-viewport strides from wherever the list happened to sit; fixed by forcing scrollTop=0 first and stepping down at 35% with a settle after each step."
+    }
+  }
+}

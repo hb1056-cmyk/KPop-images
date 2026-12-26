@@ -1,0 +1,579 @@
+{
+  "count": 48,
+  "runtime_s": 416.25,
+  "mode": "phrase-driven",
+  "branded": [
+    5,
+    31,
+    48
+  ],
+  "frames": 45,
+  "phrases": [
+    {
+      "n": 1,
+      "start": 0.2,
+      "end": 7.68,
+      "frame": "00-00.png",
+      "tag": null,
+      "spoken_clean": "SHINee never sold the most albums in K-pop. EXO outsold them. BTS outgrew everyone."
+    },
+    {
+      "n": 2,
+      "start": 8.08,
+      "end": 16.16,
+      "frame": "00-08.png",
+      "tag": null,
+      "spoken_clean": "But ask idols who they looked up to, and one group keeps coming back. Again and again. SHINee."
+    },
+    {
+      "n": 3,
+      "start": 16.92,
+      "end": 31.523,
+      "frame": "00-16.png",
+      "tag": null,
+      "spoken_clean": "Here's why, in one line. Fans measure a group by how big it gets. Idols measure a group by how hard it is to copy. And for almost two decades, SHINee has been the hardest thing to copy in K-pop."
+    },
+    {
+      "n": 4,
+      "start": 32.216,
+      "end": 44.563,
+      "frame": "00-32.png",
+      "tag": null,
+      "spoken_clean": "There's a ranking of idols most often named as role models by younger idols, and one SHINee member landed near the very top of it. By the end of this video, you'll know exactly where he placed."
+    },
+    {
+      "n": 5,
+      "start": 44.883,
+      "end": 50.963,
+      "frame": "00-44.png",
+      "tag": null,
+      "spoken_clean": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered."
+    },
+    {
+      "n": 6,
+      "start": 51.736,
+      "end": 55.363,
+      "frame": "00-51.png",
+      "tag": null,
+      "spoken_clean": "So what does it actually mean to be your favorite idol's favorite idol?"
+    },
+    {
+      "n": 7,
+      "start": 56.136,
+      "end": 64.483,
+      "frame": "00-56.png",
+      "tag": null,
+      "spoken_clean": "It means you're not just famous. You're the standard. When trainees practice in a mirror, someone's stage is playing on the screen."
+    },
+    {
+      "n": 8,
+      "start": 64.803,
+      "end": 74.563,
+      "frame": "01-04.png",
+      "tag": null,
+      "spoken_clean": "When a rookie is asked who they want to become, someone's name comes out first. For a remarkable number of idols, that someone is SHINee."
+    },
+    {
+      "n": 9,
+      "start": 75.189,
+      "end": 78.729,
+      "frame": "01-15.png",
+      "tag": null,
+      "spoken_clean": "But who actually said it? And what made them say it?"
+    },
+    {
+      "n": 10,
+      "start": 79.542,
+      "end": 90.409,
+      "frame": "01-19.png",
+      "tag": null,
+      "spoken_clean": "Start with TXT's Taehyun. In an interview with PAPER magazine, he said the moment he first wanted to become a singer came from watching SHINee's debut song, Replay."
+    },
+    {
+      "n": 11,
+      "start": 91.329,
+      "end": 99.769,
+      "frame": "01-31.png",
+      "tag": null,
+      "spoken_clean": "NCT's Taeil has said SHINee is the only idol group he ever really liked, even though idols in general never interested him much."
+    },
+    {
+      "n": 12,
+      "start": 100.609,
+      "end": 107.449,
+      "frame": "01-40.png",
+      "tag": null,
+      "spoken_clean": "NCT's Ten has talked about admiring Taemin specifically, saying he wants to become a performer like him."
+    },
+    {
+      "n": 13,
+      "start": 108.154,
+      "end": 116.329,
+      "frame": "01-48.png",
+      "tag": null,
+      "spoken_clean": "And it crosses company lines. The members of A.C.E have said that watching SHINee's stages taught them they still had a lot to learn."
+    },
+    {
+      "n": 14,
+      "start": 117.026,
+      "end": 128.409,
+      "frame": "01-57.png",
+      "tag": null,
+      "spoken_clean": "Notice what they're pointing to. Not chart records. Not awards. Performances. Which raises the obvious question. What exactly is everyone studying?"
+    },
+    {
+      "n": 15,
+      "start": 129.194,
+      "end": 133.529,
+      "frame": "02-09.png",
+      "tag": null,
+      "spoken_clean": "The answer starts in two thousand ten, with a song called Lucifer."
+    },
+    {
+      "n": 16,
+      "start": 134.551,
+      "end": 140.009,
+      "frame": "02-14.png",
+      "tag": null,
+      "spoken_clean": "Lucifer earned SHINee a nomination for Best Dance Performance at the Mnet Asian Music Awards."
+    },
+    {
+      "n": 17,
+      "start": 140.209,
+      "end": 151.129,
+      "frame": "02-20.png",
+      "tag": null,
+      "spoken_clean": "And it's still remembered as one of the most difficult routines in K-pop, fast, precise, and packed with tutting, those sharp, geometric hand movements."
+    },
+    {
+      "n": 18,
+      "start": 151.841,
+      "end": 165.057,
+      "frame": "02-31.png",
+      "tag": null,
+      "spoken_clean": "Then in two thousand twelve came Sherlock. SM spliced two separate album tracks, Clue and Note, into one song, something often described as one of K-pop's first hybrid remixes."
+    },
+    {
+      "n": 19,
+      "start": 165.277,
+      "end": 171.777,
+      "frame": "02-45.png",
+      "tag": null,
+      "spoken_clean": "The choreography came from Tony Testa, who has also worked with Janet Jackson and Britney Spears."
+    },
+    {
+      "n": 20,
+      "start": 172.393,
+      "end": 183.217,
+      "frame": "02-52.png",
+      "tag": null,
+      "spoken_clean": "And here's the part that makes SHINee so hard to copy. They're also known for performing hard choreography like that while actually singing live, not lip syncing."
+    },
+    {
+      "n": 21,
+      "start": 183.557,
+      "end": 192.737,
+      "frame": "03-03.png",
+      "tag": null,
+      "spoken_clean": "For a trainee standing in front of a mirror, that's not a small detail. It's the difference between admiring a stage and being able to survive one."
+    },
+    {
+      "n": 22,
+      "start": 193.43,
+      "end": 198.897,
+      "frame": "03-13.png",
+      "tag": null,
+      "spoken_clean": "So for a trainee, a SHINee stage isn't just entertainment. It's the exam."
+    },
+    {
+      "n": 23,
+      "start": 199.821,
+      "end": 205.777,
+      "frame": "03-19.png",
+      "tag": null,
+      "spoken_clean": "But if the whole group set the standard, why does one member's name come up more than anyone else's?"
+    },
+    {
+      "n": 24,
+      "start": 206.401,
+      "end": 208.977,
+      "frame": "03-26.png",
+      "tag": null,
+      "spoken_clean": "That's where the ranking from the start comes in."
+    },
+    {
+      "n": 25,
+      "start": 209.599,
+      "end": 221.377,
+      "frame": "03-29.png",
+      "tag": null,
+      "spoken_clean": "In two thousand twenty one, a post on the Korean forum Instiz ranked the idols most often named as role models by younger idols, and the entertainment site allkpop reported on it."
+    },
+    {
+      "n": 26,
+      "start": 221.697,
+      "end": 226.897,
+      "frame": "03-41.png",
+      "tag": null,
+      "spoken_clean": "In the top three: BTS's V, SHINee's Taemin, and IU."
+    },
+    {
+      "n": 27,
+      "start": 227.789,
+      "end": 237.698,
+      "frame": "03-47.png",
+      "tag": null,
+      "spoken_clean": "Second place, in a ranking built entirely out of other idols' own answers. Not fans voting for their favorite. Idols naming who they study."
+    },
+    {
+      "n": 28,
+      "start": 238.403,
+      "end": 240.183,
+      "frame": "03-58.png",
+      "tag": null,
+      "spoken_clean": "And it isn't just about technique."
+    },
+    {
+      "n": 29,
+      "start": 240.503,
+      "end": 252.663,
+      "frame": "04-00.png",
+      "tag": null,
+      "spoken_clean": "In Korean variety segments where rookies are asked about Taemin, many have said they learned by watching his performances, and that when they wanted to give up, they went back and watched him perform instead."
+    },
+    {
+      "n": 30,
+      "start": 253.417,
+      "end": 262.025,
+      "frame": "04-13.png",
+      "tag": null,
+      "spoken_clean": "That's what being the idols' idol really looks like. Not the person they want to beat. The person they watch when they need a reason to keep going."
+    },
+    {
+      "n": 31,
+      "start": 262.709,
+      "end": 273.705,
+      "frame": "04-22.png",
+      "tag": null,
+      "spoken_clean": "If you've got a favorite idol who's named SHINee, hit like so I know this landed. And subscribe, because next, we need to talk about the part of this story that fans usually skip."
+    },
+    {
+      "n": 32,
+      "start": 274.638,
+      "end": 279.625,
+      "frame": "04-34.png",
+      "tag": null,
+      "spoken_clean": "Because here's the complication. SHINee isn't the only group idols look up to."
+    },
+    {
+      "n": 33,
+      "start": 280.417,
+      "end": 292.913,
+      "frame": "04-40.png",
+      "tag": null,
+      "spoken_clean": "That same ranking put V and IU right next to Taemin. BTS's Jimin is named as a role model by many younger idols. EXO's Kai is another name that comes up constantly."
+    },
+    {
+      "n": 34,
+      "start": 293.34,
+      "end": 301.953,
+      "frame": "04-53.png",
+      "tag": null,
+      "spoken_clean": "In fact, Taemin, Kai, and Jimin are close friends. So idol of idols isn't a crown only one group can wear."
+    },
+    {
+      "n": 35,
+      "start": 302.813,
+      "end": 311.991,
+      "frame": "05-02.png",
+      "tag": null,
+      "spoken_clean": "And to be fair, some of the loudest SHINee shout-outs come from their own juniors at SM. Respect for your seniors is part of K-pop culture."
+    },
+    {
+      "n": 36,
+      "start": 312.999,
+      "end": 314.729,
+      "frame": "05-12.png",
+      "tag": null,
+      "spoken_clean": "So is this just politeness?"
+    },
+    {
+      "n": 37,
+      "start": 315.559,
+      "end": 320.519,
+      "frame": "05-15.png",
+      "tag": null,
+      "spoken_clean": "Not quite. Because the names keep coming from outside SM, too. Taehyun is from HYBE."
+    },
+    {
+      "n": 38,
+      "start": 320.519,
+      "end": 328.88,
+      "frame": "05-20.png",
+      "tag": null,
+      "spoken_clean": "Fan-compiled member profiles list SEVENTEEN's Jeonghan among the idols who've named Taemin as someone he looks up to."
+    },
+    {
+      "n": 39,
+      "start": 329.28000000000003,
+      "end": 343.84000000000003,
+      "frame": "05-29.png",
+      "tag": null,
+      "spoken_clean": "And members of ATEEZ, who train under a completely separate company, have named Taemin alongside Kai as performers they study. Different companies. Different generations. The same answer."
+    },
+    {
+      "n": 40,
+      "start": 344.619,
+      "end": 347.286,
+      "frame": "05-44.png",
+      "tag": null,
+      "spoken_clean": "So what's the real reason this lasts?"
+    },
+    {
+      "n": 41,
+      "start": 348.219,
+      "end": 358.166,
+      "frame": "05-48.png",
+      "tag": null,
+      "spoken_clean": "It's time. Most groups get a few peak years. SHINee debuted in two thousand eight, and they're still performing almost two decades later."
+    },
+    {
+      "n": 42,
+      "start": 358.593,
+      "end": 367.206,
+      "frame": "05-58.png",
+      "tag": null,
+      "spoken_clean": "In December two thousand seventeen, the group lost member Jonghyun, reported as a suicide. They continued as four."
+    },
+    {
+      "n": 43,
+      "start": 368.107,
+      "end": 373.451,
+      "frame": "06-08.png",
+      "tag": null,
+      "spoken_clean": "That long run matters, because it means SHINee's influence keeps renewing itself."
+    },
+    {
+      "n": 44,
+      "start": 373.67100000000005,
+      "end": 383.771,
+      "frame": "06-13.png",
+      "tag": null,
+      "spoken_clean": "The idols who grew up watching Replay are now the seniors being named by the next generation. And plenty of them trace their own start back to SHINee."
+    },
+    {
+      "n": 45,
+      "start": 384.559,
+      "end": 388.172,
+      "frame": "06-24.png",
+      "tag": null,
+      "spoken_clean": "So why is SHINee called your favorite idol's favorite idol?"
+    },
+    {
+      "n": 46,
+      "start": 389.245,
+      "end": 401.452,
+      "frame": "06-29.png",
+      "tag": null,
+      "spoken_clean": "Because fans make a group famous. But idols make a group the standard. SHINee didn't need to be the biggest group in K-pop. They became the group everyone else measures themselves against."
+    },
+    {
+      "n": 47,
+      "start": 401.97200000000004,
+      "end": 405.932,
+      "frame": "06-41.png",
+      "tag": null,
+      "spoken_clean": "And that's a kind of success that doesn't fade when the charts move on."
+    },
+    {
+      "n": 48,
+      "start": 406.812,
+      "end": 416.092,
+      "frame": "06-46.png",
+      "tag": null,
+      "spoken_clean": "Now I want to hear from you. Which idol do you think is your favorite idol's favorite idol, if not SHINee? Tell me in the comments."
+    }
+  ],
+  "windows": [
+    {
+      "n": 1,
+      "stem": "00-00"
+    },
+    {
+      "n": 2,
+      "stem": "00-08"
+    },
+    {
+      "n": 3,
+      "stem": "00-16"
+    },
+    {
+      "n": 4,
+      "stem": "00-32"
+    },
+    {
+      "n": 6,
+      "stem": "00-51"
+    },
+    {
+      "n": 7,
+      "stem": "00-56"
+    },
+    {
+      "n": 8,
+      "stem": "01-04"
+    },
+    {
+      "n": 9,
+      "stem": "01-15"
+    },
+    {
+      "n": 10,
+      "stem": "01-19"
+    },
+    {
+      "n": 11,
+      "stem": "01-31"
+    },
+    {
+      "n": 12,
+      "stem": "01-40"
+    },
+    {
+      "n": 13,
+      "stem": "01-48"
+    },
+    {
+      "n": 14,
+      "stem": "01-57"
+    },
+    {
+      "n": 15,
+      "stem": "02-09"
+    },
+    {
+      "n": 16,
+      "stem": "02-14"
+    },
+    {
+      "n": 17,
+      "stem": "02-20"
+    },
+    {
+      "n": 18,
+      "stem": "02-31"
+    },
+    {
+      "n": 19,
+      "stem": "02-45"
+    },
+    {
+      "n": 20,
+      "stem": "02-52"
+    },
+    {
+      "n": 21,
+      "stem": "03-03"
+    },
+    {
+      "n": 22,
+      "stem": "03-13"
+    },
+    {
+      "n": 23,
+      "stem": "03-19"
+    },
+    {
+      "n": 24,
+      "stem": "03-26"
+    },
+    {
+      "n": 25,
+      "stem": "03-29"
+    },
+    {
+      "n": 26,
+      "stem": "03-41"
+    },
+    {
+      "n": 27,
+      "stem": "03-47"
+    },
+    {
+      "n": 28,
+      "stem": "03-58"
+    },
+    {
+      "n": 29,
+      "stem": "04-00"
+    },
+    {
+      "n": 30,
+      "stem": "04-13"
+    },
+    {
+      "n": 32,
+      "stem": "04-34"
+    },
+    {
+      "n": 33,
+      "stem": "04-40"
+    },
+    {
+      "n": 34,
+      "stem": "04-53"
+    },
+    {
+      "n": 35,
+      "stem": "05-02"
+    },
+    {
+      "n": 36,
+      "stem": "05-12"
+    },
+    {
+      "n": 37,
+      "stem": "05-15"
+    },
+    {
+      "n": 38,
+      "stem": "05-20"
+    },
+    {
+      "n": 39,
+      "stem": "05-29"
+    },
+    {
+      "n": 40,
+      "stem": "05-44"
+    },
+    {
+      "n": 41,
+      "stem": "05-48"
+    },
+    {
+      "n": 42,
+      "stem": "05-58"
+    },
+    {
+      "n": 43,
+      "stem": "06-08"
+    },
+    {
+      "n": 44,
+      "stem": "06-13"
+    },
+    {
+      "n": 45,
+      "stem": "06-24"
+    },
+    {
+      "n": 46,
+      "stem": "06-29"
+    },
+    {
+      "n": 47,
+      "stem": "06-41"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+Stage 2 verification — EXO-CBX vs. SM: How a Contract Dispute Put EXO's Future at Risk
+Checked 2026-10-17.
+
+Full-file ASR (whisper-large-v3-turbo via mlx-whisper, --language en) diffed
+word-by-word against 01-script.txt after normalisation (lowercase, punctuation
+stripped).
+
+Render: 671.0s (11:11), 9,671 billable characters, 3 stitched requests,
+8,952 alignment characters.
+
+RESULT: 98.08% raw similarity (1,536 script words, 1,529 ASR words).
+        99.31% after normalising the orthography classes below.
+        NO RE-RENDER NEEDED.
+
+---
+
+TWENTY-THREE DIFF HUNKS, AND WHY NONE OF THEM IS AN AUDIO DEFECT.
+
+1. NUMBERS — 14 of the 23. Whisper writes digits where the script writes
+   words: eleven->11 (x2), thirteen->13 (x2), eighteen->18 (x2), ten->10,
+   thirty->30, "ten percent"->"10" (x4), "five and a half percent"->"5 5".
+   The percent sign is dropped by the punctuation strip, which is what makes
+   these look larger than they are. The audio is correct.
+
+2. "Reverxe" -> "reverse". ONE occurrence, and it is the glossary working
+   exactly as intended. pronunciations.json respells Reverxe as "Reverse" for
+   the voice, because exo-blueprint-problem proved the plain spelling drifts
+   to "Reverks" on a real render. The ASR hearing "reverse" is therefore the
+   CORRECT result; hearing "Reverxe" back would mean the respelling had not
+   been applied.
+
+3. "INB100" -> "INB 100", and the adjacent "One Hundred" -> "100". This is the
+   new respelling confirming itself. The tagged script says "I N B one
+   hundred"; the transcript came back with the letters separated from the
+   number, which is the reading the probe was chosen to produce. The letters
+   are being spoken as letters.
+
+4. "Xiumin" -> "shumin". One occurrence. Xiumin is on the confirmed-as-written
+   list, settled by exo-blueprint-problem. "Shumin" is what a correct
+   shee-oo-min reading looks like once Whisper picks an English spelling for
+   it; it is the same class as SHINee coming back as "shiny".
+
+5. Tokenisation and homophone noise — the remaining 5: "kpop"/"k pop",
+   "dismissed"/"dismiss", "a"/"the", "two"/"too", "artists'"/"artist's".
+
+---
+
+THE LOAD-BEARING NAMES, counted explicitly rather than assumed:
+
+  Baekhyun   script 2 / asr 2    correct
+  Chen       script 1 / asr 1    correct
+  Xiumin     script 1 / asr 1    as "shumin", see 4 above
+  EXO        script 2 / asr 2    correct
+  Cha        script 1 / asr 1    came back "Cha Gawon", one token
+  INB100     script 2 / asr 2    see 3 above
+
+---
+
+NO TAIL ARTIFACT. The two EXO renders before this one both needed the
+end-of-file hallucination check - exo-blueprint-problem hit a full
+repetition loop and was re-rendered, and taemin-left-without-leaving picked
+up a stray "Okay." This file has neither. The full-file decode ends on:
+
+    ...And subscribe to K-Pop All Day for more stories examining the business
+    decisions, contracts, and conflicts that shape the K-Pop industry.
+
+which is the script's last line, with nothing after it. No isolated re-decode
+was needed.
+
+---
+
+PRONUNCIATION PROBES: two new names, both probed before rendering.
+
+  INB100      REQUIRED A RESPELLING. Probed against "I N B 100", "I N B one
+              hundred" and a fully spelled control "Eye En Bee One Hundred".
+              The transcript snapped all four candidates to the identical
+              token "INB 100" and could not discriminate - the same ASR
+              collapse already proven for XOXO, TVXQ and KATSEYE - so the
+              probe was settled by DURATION instead. Each option speaks the
+              name three times, so a per-occurrence difference is tripled and
+              becomes measurable:
+
+                  option 1  "INB100"                 10.28s
+                  option 2  "I N B 100"              11.14s
+                  option 3  "I N B one hundred"      12.16s
+                  option 4  "Eye En Bee One Hundred" 11.96s   <- control
+
+              Option 3 matches the spelled-out control to within 0.20s, so it
+              is reading as letters plus "one hundred". The plain spelling
+              runs 1.68s shorter across three occurrences - about 0.57s short
+              EACH TIME - which means it is compressing the name rather than
+              spelling it. Entered in pronunciations.json as a real
+              respelling.
+
+  Cha Ga-won  KEPT AS WRITTEN. Probed against "Cha Ga Won", "Chah Gah Won"
+              and "Cha Gawon". The transcript collapsed all four to
+              "Chagawan", so again it could not discriminate; the durations
+              ran 8.22 / 8.50 / 8.78 / 9.02s, a spread of 0.27s per
+              occurrence, with no candidate standing apart from the others.
+              Nothing indicates a defect to correct, and the glossary already
+              carries five hyphenated Korean personal names confirmed as
+              written on exactly this basis (Park Myung-soo, Yoo Jae-suk,
+              Hong Beom-seok, Park Hae-wan, Kim Eun-jae). Recorded on the
+              _confirmed_as_written list so it is not re-probed.
+
+Three hazards were removed by the script rather than by glossary entries:
+no regulator initialisms (the Fair Trade Commission and the Ministry of
+Culture, Sports and Tourism are both written out, "FTC" never appears), no
+"EXO'verse" (an apostrophe inside a word is an unmeasured hazard and "fan
+events" says the same thing), and percentages written as words.

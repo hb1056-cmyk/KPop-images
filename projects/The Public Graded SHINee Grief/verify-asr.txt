@@ -1,0 +1,112 @@
+ASR verification of 02-narration.mp3
+====================================
+whisper large-v3-turbo (mlx), --language en, 2026-10-27
+Run via bin/verify_asr.py.
+
+duration                    : 591.92s (9:51.9)
+similarity to 01-script.txt : 91.8%   (1537 script words vs 1431 decoded)
+every span decoded cleanly; the figure covers the whole file
+
+NARRATION IS COMPLETE. Three separate delete blocks were investigated and all
+three were artifacts of the verifier's own stitching, not missing audio.
+
+A BUG IN THE VERIFIER, FOUND AND FIXED THIS RUN
+------------------------------------------------
+The first pass reported **83.0%, with a 408-word deficit and a delete block**
+reading "up on a stage in a venue in front of a camera a company owns". That is
+exactly what a real TTS skip looks like.
+
+It was not one. **bin/verify_asr.py was dropping content.** When a segment
+looped, it re-cut the span into halves; if one half still looped, it kept the
+clean half and SILENTLY DISCARDED the other. Those words then went missing from
+the merged transcript and were reported as a deficit against the script. Two
+spans looped on this file, so a clean render looked like a 400-word skip.
+
+Fixed: the re-cut is now recursive, content is never discarded, and any span
+that will not decode cleanly after three attempts is reported as an
+**UNVERIFIED SPAN** rather than folded into the similarity figure. The run then
+reported 91.8% with every span covered.
+
+This is the second time a check has been more wrong than the thing it checks -
+see the gold/ochre retune in docs/automation.md. A failing check earns the same
+suspicion as a failing render.
+
+HOW THE THREE DELETE BLOCKS WERE SETTLED
+-----------------------------------------
+Not with another full-file pass. Each suspect span was located through
+02-alignment.json, clipped out, and re-decoded in a FRESH context:
+
+  171-191s  "But the moment the emotion turns up on a stage, in a venue, in
+            front of a camera a company owns, people start asking whether any
+            of it was genuine."                               PRESENT, verbatim
+  202-237s  the whole access/closeness passage, both delete blocks
+                                                              PRESENT, verbatim
+
+silencedetect at -35dB also found no gap over 1.0s anywhere in the file.
+
+Note the second region is the passage ADDED at stage 1 to bring the script up
+to length, and it contains deliberate repetition (closeness, close, access).
+That is the n-gram neighbourhood that produced a genuine skip on
+key-second-stage, so the suspicion was correct to have and worth the two clips.
+
+FOUR SPANS LOOPED AND WERE RE-CUT AUTOMATICALLY
+  0.0s +180s    x10  'part of what an audience is'
+  172.0s +180s  x19  'is a child is a child'
+  172.0s +92s   x6   'said that he had received counseling'
+  262.0s +92s   x11  "minho's answer is not a question"
+
+WHY 91.8% RATHER THAN THE USUAL 96-97%
+  This script is unusually heavy in British spellings that whisper Americanises:
+  programme/program (x2), counselling/counseling, sceptics/skeptics,
+  recognised/recognized, cancelled/canceled. Add "Key" decoding as "ki" twice,
+  the spelled-out numbers, and seam noise from four re-cut spans, and the
+  orthographic floor sits higher. The figure was not relied on; the delete
+  blocks were, and all three were cleared on the audio.
+
+  Onew -> "onyu" and Taemin -> "taeminn" confirm both glossary respellings
+  working as designed. Minho, Jonghyun and Super Junior were probed before the
+  render and all three came back clean as written.
+
+No re-render needed.
+
+---
+
+FULL DIFF
+duration                    : 591.92s
+similarity to 01-script.txt : 91.8%   (1537 script words vs 1431 decoded)
+difference blocks           : 26
+
+SPANS THAT LOOPED AND WERE RE-CUT: 4
+  0.0s +180.0s  6-gram x10: 'part of what an audience is'
+  172.0s +180.0s  6-gram x19: 'is a child is a child'
+  172.0s +92.0s  6-gram x6: 'said that he had received counseling'
+  262.0s +92.0s  6-gram x11: "minho's answer is not a question"
+
+every span decoded cleanly; the figure covers the whole file
+
+  replace  script['kpop'] -> asr['k pop']
+  replace  script['eighteenth'] -> asr['18th']
+  replace  script['two thousand seventeen he was twenty seven'] -> asr['2017 he was 27']
+  replace  script['key'] -> asr['ki']
+  insert   script[''] -> asr['that because it is the control']
+  insert   script[''] -> asr['the drop asks its idols for real emotion that closeness is a']
+  replace  script['k pop'] -> asr['kpop']
+  delete   script['this more reliably than almost anything else because of what'] -> asr['']
+  delete   script['and them is smaller than it really is sell somebody closenes'] -> asr['']
+  replace  script['key'] -> asr['ki']
+  replace  script['onew'] -> asr['onyu']
+  replace  script['programme'] -> asr['program']
+  replace  script['counselling'] -> asr['counseling']
+  replace  script['loved'] -> asr['loves']
+  insert   script[''] -> asr['then a man who cannot cry']
+  replace  script["shinee's"] -> asr['chinese']
+  replace  script['two thousand twenty four'] -> asr['2024']
+  replace  script['programme'] -> asr['program']
+  replace  script['sceptics'] -> asr['skeptics']
+  replace  script['recognised'] -> asr['recognized']
+  replace  script['onew'] -> asr['onyu']
+  replace  script['cancelled'] -> asr['canceled']
+  replace  script['key'] -> asr['ki']
+  replace  script['onew'] -> asr['onyu']
+  replace  script['grading'] -> asr['grating']
+  replace  script['kpop'] -> asr['k pop']

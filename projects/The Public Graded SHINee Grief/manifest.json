@@ -1,0 +1,93 @@
+{
+  "slug": "shinee-grief-audit",
+  "title": "The Public Graded SHINee's Grief",
+  "source_received": "2026-10-27",
+  "created": "2026-10-27",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "scene_mode": "fixed-grid",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "repeat_subject": {
+    "is_repeat": true,
+    "shinee_pass_number": 12,
+    "post_jonghyun_pass_number": 8,
+    "closest_sibling": "projects/shinee-always-five (shipped 2026-09-27)",
+    "severity": "THE THINNEST MARGIN THE PIPELINE HAS SEEN. Almost every beat in the supplied draft is already load-bearing in a shipped video, and two of the three things genuinely new to it do not verify.",
+    "sibling_overlap": {
+      "shinee-always-five": "The Radio Star episode member by member; Key's PTSD disclosure; Key on the marketing accusation; Onew going to counselling because he could not cry; Taemin on his personality changing; the 2021 trophy speech; the 2025 'considered quitting' and the dreams; 'it has always been five of us', which is the draft's closing line AND this sibling's title",
+      "shinee-no-slot-to-fill": "Taemin at Incheon 2024 during 'An Encore', eyes closed, opening them to the phone lights - quoted there almost exactly as the draft has it",
+      "shinee-five-every-year": "the January letters, Osaka/Tokyo, Radio Star",
+      "shinee-tribute-came-last": "Osaka, 'LOVE' with his vocal kept in"
+    },
+    "distinction": "shinee-always-five asks why SHINee is still SHINee and answers ACROSS TIME - 2018, 2021, 2023, 2025, each year a little more honest, with the industry's calendar as the antagonist. This asks whether there was a right way to grieve and answers ACROSS PEOPLE - four simultaneous, completely different responses, and an audience that graded them. The antagonist is the audience, not the schedule. The grief audit is a device the sibling spends one line on and never builds.",
+    "stage1_enforcement": "Cut from the draft although present in it: the 2021 music-show speech and the taboo follow-up; the 2025 You Quiz material (quitting, the dreams); Taemin at the 2024 concert during 'An Encore'; the January letters at length; the five microphone stands and the rose; and 'SHINee has always been five' as the closing line.",
+    "stage3_enforcement": "THREE siblings' spines are banned, not one. MICSTAND, ROSE, TROPHY, MOTHER, CAL, CRACK and SLAB (always-five); SLOT and SLOTROW (no-slot-to-fill); SEQ and its family (tribute-came-last). All undefined, raising NameError, and the audit proves each absent as a constant AND unreferenced, then separately greps the rendered scenes for a drawn rose."
+  },
+  "branded_segments": {
+    "intro": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered.",
+    "signoff": "Let me know what you think in the comments. And if you want more stories about the decisions and systems shaping K-pop careers, subscribe to Kpop All Day.",
+    "note": "The draft supplied no sign-off. Scene 4 is the branded intro window and is drawn generic with no named cast; the audit asserts it. No window is purely sign-off, so scene 59 is drawn on its closing content and doubles as the bookend."
+  },
+  "open_question": {
+    "placeholder": "[Add personal take here]",
+    "status": "REMOVED from narration; not rendered; nothing fabricated in its place",
+    "position": "after the Minho section, before the Onew section",
+    "note": "bts-leaving-safe precedent."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "script_words": 1529,
+      "script_clean_chars": 8443,
+      "paragraphs": 63,
+      "notes": "TWO OF THE DRAFT'S THREE NEW CLAIMS DO NOT VERIFY. (1) 'Minho pretends to wind up each member like a toy. When it's Jonghyun's part, he turns the key toward the sky instead. He has done it since 2017.' The wind-up choreography is real and documented - Tony Testa based it on childhood action figures, the members perform as toy soldiers, and Minho IS the one who winds the others up - and Minho did blow a kiss upward during 'Everybody' at a 2024 Incheon concert, reported by NME. But the redirection on Jonghyun's part, and the since-2017 continuity, are supported by nothing. There is a likely origin: NME's sentence reads 'blew a kiss up towards the key', almost certainly a typo for 'sky', and read literally that turns a kiss into a winding key. The script keeps what is documented, states that the tribute reading belongs to fans rather than to Minho, and claims nothing about his part or about 2017. (2) Taemin's Osaka promise to be 'a stronger Taemin' - no transcript or report surfaced. Cut. CORRECTION: the funeral portrait is the wrong way round - a member led the procession carrying a plaque bearing a crucifix and the word 'believer', and his SISTER carried the framed photograph. Sources do not name the member, so the script does not either. ADDED, verified and better than the draft's version: the four were chief mourners because Jonghyun had no brothers, so the group stood in as his family on the formal record of his own funeral. The script was 1,250 words after containment and was expanded to 1,529 by developing the audit's own mechanism - what K-pop sells, why that produces entitlement to judge, and the counterfactual that no response would have scored - rather than by importing sibling material."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Opus 5",
+      "duration_s": 591.92,
+      "duration_human": "9:51.9",
+      "billed_characters": 9096,
+      "chunks": 2,
+      "asr_similarity": "91.8%",
+      "notes": "Probed Minho, Super Junior and Jonghyun; all three clean as written, and Jonghyun decoded as 'Jonghyun' this time rather than the Hangul near-neighbour an earlier probe returned. Onew and Taemin came from the glossary. A BUG IN bin/verify_asr.py WAS FOUND AND FIXED HERE: the first pass reported 83.0% with a 408-word deficit and a delete block, which is exactly what a real TTS skip looks like. It was the verifier. When a segment looped it re-cut into halves, and if one half still looped it kept the clean half and SILENTLY DISCARDED the other, so a clean render looked like a 400-word skip. The re-cut is now recursive, content is never discarded, and a span that will not decode after three attempts is reported as UNVERIFIED rather than folded into the figure. Re-run gave 91.8% with every span covered. All three remaining delete blocks were then cleared on the audio by clipping the spans out of 02-alignment.json and re-decoding in a fresh context; one of them was the passage added at stage 1, which contains deliberate repetition and is the neighbourhood that caused a genuine skip on key-second-stage. 91.8% rather than the usual 96-97% is a property of the script: programme, counselling, sceptics, recognised and cancelled all get Americanised, and Key decodes as 'ki'."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Opus 5",
+      "scene_count": 59,
+      "scene_mode": "fixed-grid",
+      "step_s": 10,
+      "notes": "Device is THE VIEWFINDER: four corner brackets, nothing drawn between them. Inside them a figure is being scored; outside them a figure is grieving where the grade cannot reach. 25 viewfinder frames. The audit enforces the argument rather than the prose: exactly ONE frame may put all four inside and it must say they are crammed in, because without that clause the picture asserts the opposite of the video; at least four frames must show somebody inside AND somebody outside together, and at least two of those must be the named pair the script contrasts; the brackets may never be closed into a box. A new rule encodes the argument about who may share a frame - one alone, all four, or THE NAMED PAIR (scarlet and indigo), never an arbitrary two or any three. ALL 16 AUDITS NEGATIVE-TESTED, AND THE TESTING FOUND A REAL BUG: the named-contrast check scanned the whole scene body, and RES() names every reserved colour in order to reserve them, so it matched every scene carrying the guard and passed vacuously - it survived a perturbation that removed the only remaining named contrast. Scoped to composition() and re-tested. Three other guards were corrected after firing on innocent material: the bookend check compared 'an OATMEAL' against 'a PALE DUSTY ROSE' and failed on a correct bookend (it now normalises the article), 'camera' was wrongly on the banned-name list when the viewfinder clause needs it, and the one-alone-or-all-four rule had to learn about the pair."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Opus 5",
+      "frame_count": 59,
+      "account": "account-a@example.com (/u/0/), no quota stop",
+      "dimensions": "1024x572, uniform across all 59 frames",
+      "sends": 61,
+      "rerolls": 0,
+      "notes": "Clean run. One timeout (scene 5) and one refusal (scene 40), both resolved by resending in a later thread; the refusal was spurious - the same prompt went through unchanged. ZERO frame mis-assignments, which is the first set since the .nth(before) turn-indexing fix went in, and the fix is the likely reason. bin/check_frames.py was extended to this palette and NEEDED THREE CORRECTIONS BEFORE IT WAS TRUSTWORTHY, which is worth more than the result: (1) it carried a hardcoded cast from the previous project, so every bluish pixel read as a violation of SLATE BLUE, a colour nobody in this video wears - the cast is now derived from the scene text; (2) it tested every pixel including the full-bleed background, so a soft coral ground scored 97% 'scarlet red' - it now excludes pixels near the frame's modal colour, which IS the background; (3) SCARLET RED and WARM OCHRE both satisfied a naive red test, so the lone ochre figure read as scarlet at 42% - they separate on g-b, scarlet being red and ochre orange. That is the same failure as yesterday's gold/ochre confusion in a new hue pair, and the predicate now names what distinguishes them. A fourth adjustment was principled rather than a bug fix: a background hue-adjacent to a cast colour always leaks matching pixels at anti-aliased edges, so the unexpected-colour test is skipped for any cast colour whose clash family contains that frame's background - which is the same table the scene audit uses to keep them apart in the first place. Raw flags went 43 -> 4 -> 2 -> 0, and the two intermediate survivors were confirmed correct by eye before the last change. Mechanical checks pass: filenames matched entry-for-entry against 03-chunks.json, uniform 1024x572, no duplicate md5. All three contact sheets read end to end; scene 3 was pulled at full resolution because the thumbnail made the speech squiggles look like readable text, and they are correctly abstract wavy marks."
+    },
+    "5_drive": {
+      "done": true,
+      "model": "Opus 5",
+      "account": "account-b@example.com (u/1, index re-discovered this session)",
+      "folder_name": "The Public Graded SHINee Grief",
+      "folder_id": "1gDOPAVrnhxRJ8cZ__hb1mjFdiPkicDrb",
+      "parent_folder": "Kpop All Day images (1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC)",
+      "file_count": 70,
+      "file_breakdown": "59 frames + 11 project files, including 02-narration.mp3",
+      "upload_list_source": "bin/upload_list.py walking the project directory",
+      "note": "00-source.md was missing when the upload list was first built - the draft had never been saved for this project, unlike every other one. Written before uploading, which took the set from 69 to 70. The directory-walk rule is what surfaced it; a hand-assembled list would have matched itself.",
+      "verification": "Drive's own row list harvested BY FILE ID with the tall-viewport method and diffed against a FRESH os.walk: 70 drive / 70 local, MISSING none, EXTRA none, no duplicate names, mp3 present.",
+      "ownership_transfer_to": "drive-owner@example.com",
+      "ownership_status": "Pending owner",
+      "ownership_method": "Two stages: shared as Editor, then the dialog reopened, her role menu opened, 'Transfer ownership' located by reading the menu rather than by carrying coordinates over, and exactly 'Send Invitation' clicked. All clicks inside the drivesharing iframe were page.mouse.click() at frame coordinates plus the iframe element's box.",
+      "ownership_verification": "'Pending owner' re-read after a full fresh load - away to my-drive, back to the parent, reselect, reopen Share. It survived."
+    }
+  }
+}

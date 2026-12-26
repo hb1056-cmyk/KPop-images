@@ -1,0 +1,100 @@
+{
+  "slug": "rosabel-it-still-shone",
+  "subproject": "Rosabel",
+  "title": "It Still Shone",
+  "reel_in_batch": 3,
+  "source_received": "2026-10-15",
+  "channel": "Rosabel (not Kpop All Day)",
+  "session": "Run in a Rosabel-only session on a single model (Opus 5) start to finish, at the user's instruction - no stage-1/stage-2 model switch, unlike the Kpop All Day pipeline.",
+  "output_format": {
+    "aspect": "9:16 vertical",
+    "resolution": "1080x1920",
+    "destination": "Instagram Reels"
+  },
+  "style": {
+    "file": "styles/style-4.md",
+    "name": "Style 4 - Rosabel",
+    "rendering": "Ref A (2D flat cel-shaded)",
+    "no_text_in_images": true
+  },
+  "scene_mode": "phrase-driven - one frame per change of phrase, timed from the ElevenLabs character alignment via bin/phrase_times.py. NOT the fixed grid the Kpop All Day projects use, and not the 5s grid briefly specified earlier the same day and withdrawn.",
+  "cta": "The CTA is part of the script and is narrated, at the user's instruction. It is rendered in the audio and illustrated like any other phrase.",
+  "repeat_subject": {
+    "is_repeat": false,
+    "siblings_checked": [
+      "rosabel",
+      "rosabel-quietly-real",
+      "the other two reels in this batch"
+    ],
+    "note": "Diffed against both shipped Rosabel reels before stage 1. No subject repeats: the shipped pair are both present-tense and personal (a marketing claim rebutted; private reassurance at work), while all three of these are historical or scientific provenance stories. The three in this batch do not overlap each other either - Philippine everyday wear, stellar origin, Egyptian durability.",
+    "flag": "ONE REAL CROSS-REEL TENSION. 'Tarnish-Free Jewelry' (shipped) argues 'Even solid gold tarnishes. Yes, 14k. Yes, 18k.' Reel 3 here says 'Gold doesn't rust or flake.' Both are true and they are about different things - alloy metals tarnishing at the surface versus gold itself oxidising or plating flaking off - but a viewer who sees both reels close together can read them as the channel contradicting itself. Not changed, because the editor asked for scripts kept verbatim and neither line is wrong. Worth sequencing them apart, or adding one clause to a future reel that reconciles the two."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "script_words": 88,
+      "corrections": 0,
+      "notes": "No corrections; script kept verbatim. Mask 10.23 kg, tomb 1922, mask uncovered 28 October 1925, 3,248 years - all check out. 'Became king as a boy' is flagged as an art-direction constraint, not a fact problem: no child is drawn in any frame."
+    },
+    "2_tts": {
+      "voice_id": "kF2XytjegyzOkKLFxpKX",
+      "voice_name": "Rosabel voice 1",
+      "model": "eleven_v3",
+      "duration_s": 38.3,
+      "billed_characters": 1935,
+      "chunks": 1,
+      "renders": 3,
+      "done": true,
+      "model_name": "Opus 5 session",
+      "pronunciation_probes": "Pigafetta, Tutankhamun, kilonovas, Magellan - all clean round-trips, plain spelling kept; recorded in pronunciations.json _confirmed_as_written. Years and quantities DID need respelling (a bare numeral reads as a cardinal) and now have entries there.",
+      "asr_verified": "whisper large-v3-turbo, full file, every date read correctly, CTA present, no tail hallucination.",
+      "rerenders": [
+        "Render 1 split 'B.C.' across transcript lines at 'B.' and 'C.'; respelled to 'BC' and re-rendered.",
+        "Render 2 delivered 'rust' as something ASR read as 'rest' twice over, despite 'gold doesn't rust' being the far likelier phrase for a language model to guess - so the acoustics really were wrong on a load-bearing word. A 4-way probe showed the plain spelling reads correctly, i.e. it was a one-off eleven_v3 delivery artefact, not a pronunciation problem. Re-rendered; 'rust' correct on render 3."
+      ]
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Opus 5",
+      "frame_count": 11,
+      "host_frames": 4,
+      "insert_frames": 7,
+      "tooling": "bin/phrase_times.py (new this session) for the timings; gen/gen_prompts.py + gen/build.py + gen/block.py for the prompts, with block.py and build.py asserted byte-identical across the three reels.",
+      "audits": "frame list matches 03-phrases.json; every prompt carries the no-text and 9:16 clauses; no prompt names a real historical person; no image describes a minor; inserts keep their no-people clause.",
+      "cuts": "03-cuts.txt re-breaks any phrase holding longer than ~6s. Audited against 01-script-tagged.txt: a cut list may move boundaries, never change a word."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Opus 5",
+      "tooling": "gen/prompt-NN.txt via bin/copy_prompt_file.py (new this session - the Rosabel prompts are files, not rebuilt from the scene doc), pasted with .pwsend/paste_rosabel.js (a lower paste-length floor than the Kpop helper, whose 4,000-char guard would reject every Rosabel prompt), saved with bin/save_frame.py --fit (new flag: scales the long edge to 1024 and keeps the aspect, so a 9:16 frame is 571x1024 instead of being squashed into the 16:9 box the Kpop sets use).",
+      "audit": "frame filenames diffed against 03-phrases.json, 0 missing, 0 extra, 0 duplicate md5 hashes, all 571x1024 portrait.",
+      "frame_count": 11,
+      "account": "account-a@example.com for frames 1-7 (00-00 to 00-22), account-b@example.com (/u/1/) for frames 8-11 after the daily cap",
+      "stalls": [],
+      "rerolls": [],
+      "daily_limit": "Image generation on account-a@example.com hit its daily cap after 27 frames, mid-way through reel 3 ('Sorry, I can't generate more images for you today'). Switched to account-b@example.com, rediscovered fresh this session as /u/1/ via the account-label check rather than assumed. Same thing happened on the 2026-10-05 Rosabel run.",
+      "continuity_fix": "The account switch forced a fresh thread, where the prompt's 'the SAME young woman from the Rosabel illustrations' has no referent. Frames 8-11 are host frames, so the lead's face had to survive the switch: reel 1's 00-00.png was uploaded as a reference image with frame 8, prefixed by gen/anchor.txt. It matched - same face, hair, ribbon, earring and chain. Frames 9-11 then needed no anchor, because she existed in that thread by then.",
+      "notes": "No hieroglyphs in any frame, which was the main content risk: the standing clause bans writing systems explicitly and every stone surface was additionally specified bare. No child is depicted anywhere, per the fact-check's art-direction flag - an empty throne carries 'became king as a boy'. The mask's two states (00-09 hero, 00-22 payoff) read as the same object brighter, although 00-22 came out slightly simplified - flatter collar, no cobra - because it was generated in the second thread. Kept: the brightness change is what the line needs and it still reads as one object."
+    },
+    "5_drive": {
+      "done": true,
+      "account_used": "account-b@example.com, rediscovered fresh this session as /u/1/ via the account-label check rather than assumed",
+      "parent_folder": {
+        "id": "1uKeu_G6bAykOt8BALb-4sBcaV1P4UAgQ",
+        "name": "Rosabel images"
+      },
+      "folder_name": "It Still Shone",
+      "folder_id": "1QFs_gsQQqlHmqdqAYm45Z0AyDqkgZokp",
+      "file_count": 23,
+      "contents": "12 project files (source, factcheck, both scripts, narration mp3, alignment, raw + clean timed transcripts, cut list, phrase timings, scene doc, manifest) + 11 frames",
+      "upload_set": "built by bin/upload_list.py walking the directory, never hand-typed.",
+      "verification": "23/23 matched by name, 0 missing, 0 extra, mp3 present. The live Drive listing (harvest.js, virtualized scroll) was diffed against a FRESHLY REGENERATED run of bin/upload_list.py - not against the list handed to the uploader, which would prove nothing.",
+      "ownership_transfer": {
+        "to": "drive-owner@example.com",
+        "method": "the Drive owner inherits NO access on this parent (it is owned directly by account-b@example.com, not Shared-with-me), so she was added as Editor and notified first, then Share -> role dropdown -> Transfer ownership -> Send Invitation. Same as the 2026-10-05 Rosabel run.",
+        "confirmed": "row reads 'Pending owner' on an independent verification sweep run after all three transfers; completes when she accepts."
+      }
+    }
+  }
+}

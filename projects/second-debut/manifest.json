@@ -1,0 +1,41 @@
+{
+  "video_title": "The Part of Being an Idol No One Prepares For",
+  "created": "2026-08-28",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "9 findings; 2 material (Sunmi returned to Wonder Girls in 2015 and faced the second debut twice; the Key claim in section 9 is chronologically backwards). 1499 words / 8458 chars clean, 8990 tagged. 35 emotion tags. Onew and Taemin respellings applied to the tagged file, so stage 3 needs the reversal pass to build 02-transcript-timed-clean.txt."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 8815,
+      "duration_s": 618.8,
+      "chunks": 2,
+      "notes": "8815 tagged chars in 2 stitched requests; 618.8s (10:18.8). Alignment reconstructs the respelled tagged script exactly modulo whitespace, no tag leaks. Respellings reversed into 02-transcript-timed-clean.txt via the new bin/clean_transcript.py, which asserts no respelling survives and the line count is unchanged."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": null,
+      "count": 65,
+      "notes": "65 scenes over 618.8s, average hold 9.5s. 26 scenes have no people. Six cuts land mid-paragraph (18, 23, 40, 45, 51, 58). Built off 02-transcript-timed-clean.txt so the Ohnyu and Taeminn respellings never reached the doc - verified, zero leaks in the 65 prompts. Reserved colours: plum = the soloist, desaturated teal = the four members, charcoal grey = the company. The spine is the muted gold formation marks: the mark stays, the person leaves."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 65,
+      "expected": null,
+      "last_scene": null,
+      "notes": "65/65 frames, all 1024x572, no gaps and no duplicate bytes. 74 generations: 9 re-rolls. The big one was the formation marks - asking for 'gold crosses on the ground' produced upright crosses planted in earth, i.e. grave markers, in frames 35/36/37. Motif changed to gold tape X marks lying flat on the floor and frames 3, 10, 22, 23, 35, 36, 37 all re-rendered to match. Also re-rolled 15 (the blank curriculum line came back filled in) and 18 (the plum figure came back with a bob)."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "10WKKyqJyBoF4ULeTI2t-7fwlauNKGQxF",
+      "folder_name": "The Part of Being an Idol No One Prepares For",
+      "files": 76,
+      "notes": "65 frames + 11 project files, uploaded to account-b@example.com (account read off the page before uploading). Verified by scroll-harvesting the folder listing and diffing names against the local set: 76/76, nothing missing. Includes both 02-transcript-timed.txt (respelled) and 02-transcript-timed-clean.txt (names restored)."
+    }
+  }
+}

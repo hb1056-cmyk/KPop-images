@@ -1,0 +1,42 @@
+{
+  "video_title": "Seventeen Fans Paid to Decide Who Gets Seen",
+  "created": "2026-11-08",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "1807 words / 10356 chars. Repeat-subject diff CLEAN on SEVENTEEN (new to the channel) but NOT clean on mechanism: projects/dating-silence-dividend already builds a third of its runtime on protest trucks at HYBE, reserves CORAL RED for the truck and draws the LED panel alone with simulated text. Separation is enforced mechanically in gen/gen_scenes.py (argument terms, coral barred, no clause draws the panel alone). Central correction: the draft's two best quotes - 'disqualified idols' and the stadium-to-basement warning - are NOT truck screens; both come from one X post aggregated on a fan forum. Replaced with the photographed lines, one of which the Korea Herald independently confirms. Biggest additions: the protesters' own English display stating the thesis, the Woozi shield trucks running the SAME WEEK at the same building, and the May 2023 ENHYPEN trucks making the identical demand at the same company. Five claims cut. 9 names probed; Woozi -> Woojee and Gabee -> Gah-bee respelled, 7 confirmed as written. See 01-factcheck.md."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 10758,
+      "duration_s": 757.05,
+      "chunks": 3,
+      "notes": "757.05s (12:37.1). Alignment reconstructs 01-script.txt exactly modulo whitespace and the three respellings. verify_asr reported 92.4% and TWO DELETE BLOCKS, which is the TTS-skip signature; both were artefacts of verify_asr's own overlap stitching at the re-cut seams, settled on the audio - the alignment gives the spans 3.13s/54 chars and 5.72s/66 chars, and fresh reclips transcribe both spoken exactly once. The low similarity figure is digit normalisation (seventeen->17 four times, 2021/2023/2024/220/10/7/2nd), the respellings, and ONE RECURRING HOMOPHONE: 'gaze', the video's key term, decodes as 'gays' in three of its five occurrences because the two are the same sound. Not a defect and not to be chased."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 76,
+      "count": 76,
+      "notes": "76 scenes over 757.05s. Device: ONE WARM OCHRE CIRCLE ON THE GROUND AND WHO IS STANDING IN IT, 25 frames, four states (MEMBER_IN 8, DANCER_IN 2, BOTH_IN 8, EMPTY 7), nine layouts. Four orderings audited: no circle before scene 22 where the rule is named, DANCER_IN only in 30-34, BOTH_IN only from 33, EMPTY only from 48. Cast slate blue / deep magenta / scarlet red, checked PAIRWISE against check_frames.py's predicates; MUTED TEAL rejected because a slate blue satisfies the teal predicate, MUTED GOLD rejected because it is in SMALL_OBJECT_COLOURS and this accent is large. check_frames.py extended with OBJECT_COLOURS so an accent on an object rather than a garment is testable at all; regression-tested byte-identical on two shipped sets. Device barred from warm taupe (measured) and sand beige (hue). Bookend (1, 74). negtest 38/38. CIRCLE_FIXED was later strengthened to specify PROPORTIONS (a wide flat ellipse at least twice as wide as it is tall, lower edge in front of the feet): 'lying flat rather than standing upright' is a statement about ORIENTATION and a flat drawing has no orientation to read it against, so two frames drew a perfect circle standing behind the figures and each failed that way twice. BOTH_IN was also strengthened to deny the couple reading - two figures side by side came back with matching trousers and a bob, which RES() forbids and check_frames cannot catch because the colour is EXPECTED in those frames and the checker measures presence, not which garment it is on. negtest 41/41."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 76,
+      "expected": 76,
+      "last_scene": 76,
+      "notes": "76/76 frames, all 1024x572, 76 distinct hashes, zero collisions against 3054 frames in other sets. check_frames 76/76 clean with ZERO inconclusive, negative-tested by swapping frames 22 and 60 (six expected flags, restored byte-identically). Every frame read by eye on five contact sheets plus a labelled device sheet. ~150 generations across both accounts; BOTH hit their daily image limit. Four prompt revisions, each regenerating only the frames whose prompts changed: (1) the no-circle ban, 20 frames; (2) circle proportions, 25; (3) BOTH_IN couple denial, 8; plus targeted re-rolls. KNOWN COSMETIC DEFECTS, all verified as cosmetic: frames 34 and 73 are PRE-FIX renders - the magenta figure's trousers match its jacket in 34 and it has a bob in 73 - kept because both accounts capped before they could be re-rendered, and they should be redone after the reset (the prompts on disk are already the fixed ones). Frame 35 carries a small stray object on the ground. The dancer figure's hair is inconsistent across single-dancer frames: short in most, a chin-length bob in a few. Frames 33 and 58 were reverted to their previous render by hand after the BOTH_IN pass introduced a stray ring outline and a floating extra head respectively - newer is not automatically better, and picking per frame from the renders already on disk cost nothing."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1r21XmuNKw4gwTWiWMOxr2EjlyxiZiwpx",
+      "folder_name": "Seventeen Fans Paid to Decide Who Gets Seen",
+      "files": 88,
+      "notes": "88 files (76 frames + 12 project files, mp3 included) created and uploaded AS drive-owner@example.com at /u/3, so she owns it outright with no transfer. Indices discovered this session, not assumed: /u/0 account-a@example.com, /u/1 account-b@example.com, /u/2 account-c@example.com, /u/3 drive-owner@example.com. Both create-step guards ran: the account label was re-read on the folder page itself, and the parent (43 folders) was checked for a name collision - none, and nothing near it either. 88 rows harvested at a 1500x9000 viewport, 88 distinct names, 88 distinct ids, zero duplicates, diffed against an independent find(1) walk rather than the list that built the upload. Owner column reads 'me'."
+    }
+  },
+  "scene_mode": "fixed-grid"
+}

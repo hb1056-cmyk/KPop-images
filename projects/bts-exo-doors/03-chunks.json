@@ -1,0 +1,1155 @@
+{
+  "count": 96,
+  "runtime_s": 748.43,
+  "mode": "phrase-driven",
+  "branded": [
+    9,
+    57,
+    96
+  ],
+  "frames": 93,
+  "phrases": [
+    {
+      "n": 1,
+      "start": 0.035,
+      "end": 9.68,
+      "frame": "00-00.png",
+      "tag": null,
+      "spoken_clean": "In two thousand thirteen, if you had to bet on which K-pop boy group would one day take over the world, you would not have picked BTS."
+    },
+    {
+      "n": 2,
+      "start": 10.38,
+      "end": 11.6,
+      "frame": "00-10.png",
+      "tag": null,
+      "spoken_clean": "You would have picked EXO."
+    },
+    {
+      "n": 3,
+      "start": 12.656,
+      "end": 24.4,
+      "frame": "00-12.png",
+      "tag": null,
+      "spoken_clean": "That year, EXO sold more than a million copies of a single album, something no Korean act had done in twelve years. SHINee was building an empire in Japan."
+    },
+    {
+      "n": 4,
+      "start": 24.58,
+      "end": 30.4,
+      "frame": "00-24.png",
+      "tag": null,
+      "spoken_clean": "And BTS were seven rookies from a company that was weeks away from going under."
+    },
+    {
+      "n": 5,
+      "start": 31.173,
+      "end": 34.48,
+      "frame": "00-31.png",
+      "tag": null,
+      "spoken_clean": "So how did the group with the least end up with the most?"
+    },
+    {
+      "n": 6,
+      "start": 35.153,
+      "end": 48.81,
+      "frame": "00-35.png",
+      "tag": null,
+      "spoken_clean": "Here's the short answer. It wasn't talent. SHINee had talent. And it wasn't fans. EXO had one of the biggest fandoms in the country. It was doors. Which door each group was built to walk through."
+    },
+    {
+      "n": 7,
+      "start": 49.229,
+      "end": 60.089,
+      "frame": "00-49.png",
+      "tag": null,
+      "spoken_clean": "And there's one clue hiding in BTS's two thousand twenty-six world tour. The biggest tour on the planet this year skipped one major country."
+    },
+    {
+      "n": 8,
+      "start": 60.142,
+      "end": 66.196,
+      "frame": "01-00.png",
+      "tag": null,
+      "spoken_clean": "By the end of this video, you'll know exactly why. And why it explains everything."
+    },
+    {
+      "n": 9,
+      "start": 66.489,
+      "end": 72.574,
+      "frame": "01-06.png",
+      "tag": null,
+      "spoken_clean": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered."
+    },
+    {
+      "n": 10,
+      "start": 73.045,
+      "end": 80.201,
+      "frame": "01-13.png",
+      "tag": null,
+      "spoken_clean": "March, two thousand fifteen. Tokyo Dome. The biggest stage a foreign act can dream of in Japan."
+    },
+    {
+      "n": 11,
+      "start": 80.974,
+      "end": 87.614,
+      "frame": "01-20.png",
+      "tag": null,
+      "spoken_clean": "SHINee closes out their tour with two nights there. Around three hundred thousand fans saw that tour."
+    },
+    {
+      "n": 12,
+      "start": 88.542,
+      "end": 100.654,
+      "frame": "01-28.png",
+      "tag": null,
+      "spoken_clean": "This wasn't luck. It was a plan. SHINee debuted in Japan in two thousand eleven, and SM Entertainment treated it as a serious second home. Japanese singles."
+    },
+    {
+      "n": 13,
+      "start": 100.846,
+      "end": 105.761,
+      "frame": "01-40.png",
+      "tag": null,
+      "spoken_clean": "City after city of touring. A fandom built the slow, deliberate way."
+    },
+    {
+      "n": 14,
+      "start": 106.214,
+      "end": 112.745,
+      "frame": "01-46.png",
+      "tag": null,
+      "spoken_clean": "And that's how K-pop went global back then. Not all at once. One country at a time."
+    },
+    {
+      "n": 15,
+      "start": 112.86,
+      "end": 126.398,
+      "frame": "01-52.png",
+      "tag": null,
+      "spoken_clean": "Korea's market was small, so the big agencies picked a rich foreign market and built a door into it: songs in the local language, tours made for that audience, sometimes members from that country."
+    },
+    {
+      "n": 16,
+      "start": 126.787,
+      "end": 131.774,
+      "frame": "02-06.png",
+      "tag": null,
+      "spoken_clean": "That's what money buys you in K-pop. Not just bigger stages. Doors."
+    },
+    {
+      "n": 17,
+      "start": 132.454,
+      "end": 145.587,
+      "frame": "02-12.png",
+      "tag": null,
+      "spoken_clean": "SHINee wasn't even the first SM group through this one. TVXQ, Super Junior and Girls' Generation had already headlined Tokyo Dome. The plan was working exactly as designed."
+    },
+    {
+      "n": 18,
+      "start": 146.446,
+      "end": 151.188,
+      "frame": "02-26.png",
+      "tag": null,
+      "spoken_clean": "So SHINee didn't fall short. They walked through their door almost perfectly."
+    },
+    {
+      "n": 19,
+      "start": 151.823,
+      "end": 156.975,
+      "frame": "02-31.png",
+      "tag": null,
+      "spoken_clean": "But a door into Japan has one limitation. It leads to Japan."
+    },
+    {
+      "n": 20,
+      "start": 157.975,
+      "end": 160.308,
+      "frame": "02-37.png",
+      "tag": null,
+      "spoken_clean": "And SM had already built a bigger one."
+    },
+    {
+      "n": 21,
+      "start": 161.335,
+      "end": 172.415,
+      "frame": "02-41.png",
+      "tag": null,
+      "spoken_clean": "EXO's door was China. And SM didn't just add a few Chinese members. It built EXO as two halves. EXO-K sang in Korean."
+    },
+    {
+      "n": 22,
+      "start": 172.535,
+      "end": 180.754,
+      "frame": "02-52.png",
+      "tag": null,
+      "spoken_clean": "EXO-M sang the same songs in Mandarin, with Chinese members front and center. One group living in two markets at once."
+    },
+    {
+      "n": 23,
+      "start": 181.215,
+      "end": 186.975,
+      "frame": "03-01.png",
+      "tag": null,
+      "spoken_clean": "For a while, it looked like genius. Their first full album crossed a million copies."
+    },
+    {
+      "n": 24,
+      "start": 187.055,
+      "end": 198.991,
+      "frame": "03-07.png",
+      "tag": null,
+      "spoken_clean": "Their two thousand fourteen EP Overdose topped Tower Records Japan's K-pop bestseller list for the year, and reached the Billboard two hundred at number one twenty-nine."
+    },
+    {
+      "n": 25,
+      "start": 199.183,
+      "end": 205.355,
+      "frame": "03-19.png",
+      "tag": null,
+      "spoken_clean": "At the time, that made EXO the highest-charting Korean male group ever on that chart."
+    },
+    {
+      "n": 26,
+      "start": 205.775,
+      "end": 213.31,
+      "frame": "03-25.png",
+      "tag": null,
+      "spoken_clean": "So in two thousand fourteen, if you asked which boy group was built to conquer the world, the answer seemed obvious."
+    },
+    {
+      "n": 27,
+      "start": 213.775,
+      "end": 218.594,
+      "frame": "03-33.png",
+      "tag": null,
+      "spoken_clean": "Then the China door started to break. And it broke in two different ways."
+    },
+    {
+      "n": 28,
+      "start": 219.135,
+      "end": 221.455,
+      "frame": "03-39.png",
+      "tag": null,
+      "spoken_clean": "The first break came from inside."
+    },
+    {
+      "n": 29,
+      "start": 221.575,
+      "end": 233.015,
+      "frame": "03-41.png",
+      "tag": null,
+      "spoken_clean": "Between two thousand fourteen and two thousand fifteen, three of EXO's Chinese members, Kris, Luhan and Tao, left the group and filed lawsuits against SM."
+    },
+    {
+      "n": 30,
+      "start": 233.115,
+      "end": 240.315,
+      "frame": "03-53.png",
+      "tag": null,
+      "spoken_clean": "The members who were supposed to anchor EXO in China were now building careers in China without EXO."
+    },
+    {
+      "n": 31,
+      "start": 240.666,
+      "end": 245.459,
+      "frame": "04-00.png",
+      "tag": null,
+      "spoken_clean": "But the second break was worse. Because it had nothing to do with music."
+    },
+    {
+      "n": 32,
+      "start": 245.887,
+      "end": 254.66,
+      "frame": "04-05.png",
+      "tag": null,
+      "spoken_clean": "In two thousand sixteen, South Korea agreed to deploy THAAD, an American missile defense system. China objected."
+    },
+    {
+      "n": 33,
+      "start": 254.82,
+      "end": 262.061,
+      "frame": "04-14.png",
+      "tag": null,
+      "spoken_clean": "Soon after, Korean entertainment was effectively shut out of the Chinese market. Not just EXO. Everyone."
+    },
+    {
+      "n": 34,
+      "start": 262.661,
+      "end": 269.891,
+      "frame": "04-22.png",
+      "tag": null,
+      "spoken_clean": "The door SM had spent years building didn't just get harder to open. It got locked from the other side."
+    },
+    {
+      "n": 35,
+      "start": 270.448,
+      "end": 276.794,
+      "frame": "04-30.png",
+      "tag": null,
+      "spoken_clean": "So while SM was watching its biggest door close, what was happening at the company nobody was betting on?"
+    },
+    {
+      "n": 36,
+      "start": 277.141,
+      "end": 279.396,
+      "frame": "04-37.png",
+      "tag": null,
+      "spoken_clean": "It couldn't afford a door at all."
+    },
+    {
+      "n": 37,
+      "start": 280.181,
+      "end": 291.648,
+      "frame": "04-40.png",
+      "tag": null,
+      "spoken_clean": "Before BTS debuted, Big Hit Entertainment owed more than ten billion won. Its founder, Bang Si-hyuk, later said the company was pretty much drowning in debt."
+    },
+    {
+      "n": 38,
+      "start": 291.861,
+      "end": 301.104,
+      "frame": "04-51.png",
+      "tag": null,
+      "spoken_clean": "It got so bad that, according to Suga and J-Hope, the company once asked the members to go home, because it could no longer afford their dorm."
+    },
+    {
+      "n": 39,
+      "start": 301.461,
+      "end": 304.548,
+      "frame": "05-01.png",
+      "tag": null,
+      "spoken_clean": "That's where the biggest boy band in the world started."
+    },
+    {
+      "n": 40,
+      "start": 304.954,
+      "end": 316.25,
+      "frame": "05-04.png",
+      "tag": null,
+      "spoken_clean": "So think about what Big Hit couldn't do. It couldn't build a Japanese strategy like SM's. It couldn't recruit a Chinese line or launch a Mandarin version of the group."
+    },
+    {
+      "n": 41,
+      "start": 316.341,
+      "end": 320.825,
+      "frame": "05-16.png",
+      "tag": null,
+      "spoken_clean": "It couldn't buy its way onto the platforms the big agencies owned."
+    },
+    {
+      "n": 42,
+      "start": 321.254,
+      "end": 324.922,
+      "frame": "05-21.png",
+      "tag": null,
+      "spoken_clean": "So what do you do when every normal door is out of reach?"
+    },
+    {
+      "n": 43,
+      "start": 325.519,
+      "end": 328.593,
+      "frame": "05-25.png",
+      "tag": null,
+      "spoken_clean": "You stop looking for a door. You build one."
+    },
+    {
+      "n": 44,
+      "start": 329.378,
+      "end": 340.40000000000003,
+      "frame": "05-29.png",
+      "tag": null,
+      "spoken_clean": "BTS started posting on their own YouTube channel, Bangtan TV. Vlogs. Practice videos. The members eating, joking, talking late at night."
+    },
+    {
+      "n": 45,
+      "start": 340.576,
+      "end": 348.40000000000003,
+      "frame": "05-40.png",
+      "tag": null,
+      "spoken_clean": "They spoke to fans directly on Twitter instead of through the company. And their early songs weren't about love and confidence."
+    },
+    {
+      "n": 46,
+      "start": 348.56,
+      "end": 355.76,
+      "frame": "05-48.png",
+      "tag": null,
+      "spoken_clean": "They were about school pressure, anxiety, and being judged by adults who'd already decided your future."
+    },
+    {
+      "n": 47,
+      "start": 356.5,
+      "end": 363.84000000000003,
+      "frame": "05-56.png",
+      "tag": null,
+      "spoken_clean": "Now, you might be thinking: wait. Every K-pop group had a YouTube channel. So why did it work for BTS?"
+    },
+    {
+      "n": 48,
+      "start": 364.683,
+      "end": 366.16,
+      "frame": "06-04.png",
+      "tag": null,
+      "spoken_clean": "Because of how they used it."
+    },
+    {
+      "n": 49,
+      "start": 366.611,
+      "end": 376.481,
+      "frame": "06-06.png",
+      "tag": null,
+      "spoken_clean": "For the big agencies, the internet was a trailer for the real product. The real product was the TV appearance, the Japanese single, the Chinese promotion."
+    },
+    {
+      "n": 50,
+      "start": 377.029,
+      "end": 381.681,
+      "frame": "06-17.png",
+      "tag": null,
+      "spoken_clean": "For BTS, the internet was the product. There was nothing else."
+    },
+    {
+      "n": 51,
+      "start": 382.22,
+      "end": 389.61,
+      "frame": "06-22.png",
+      "tag": null,
+      "spoken_clean": "And that changed who could find them. A Japanese single reaches Japan. A Mandarin subunit reaches China."
+    },
+    {
+      "n": 52,
+      "start": 390.01,
+      "end": 400.65,
+      "frame": "06-30.png",
+      "tag": null,
+      "spoken_clean": "But seven struggling young men talking about pressure and dreams reaches anyone with Wi-Fi. Fans translated the lyrics. Fans clipped the videos."
+    },
+    {
+      "n": 53,
+      "start": 400.874,
+      "end": 405.21000000000004,
+      "frame": "06-40.png",
+      "tag": null,
+      "spoken_clean": "Fans carried them into countries Big Hit had never planned to enter."
+    },
+    {
+      "n": 54,
+      "start": 406.168,
+      "end": 414.577,
+      "frame": "06-46.png",
+      "tag": null,
+      "spoken_clean": "SM built doors into specific countries. BTS, because they were broke, accidentally built a door with no country attached to it."
+    },
+    {
+      "n": 55,
+      "start": 415.005,
+      "end": 416.905,
+      "frame": "06-55.png",
+      "tag": null,
+      "spoken_clean": "And no government could close it."
+    },
+    {
+      "n": 56,
+      "start": 417.187,
+      "end": 424.665,
+      "frame": "06-57.png",
+      "tag": null,
+      "spoken_clean": "That's the strange part. The thing that made BTS the weakest group on paper is exactly what made them impossible to shut out."
+    },
+    {
+      "n": 57,
+      "start": 425.367,
+      "end": 438.025,
+      "frame": "07-05.png",
+      "tag": null,
+      "spoken_clean": "If this changed how you see the BTS story, hit like. It helps more people find videos like this. And subscribe, because there's one more twist coming, and it's the reason SM wasn't actually wrong."
+    },
+    {
+      "n": 58,
+      "start": 438.65,
+      "end": 445.785,
+      "frame": "07-18.png",
+      "tag": null,
+      "spoken_clean": "But a door only matters if it leads somewhere. In two thousand sixteen, BTS's door started leading to America."
+    },
+    {
+      "n": 59,
+      "start": 446.601,
+      "end": 454.665,
+      "frame": "07-26.png",
+      "tag": null,
+      "spoken_clean": "That year, their album Wings debuted at number twenty-six on the Billboard two hundred, the highest ever for a K-pop group at that point."
+    },
+    {
+      "n": 60,
+      "start": 454.905,
+      "end": 460.825,
+      "frame": "07-34.png",
+      "tag": null,
+      "spoken_clean": "Remember EXO's number one twenty-nine, the one that was historic just two years earlier?"
+    },
+    {
+      "n": 61,
+      "start": 461.305,
+      "end": 466.985,
+      "frame": "07-41.png",
+      "tag": null,
+      "spoken_clean": "A company that could barely pay for a dorm had just gone more than a hundred places higher."
+    },
+    {
+      "n": 62,
+      "start": 467.742,
+      "end": 474.985,
+      "frame": "07-47.png",
+      "tag": null,
+      "spoken_clean": "Then came May, two thousand seventeen. BTS were nominated for Top Social Artist at the Billboard Music Awards."
+    },
+    {
+      "n": 63,
+      "start": 475.405,
+      "end": 483.865,
+      "frame": "07-55.png",
+      "tag": null,
+      "spoken_clean": "Since the award began in two thousand eleven, only one artist had ever won it. Justin Bieber. Six years in a row."
+    },
+    {
+      "n": 64,
+      "start": 485.02700000000004,
+      "end": 485.867,
+      "frame": "08-05.png",
+      "tag": null,
+      "spoken_clean": "BTS won."
+    },
+    {
+      "n": 65,
+      "start": 486.47,
+      "end": 497.95000000000005,
+      "frame": "08-06.png",
+      "tag": null,
+      "spoken_clean": "And look at what the award was for. Not radio. Not TV. Social media. The first American door BTS walked through was the one they built themselves."
+    },
+    {
+      "n": 66,
+      "start": 498.78499999999997,
+      "end": 505.63,
+      "frame": "08-18.png",
+      "tag": null,
+      "spoken_clean": "Now, it would be easy to turn this into a perfect underdog fairy tale. But the real story is more complicated."
+    },
+    {
+      "n": 67,
+      "start": 506.382,
+      "end": 516.99,
+      "frame": "08-26.png",
+      "tag": null,
+      "spoken_clean": "Bang Si-hyuk wasn't an outsider. He'd been a producer at JYP Entertainment, one of the biggest agencies in K-pop. BTS also released Japanese music."
+    },
+    {
+      "n": 68,
+      "start": 517.2139999999999,
+      "end": 521.47,
+      "frame": "08-37.png",
+      "tag": null,
+      "spoken_clean": "They didn't ignore the traditional doors. They just didn't depend on them."
+    },
+    {
+      "n": 69,
+      "start": 521.678,
+      "end": 531.55,
+      "frame": "08-41.png",
+      "tag": null,
+      "spoken_clean": "That Billboard award was fan-voted, so it proved ARMY was organized, not that average Americans knew BTS yet. And the timing was lucky."
+    },
+    {
+      "n": 70,
+      "start": 532.03,
+      "end": 538.11,
+      "frame": "08-52.png",
+      "tag": null,
+      "spoken_clean": "BTS arrived just as American media started treating social numbers as real popularity."
+    },
+    {
+      "n": 71,
+      "start": 538.808,
+      "end": 541.158,
+      "frame": "08-58.png",
+      "tag": null,
+      "spoken_clean": "And here's where we have to be fair to SM."
+    },
+    {
+      "n": 72,
+      "start": 541.9490000000001,
+      "end": 552.918,
+      "frame": "09-01.png",
+      "tag": null,
+      "spoken_clean": "SM wasn't wrong in two thousand eleven. Japan and China were the smartest bets on the table. SHINee and EXO did exactly what they were built to do, at the highest level."
+    },
+    {
+      "n": 73,
+      "start": 553.318,
+      "end": 560.278,
+      "frame": "09-13.png",
+      "tag": null,
+      "spoken_clean": "The problem is that the safest strategy of two thousand eleven became the ceiling of two thousand seventeen."
+    },
+    {
+      "n": 74,
+      "start": 560.972,
+      "end": 563.9590000000001,
+      "frame": "09-20.png",
+      "tag": null,
+      "spoken_clean": "So what happened once BTS's door was open?"
+    },
+    {
+      "n": 75,
+      "start": 564.6659999999999,
+      "end": 566.119,
+      "frame": "09-24.png",
+      "tag": null,
+      "spoken_clean": "It never closed."
+    },
+    {
+      "n": 76,
+      "start": 566.746,
+      "end": 577.639,
+      "frame": "09-26.png",
+      "tag": null,
+      "spoken_clean": "In two thousand eighteen, they became the first Korean act to top the Billboard two hundred. They spoke at the United Nations. In two thousand nineteen, they headlined Wembley."
+    },
+    {
+      "n": 77,
+      "start": 577.986,
+      "end": 587.9590000000001,
+      "frame": "09-37.png",
+      "tag": null,
+      "spoken_clean": "In two thousand twenty, Dynamite became their first number one on the Billboard Hot one hundred, and the next year Butter kept them there for ten weeks total."
+    },
+    {
+      "n": 78,
+      "start": 588.653,
+      "end": 594.999,
+      "frame": "09-48.png",
+      "tag": null,
+      "spoken_clean": "Then came military service, and the question every K-pop group fears. Would the audience still be there?"
+    },
+    {
+      "n": 79,
+      "start": 595.673,
+      "end": 604.606,
+      "frame": "09-55.png",
+      "tag": null,
+      "spoken_clean": "In two thousand twenty-six, we got the answer. Their comeback album Arirang opened with six hundred forty-one thousand units in the US."
+    },
+    {
+      "n": 80,
+      "start": 604.8299999999999,
+      "end": 612.7660000000001,
+      "frame": "10-04.png",
+      "tag": null,
+      "spoken_clean": "Five hundred thirty-two thousand of those were pure sales, the most by any group since One Direction in two thousand thirteen."
+    },
+    {
+      "n": 81,
+      "start": 613.233,
+      "end": 623.246,
+      "frame": "10-13.png",
+      "tag": null,
+      "spoken_clean": "Their free comeback concert at Gwanghwamun Square drew eighteen point four million viewers on Netflix, more than the two thousand twenty-six Grammys."
+    },
+    {
+      "n": 82,
+      "start": 623.596,
+      "end": 637.486,
+      "frame": "10-23.png",
+      "tag": null,
+      "spoken_clean": "And by September, the Arirang world tour had earned four hundred sixty-five point eight million dollars in just thirty-eight shows, passing the entire run of Beyonce's Cowboy Carter Tour."
+    },
+    {
+      "n": 83,
+      "start": 638.254,
+      "end": 642.7660000000001,
+      "frame": "10-38.png",
+      "tag": null,
+      "spoken_clean": "That tour went to Asia, North America, Europe and Latin America."
+    },
+    {
+      "n": 84,
+      "start": 643.448,
+      "end": 644.768,
+      "frame": "10-43.png",
+      "tag": null,
+      "spoken_clean": "But not China."
+    },
+    {
+      "n": 85,
+      "start": 645.3679999999999,
+      "end": 652.696,
+      "frame": "10-45.png",
+      "tag": null,
+      "spoken_clean": "That's the country from the start of this video. The same door that locked EXO out ten years ago is still closed."
+    },
+    {
+      "n": 86,
+      "start": 653.2,
+      "end": 660.4000000000001,
+      "frame": "10-53.png",
+      "tag": null,
+      "spoken_clean": "And BTS became the biggest touring act in the world anyway, because they never depended on it in the first place."
+    },
+    {
+      "n": 87,
+      "start": 661.2320000000001,
+      "end": 663.5250000000001,
+      "frame": "11-01.png",
+      "tag": null,
+      "spoken_clean": "So let's go back to two thousand thirteen."
+    },
+    {
+      "n": 88,
+      "start": 664.4140000000001,
+      "end": 675.846,
+      "frame": "11-04.png",
+      "tag": null,
+      "spoken_clean": "EXO was the safe bet. SHINee was the polished group with an empire in Japan. BTS were the rookies from a company that couldn't pay for their dorm."
+    },
+    {
+      "n": 89,
+      "start": 676.59,
+      "end": 682.3340000000001,
+      "frame": "11-16.png",
+      "tag": null,
+      "spoken_clean": "This was never really a story about the best group winning. It was about doors."
+    },
+    {
+      "n": 90,
+      "start": 683.1070000000001,
+      "end": 697.0540000000001,
+      "frame": "11-23.png",
+      "tag": null,
+      "spoken_clean": "SHINee and EXO were given doors into the richest markets in Asia, and they walked through them brilliantly. SHINee is still performing almost two decades after debut. Neither group failed."
+    },
+    {
+      "n": 91,
+      "start": 698.2940000000001,
+      "end": 710.414,
+      "frame": "11-38.png",
+      "tag": null,
+      "spoken_clean": "BTS were given nothing. So they built a path out of the only thing that was free: the internet, their own stories, and fans willing to carry those stories across borders."
+    },
+    {
+      "n": 92,
+      "start": 711.181,
+      "end": 715.941,
+      "frame": "11-51.png",
+      "tag": null,
+      "spoken_clean": "The groups with the most resources were built to win specific countries."
+    },
+    {
+      "n": 93,
+      "start": 716.6370000000001,
+      "end": 721.6270000000001,
+      "frame": "11-56.png",
+      "tag": null,
+      "spoken_clean": "The group with the fewest resources was forced to try to win everyone."
+    },
+    {
+      "n": 94,
+      "start": 722.572,
+      "end": 728.907,
+      "frame": "12-02.png",
+      "tag": null,
+      "spoken_clean": "And that's why the biggest boy band in the world came from the company that could barely keep the lights on."
+    },
+    {
+      "n": 95,
+      "start": 730.032,
+      "end": 741.147,
+      "frame": "12-10.png",
+      "tag": null,
+      "spoken_clean": "Now I want to hear from you. If SM had built SHINee or EXO the way BTS was built, could either of them have gone just as global? Tell me in the comments."
+    },
+    {
+      "n": 96,
+      "start": 741.767,
+      "end": 748.267,
+      "frame": "12-21.png",
+      "tag": null,
+      "spoken_clean": "And if you want to see what happened to SHINee after the door years, watch this video next. I'll see you there."
+    }
+  ],
+  "windows": [
+    {
+      "n": 1,
+      "stem": "00-00"
+    },
+    {
+      "n": 2,
+      "stem": "00-10"
+    },
+    {
+      "n": 3,
+      "stem": "00-12"
+    },
+    {
+      "n": 4,
+      "stem": "00-24"
+    },
+    {
+      "n": 5,
+      "stem": "00-31"
+    },
+    {
+      "n": 6,
+      "stem": "00-35"
+    },
+    {
+      "n": 7,
+      "stem": "00-49"
+    },
+    {
+      "n": 8,
+      "stem": "01-00"
+    },
+    {
+      "n": 10,
+      "stem": "01-13"
+    },
+    {
+      "n": 11,
+      "stem": "01-20"
+    },
+    {
+      "n": 12,
+      "stem": "01-28"
+    },
+    {
+      "n": 13,
+      "stem": "01-40"
+    },
+    {
+      "n": 14,
+      "stem": "01-46"
+    },
+    {
+      "n": 15,
+      "stem": "01-52"
+    },
+    {
+      "n": 16,
+      "stem": "02-06"
+    },
+    {
+      "n": 17,
+      "stem": "02-12"
+    },
+    {
+      "n": 18,
+      "stem": "02-26"
+    },
+    {
+      "n": 19,
+      "stem": "02-31"
+    },
+    {
+      "n": 20,
+      "stem": "02-37"
+    },
+    {
+      "n": 21,
+      "stem": "02-41"
+    },
+    {
+      "n": 22,
+      "stem": "02-52"
+    },
+    {
+      "n": 23,
+      "stem": "03-01"
+    },
+    {
+      "n": 24,
+      "stem": "03-07"
+    },
+    {
+      "n": 25,
+      "stem": "03-19"
+    },
+    {
+      "n": 26,
+      "stem": "03-25"
+    },
+    {
+      "n": 27,
+      "stem": "03-33"
+    },
+    {
+      "n": 28,
+      "stem": "03-39"
+    },
+    {
+      "n": 29,
+      "stem": "03-41"
+    },
+    {
+      "n": 30,
+      "stem": "03-53"
+    },
+    {
+      "n": 31,
+      "stem": "04-00"
+    },
+    {
+      "n": 32,
+      "stem": "04-05"
+    },
+    {
+      "n": 33,
+      "stem": "04-14"
+    },
+    {
+      "n": 34,
+      "stem": "04-22"
+    },
+    {
+      "n": 35,
+      "stem": "04-30"
+    },
+    {
+      "n": 36,
+      "stem": "04-37"
+    },
+    {
+      "n": 37,
+      "stem": "04-40"
+    },
+    {
+      "n": 38,
+      "stem": "04-51"
+    },
+    {
+      "n": 39,
+      "stem": "05-01"
+    },
+    {
+      "n": 40,
+      "stem": "05-04"
+    },
+    {
+      "n": 41,
+      "stem": "05-16"
+    },
+    {
+      "n": 42,
+      "stem": "05-21"
+    },
+    {
+      "n": 43,
+      "stem": "05-25"
+    },
+    {
+      "n": 44,
+      "stem": "05-29"
+    },
+    {
+      "n": 45,
+      "stem": "05-40"
+    },
+    {
+      "n": 46,
+      "stem": "05-48"
+    },
+    {
+      "n": 47,
+      "stem": "05-56"
+    },
+    {
+      "n": 48,
+      "stem": "06-04"
+    },
+    {
+      "n": 49,
+      "stem": "06-06"
+    },
+    {
+      "n": 50,
+      "stem": "06-17"
+    },
+    {
+      "n": 51,
+      "stem": "06-22"
+    },
+    {
+      "n": 52,
+      "stem": "06-30"
+    },
+    {
+      "n": 53,
+      "stem": "06-40"
+    },
+    {
+      "n": 54,
+      "stem": "06-46"
+    },
+    {
+      "n": 55,
+      "stem": "06-55"
+    },
+    {
+      "n": 56,
+      "stem": "06-57"
+    },
+    {
+      "n": 58,
+      "stem": "07-18"
+    },
+    {
+      "n": 59,
+      "stem": "07-26"
+    },
+    {
+      "n": 60,
+      "stem": "07-34"
+    },
+    {
+      "n": 61,
+      "stem": "07-41"
+    },
+    {
+      "n": 62,
+      "stem": "07-47"
+    },
+    {
+      "n": 63,
+      "stem": "07-55"
+    },
+    {
+      "n": 64,
+      "stem": "08-05"
+    },
+    {
+      "n": 65,
+      "stem": "08-06"
+    },
+    {
+      "n": 66,
+      "stem": "08-18"
+    },
+    {
+      "n": 67,
+      "stem": "08-26"
+    },
+    {
+      "n": 68,
+      "stem": "08-37"
+    },
+    {
+      "n": 69,
+      "stem": "08-41"
+    },
+    {
+      "n": 70,
+      "stem": "08-52"
+    },
+    {
+      "n": 71,
+      "stem": "08-58"
+    },
+    {
+      "n": 72,
+      "stem": "09-01"
+    },
+    {
+      "n": 73,
+      "stem": "09-13"
+    },
+    {
+      "n": 74,
+      "stem": "09-20"
+    },
+    {
+      "n": 75,
+      "stem": "09-24"
+    },
+    {
+      "n": 76,
+      "stem": "09-26"
+    },
+    {
+      "n": 77,
+      "stem": "09-37"
+    },
+    {
+      "n": 78,
+      "stem": "09-48"
+    },
+    {
+      "n": 79,
+      "stem": "09-55"
+    },
+    {
+      "n": 80,
+      "stem": "10-04"
+    },
+    {
+      "n": 81,
+      "stem": "10-13"
+    },
+    {
+      "n": 82,
+      "stem": "10-23"
+    },
+    {
+      "n": 83,
+      "stem": "10-38"
+    },
+    {
+      "n": 84,
+      "stem": "10-43"
+    },
+    {
+      "n": 85,
+      "stem": "10-45"
+    },
+    {
+      "n": 86,
+      "stem": "10-53"
+    },
+    {
+      "n": 87,
+      "stem": "11-01"
+    },
+    {
+      "n": 88,
+      "stem": "11-04"
+    },
+    {
+      "n": 89,
+      "stem": "11-16"
+    },
+    {
+      "n": 90,
+      "stem": "11-23"
+    },
+    {
+      "n": 91,
+      "stem": "11-38"
+    },
+    {
+      "n": 92,
+      "stem": "11-51"
+    },
+    {
+      "n": 93,
+      "stem": "11-56"
+    },
+    {
+      "n": 94,
+      "stem": "12-02"
+    },
+    {
+      "n": 95,
+      "stem": "12-10"
+    }
+  ]
+}

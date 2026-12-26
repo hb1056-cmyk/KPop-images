@@ -1,0 +1,77 @@
+{
+  "slug": "key-dressed-the-song",
+  "title": "Nobody Dresses Like Key. Almost Nobody Gets To.",
+  "source_received": "2026-10-30",
+  "created": "2026-10-30",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "scene_mode": "fixed-grid",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "repeat_subject": {
+    "is_repeat": true,
+    "key_led_pass_number": 3,
+    "siblings_checked": [
+      "key-second-stage (shipped 2026-09) - the career OUTSIDE SHINee; mentions the fashion-director appointment in one line as proof his first outside identity was a job inside the group. Never asks how he got the authority.",
+      "key-six-month-tariff - the Dec 2025 Seattle finale, the apology, the six-month disappearance. IMPORTANT: the Billboard armour interview used here is from that same tour, so it is used for styling only.",
+      "shinee-reinvention-tax - uses View and deep house as one beat in an eighteen-year survival argument, and says Jonghyun wrote the lyrics. No conflict: Key's account is that he pushed FOR Jonghyun's version.",
+      "Nineteen Years in the Window (minho-shop-window, shipped 2026-10-29) - Minho's visual position. Shares the designer Ha Sang-beg/baek."
+    ],
+    "distinction": "This asks a question no sibling asks: how did one member get the AUTHORITY to dress the group. The unit is permission, not career, not longevity, not visual position.",
+    "stage1_enforcement": "Never introduced although they fit: the musicals (Bonnie and Clyde, Zorro, Chess), the variety show, the dogs-and-apartment reality audience, the whole second-stage/replaceable-part argument, Seattle, the apology, the hiatus, and the eighteen-year longevity framing. Verified absent by grep."
+  },
+  "branded_segments": {
+    "intro": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered.",
+    "signoff": "Let me know in the comments whether you think Key changed how K-pop dresses, or only how SHINee does. And if you want more stories about the decisions and systems shaping K-pop careers, subscribe to Kpop All Day.",
+    "note": "The draft ended on a bare comments question with no sign-off, which would have asked twice. Folded into the sign-off, same as the previous project."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "script_words": 1354,
+      "estimated_runtime": "about 9:40",
+      "notes": "See 01-factcheck.md. TWO CLAIMS CUT as unsupported: (1) the Minho/Key exchange - 'he'd lean over to Key and quietly ask what he was supposed to do', answered with 'act like you don't care'. Nothing supports that dialogue; what IS supported is that Minho said he was embarrassed and singled out his sleeveless vest. The draft used the invented exchange twice, as hook and as closing callback, so both ends were rebuilt. (2) 'Key connected it back to View' in the Billboard interview, crediting today's casual styling to that comeback. Could not be verified; what the article shows is the INTERVIEWER raising the trend. The observation is kept but explicitly marked as ours, not his. ONE CORRECTION: 'that week, the other boy groups are in suits' is not supportable about that specific week; the documented version is that groups mostly wore uniforms at the time. UPGRADES FOUND: Key himself wore the GRL PWR jersey, which the draft left as 'one member' - the person who chose the outfits wore the most criticised piece; the Allure essay DATES the permission ('seven years after debut', landing on Odd) and says the members picked the single and the concept, which is far stronger than 'often described as a seat at the table'; the armour quote is really 'I cannot say it's 100% my style... more like strategy'; Odd's first month was 165,346 and took the monthly chart; Billboard ranked View at 89. Also added: Yohan Kang helped finish the SHINee World IV outfits, so 'Key designed them' is right but not sole-handed. Removed the draft's '[Add personal take here]' placeholder."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Opus 5",
+      "duration_s": 550.32,
+      "duration_human": "9:10.3",
+      "billed_characters": 7501,
+      "chunks": 2,
+      "asr_similarity": "94.8%",
+      "notes": "Zero delete blocks, so nothing was skipped; 1361 script words against 1348 decoded. Every difference block is a normalisation artefact - numerals for words, US spellings for UK ones (armour/armor, colourful/colorful, criticised/criticized) - plus the respellings working as intended: SHINee decodes as 'shiny' and Key as 'ki', which are the correct sounds. Two spans looped and were re-cut automatically with nothing discarded. Probed Ha Sang-beg, Yohan Kang, SHINee and Odd before rendering: SHINee and Odd were already clean, the designer's name rendered as '-bayg' under every spelling tried so a glossary entry pins it to 'Ha Sang Beck' which probes as '-bek', and Yohan Kang was DROPPED FROM THE SCRIPT rather than respelled - it was a minor credit and not worth a second name risk, so the line now reads 'working with another designer', which keeps the accuracy."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Opus 5",
+      "scene_count": 55,
+      "scene_mode": "fixed-grid",
+      "step_s": 10,
+      "notes": "Device is THE HANGER, AND WHOSE HAND IS ON THE HOOK. The script's question is permission, not taste, so one garment on one hanger and the only thing that changes is who is holding it: the other figure for 9 frames, then his own hand for 16. THE AUDIT ENFORCES THE ORDER - it walks the held frames and refuses to build if the hand ever goes back, if the states interleave, or if the flip lands anywhere but scene 24, the window where the script dates the permission. Scene 48 sets two hangers side by side so the before and after exist in one image. The cold open deliberately carries NO hanger: scenes 1-7 preview the 2015 answer, and showing his hand on the hook there would contradict the whole arc. SEPARATED FROM THE SIBLING BY CONSTRUCTION: key-second-stage hangs a white jacket on a RAIL as a static prop, so here the hanger is never put down - always in a hand, because the hand is the argument - and the audit greps for 'rail' and for the hanger resting on anything. ALL 17 PERTURBATIONS CAUGHT in negative testing. TWO AUDITS WERE WRONG AND WERE FIXED, both the same class of bug: the sibling-motif scan fired on the English word 'UPPER' in 'the UPPER row' rather than on an interpolated constant, and the rail check fired on HANGER_FIXED itself, which is the clause that FORBIDS a rail. Both now scan the authored text only."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Opus 5",
+      "frame_count": 55,
+      "generated": "2026-10-30",
+      "account": "account-a@example.com throughout; the daily image quota had reset and the whole set fitted inside it.",
+      "notes": "55 of 55 verified by bin/check_frames.py, and the clean result was negative-tested by swapping frames 8 and 38, which produced both expected flags and cleared on restore. THE CHECK ITSELF WAS BROKEN AND WAS FIXED FIRST: it reported 0 mismatches while testing only MUTED TEAL, because it had no CORAL RED predicate - the printed cast line gave it away. The old SCARLET RED predicate also matched coral, so scarlet was tightened on green at the same time and the Minho project re-checked to confirm no regression. ONE REAL DEFECT, in the most important frame of the set: scene 48, the before/after comparison, drew the coral figure with a chin-length bob that reads as a woman, which the style block bans. Two identical resends in two FRESH threads reproduced it, which exonerated the thread and pointed at the wording, so a scene-level SAME_HAIR clause was added stating that the two figures have identical hair and differ only in jacket colour. Correct on the first send after that. Three other scenes needed a plain resend (12, 49, 54) and came back clean on the original wording."
+    },
+    "5_drive": {
+      "done": true,
+      "model": "Opus 5",
+      "uploaded": "2026-10-30",
+      "method": "DIRECT UPLOAD as drive-owner@example.com. No ownership transfer - that route was removed on 2026-10-29. Because the folder was CREATED while acting as her, she owns it outright from the moment it existed, which is the thing the transfer never achieved.",
+      "account": "drive-owner@example.com at /u/3/ (index discovered this session, never assumed, and the account label re-read on the folder page itself before anything was created)",
+      "folder_name": "Why Nobody Dresses Like Key",
+      "folder_id": "1x_kbs6xqoicfm4rvtEw3vjYhsFuaz2vq",
+      "parent_folder": "Kpop All Day images (1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC), which is in HER My Drive",
+      "file_count": 67,
+      "file_breakdown": "55 frames + 12 project files, including 02-narration.mp3 and both the raw and cleaned timed transcripts",
+      "verification": "67 rows harvested from a full reload at a 9000px viewport, 67 distinct names, ZERO duplicates. Diffed against an independent directory walk rather than against the list that built the upload: nothing missing, nothing extra, all four REQUIRED files present.",
+      "note_on_the_backlog": "The three projects reported as never having reached her were checked from her account first and ALL THREE ARE PRESENT AND POPULATED, owner 'me', dated 27 Oct - as is Nineteen Years in the Window, dated 29 Oct. They appear to have been re-uploaded by hand from her account. Nothing was re-sent, so no duplicates were created."
+    }
+  }
+}

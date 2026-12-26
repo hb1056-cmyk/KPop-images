@@ -1,0 +1,18 @@
+Draw this as a single 2D digital illustration in the same soft, modern storybook style we have been using: flat cel-shaded colour with gentle soft-edged shadows, a subtle paper or canvas grain over the whole image, clean confident line work of even weight, matte finish throughout.
+
+Rendering rules:
+- Flat colour fills with one soft shadow pass, no harsh cel edges and no smooth airbrush gradients
+- No photorealism, no 3D render, no raytracing, no subsurface skin, no glossy highlights, no neon, no heavy outlines, no anime style, no comic halftone
+- Soft ambient light, no lens flare, no bloom, no depth of field
+
+Absolutely no text anywhere in the image. No words, no letters, no numbers, no signage, no labels, no writing on screens, objects or clothing, no watermark. All screens are completely blank. Captions are added later by the editor.
+
+Composition: vertical 9:16 portrait frame for Instagram Reels, 1080x1920. Not horizontal, not square. The subject sits in the middle band of the frame, roughly between 20% and 75% of the height. Keep the top 15% and the bottom 20% clear of anything important. Readable at a glance on a phone.
+
+Background: The same flat warm cream field with canvas grain. Render it in the same flat style, clearly behind the subject and never competing with it. Keep detail low and shapes large.
+
+This is an insert frame: no faces and no heads anywhere in the image.
+The recurring object is a fine plain gold necklace: a thin chain with one small simple pendant, unadorned, no gemstones, no engraving, no logos, no maker's marks. It is the same necklace every time.
+Office settings are reduced to large flat shapes only - a desk edge, a blank monitor rectangle, a window, a chair back. Never detailed, never cluttered. All screens are blank.
+
+The image: A close, large view of a short section of the gold chain and its small pendant, centred. The gold is uniform, solid and the same all the way through - no flaking, no peeling, no worn patches, no grey base metal showing anywhere. Clean and whole. No hands, no person, no face.

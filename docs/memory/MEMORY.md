@@ -1,0 +1,44 @@
+- [No b-roll for branded segments](no-broll-for-branded-segments.md) — the intro and sign-off are the editor's; skip them at stage 3.
+- [Upload straight into the Drive owner's Drive](drive-folder-ownership-to-owner.md) — sign in as the owner and create the folder there; no transfer, and check the owner column before re-sending anything.
+- [Drive upload needs the file-chooser tool](drive-upload-via-browser-file-chooser.md) — setFiles inside run-code leaves a stuck modal; use browser_file_upload, and git add -f the tracked drive.js.
+- [Probe pronunciations before TTS](always-probe-pronunciation-before-tts.md) — probe and adjudicate unattended; judgement call when ASR is inconclusive, never block on the user.
+- [Run the pipeline unattended](run-the-pipeline-unattended.md) — no mid-run consults, no "keep going" prompts; flag at the end.
+- [Repeat subjects arrive unflagged](shinee-five-story-produced-twice.md) — diff a new article against shipped projects before stage 1, on subject AND on event; SHINee has three, Taemin three; cast colours differ by palette, not by person.
+- [EXO drafts call the SM case unresolved](exo-draft-says-case-unresolved.md) — it was decided in Oct 2025; the error has now arrived three times, twice after correction.
+- [Build the upload set by walking the directory](upload-set-from-directory-walk.md) — use bin/upload_list.py; the mp3 is what goes missing, and a check that reuses the build list proves nothing.
+- [Rosabel runs separately](rosabel-runs-separately.md) — own session, one model throughout, one project per reel, frames cut at phrase boundaries not a fixed grid.
+- [Fresh Gemini thread every 8-12 sends](gemini-one-thread-per-scene.md) — past ~14 a thread saves the wrong scene's frame; scope the download to the last turn too.
+- [Drawn objects expire](fixed-grid-image-objects-expire.md) — an object that shipped before can stop rendering; control-send, then change the visual idea.
+- [Drive can upload a file twice](drive-upload-can-duplicate-a-file.md) — count duplicate names, not just the file count or the name set.
+- [TTS can skip a repeated phrase](tts-can-skip-a-repeated-phrase.md) — the alignment file cannot detect it; measure speech duration in the window.
+- [Pin every object colour](pin-every-object-colour.md) — an unpinned object takes a reserved cast colour; no-figure scenes need their own guard.
+- [Drive's file list is virtualized](drive-list-is-virtualized.md) — a short harvest looks like missing files; use a tall viewport, not scrolling.
+- [Whisper loops mid-file too](whisper-loops-mid-file.md) — settle it on the audio and a fresh-context reclip, never a second full-file pass.
+- [Frames can hold the wrong scene](frames-can-hold-the-wrong-scene.md) — run bin/check_frames.py; a mis-assigned frame still looks like a valid frame.
+- [Checks fail wrong as often as the work](checks-fail-wrong-as-often.md) — confirm a failure independently; perturb to trust a pass.
+- [Delete the Gemini thread after each batch](delete-gemini-thread-after-batch.md) — once the frames are on disk, the chat goes too; never leave it as manual cleanup.
+- [The bridge server outlives the session](bridge-server-outlives-the-session.md) — port 8731 may still serve the LAST project's prompts; check /whoami before generating, the stems never differ.
+- [A clause that names an object draws it](clause-naming-draws-the-thing.md) — "X belongs only to Y" makes a frame with no Y draw one; the mirror of the audit-fires-on-the-clause trap.
+- [Specify proportions, not orientation](device-orientation-needs-proportions.md) — "lies flat rather than upright" is not something a flat drawing can obey.
+- [Two figures side by side become a couple](two-figures-read-as-a-couple.md) — matching trousers and long hair, and check_frames structurally cannot see it.
+- [ASR homophones are not defects](asr-homophones-are-not-defects.md) — a key term that sounds like another word reads as an error all script long; check once, record, never chase.
+- [Predicates expire](predicates-expire.md) — a colour check can go stale as the model drifts; the tell is a frame that passes on a sliver.
+- [Probe context is a variable](probe-context-is-a-variable.md) — when every candidate fails, suspect the probe; a matched pair in one probe settles it.
+- [Layout and state can contradict](layout-and-state-can-contradict.md) — two correct clauses can disagree about where a figure stands, and the figure vanishes.
+- [Drive's harvest lies three ways](drive-harvest-lies-three-ways.md) — script tags, unknown type suffixes, and an owner column that only exists in list layout.
+- [Keep imagery colourful, never drab](imagery-colourful-not-drab.md) — backgrounds and palette must not be a run of beiges; still closed lists and pinned colours.
+- [An audit cannot read its own table](audit-cannot-read-its-own-table.md) — expected values must be stated independently of the code under test.
+- [Pick the accent against the props too](colour-collides-with-props-not-just-cast.md) — a pinned prop colour trips the frame check like a garment does; measure, then fix the predicate.
+- [Gemini's daily image cap is ~96 frames](gemini-daily-image-cap.md) — probe both accounts before a large set; check /state between calls.
+- [An MCP timeout does not stop the browser](mcp-timeout-does-not-stop-the-browser.md) — orphaned Playwright loops keep sending and keep spending quota; one batch per call.
+- [Gemini images come from a tool, not the model](gemini-image-tool-not-model.md) — Create image + 16:9 + Format, none defaulted; 3.1 Pro is gone and Neon cannot draw.
+- [Thread context bleeds into frames](thread-context-bleeds-into-frames.md) — the model redraws the previous turn's scene and the colour check cannot see it.
+- [Work readable text into frames](incorporate-text-in-frames.md) — editor flagged NewJeans frames as "just shapes"; don't lean on one wordless stand-in prop like "the contract."
+- [Busy detection needs a structural signal](busy-detection-needs-a-structural-signal.md) — Gemini's status caption varies ("Refining the Doorways" etc.); use the Stop-response button, not text matching, or good generations get interrupted.
+- [Browser tool state does not persist](browser-tool-state-does-not-persist.md) — globalThis resets on every separate run-code call; carry thread/batch state forward explicitly from each result.
+- [Sidebar delete can hit the wrong thread](sidebar-row-scoping-can-hit-wrong-conversation.md) — scope by exact title, not proximity; a same-session "sidebar reads empty" isn't reliable evidence either way (2026-12-02 correction).
+- [Style-5: dramatic oil painting](style-5-dramatic-oil-painting.md) — no cast-colour ID system; pin geography/numbers AND recurring-object details explicitly, "from the previous painting" callbacks don't carry marks forward.
+- [Script tracker spreadsheet](script-tracker-spreadsheet.md) — Google Sheet keyed by Script ID (KP-NNN); check it first when the user gives a bare ID.
+- [Script ID to project mapping](script-id-to-project-mapping.md) — KP-109..113 rewritten scripts all pre-processed 2026-12-11 (style-3, prompts built); only images + Drive left.
+- [Default style is style-3](default-style-is-style-3.md) — colourful storybook + readable text; style-5 rejected on KP-108, no one motif in most frames.
+- [Verify Drive with harvest_code.py](verify-drive-with-harvest-code.md) — per-project PASS/FAIL check from manifest folder_id; .env now wins over the shell for the voice id.

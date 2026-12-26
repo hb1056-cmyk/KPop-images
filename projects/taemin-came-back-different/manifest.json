@@ -1,0 +1,58 @@
+{
+  "video_title": "Taemin Came Back Different. Here's Why.",
+  "created": "2026-09-29",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "words": 1933,
+      "chars": 11518,
+      "tags": 69,
+      "notes": "Two material corrections: the January 2022 announcement named depression and PANIC DISORDER (not anxiety) and said the symptoms PREDATED enlistment, which strengthens the draft's own thesis; and the cited 2019 Yonhap interview could not be verified, replaced with a checked February 2021 interview three months before he enlisted. The draft's invented paraphrase 'I knew how to be Taemin the artist' was cut and replaced with a real quote. A closing section was added because the draft ends in August 2024, two labels out of date."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 11517,
+      "duration_s": 804.16,
+      "chunks": 3,
+      "notes": "ASR round-trip 93.4% raw; every difference orthographic (numerals for words, US spellings) except two worth noting: 'a fence' decoded as 'offense' in the quoted fence passage (near-homophone, context is established two sentences earlier, left as a verbatim quote), and 1 of 9 'Taeminn' read as 'tayman'. Whisper HALLUCINATED a repeating 'he came back' loop past the end of the file and dropped the sign-off; ElevenLabs' own alignment puts the sign-off at 13:16.64-804.03s, so the audio is complete. Same artifact documented in docs/pronunciation.md."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 81,
+      "people_free": 37,
+      "notes": "Fixed grid, 10s. Six audits, all negative-tested live: grid arithmetic, shared-clause-block byte identity across four sibling projects, banned real names, no minors, colour clash, aqua-on-light-ground, plus a NEW audit tying the four declared duplicate-subject scenes (27, 33, 45, 63) to their written override."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 81,
+      "expected": 81,
+      "last_scene": 81,
+      "sends": 88,
+      "accounts": 2,
+      "threads": 3,
+      "notes": "Quota on /u/1/ ran out after only 28 frames, far short of the 100/day the docs assumed. Finished on /u/0/. Two thread contaminations where Gemini emitted the prompt back as tool-call JSON and then as SVG source instead of generating; both cleared by starting a fresh thread, not by resending. One transient 'something went wrong'. Zero content refusals, zero rerolls for style."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1QHBGVJlBtZ9uN79ve5OFjrwL_828RgV6",
+      "parent_id": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC",
+      "files": 93,
+      "verified": "93/93 by name, 0 missing, 0 extra",
+      "ownership": "Transfer to drive-owner@example.com sent; row reads 'Pending owner'; dialog confirmed 'Invitation sent.' Completes only when she accepts."
+    }
+  },
+  "scene_mode": "fixed-grid",
+  "grid_step_s": 10.0,
+  "related": {
+    "taemin-borrowed-identity": "Shipped 2026-08-23. Same person, different spine: that one is the label journey (SM to Big Planet Made to Galaxy Corporation), this one is the military hiatus and what he learned in it. The Galaxy signing appears here only as a closing currency note, deliberately kept short so the two do not become one story told twice."
+  },
+  "deviations": [
+    "Frame 1: musical notes drawn as flagged quavers rather than the specified plain oval-plus-stem; trousers match the jacket colour. Non-blocking.",
+    "Frame 6: the ochre figure does not turn his head toward the dotted outline as specified. Non-blocking.",
+    "Frame 80: head turned toward the viewer rather than fully toward the outline. The bookend still reads. Non-blocking."
+  ]
+}

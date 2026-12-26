@@ -1,0 +1,93 @@
+{
+  "created": "2026-10-22",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "source_words": 1050,
+      "script_words": 1490,
+      "script_clean_chars": 8195,
+      "paragraphs": 65,
+      "corrections": 8,
+      "notes": "Two corrections matter more than the rest. (1) THE DRAFT'S PROOF THAT THE SEAT WAS FILLED DOES NOT HOLD: it says I Live Alone 'introduced new panel members, including Red Velvet's Joy and actor Ahn Jae-hyun' by January 2026, but the cast table lists Ahn Jae-hyun from episode 541 and Joy from 591 while Key's run is 391-626 - Joy overlapped with him for ~35 episodes and NEITHER replaced him. Replaced with better evidence that needs no names: Key is in the FORMER members table with a closing episode number while the show runs past 629. (2) OUR OWN SHIPPED VIDEO IS WRONG about 'his first solo tour' - see shipped_video_error_found. Also: the investigation outcome was verified on the draft's own instruction and there is none, so the script says so plainly and adds that what is being examined is KNOWLEDGE, not the treatment; 'from 2020 he became a regular on I Live Alone' corrected to July 2021, with the 2020 date restored to the other show after his October 2020 discharge; 'Killer' removed from a 'retro trilogy' because it is a REISSUE of Gasoline, and the missing first studio album Face restored; the musicals dated from 2012 rather than 2013; and an unattributed 'one industry insider' quote dropped as unverifiable. The practitioner's husband's accusation that Key and Park Na-rae lied was omitted deliberately - a contested third-party claim about living people with no bearing on the argument."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Opus 5",
+      "duration_s": 600.4,
+      "duration_human": "10:00.4",
+      "billed_characters": 9032,
+      "chunks": 2,
+      "asr_similarity_raw": "95.96%",
+      "asr_similarity_adjusted": "99.86%",
+      "renders": 3,
+      "notes": "THREE RENDERS, and the first two failures are the valuable part. RENDER 1 CONTAINED A REAL TTS SKIP: the words 'Very few build one' were never spoken. I first tried to clear it using 02-alignment.json, which showed the clause occupying a 4.4-second slot - THAT REASONING IS WRONG and is now written into docs/pronunciation.md and memory. The alignment is ElevenLabs' character timing for the text SENT, not recognition of the audio returned; it cannot confirm anything was spoken. What settled it was cutting the window and measuring: ~2.3s of speech where the phrase needs ~4s. Cause was a repeated n-gram across a sentence boundary ('build one. Very few build one that'), which TTS models deduplicate, so the line was REWRITTEN rather than re-rendered unchanged. RENDER 2 was clean on that but decoded 'a fortnight' as 'of Fortnite' IN THE HOOK; phonetically defensible, but changed to 'two weeks' because a viewer confused 35 seconds in is a real cost no transcript metric measures. Final render: script and ASR word counts match EXACTLY at 1,476, which is the cheapest evidence nothing was dropped. Four probes run before render 1, all clean; Park Na-rae round-tripped to her exact Hangul."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Opus 5",
+      "scene_count": 60,
+      "scene_mode": "fixed-grid",
+      "step_s": 10,
+      "notes": "THE DEVICE is two stacked platforms, taken from the script's own first-stage/second-stage language. A SEPARATE picture is the smaller platform alone with nothing underneath (what everyone believed); a GROUND picture is the wide platform only; a STACKED picture is the smaller one resting on the wide one. THE ORDER IS THE ARGUMENT, so the audit asserts the stacked reveal first appears at scene 49 and nowhere earlier, and that the three are mutually exclusive with each carrying its own platform and excluding the other's. 14 separate / 12 ground / 5 stacked. Key's palette is inherited from key-six-month-tariff, which predates gen/ and has no clauses.py - the audit reads its 03-scenes.md directly and asserts coral red, muted teal and charcoal graphite grey are still the colours in use. Its six-square-bar spine is undefined and raises NameError. TWO AUDIT FAILURES, both the same recurring bug: a guard scanning text that NAMES what it governs. 'MUTED TEAL' matched inside RES()'s own reservation clause in every scene carrying the guard. Fixed by scoping three scans to the composition text rather than the whole body."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Gemini (browser)",
+      "generated": 60,
+      "expected": 60,
+      "dimensions": "1024x572",
+      "verified_against_scene_text": 60,
+      "accounts": [
+        "account-a@example.com (u/0) - scenes 1-38, then code contamination",
+        "account-b@example.com (u/1) - scenes 39-60 and the three re-rolls"
+      ],
+      "note_on_third_account": "account-c@example.com, added on 2026-10-20, was reported by the owner as banned and was not used.",
+      "method": "A FRESH THREAD EVERY 10 SENDS with the download scoped to the last model-response turn - the rule arrived at on 2026-10-20. IT HELD COMPLETELY: zero mis-assigned frames in 60, across six threads, against sixteen in the previous run. Six chats for the owner to clear rather than sixty.",
+      "code_contamination": "Scenes 36, 37, 39 and 40 came back as code-shaped replies on u/0, and MY CHECKER COUNTED THEM AS SUCCESSES because a download event fired - the reply offers a gemini-code-<ts>.json download and waitForEvent('download') cannot tell it from a picture. Only sips refusing to convert them revealed it. Fixed mid-run by checking dl.suggestedFilename() against /\\.(jpe?g|png)$/ before saving, after which the same failure reported itself immediately and by name. ESCALATION LEARNED: a fresh thread cleared it for two sends and it returned, twice - so this was ACCOUNT-level, not thread-level. Switching to u/1 cleared it completely and the remaining 22 frames ran with one ordinary stall.",
+      "colour_violations": "THREE, all the same defect and all exposing a structural hole. GARMENT carried no colour of its own, and came back CORAL RED - the soloist's reserved colour - in exactly the three frames with NO FIGURE in them (2, 4, 10), and in none of the frames that had one. The reason is that a scene described as having 'no people in it at all' carries NEITHER RES() NOR NOCAST(), so nothing in its prompt reserved anything at all. That hole has been open since the generator was written. Fixed two ways: GARMENT pinned WHITE (deliberately a colour not on the free list, so it cannot collide with a background), and a new NOOBJ() clause emitted for every no-figure scene stating that the reserved colours apply to the OBJECTS, which the audit now requires in all 20 of them. The three frames were re-rolled and came back white.",
+      "note_on_clause_drift": "The 57 frames not re-rolled were generated before GARMENT was pinned and before NOOBJ() existed. Each was verified by eye against the same constraints, and the six other frames containing a garment had already drawn it neutral. 03-scenes.md now carries the stronger wording, so the doc and those 57 prompts differ in those two clauses.",
+      "visual_verification": "All 60 read by eye against their own scene text using PIL contact sheets of 16 labelled thumbnails, four sheets plus one for the re-rolls. FOURTH CONSECUTIVE RUN IN WHICH THAT CHECK WAS THE ONLY THING THAT FOUND A DEFECT - the mechanical audit passed cleanly before and after: 60/60, no gaps, every stem matched, all 1024x572, all hashes distinct, nothing shared with any other project.",
+      "device_reads": "The arc is legible across the sheets: separate platforms early, ground-level after the fall, and the stacked reveal landing at scene 49 exactly as the audit pins it.",
+      "stalls": "Two. Scene 45 timed out and scene 52 returned 'I am unable to generate the image directly'; both rendered first time on a later send."
+    },
+    "5_drive": {
+      "done": true,
+      "model": "Opus 5",
+      "account": "account-b@example.com (u/1)",
+      "folder_name": "Key Spent 17 Years Building a Career Outside SHINee",
+      "folder_id": "1evOYQSEX1gfsBt-rr7DuNYhmPSzr42KN",
+      "parent_folder": "Kpop All Day images (1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC)",
+      "file_count": 71,
+      "file_breakdown": "60 frames + 11 project files, including 02-narration.mp3 (9.4 MB)",
+      "upload_list_source": "bin/upload_list.py walking the project directory, per the standing rule",
+      "verification": "Drive's own row list harvested and diffed against a FRESH os.walk of the project directory rather than against the upload list that built it: 71 drive / 71 local, MISSING none, EXTRA none. Names counted WITH MULTIPLICITY as well as by set - no duplicates, which is the check that caught a doubled file on 2026-10-19 and that neither a count nor a set comparison would find.",
+      "ownership_transfer": "Two stages, per the rule learned on 2026-10-20. The add-people panel offers only Viewer/Commenter/Editor, so the Drive owner was shared as Editor and sent; the dialog was then REOPENED against her existing row, where the role dropdown exposed 'Transfer ownership' -> 'Send Invitation'. The confirm button was matched EXACTLY. The role dropdown opens only on a real page.mouse.click() at coordinates computed from the button's box plus the iframe element's box.",
+      "ownership_confirmation": "Confirmed from a completely fresh load, per the standing rule that the transfer dialog lies: Escape, navigate to my-drive, navigate back to the parent, reopen Share, and re-read her row. Still 'Editor / Pending owner', with account-b@example.com still Owner, which is correct until she accepts."
+    }
+  },
+  "slug": "key-second-stage",
+  "title": "Key Spent 17 Years Building a Career Outside SHINee. That Was the Replaceable Part.",
+  "source_received": "2026-10-22",
+  "scene_mode": "fixed-grid",
+  "repeat_subject": {
+    "is_repeat": true,
+    "pass_number": 2,
+    "sibling": "projects/key-six-month-tariff (shipped 2026-09-05, 90 cut-point scenes)",
+    "note": "The owner asked explicitly whether this had been done. It had not as a VIDEO, but the EVENTS had - the December 2025 controversy, the lost television seats, the Atmos weathercaster comeback and the open investigation are all in the shipped video.",
+    "distinction": "Clearly different, and more so than the Jonghyun pair. The shipped video is about THE MECHANICS OF THE PUNISHMENT - six months was a tariff set by convention rather than by SHINee's calendar, proved with a control case (Haetnim, who served the same six months with nothing to return to) and with the announcement dates of the concert and album. This one asks WHAT WAS ACTUALLY REPLACEABLE and inverts the industry's own advice: the personal brand sold to idols as insurance was the part that vanished in two weeks, and the group was the safety net.",
+    "new_material": "The musicals from 2012, the fashion-director appointment, the solo discography shape from Forever Yours and Face through Hunter, the earlier KEYLAND tours, and what the television seat did after he left it. None of it is in the shipped video.",
+    "withheld": "The six-month tariff argument and the Haetnim comparison; the Weverse Christmas tree removal; the concert and album announcement dates; the Onew questioning; the MBC Entertainment Awards hosting slot; the cancelled Japanese hall tour and SMTOWN Fukuoka."
+  },
+  "shipped_video_error_found": "projects/key-six-month-tariff opens 'Key finished the last night of HIS FIRST SOLO TOUR, in Seattle.' It was not his first solo tour - he had done Key Land (2018), The Agit: Key Land (2019), G.O.A.T. in the Keyland (2022-23) and 2024 Keyland On: And On before it. 2025 KEYLAND was his first tour to reach the UNITED STATES. Some outlets called it his first solo tour, which is probably how it got in. THIS SCRIPT USES THE CORRECT FRAMING; the shipped video is still wrong and correcting it is the owner's call.",
+  "branded_segments": {
+    "intro": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered.",
+    "signoff": "Let me know what you think in the comments. And if you want more stories about the decisions and systems shaping K-pop careers, subscribe to Kpop All Day.",
+    "note": "Fixed-grid mode gives the intro window (scene 6) and the sign-off window (scene 60) frames anyway, drawn with no named cast."
+  },
+  "handling": "This script touches an OPEN CRIMINAL INVESTIGATION involving named living people. Allegation and account appear together, no finding of guilt is implied, the script states twice that there has been no charge and no confirmed outcome, the practitioner is not named, and Park Na-rae is named once factually. The scene doc depicts none of it: the investigation beat (scene 36) is a single company building on an empty background, and the audit greps all 60 scenes for courtroom, police, medical, needle, clinic, distress and damaged-paper vocabulary."
+}

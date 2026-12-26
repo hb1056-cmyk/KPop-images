@@ -1,0 +1,27 @@
+duration                    : 493.52s
+similarity to 01-script.txt : 96.4%   (1194 script words vs 1158 decoded)
+difference blocks           : 21
+
+every span decoded cleanly; the figure covers the whole file
+
+  replace  script['two thousand twenty five'] -> asr['2025']
+  replace  script['kpop'] -> asr['k pop']
+  replace  script['two thousand sixteen'] -> asr['2016']
+  replace  script['jennie ros'] -> asr['jenny rose']
+  replace  script['two thousand twenty six'] -> asr['2026']
+  replace  script['one hundred'] -> asr['100']
+  replace  script['two thousand twenty three'] -> asr['2023']
+  replace  script['two thousand twenty four'] -> asr['2024']
+  replace  script['apt'] -> asr['apathe']
+  replace  script['twelve'] -> asr['12']
+  replace  script["grammys'"] -> asr["grammy's"]
+  replace  script['two thousand twenty five'] -> asr['2025']
+  replace  script['two thousand twenty three'] -> asr['2023']
+  replace  script['apt'] -> asr['apatou']
+  replace  script['two thousand twenty five'] -> asr['2025']
+  replace  script['two thousand twenty three'] -> asr['2023']
+  replace  script['a hundred thousand'] -> asr['100 000']
+  replace  script['thirty three'] -> asr['33']
+  replace  script['two thousand nineteen'] -> asr['2019']
+  replace  script['two thousand twenty three'] -> asr['2023']
+  replace  script['two thousand twenty five'] -> asr['2025']

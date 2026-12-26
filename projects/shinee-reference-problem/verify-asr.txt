@@ -1,0 +1,96 @@
+duration                    : 929.60s
+similarity to 01-script.txt : 93.7%   (2149 script words vs 2088 decoded)
+difference blocks           : 52
+
+SPANS THAT LOOPED AND WERE RE-CUT: 2
+  688.0s +180.0s  6-gram x10: 'but shinee were never holding the'
+  778.0s +92.0s  6-gram x12: "so what's going on so what's"
+
+every span decoded cleanly; the figure covers the whole file
+
+  replace  script['suneung'] -> asr['sunung']
+  replace  script['fourteenth'] -> asr['14th']
+  replace  script['ring'] -> asr['ling']
+  replace  script['two thousand nine'] -> asr['2009']
+  replace  script['two thousand nine'] -> asr['2009']
+  replace  script['seventeen'] -> asr['17']
+  replace  script['two thousand twenty three'] -> asr['2023']
+  replace  script['two hundred thousand'] -> asr['200 000']
+  replace  script['fifteen and a half'] -> asr['15 5']
+  replace  script['fourteen and a half'] -> asr['14 5']
+  replace  script['four'] -> asr['4']
+  replace  script['eight'] -> asr['8']
+  replace  script['kpop'] -> asr['k pop']
+  replace  script['recognise'] -> asr['recognize']
+  replace  script['shinee'] -> asr['shiny']
+  replace  script['shinee'] -> asr['shiny']
+  replace  script['eighteen'] -> asr['18']
+  replace  script['shinee'] -> asr['shiny']
+  replace  script['two thousand twenty four'] -> asr['2024']
+  replace  script['two thousand ten'] -> asr['2010']
+  replace  script['rino'] -> asr['reno']
+  replace  script['jae'] -> asr['jai']
+  replace  script['synchronised'] -> asr['synchronized group movement into a signature rather than a d']
+  replace  script['asked'] -> asr['asks']
+  replace  script['key'] -> asr['kee']
+  replace  script['key'] -> asr['kee']
+  replace  script['light sticks'] -> asr['lightsticks']
+  replace  script['two thousand twenty three'] -> asr['2023']
+  replace  script['favourite'] -> asr['favorite']
+  insert   script[''] -> asr["nct's 10 said there are a lot of respectable seniors but his"]
+  replace  script['taeil'] -> asr['taeyul']
+  replace  script['two thousand nine'] -> asr['2009']
+  replace  script['thirteen'] -> asr['13']
+  replace  script['seven'] -> asr['7']
+  replace  script['seven'] -> asr['7']
+  replace  script['2ne1'] -> asr['21']
+  replace  script['two thousand nine'] -> asr['2009']
+  replace  script['two thousand sixteen'] -> asr['2016']
+  replace  script['two thousand eight'] -> asr['2008']
+  replace  script['two thousand twenty six'] -> asr['2026']
+  replace  script['first'] -> asr['1st']
+  replace  script['eighteenth'] -> asr['18th']
+  replace  script['two thousand seventeen'] -> asr['2017']
+  delete   script['be fair survival on its own is not the rarity it used to be '] -> asr['']
+  replace  script['shinee'] -> asr['shiny']
+  replace  script["shinee's"] -> asr["shiny's"]
+  insert   script[''] -> asr['them are spread across different companies']
+  replace  script['six'] -> asr['6']
+  replace  script['ten'] -> asr['10']
+  replace  script['standard'] -> asr['standards']
+  replace  script['eighteen'] -> asr['18']
+  replace  script['kpop'] -> asr['k pop']
+
+================================================================
+ADJUDICATION, 2026-11-11 — both anomalies are whisper's, not the voice's.
+
+ONE DELETE BLOCK, reported as missing:
+  "be fair survival on its own is not the rarity it used to be"
+Settled by the documented method, not by re-running the full file.
+  Alignment window: 12:26.48 -> 12:31.58, so 5.10s for 13 words = 2.5 words
+  per second, an ordinary rate for this voice. Nothing missing on the clock.
+  silencedetect over 744-764s at -35dB/0.25s finds five pauses of 0.42-0.88s
+  and no gap long enough to hide a dropped clause.
+  Fresh-context reclip of 744-764s transcribes: "Now to be fair, survival on
+  its own is not the rarity it used to be." Spoken once, in full.
+VERDICT: no TTS skip. The delete block is an artefact of the full-file pass.
+
+TWO SPANS FLAGGED AS LOOPED AND RE-CUT:
+  688.0s +180.0s  'but shinee were never holding the' x10
+  778.0s +92.0s   "so what's going on so what's" x12
+  The second phrase DOES NOT APPEAR IN THE SCRIPT AT ALL, which is the tell:
+  whisper hallucinated it. Fresh reclips of 770-800s and 756-778s both
+  transcribe the scripted text verbatim, including the sentence the full-file
+  pass mangled into "there would be a lot of people who would like to know"
+  (script and audio: "there would be a queue of groups with the same claim").
+VERDICT: full-file degradation in the last four minutes. The audio is clean.
+
+THE 93.7% FIGURE is digit normalisation and British spelling, nothing else:
+every year, every quantity and "fourteenth / first / eighteenth / seven /
+thirteen / six / ten" come back as numerals; recognise -> recognize,
+synchronised -> synchronized, favourite -> favorite.
+  2NE1 -> "21", which is CORRECT and was probed for deliberately.
+  SHINee -> "shiny" and Key -> "kee" on every occurrence. Homophone-class
+  decodes, not defects; see pronunciations.json and the ASR-homophones rule.
+  suneung -> "sunung", Rino -> "Reno", Jae -> "Jai", Taeil -> "Taeyul":
+  all four were probed on 2026-11-11 and all four are confirmed as written.

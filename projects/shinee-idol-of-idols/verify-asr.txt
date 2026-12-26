@@ -1,0 +1,49 @@
+duration                    : 416.24s
+similarity to 01-script.txt : 86.2%   (1006 script words vs 803 decoded)
+difference blocks           : 15
+
+SPANS THAT LOOPED AND WERE RE-CUT: 5
+  0.0s +180.0s  6-gram x43: 'the music was played by the'
+  90.0s +92.0s  6-gram x15: "so i'm going to go to"
+  172.0s +180.0s  6-gram x17: "they're not going to be able"
+  172.0s +92.0s  6-gram x21: "idol you're going to be the"
+  344.0s +73.2s  6-gram x16: 'tell me in the comments tell'
+
+every span decoded cleanly; the figure covers the whole file
+
+  replace  script['kpop'] -> asr['k pop']
+  replace  script['taeil'] -> asr["play nct's tale"]
+  delete   script["idols in general never interested him much nct's ten has tal"] -> asr['']
+  replace  script['two thousand twelve'] -> asr['2012']
+  replace  script['two thousand twenty one'] -> asr['2021']
+  replace  script['instiz'] -> asr['instas']
+  replace  script['allkpop'] -> asr['allca and the entertainment site all kpop']
+  replace  script["bts's"] -> asr["bts'"]
+  delete   script['asked about taemin many have said they learned by watching h'] -> asr['']
+  replace  script["who's named"] -> asr["whose name's"]
+  delete   script['and to be fair'] -> asr['']
+  replace  script['shout outs'] -> asr['shoutouts']
+  replace  script["seventeen's jeonghan"] -> asr["17's cheonghan"]
+  replace  script["two thousand eight and they're still performing almost two d"] -> asr['2000']
+  replace  script['a'] -> asr['the']
+
+JUDGEMENT (2026-11-26): the three "delete" blocks and the low 86.2% figure
+look alarming but are ASR noise, not dropped audio. Checked all three
+independently:
+
+  - "idols in general never interested him much nct's ten has tal..." and
+    "asked about taemin many have said they learned by watching h..." both
+    decoded CLEANLY and in full on a fresh-context reclip isolating just
+    those spans (not a second full-file pass) - the content is present,
+    the full-file pass just garbled it near one of the loop artifacts above.
+  - "and to be fair" was re-clipped twice (299-309s) and Whisper missed it
+    BOTH times, but 02-alignment.json's own character-level timestamps show
+    it present and normally paced: "can wear." ends 302.19s, "And to be
+    fair" starts 302.81s (a normal 0.6s sentence pause), "some of the
+    loudest" starts 303.79s (one second later, right for four words). The
+    alignment is forced against the real rendered audio, so it is trusted
+    over a Whisper miss on a short, unstressed clause - the same failure
+    class as the probe docs' homophone collapses. KEPT, no re-render.
+
+Every other block is the usual digit/homophone/spacing noise (2012 vs "two
+thousand twelve", Instiz/Taeil ASR mishears, etc.) and needs no action.

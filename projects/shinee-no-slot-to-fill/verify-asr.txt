@@ -1,0 +1,45 @@
+ASR verification of 02-narration.mp3
+====================================
+whisper large-v3-turbo, --language en, 2026-09-30
+
+similarity to 01-script.txt : 96.1%   (1979 script words vs 1941 decoded)
+difference blocks           : 51, every one of them orthographic
+
+No tail scare this run. The sign-off decoded normally and in full:
+  [12:55.180 --> 13:02.560] "Thank you for watching K-pop All Day. If this gave
+  you something to think about, subscribe, and we will see you in the next one."
+The previous project's whisper hallucination - a repeating loop past the end of
+file with the sign-off dropped - did not recur, so nothing had to be checked
+against the ElevenLabs character alignment.
+
+WHAT THE 51 DIFFERENCES ARE
+  38  numbers: the script spells them out, whisper writes numerals
+      "two thousand eighteen" -> "2018", "eighteenth" -> "18th",
+      "a hundred and eighty thousand" -> "180 000",
+      "two hundred and sixteen thousand, five hundred and ninety-four" -> "216 594"
+   9  the respellings working as designed
+      "shinee" -> "shiny" x13, "onew" -> "onyu"/"onyoo", "key" -> "ki",
+      "taemin" -> "tayman", "hyung" -> "hyeong"
+   2  US spellings: "centre" -> "center"
+   2  word splits: "kpop" -> "k pop", "setlist" -> "set list", "any more" ->
+      "anymore", "key s" -> "keys"
+
+NOT ERRORS, WORTH RECORDING
+  "juliette" -> "juliet"   the French spelling read correctly; whisper drops
+                           the final -te in its own orthography.
+  "kyocera" -> "kyosera"   the respelling decision recorded in
+                           pronunciations.json holds; this is whisper's
+                           spelling, not a mispronunciation.
+  "an" -> "in"             one instance, in the title "An Encore". Heard
+                           correctly in every other occurrence.
+  "taemin" -> "kamin"      ONE instance only, at "When SHINee debuted, Taemin
+                           was the youngest" - the preceding word ends in a
+                           hard -d and whisper has run the two together. The
+                           same token decoded correctly elsewhere in the file,
+                           so this is ASR noise and not a render defect. The
+                           'Taeminn' respelling stays as it is.
+
+CONCLUSION
+  Nothing in the render needs re-doing. No dropped sentences, no repeated
+  spans, no truncation, no mispronunciation that the glossary does not already
+  account for.

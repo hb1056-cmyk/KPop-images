@@ -1,0 +1,106 @@
+{
+  "video_title": "SHINee Never Replaced Jonghyun. There Was No Slot to Fill.",
+  "created": "2026-09-30",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "words": 1949,
+      "billed_chars": 10733,
+      "notes": "Third pass at SHINee after Jonghyun and the first with a different question: not what the four men said over seven years (shinee-five-every-year, shinee-always-five) but why the place was never filled. Argument is structural - the industry builds positions, positions are designed to outlive people, and Jonghyun was an author rather than a position. 8 corrections, the material one being that the draft's Taemin-takes-the-line moment is placed at Tokyo Dome Feb 2024 on unnamed fan reports when the documented version is Incheon, 24-26 May 2024, in Taemin's own words - and is the SAME NIGHT as the flashlight moment the draft treats as separate. Also: 216,594 not '216,000', and it broke Hard's 206,574, which the draft cites separately and never joins. See 01-factcheck.md."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 11444,
+      "duration_s": 782.8,
+      "chunks": 3,
+      "asr_similarity": "96.1%",
+      "notes": "Every difference orthographic: numerals for spelled-out numbers, US spellings, 'shiny' for SHINee, 'onyu'/'ki'/'tayman' confirming the respellings work. No tail scare - the sign-off decoded in full. One stray 'Taemin' -> 'kamin' is ASR noise after a hard -d, correct everywhere else. See verify-asr.txt."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 78,
+      "notes": "Fixed grid, 10s. ELEVEN audits, all negative-tested live. Carried: grid arithmetic, shared-clause-block byte-identity, no-real-names, no-minors, colour clash, full-bleed agreement, pearl-aqua-on-light-ground, RES/NOCAST exclusivity. NEW THIS RUN: (1) scene count asserted against 03-chunks.json rather than against itself; (2) MICSTAND and ROSE asserted byte-identical to shinee-always-five, which introduced them for the same Feb 2018 staging; (3) a style-block override audit - FIG mandates dot eyes and scenes 43 and 45 close them, so the closed eyes and the written exception must travel together; (4) a bookend audit that reconstructs scene 1 from 78 and 73 from 16, because a grid picks its own cut points and nothing else would notice a half-edited pair. The first negative test also exposed that the two sibling-comparison audits silently passed when the sibling path was absent - they now assert that a comparison actually happened."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 78,
+      "expected": 78,
+      "sends": 92,
+      "accounts": {
+        "/u/0/ account-a@example.com": "frames 1-21 plus 1 reroll and 1 stall resend, 23 sends, then the account stopped answering entirely",
+        "/u/1/ account-b@example.com": "frames 22-78 plus 3 rerolls, 69 sends, no quota stop"
+      },
+      "rerolls": [
+        {
+          "frame": 5,
+          "reason": "hair drawn on the dotted aqua outline, which must never read as a portrait; also a corner vignette the full-bleed clause forbids",
+          "outcome": "clean on one resend"
+        },
+        {
+          "frame": 22,
+          "reason": "see deviations - cost 6 sends across 3 threads and 2 rewrites",
+          "outcome": "fixed by rewriting the scene"
+        },
+        {
+          "frame": 50,
+          "reason": "all four figures drawn in hanbok, which the style block explicitly forbids; a plain resend reproduced it",
+          "outcome": "fixed by naming the modern zip jacket inside the scene body"
+        },
+        {
+          "frame": 78,
+          "reason": "six figures where the narration says five positions, and cropped at the right edge; this is the closing bookend so the count is load-bearing",
+          "outcome": "clean on one resend"
+        }
+      ],
+      "known_defects": [
+        {
+          "frame": 3,
+          "defect": "the red X crosses the figure instead of breaking around it; the figure stays legible"
+        },
+        {
+          "frame": 14,
+          "defect": "the hanging bar runs off both side edges, which SPARSE forbids; arrows unevenly spaced"
+        },
+        {
+          "frame": 30,
+          "defect": "flat background with no pencil grain"
+        },
+        {
+          "frame": 45,
+          "defect": "the dotted outline's head is drawn detached from its body"
+        },
+        {
+          "frame": 68,
+          "defect": "very flat, no paper texture; 127KB against a ~700KB typical"
+        }
+      ],
+      "notes": "Every frame read by eye as it was saved. Mechanical audit clean: 78 files, no gaps, no extras, 0 repeated md5, all 1024x572, 57.8MB. Frame 16 - five stands, four men, the middle one alone with a lavender rose - landed correct on the first send, as did frame 35, the one the whole argument rests on (the dotted aqua outline standing inside the solid black slot rectangle). Frame 63's EIGHT ticks came back exactly right as two groups of four; the grouping trick has now worked three projects running."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1PueHKPvC1OG764BI7050oTqb8T4LLImy",
+      "parent": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC",
+      "files": 89,
+      "verified": "89/89 by name, 0 missing, 0 extra",
+      "ownership_transfer": "sent to drive-owner@example.com; row reads \"Pending owner\", dialog confirmed \"Invitation sent\" (completes only on acceptance)",
+      "account": "/u/1/ account-b@example.com (index discovered this session, not assumed, and the account label re-read on the parent-folder page before acting)",
+      "notes": "the Drive owner already held Editor by inheritance from the parent, so this was a role change rather than a new invite: her row's permission dropdown -> Transfer ownership -> Send Invitation."
+    }
+  },
+  "scene_mode": "fixed-grid",
+  "grid_step_s": 10.0,
+  "third_pass_of": "shinee-five-every-year",
+  "related": [
+    "shinee-five-every-year",
+    "shinee-always-five"
+  ],
+  "deviations": [
+    "Scene 22 was rewritten twice and cost 6 sends. As first written - a still-life of a rose and a grey document with an arrow between them - it was answered with SVG source, twice, in TWO DIFFERENT THREADS. That breaks the documented rule that a fresh thread clears a code-shaped reply: the trigger here was the prompt itself, which reads as a spec for a vector diagram. Rewritten without the arrow, it then drew a photo-real rock surface in perspective, because 'lying flat' on a PALE STONE ground was taken literally. The version that worked is upright, on OATMEAL, and says in words that the background is not a stone surface and nothing is in perspective.",
+    "/u/0/ stopped answering after 23 sends - not a quota message, just no response node at all, after two SVG replies and one 'I cannot generate images, I am a text-based AI'. Switched to /u/1/, which ran the remaining 69 sends without a stop.",
+    "Frame 19 was a textbook silent stall: prompt accepted, no reply node, no status line, six minutes. A plain resend into the same thread worked, and the dead attempt produced no image so the counter stayed aligned."
+  ]
+}

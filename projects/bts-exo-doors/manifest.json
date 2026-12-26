@@ -1,0 +1,50 @@
+{
+  "video_title": "The Doors K-Pop Groups Were Built to Walk Through",
+  "created": "2026-11-26",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "1783 words. Two corrections from fact-check: dropped an unverifiable USD conversion on Big Hit's pre-debut won debt figure (secondary sources disagree on both the year and the exchange rate used), and rewrote the 'Butter held number one for ten weeks' claim, which was wrong on both halves - the real ten-week streak is BTS's combined Hot 100 run across Butter (9 weeks) and its own follow-up Permission to Dance (1 week), a full year after Dynamite. Everything else in 01-factcheck.md verified as written. Repeat-subject check against the project list CLEAN: no existing project covers this doors/strategy thesis, the THAAD-lockout framing, or the 2026 Arirang tour."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 10918,
+      "duration_s": 748.4,
+      "chunks": 3,
+      "verify": "94.0% ASR similarity, 52 difference blocks, every one orthographic (numerals for spelled-out numbers, k-pop spacing, name compounds, Kris/Chris homophone, a $-prefix swallowing the word 'dollars'). Three blocks individually re-checked with fresh-context clips rather than taken on the full-file diff's word: a tail swap ('there'->'next') that a 745-748.4s clip proved was a tail-decode artifact, the 'dollars' deletion that was the ASR writing '$465.8 million' instead, and an apparent duplicated/inserted span at 8:26-8:40 that a fresh clip proved was just a word-alignment drift around 'Bang Si-hyuk'/'Bangtan TV' compounding - no content missing or duplicated. Clean render, no re-render needed."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 93,
+      "beats": 96,
+      "branded_skipped": [
+        9,
+        57,
+        96
+      ],
+      "branded_note": "intro, mid-roll like/subscribe CTA, sign-off. Comment CTA (beat 95) DOES get a frame.",
+      "holds_s": {
+        "max": 15.2,
+        "note": "measured as next-beat-start minus this-beat-start (screen time), not speech duration; under the 16s cap with no enforcement needed"
+      },
+      "phrase_times_bug": "Fixed in bin/phrase_times.py (shared, fix applied 2026-11-26): locate() now folds accents on both the alignment stream and the needle via a shared fold() helper, so diacritics like the one in \"Beyonce's\" match symmetrically. This project originally worked around it with a local patched copy (gen/phrase_times_local.py, now removed) rather than edit the shared script while sibling projects were running it concurrently; 03-chunks.json was regenerated with the fixed shared script and is byte-identical to the workaround's output.",
+      "stage4_note": "03-scenes.md is prose-only by design for this run - no clause constants, no cast-colour audit, no gen/scenes.py generator. Image generation is explicitly out of scope; a later pass should build the real audited scene layer before generating frames."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 93,
+      "expected": 93,
+      "last_scene": 95,
+      "notes": "All 93 frames generated via Gemini (4 Hydrogen, thinking level High), account-a@example.com, account /u/0. Driver rewritten mid-run to fix three real bugs found live: (1) an overly broad error-text regex (\"try something else\") was declaring real successes as failures and triggering needless retries; (2) busy-detection used caption text matching a fixed phrase list, but Hydrogen High cycles through many different stage captions while genuinely still working (\"Refining the Doorways\", \"Defining the Color Palette\", \"Examining Composition Details\"), so it kept declaring real in-progress generations stalled and interrupting them with an Edit+Update that restarted the whole thinking process - this cost three good frames (beats 6, 7, 42) real time before being caught and fixed with a structural signal (the Stop response button) instead of text matching; (3) globalThis does not persist across separate browser_run_code_unsafe calls at all, so thread/in-thread state had to be returned explicitly and carried forward by the orchestrator rather than assumed to persist. check_frames.py found 3 real mismatches: beat 78 (09-48) draws BTS in dark military-uniform colour rather than pinned GRASS GREEN - kept, a deliberate readable choice for the enlistment beat, not a defect. Beat 88 (11-04) flagged as UNEXPECTED cast colours was a false positive - the clause legitimately asks for colour-coded figures (\"a few figures in DEEP MAGENTA\") in wording that does not match check_frames.py MARKS needles (\"DEEP MAGENTA jacket\"). Beat 95 (12-10) was a genuine defect - the model drew beat 94's Big Hit building scene instead of the requested gates+speech-bubble scene after three stalled recovery attempts; regenerated clean. Final set: 93/93, all 1024x572, zero duplicate content, zero missing."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1awzXjI9YDk7YmLm1pGNOfmgCh0yGRc1O",
+      "notes": "Created as drive-owner@example.com at /u/2 (index re-probed this session, not carried over - account-a@example.com=/u/0, account-b@example.com=/u/1, drive-owner@example.com=/u/2). Collision-checked against the parent's 47 existing folders before creating: no exact or near-neighbour match. 106 files (13 project incl. both raw and clean transcripts + 93 frames) uploaded via bin/upload_list.py. Verified by an independent tall-viewport list-layout harvest: 107 rows (106 files + parent breadcrumb), 107 distinct ids, 106/106 matched against the upload_list.py walk, zero missing, zero extra, zero duplicate names. Owner column reads \"me\" on sample rows (an image and the narration mp3). 02-narration.mp3 verified by byte size too: 11.4 MB local, 11.4 MB on Drive."
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "video_title": "K-pop's Dating Rule Was Never About Morality",
+  "created": "2026-08-26",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "6 corrections + 4 upgrades; see 01-factcheck.md. 1752 words / 10230 chars. No pronunciation respellings needed."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 10880,
+      "duration_s": 708.6,
+      "chunks": 3,
+      "notes": "10562 tagged chars in 3 stitched requests, plus a 318-char head re-render to fix a repeated sentence ending in paragraph 1. Head spliced in at the 0.58s pause before 'But protecting'; splice done in the sample domain and re-encoded once at 128k mono, so timings are exact rather than mp3-frame-quantised. Everything after the seam shifted -0.050s. 708.60s (11:48.6). Alignment reconstructs 01-script.txt exactly modulo whitespace. No pronunciation respellings, so 02-transcript-timed.txt needs no reversal pass."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": null,
+      "count": 81,
+      "notes": "81 scenes over 708.6s, average hold 8.7s. 39 scenes have no people. Four cuts land mid-sentence (19, 29, 49, 63); every other cut is a sentence start. Seven reserved colours: cornflower blue = male idol, deep green = female idol, plum/olive = the confirmed pair, charcoal grey = companies, coral red = protest truck. Gendered pronouns deliberately kept out of the scene text - the style block defaults every figure to male, so the deep green figure would have rendered with long hair in 19 and 65 and plain in 1, 11 and 80."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 81,
+      "expected": null,
+      "last_scene": null,
+      "notes": "81/81 frames, all 1024x572, no gaps and no duplicate bytes. 92 generations total: 11 frames re-rolled. The short-form 'same style as before' prefix drifts after roughly 30 frames in one thread - figures lose their hair and then their faces, the palette goes washed-out and buildings pick up brick texture. Caught at 41, traced back and reshot the eight people-frames in 31-40. Frame 66 took three attempts (extra blue figure, then a bob haircut and hills)."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1o-qYhzM3SWtzRFJe1XHQ3bLYlDA_Yi9O",
+      "folder_name": "K-pop's Dating Rule Was Never About Morality",
+      "files": 91,
+      "notes": "81 frames + 10 project files, uploaded to account-b@example.com (verified before upload). Verified by scroll-harvesting the folder listing and diffing names against the local set: 91/91, nothing missing. Note the row tooltips end in a file-type word (Image, Markdown, Text, Audio, Unknown), not 'Shared file' - strip that before diffing or every name misses."
+    }
+  }
+}

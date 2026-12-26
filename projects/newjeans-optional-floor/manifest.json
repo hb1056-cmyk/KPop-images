@@ -1,0 +1,74 @@
+{
+  "video_title": "What NewJeans' Leaked Contracts Actually Say",
+  "created": "2026-11-22",
+  "style": "style-3",
+  "palette": "full-colour storybook; grounds derived per scene from what it draws, never hand-assigned",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "Draft arrived already in channel voice (1076 words, ~7:15); corrections brought it to 1918 words / 13:09 without padding. Central thesis corrected: a statutory floor exists under the standard template (Popular Culture and Arts Industry Development Act), so 'the floor is optional' was wrong as written. 100 billion won corrected to 43.1 reduced to 33.1; court ruling is 30 Oct 2025 not 2024; 'HYBE's legal team drafted it' attributed as Min Hee-jin's contested claim; the 'Western lens' argument was never made; Minji's return never confirmed. Added the Culture Ministry survey (16-17 Nov 2026) and the January 2022 email. Repeat-subject diff CLEAN on event against the shipped Min Hee-jin video."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 11589,
+      "duration_s": 789.36,
+      "chunks": 3,
+      "verify": "94.8% ASR similarity, 54 blocks, all adjudicated. Four apparent duplicate phrases confirmed stitch artifacts on a reclip and a duration measurement.",
+      "renders": "TWO. The first (771.6s) was discarded because three single sentences held a frame past the 16s cap and could not be split at a sentence boundary; they were broken in the script and re-rendered. Both verified clean."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 90,
+      "beats": 93,
+      "branded_skipped": [
+        5,
+        44,
+        93
+      ],
+      "branded_note": "intro, mid-roll like/subscribe CTA, sign-off. Treating the mid-roll CTA as branded is a judgement call: it is channel furniture in the same class as the intro and sign-off. The comment CTA (beats 91-92) DOES get frames.",
+      "negtest": "50 of 50 perturbations caught, after fixing 13 real audit holes found on the first run",
+      "holds_s": {
+        "min": 1.2,
+        "median": 7.7,
+        "max": 16.7
+      },
+      "hold_cap": "bin/enforce_holds.py enforces the 16s cap against MEASURED screen time. Longest hold is 16.7s (was 21.0s before enforcement); two single sentences remain at 16.7s and 16.0s and are accepted."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 90,
+      "expected": 90,
+      "verified": "check_frames 90/90, zero mismatches, zero inconclusive. All 1024x572, no duplicate images, none missing, none extra. All ten contact sheets read.",
+      "model": "Gemini 4 Hydrogen Thinking via the Create image tool (Nano Banana). 3.1 Pro was retired by Google mid-run and 4 Neon cannot generate images at all.",
+      "process": "Images are NOT produced by the chat model. 'Upload & tools' -> 'Create image' toggle, plus Aspect ratio 16:9 and Format Image, neither of which has a default. See docs/automation.md.",
+      "accounts": "account-a@example.com /u/0 for ~78 frames until it hit its DAILY cap; account-d@example.com /u/3 for the rest and all re-rolls.",
+      "per_conversation_cap": "A conversation has a hard image cap of about 6, stated in as many words by Gemini. The driver rotates to a fresh thread every 4 frames.",
+      "rerolled": {
+        "05-56": "held scene 46's picture - context bleed from the previous turn in the same thread",
+        "08-41": "held scene 63's picture, same cause",
+        "09-31": "held scene 68's picture, same cause",
+        "02-58": "empty clause positions drawn as outlined boxes instead of blank paper",
+        "12-23": "the slab's broken right half was not shown",
+        "12-45": "held scene 90's picture, same context bleed",
+        "12-15": "four attempts; see known_cosmetic"
+      },
+      "known_cosmetic": "12-15 (beat 87) ships with THREE clause bars and wide blank gaps rather than the six-with-three-missing the scene asks for. Four attempts: two came back with every position filled (meaning lost), one drew the empty positions as outlined boxes, one added a textured background against the style clause. The shipped frame obeys the blank-paper rule and reads as a form with pieces lifted out, which is the point of the beat; the count is not load-bearing.",
+      "threads_cleaned": "All pipeline threads deleted by ID against a pre-run baseline, never by title - about 20 of video@'s own threads are titled 'Image Generation Limit Reached'. video@ verified back to its 28 baseline threads plus 2 the owner created during the session."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1xrh9cmOHftcCw8EBmCA95rUG6JmesyVg",
+      "folder_name": "What NewJeans' Leaked Contracts Actually Say",
+      "parent": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC",
+      "created_as": "drive-owner@example.com at /u/1, so she owns it from the moment it existed - no transfer, nothing to accept",
+      "files": 102,
+      "breakdown": "12 project files + 90 frames",
+      "collision_check": "CLEAN. 46 folders in the parent, no exact match; the only near name is 'EXO-CBX vs. SM - How a Contract Dispute...', a different subject.",
+      "verified": "102 rows harvested at a 20000px viewport, 102 distinct data-ids, zero duplicate names. Diffed against an INDEPENDENT bin/upload_list.py walk: zero missing, zero extra. 02-narration.mp3 present (12.6 MB of a 46.3 MB set).",
+      "ownership_evidence": "BY CONSTRUCTION, not by reading the owner column. The folder was created with the page authenticated as drive-owner@example.com and an ABORT guard that fires on any other account, and the creator owns what they create. The column itself could not be read: it renders only in LIST layout and the toggle is a two-button pair, and the second viewpoint is unavailable because account-a@example.com gets a 403 on the parent folder.",
+      "account_note": "Drive's account set CHANGED between runs. Last run /u/0 was account-b@example.com and could see the parent; this run /u/0 is account-a@example.com and is 403 on it. Probe the index every session and never carry a mapping over."
+    }
+  }
+}

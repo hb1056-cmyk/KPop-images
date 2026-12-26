@@ -1,0 +1,133 @@
+{
+  "slug": "shinee-songs-keep-coming-back",
+  "title": "Why SHINee's Old Songs Keep Coming Back",
+  "source_received": "2026-10-08",
+  "scene_mode": "fixed-grid",
+  "grid_step_seconds": 10,
+  "repeat_subject": {
+    "is_repeat": true,
+    "shinee_pass_number": 10,
+    "siblings": [
+      "shinee-reinvention-tax",
+      "shinee-nobody-needed-it",
+      "shinee-no-slot-to-fill",
+      "shinee-always-five",
+      "shinee-five-every-year",
+      "shinee-home-base",
+      "onew-longest-way-back",
+      "onew-steadiness-trap",
+      "taemin-borrowed-identity"
+    ],
+    "closest_sibling": "shinee-reinvention-tax",
+    "distinction": "shinee-reinvention-tax shares four nouns (Lucifer, Sherlock, View, Atmos) and is the only other project touching deep house, but its axis is SHINee's OWN artistic choices and what reinvention cost them (the label's Hard-vs-Atmos framing). This asks what OTHER PEOPLE do with the catalogue after the promotion window shuts: juniors covering it as a difficulty test, strangers using it as a sound with no artist attached. Self-reuse is the third of three parts here and subordinate; there it was the whole argument.",
+    "note": "Also adjacent to onew-longest-way-back, shipped ONE DAY earlier, which tells the 2024 'SHINee's Back' encore story in full. This script reaches for that encore for its TITLE ONLY, in two sentences, and never explains why it was an encore - no Onew hiatus, no SM departure, no Griffin. A listener who saw yesterday's video gets a callback; one who did not loses nothing. First SHINee script with zero member names in it."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "script_words_clean": 1848,
+      "script_chars_clean": 10420,
+      "tags": {
+        "thoughtful": 35,
+        "serious": 28,
+        "curious": 25,
+        "warm": 10
+      },
+      "corrections": 4,
+      "upgrades": 5,
+      "notes": "Three-part spine (covers as difficulty tests / memes as sound-only survival / self-reuse) survived checking intact; every dated claim is real. The one INVERTED claim was the draft's sole example for its third section: it said the 2023 anniversary staging 'reworked Dream Girl around stand mics', but Tony Testa's ORIGINAL 2013 choreography already used mic stands, so the example actually showed them KEEPING a thirteen-year-old idea. Cut and replaced with Sherlock (Clue + Note) itself - K-pop's first 'hybrid remix', built in 2012 by dismantling two of their own album tracks - which makes the same point fourteen years earlier, on a title track, with no sourcing ambiguity. Also corrected: Lee Hyo-ri was famous BEFORE most of RIIZE were born, not 'since they were little kids' (and she said on the broadcast she was about their parents' age, which is her own funnier line); two unverifiable claims cut (unnamed fan-video like counts; three specific named meme videos, kept as a category instead - which also removed 'cajon' as a pronunciation risk). Biggest upgrade: the draft filed Bebe Rexha's Lucifer co-write as a throwaway 'fun detail'. She confirmed it herself in July 2025 - it was her FIRST songwriting credit, written at 17 or 18. Promoted to its own beat. Second structural find the draft missed entirely: Yoo Young-jin wrote Ring Ding Dong AND co-wrote Lucifer, so the meme example and the difficulty-test example came from the same man - used as the hinge between sections two and three. Rolling Stone named Sherlock among the greatest boy-band songs twice (2015, 2020). TikTok's summer 2026 US chart is far more dramatic than 'led by older tracks': the entire top three is catalogue (2011, 2016, 1991), with the Katy Perry track at 42M+ videos. Excluded: SHINee's 'Spoiler' as a second self-reuse example - sources disagree on the direction of the borrowing and the release order makes one reading awkward; the Sherlock upgrade already carries the point cleanly."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Sonnet 5",
+      "narration_duration_s": 801.0,
+      "billed_chars": 11474,
+      "chunks": 3,
+      "pronunciation_probes": {
+        "confirmed_clean_roundtrip": [
+          "RIIZE (-> Rise)",
+          "ZEROBASEONE (-> zero base one)",
+          "TXT (letters)",
+          "NCT (letters)",
+          "Yoo Young-jin"
+        ],
+        "judgement_calls_no_asr_info": [
+          "Lee Hyo-ri (all candidates collapsed identically)",
+          "Bebe Rexha (all candidates collapsed to Bibirexa)"
+        ],
+        "note": "All seven added to pronunciations.json _confirmed_as_written, no respellings needed - the draft is the first SHINee script with zero member names, so the glossary ran as a documented no-op on apply_pronunciations.py."
+      },
+      "asr_verification": "whisper large-v3-turbo en decode of the full 802s render: clean sign-off, no tail hallucination loop. All seven probed names round-tripped as expected in running speech (Rise, Zero Base One, TXT, NCT letters, B.B. Rexha phonetically consistent with Bebe, Yoo Young Jin). ffmpeg silencedetect shows normal 0.3-0.8s pauses through the sign-off at ~795s, no dead air or stitching artifact at the two chunk boundaries."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Sonnet 5",
+      "scene_count": 80,
+      "grid_step_seconds": 10,
+      "reserved_colours": "NONE - first SHINee project with zero cast colours reserved, since no member is ever named. Every figure uses the closed free-palette list.",
+      "new_motifs": [
+        "DRUM (bongo/congo texture)",
+        "SOUNDWAVE (a sound/genre/hook, distinct from NOTE3 melody use)",
+        "SCREEN (old footage)",
+        "PHONE (short-form video, kept visually distinct from SCREEN)",
+        "CRITTER (generic invented cartoon-animal silhouette, not a named character)"
+      ],
+      "reused_motifs": [
+        "DOOR (kept to ONE job only - the meme-is-a-door beat - unlike onew-longest-way-back where it carried several meanings)",
+        "TORNDOC (repurposed for the Sherlock splice rather than a severed relationship)",
+        "SMBUILD",
+        "QMARK",
+        "TROPHY",
+        "DISC",
+        "NOTE3",
+        "CAL",
+        "MIC1",
+        "STAGE",
+        "BUBBLE",
+        "ROW",
+        "RANKROW"
+      ],
+      "notes": "No split-screen compositions anywhere - the best-case/worst-case meme beat (46-48) was deliberately written as three sequential single-subject frames rather than one split frame, after the split-screen failures documented in onew-longest-way-back (scenes 40, 65). All 80 scenes audited clean on first run: structural, grid, shared-clause-block (compared against 9 siblings), banned-names (29 entries including all group/person/platform names), no-minors, and full-bleed/background checks."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Sonnet 5",
+      "frame_count": 80,
+      "account": "account-a@example.com, session already signed in, not re-verified fresh (Gemini, not Drive - the standing /u/N/ rediscovery rule applies to Drive)",
+      "stalls": [
+        {
+          "scene": 50,
+          "reason": "text-only reply claiming success and correctly describing the scene (blank phone + soundwave bars on warm cream), no image attached - the documented no-image-on-success failure mode",
+          "fix": "fresh thread (not same-thread resend), succeeded on first send; continued scenes 51-80 in that same new thread"
+        }
+      ],
+      "content_safety_retest": [
+        {
+          "scene": 57,
+          "note": "TORNDOC alone (isolated torn sheet of paper) - the documented content-safety risk from onew-longest-way-back (failed 5x there on an identical motif). Succeeded on first send here, both at scene 28 and again at scene 57. No failure reproduced this run."
+        }
+      ],
+      "female_override_verified": "WOMAN clause (added to clauses.py before generation) rendered correctly in spot-checks of scenes 33 (Bebe Rexha) and 78 (Lee Hyo-ri, the scene-1 callback) - both produced a female figure with shoulder-length hair against otherwise-male rows, confirming the override works with no reserved-colour system in place.",
+      "retry_pattern": "the Gemini download frequently landed 1-5s after the poll script click returned clicked: true, causing save_frame.py's first attempt to see a stale/missing file; resolved every time by a short retry loop (up to 5x, 3s apart) rather than re-clicking the download button, since the click itself was real and the file was simply still arriving on disk.",
+      "audit": "80/80 frames present, 0 duplicate md5 hashes, all 1024x572, 0 minors depicted, 0 split-screen compositions (deliberately avoided per gen_scenes.py header after onew-longest-way-back's two split-screen failures).",
+      "notes": "Single stall across 80 frames (scene 50), resolved by the documented fresh-thread fix. The flagged isolated-paper content-safety risk (TORNDOC, scene 57) did NOT reproduce this run, consistent with the established finding that these triggers are stochastic rather than deterministic - the composition remains flagged as a risk for future projects regardless."
+    },
+    "5_drive": {
+      "done": true,
+      "model": "Sonnet 5",
+      "account_used": "account-b@example.com (/u/1/), rediscovered fresh this session via the account-label check, not assumed from prior sessions",
+      "folder_name": "Why SHINee's Old Songs Keep Coming Back",
+      "folder_id": "1Ho8_MqaZiekJLb7w5MxqRzfEdG9nEVYr",
+      "parent_folder_id": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC",
+      "file_count": 91,
+      "verification": "91/91 matched by name via bin/upload_list.py + harvest.js virtualized-scroll listing, 0 missing, 0 extra. mp3 confirmed present. First harvest pass under-counted (51/91) because the scroll container had not finished rendering after the upload-complete toast; a page reload before the second harvest resolved it.",
+      "ownership_transfer": {
+        "to": "drive-owner@example.com",
+        "method": "existing Editor row (inherited from the parent folder) -> permission dropdown -> Transfer ownership -> Send Invitation",
+        "confirmed": "row reads Pending owner, dialog read Invitation sent"
+      },
+      "notes": "Upload list built with bin/upload_list.py, walking the directory rather than hand-typed. Verification diffed harvest.js output against that script's own fresh output, not against the list handed to the uploader."
+    }
+  }
+}

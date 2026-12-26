@@ -1,0 +1,96 @@
+Stage 2 verification — How Taemin Left SM Without Leaving SHINee
+Checked 2026-10-16.
+
+Full-file ASR (whisper-large-v3-turbo via mlx-whisper, --language en) diffed
+word-by-word against 01-script.txt after normalisation (lowercase, punctuation
+stripped).
+
+Render: 694.5s (11:35), 10,106 billable characters, 3 stitched requests.
+
+RESULT: 97.99% raw similarity (1,613 script words, 1,616 ASR words).
+         99.54% after normalising two transcription-orthography classes that
+         are not audio defects (below). NO RE-RENDER NEEDED.
+
+---
+
+THE TWO ORTHOGRAPHY CLASSES, and why they are not errors.
+
+1. NUMBERS. Whisper writes digits where the script writes words: sixteen->16,
+   ten->10, fourteen->14, eighteen->18, eleven->11, six->6, 24th->24, 11th->11.
+   Nineteen of the thirty-one diff hunks are this. The audio is correct; the
+   transcript simply uses the other convention.
+
+2. "SHINee" -> "shiny". Eight occurrences, every one of them. The group is
+   pronounced shy-nee, so "shiny" is the orthography Whisper reaches for when
+   the audio is RIGHT. A transcript reading "SHINee" back would be the
+   surprising result, not this one. Confirmed by the possessive cases, which
+   come back as "shiny's" - i.e. the model is hearing the whole word including
+   the inflection, not substituting a different one.
+
+After normalising only those two classes, every remaining difference is
+tokenisation: "kpop" vs "k pop" (x2), three possessive apostrophes dropped
+("shinee's" -> "shinee", "label's" -> "labels"), and the tail artifact below.
+
+---
+
+THE LOAD-BEARING NAME. Taemin is the subject of the video and carries the
+glossary respelling (Taeminn), so its count was checked explicitly rather than
+assumed:
+
+  taemin   script 12 / asr 12     all correct
+  eternal  script  2 / asr  2
+  ace      script  1 / asr  1
+  galaxy   script  1 / asr  1
+
+Twelve of twelve on the name the whole script hangs on. The Taeminn respelling
+is doing its job.
+
+---
+
+THE TAIL ARTIFACT — a Whisper defect, not an audio defect.
+
+The full-file decode appends one extra line after the final sentence:
+
+    subscribe to K-pop All Day.
+    Okay.
+
+There is no "Okay" in the script. This is the same class of whole-file
+end-of-file invention documented in docs/pronunciation.md and seen as a
+twelve-times repetition loop on the EXO and SHINee renders — milder here, one
+word instead of a loop.
+
+Diagnosed the documented way, by isolating the tail and decoding it alone.
+Extracting 678.0s-698.0s and decoding that clip on its own returns, exactly:
+
+    or does keeping everything under one company still make more sense?
+    Let me know what you think in the comments
+    and if you want more stories about the decisions and systems shaping
+    K-pop careers,
+    subscribe to K-pop All Day.
+
+The clip ends on "subscribe to K-pop All Day." with nothing after it. The audio
+is clean; the extra word exists only in the full-file decode. No re-render.
+
+---
+
+PRONUNCIATION PROBES: none needed this run, which is the return on keeping
+pronunciations.json. Every proper noun in this script was already settled -
+Taemin has a chosen respelling, and SHINee, SM Entertainment, Big Planet Made,
+Galaxy Corporation and N M E are all on the _confirmed_as_written list.
+
+Three naming hazards were removed by the script rather than by a new glossary
+entry, which is cheaper and permanent:
+
+  - The 2014 mini album is written "Ace", not the stylised all-caps "ACE".
+    All-caps is not predictable - per the EJAE entry it is spelled out as
+    letters often enough to need measuring - and title case reads as the
+    English word.
+  - The outlet is written "N M E" in the tagged script only, the spaced form
+    carried on the confirmed list, so it is read as three letters.
+  - No track from Eternal is named. The co-writing credit is the point; naming
+    the songs would have added two more hazards for nothing.
+
+One consistency fix inside the tagged script: the glossary's 2017 entry
+normalises that year to "twenty seventeen", which would have left one year in a
+five-year list read differently from the other four. The remaining four were
+spelled out the same way so the list is internally consistent.

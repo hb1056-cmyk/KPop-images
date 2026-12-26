@@ -1,0 +1,89 @@
+{
+  "slug": "exo-blueprint-problem",
+  "title": "Why EXO Never Fully Became the Group People Expected",
+  "source_received": "2026-10-12",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "scene_mode": "fixed-grid",
+  "repeat_subject": {
+    "is_repeat": true,
+    "pass_number": 2,
+    "siblings": [
+      "prompts/05-exo-cbx.md"
+    ],
+    "closest_sibling": "prompts/05-exo-cbx.md (The Paperwork Wall - EXO-CBX vs SM, 91 frames, 11:48, generated 2026-08-22)",
+    "sibling_not_in_projects": "The only prior EXO video predates the projects/ layout. A repeat-subject check that greps projects/ alone will MISS it - it lives in prompts/ with its frames in images-exo/.",
+    "distinction": "The Paperwork Wall asks a procedural question (could the members ever have proven what they claimed, given who holds the ledgers) and answers with the machinery. This asks a structural question across fourteen years (why the designed group never arrived) and answers with four human events, only one of which is the lawsuit.",
+    "shared_beats": [
+      "June 2023 termination notice",
+      "the settlement and the 10%",
+      "failed mediation",
+      "the rulings",
+      "Reverxe",
+      "Lay",
+      "the six-plus-three lineup"
+    ],
+    "stage3_instruction": "Do NOT re-use the earlier video's visual vocabulary - grey brick wall, long scroll, balance scale, locked box, the 'WHO COULD PROVE IT?' turn. This script's own metaphor is BLUEPRINT vs PEOPLE, taken from its own language. Do NOT re-tell the case mechanics (no six-rulings tally, no asset seizure, no regulator checklist); the script spends one beat on the legal outcome and the imagery should match that weight."
+  },
+  "branded_segments": {
+    "intro": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered.",
+    "signoff": null,
+    "note": "Fixed-grid mode: every 10s window gets a frame, including the window under the intro - drawn generic with no named cast, per the shinee-home-base and bts-leaving-safe precedent. There is no branded sign-off; the script ends on its own line ('They outlived it.'), which is content and gets a frame."
+  },
+  "open_question": {
+    "item": "Optional one-sentence addition flagged in 01-factcheck.md: that CBX publicly said in October 2025 they wanted to take part in group activities and would accept all of SM's conditions.",
+    "status": "NOT added. The line as written is accurate; this is a balance decision, not a correction.",
+    "decision_needed": "If it goes in, it goes in BEFORE stage 2 - after the render it costs the whole alignment."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "script_words": 1902,
+      "script_clean_chars": 10929,
+      "estimated_runtime": "~12:58",
+      "estimated_frames": "~78 at a 10s fixed grid",
+      "paragraphs": 65,
+      "corrections": 4,
+      "tightenings": 1,
+      "flags": 1,
+      "notes": "One real error corrected: the draft's 'the courts are still working through that' is no longer true - CBX's claims were dismissed, the High Court and Supreme Court upheld it, and the FTC and Ministry of Culture complaints were dismissed without charges. That line would also have contradicted our own shipped video on this case. Three precision fixes: 'first artist in Korea since 2000' -> 'the only act to debut after 2000' (the real Nov 2018 Gaon record, and the draft's phrasing was a different, false claim); 'about nineteen days' -> 'in under three weeks' (1 June to 19 June 2023; JoongAng says 18 days, Korea Times says about three weeks, nineteen matches no source); the Lay beat's chronology ('just before promotions' -> 'before promotions began', since SM's 'unavoidable circumstances' notice came mid-December 2025) plus the stage number the draft only implied (six on the record, promoted by five). One tightening: the Exist beat sits under the MILITARY crack, so 'only eight members took part' became 'eight members took part, and seven of them promoted it, because one was in the middle of his service' - same length, and the evidence now belongs to the argument it is under. Everything else verified, including the harder details: the same-day two-country debut on 8 April 2012, the mailed-back and destroyed merchandise in the Chen protest, Kris 15 May 2014 / Luhan 10 Oct 2014 / Tao Aug 2015, the 5.5% vs 10% distribution-fee dispute, and the 19 Jan 2026 Reverxe lineup. One addition recommended and NOT taken (see open_question). Emotion tags assigned by content, not rotation - all four 'Crack number' beats [emphatic], all five 'Bottom line' beats [measured]."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Sonnet 5",
+      "duration_s": 814.9,
+      "duration_human": "13:34.9",
+      "billed_characters": 11929,
+      "chunks": 3,
+      "notes": "Probed EXO-K, EXO-M, XOXO, CBX, Xiumin, Baekhyun, Reverxe, and Luhan/Kris/Tao/Lay/Chen before rendering (12 names, none previously in pronunciations.json). All confirmed as written except Reverxe, which round-tripped as 'reverse' in the probe but drifted to 'Reverks' on the one real occurrence in the first full render - added as a real glossary respelling ('say': 'Reverse') since it is the album the fourth crack is about, not a passing detail, and the file was re-rendered from scratch rather than spliced. XOXO and EXO-K/EXO-M were settled by duration rather than transcript, since the ASR transcript snapped to the same literal token for every candidate including deliberate letter-spelled controls (same failure class as KATSEYE/TVXQ): plain XOXO measured roughly half the duration of either letter-spelled control, confirming it reads as a compact token and not spelled-out letters; EXO-K/EXO-M matched the 'Exo Kay'/'Exo Em' spoken-letter controls almost exactly in duration, confirming the hyphen already reads as 'EXO' plus the letter name. Baekhyun hit the same '-hyun' ASR dead zone proven for Jonghyun (collapsed to the identical wrong token for every respelling in the ko decode) - kept as written on the same judgement basis, nothing to change to. Full-render ASR diff against the clean script: 98.38% similarity on the second (final) render, every real difference orthographic or an expected match. First render needed a full re-render: a whole-file Whisper hallucination loop at the very end turned out to be a known Whisper failure mode on isolated re-decode (not a real defect - the audio itself was clean), but the Reverxe drift was real and load-bearing, so the whole file was redone rather than leaving a wrong pronunciation on the crack-one payoff word. See verify-asr.txt for the full breakdown."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Sonnet 5",
+      "scene_count": 82,
+      "scene_mode": "fixed-grid",
+      "step_s": 10,
+      "notes": "Style 3 (full-colour storybook). Reserved-colour cast kept deliberately SMALL compared to bts-leaving-safe's five members: the company (charcoal graphite grey, the same corporate-grey convention as HYBE), Lay (deep teal) and Chen (dusty rose). Kris, Luhan, Tao, Baekhyun and Xiumin are each individually named in the script but only once, inside a single tight sentence, before the script itself collapses them into a group noun for every scene after - the same logic bts-leaving-safe used to give Jimin and V no colour despite being real members, generalised from 'never individually named' to 'never tracked across more than one beat.' Central metaphor is BLUEPRINT (a twelve-slot diagram sheet, losing slots that accumulate across the whole doc rather than resetting per crack - one gap at the crack-four reveal, two by its bottom line, three by crack three's, six - exactly half the sheet - at crack two's own 'lost the half of its identity' line, eight by crack one's and the conclusion's, nine at the explicit worst-case line) VERSUS THE PEOPLE, lifted directly from the script's own language ('they drew up a blueprint... the blueprint lost another piece') and deliberately NOT the earlier EXO video's vocabulary (no brick wall, no scroll, no balance scale as a 'WHO COULD PROVE IT?' device, no locked box - see 01-factcheck.md's repeat-subject check). A second object, a two-way MAP, stands for the two-country design and fades in stages (whole -> half-emptied as the three departures are described -> fully emptied once the plan 'quietly stopped existing') rather than being redrawn as a new object each time. Full audit pipeline run and passed: banned-name scan (EXO, every member and departed member, the company, every album/song title, every nationality and place name), minor-depiction scan, figure/colour-clause presence check, reserved-colour CLASH table against scene backgrounds, a self-clash check, and the reserved-as-background check - zero banned-name leaks confirmed by a separate grep over the SCENES section alone (not the documentation header, which legitimately names everyone). FIG, SPARSE and NOWORDS verified byte-identical against the same three Style 3 siblings bts-leaving-safe checked against (shinee-home-base, onew-longest-way-back, shinee-songs-keep-coming-back). Mechanical gap check: all 82 scene numbers present, no gaps, no duplicates. Header's own motif-recurrence and gap-count claims were verified against the actual generated scene bodies (not just asserted) and corrected twice where an early draft of the header didn't match what was actually built."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Gemini (gemini.google.com, browser automation)",
+      "frame_count": 82,
+      "dimensions": "1024x572",
+      "account": "same Google account used for prior projects (BTS, SHINee set)",
+      "notes": "All 82 frames generated and saved via bin/save_frame.py, named NN_m-ss.png to match the fixed-grid chunker output. Mechanical audit passed: 82/82 unique scene numbers present, no gaps, no duplicates, uniform 1024x572 across every frame. One thread-level stall: scene 63 went silent/hung on 'Creating your image' for over 5 minutes across two resend attempts on the original thread; per docs/automation.md, switched to a brand-new Gemini thread (gemini.google.com/app), which cleared the stall on the first send (21s). All subsequent scenes (64-82) were generated in that second thread. No content-safety refusals and no reserved-colour violations were observed in any of the 82 generations. KNOWN DEVIATION FROM THIS PROJECT'S OWN STAGE-3 INSTRUCTION: repeat_subject.stage3_instruction explicitly says not to reuse prompts/05-exo-cbx.md's visual vocabulary, naming 'balance scale' as one of the four banned motifs - but 03-scenes.md (committed at stage 3, before this session) does use a balance-scale image twice (scenes 61 and 64, both already generated here). This was not caught during the stage-3 audit and is a real violation of the project's documented cross-video distinctiveness rule, not something stage 4 could fix without redrawing those two frames against a different object; flagged for the user's call rather than silently reworked mid-run."
+    },
+    "5_drive": {
+      "done": true,
+      "folder_id": "1RVwEkRciFVLQtETkOeE1N0DtGjUhe4v4",
+      "parent_id": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC",
+      "files": 94,
+      "account": "account-b@example.com (/u/1/, discovered this session, not assumed)",
+      "ownership_transfer": "drive-owner@example.com, inherited as Editor from the parent; Transfer ownership -> Send Invitation completed, dialog confirmed 'Invitation sent', row confirmed reading 'Pending owner'",
+      "notes": "Upload set built via bin/upload_list.py (directory walk, not hand-assembled): 94 files = 12 project files + 82 frames. Uploaded in one File-upload call; '94 uploads complete' toast was treated as a hint, not proof. Verified independently by reloading the folder fresh and scroll-harvesting [data-tooltip] off the grid itself (not the upload-progress widget): 94 rows harvested after stripping the Image/Markdown/Unknown/Text/Audio type suffixes, 94/94 matched against the local directory listing, 0 missing, 0 extra."
+    }
+  }
+}

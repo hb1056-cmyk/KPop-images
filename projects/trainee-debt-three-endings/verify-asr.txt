@@ -1,0 +1,67 @@
+ASR round-trip verification — 02-narration.mp3
+==============================================
+Decoder: mlx-community/whisper-large-v3-turbo, --language en
+Audio:   641.04s (10:41), 2 TTS chunks stitched, ~9,061 billed characters
+
+RESULT: audio verified COMPLETE and accurate. Cleared for stage 4.
+
+Similarity to 01-script.txt (word-level, punctuation normalised)
+---------------------------------------------------------------
+  raw full-file decode ............ 94.3%   (1,554 script / 1,653 asr words)
+  end-of-file hallucination removed  97.5%   (1,554 script / 1,549 asr words)
+
+The raw figure is misleading. See below.
+
+The end-of-file hallucination
+-----------------------------
+The full-file decode appended the sentence "She's a great guy." TWENTY-SIX
+TIMES after the final line of the script. That is ~104 words of pure
+invention and accounts for essentially the whole 1,653-vs-1,554 word surplus
+(the rest is whisper splitting 19 hyphenated tokens such as
+"Silicon-Valley-with-worse-lighting").
+
+It is NOT evidence of anything in the audio. Diagnosis, in the order
+docs/pronunciation.md prescribes — energy first:
+
+1. Half-second RMS over the last 12s shows unbroken speech-level energy from
+   635.54s to the 641.04s end of file, -11.2 to -21.6 dBFS, with one dip to
+   -54.0 dBFS at 635.04s. That dip is the inter-sentence boundary before the
+   closing line. There is NO trailing silence and no trailing noise for the
+   loop to have been transcribed from.
+2. A clip decode STARTING at 635.2s returned, as one clean 5.76s segment:
+     "Years later, she co-wrote the first K-pop song ever to win a Grammy."
+   and nothing after it.
+
+So the audio ends exactly on its final word, and whisper generated the loop
+out of nothing at EOF.
+
+NOTE THE ASYMMETRY WITH THE PREVIOUS RUN. Last video, whisper DROPPED the
+26-word sign-off at the end of a window. Here it INVENTED 26 repetitions at
+the end of a file. Same position, opposite failure. The end of a decode window
+is unreliable in both directions, which is why the arbiter is energy plus a
+clip that starts inside the region, never the full-file transcript's word
+count.
+
+Remaining differences — all four are correct behaviour
+-----------------------------------------------------
+With the loop stripped, every surviving difference of 3+ words is whisper
+writing a numeral where the script spells the number out:
+
+  script "five hundred thousand"  -> asr "500 000"
+  script "two thousand nine"      -> asr "2009"
+  script "twenty twenty six"      -> asr "2026"
+  script "fourteen to eighteen"   -> asr "14 to 18"
+
+These are positive evidence: each proves the number was spoken as intended.
+No contiguous gap of 4+ words exists anywhere in the file.
+
+Names, as heard in the final render
+-----------------------------------
+  Minjun         12/12 heard as "Minjun" — the respelling "Minjoon" in
+                 01-script-tagged.txt round-trips to the correct name.
+  Park Hae-wan    2/2 heard as "Park Hae-won". Expected: the probe's en decode
+                 gave "Pak Hei Wan" (hay-wahn, the target) and whisper prefers
+                 the commoner orthography Hae-won. Pronunciation is correct;
+                 this is a spelling preference in the decoder, not a defect.
+  TVXQ            1/1 heard as "TVXQ" — read as the four letters, as the probe
+                 control predicted.

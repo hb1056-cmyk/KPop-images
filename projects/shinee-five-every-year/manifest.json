@@ -1,0 +1,149 @@
+{
+  "video_title": "SHINee Didn't Decide To Keep Going Once. They've Decided It Every Year Since.",
+  "created": "2026-09-12",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "6 corrections (3 wrong attributions, 1 altered quote, 1 misleading timeline, 1 headline-as-quote), 6 additions filling the 2019-2024 evidence gap, 4 deliberate exclusions. See 01-factcheck.md.",
+      "words": 1720
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 9954,
+      "duration_s": 716.24,
+      "chunks": 3,
+      "asr_similarity": "95.1%",
+      "notes": "Sign-off missing from full-file AND from a 703s clip decode; settled by half-second RMS (unbroken speech 708.5-716.0s) plus a clip decode starting at 708.3s which returns it verbatim. See verify-asr.txt."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 98,
+      "notes": "Pre-generation audit flagged 17 scenes with a cast figure on its own background colour; all remapped before generating. SOFT LILAC dropped as a reserved colour (the mother is identified by being the only female figure), which freed DEEP PLUM and PALE DUSTY ROSE as backgrounds."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 98,
+      "expected": 98,
+      "last_scene": 98,
+      "sends": 110,
+      "accounts": {
+        "/u/0/ account-a@example.com": "frames 1-93, quota wall at exactly 100 generated images (4th confirmation)",
+        "/u/1/ account-b@example.com": "frames 94-98 plus one reroll, new thread, style matched with no prompt change"
+      },
+      "rerolls": [
+        {
+          "frame": 9,
+          "reason": "strong corner vignette + drop shadows",
+          "outcome": "reroll kept, lighter vignette; known defect"
+        },
+        {
+          "frame": 18,
+          "reason": "background figure in mustard yellow, too close to the ochre cast colour",
+          "outcome": "fixed - mustard removed from the free list for the rest of the run"
+        },
+        {
+          "frame": 20,
+          "reason": "partly legible words on the letter",
+          "outcome": "fixed"
+        },
+        {
+          "frame": 50,
+          "reason": "\"Lorem ipsum\" legible on the letter",
+          "outcome": "fixed"
+        },
+        {
+          "frame": 59,
+          "reason": "18 ticks where the narration says sixteen",
+          "outcome": "NOT fixed - second attempt also 18; accepted"
+        },
+        {
+          "frame": 69,
+          "reason": "full \"Lorem ipsum dolor sit amet\" legible",
+          "outcome": "fixed - LETTER clause hardened against placeholder text"
+        },
+        {
+          "frame": 78,
+          "reason": "pink blush cheeks on two figures, forbidden by the style block",
+          "outcome": "fixed"
+        },
+        {
+          "frame": 96,
+          "reason": "mother drawn in lilac; her other five frames are warm grey",
+          "outcome": "fixed - a find-and-replace had missed this one phrasing"
+        }
+      ],
+      "known_defects": [
+        {
+          "frame": 9,
+          "defect": "soft corner vignette on the terracotta ground"
+        },
+        {
+          "frame": 18,
+          "defect": "four background figures where the scene says three (count not spoken)"
+        },
+        {
+          "frame": 24,
+          "defect": "shoes of the outer two figures touch the bottom edge"
+        },
+        {
+          "frame": 28,
+          "defect": "microphone cluster runs slightly off the right edge"
+        },
+        {
+          "frame": 40,
+          "defect": "seven microphones where the scene says five (count not spoken)"
+        },
+        {
+          "frame": 50,
+          "defect": "one faintly legible word (\"writing\") in the letter squiggles"
+        },
+        {
+          "frame": 56,
+          "defect": "olive-green trousers on the scarlet figure - close to, but not, the reserved grass green"
+        },
+        {
+          "frame": 59,
+          "defect": "18 ticks, narration says SIXTEEN days - spoken number, two attempts both over"
+        },
+        {
+          "frame": 70,
+          "defect": "seven ticks, narration says SIX years - spoken number, off by one"
+        },
+        {
+          "frame": 79,
+          "defect": "bottom row of figures cropped at the lower edge"
+        },
+        {
+          "frame": 81,
+          "defect": "eight ticks, narration says SEVEN years - spoken number, off by one"
+        },
+        {
+          "frame": 82,
+          "defect": "soft corner vignette on the plum ground"
+        }
+      ],
+      "notes": "Every frame read by eye as it was saved. Mechanical audit clean: 98 files, no gaps, no extras, no duplicate content (0 repeated md5), all 1024x572, filenames match the scene doc timestamps exactly, 47MB. One silent stall on frame 63 recovered by resending; the dead attempt produced no image so the counter stayed aligned."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1o4ej80clijsB6djxH-l_0F-oQ2eJMgGF",
+      "parent": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC",
+      "files": 108,
+      "verified": "108/108 by name, 0 missing",
+      "ownership_transfer": "sent to drive-owner@example.com; row confirmed reading \"Pending owner\" (completes only on acceptance)",
+      "account": "/u/1/ account-b@example.com (index discovered this session, not assumed)"
+    }
+  },
+  "reserved_colours": {
+    "the one who speaks": "scarlet red",
+    "the leader": "deep indigo",
+    "the one who visits": "grass green",
+    "the youngest": "warm ochre",
+    "the absent fifth": "pearl aqua blue (never a garment)",
+    "the industry": "charcoal graphite grey"
+  }
+}

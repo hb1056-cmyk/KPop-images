@@ -1,0 +1,40 @@
+02-narration.mp3 duration: 748.40s
+Similarity to 01-script.txt: 94.0% (1810 script words vs 1750 decoded)
+52 difference blocks. Every span decoded cleanly; the figure covers the whole file.
+
+All 52 blocks are the expected orthographic class documented in docs/pronunciation.md:
+spelled-out numbers decoding back to numerals (two thousand thirteen -> 2013,
+three hundred thousand -> 300 000, etc.), "k-pop" -> "k pop" spacing, name
+compounds running together ("Bang Si-hyuk" -> "bangshi", "Bangtan TV" ->
+"bangtantv", "walked through" -> "walkthrough", "boy band" -> "boyband"),
+"Kris" -> "Chris" (homophone), "Beyoncé's" -> "Beyonce's" (accent-stripping),
+"door" -> "dor" (minor ASR slip on a short word), and "dollars" being folded
+into a leading "$" the ASR prepends to the figure instead of writing the word.
+
+Three blocks got individually checked rather than taken on the diff's word:
+
+1. Tail: full-file diff reported script['there'] -> asr['next'] and
+   script["next i'll"] -> asr['now'] right at the very end (sign-off at
+   12:27.35, 747.35s of a 748.40s file). Per pronunciation.md, a full-file
+   decode's tail is unreliable in both directions. A fresh-context clip
+   (745.0-748.4s) decoded cleanly as "Watch this video next. I'll see you
+   there." - exactly the script. Tail-decode artifact, not a defect.
+
+2. "dollars" deletion at 10:23-10:33 (Arirang tour line). A fresh-context
+   clip (623.6-642s) decoded as "$465.8 million in just 38 shows, passing the
+   entire run of Beyonce's Cowboy Carter Tour" - Whisper represents the money
+   figure with a leading $ instead of the trailing word "dollars", which the
+   diff then flags as a missing word. The audio says "dollars"; only the
+   ASR's orthography drops it.
+
+3. An "insert" block at 8:26-8:40 that looked like duplicated/invented text
+   ("release japanese music they didn't ignore the traditional do..."). A
+   fresh-context clip (505-520s) decoded cleanly as "Bang Si-hyuk wasn't an
+   outsider. He'd been a producer at JYP Entertainment, one of the biggest
+   agencies in K-pop. BTS also released Japanese music. They didn't ignore
+   the traditional doors." - identical to the script. The full-file diff's
+   word-alignment just drifted after the "bangshi"/"bangtantv" compounding
+   upstream and briefly mismatched two already-correct spans; no content is
+   missing or duplicated.
+
+Verdict: clean render. No re-render needed.

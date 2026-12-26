@@ -1,0 +1,46 @@
+{
+  "video_title": "The SHINee Record Nobody Talks About",
+  "created": "2026-08-25",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "Fact-checked: 5 corrections, 1 upgrade (Onew 2023 hiatus lands in the Hard era). 10,457 chars clean / 10,770 tagged."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 10770,
+      "duration_s": 801.36,
+      "chunks": 3,
+      "notes": "eleven_v3, voice B6fNWrPIxY0nyTY8X99N. Full ffmpeg decode pass clean; timestamps monotonic across both seams."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 84,
+      "notes": "84 cuts from 02-alignment.json, avg 9.5s, max 12.9s, 9 deliberate mid-sentence. 35 people-free."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 84,
+      "expected": 84,
+      "last_scene": 84,
+      "notes": "All 84 saved, 1024x572, no gaps/dupes. Style 3 sleeved. Gemini thread 754c266636821772 on account-a@example.com."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1J8VCqkDLKAGmslat18c3aQsik_XRwfA5",
+      "parent": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC (Kpop All Day images)",
+      "account": "account-b@example.com",
+      "files": 87,
+      "notes": "84 png + 02-narration.mp3 + 01-script.txt + 02-transcript-timed-clean.txt. Verified by tall-viewport folder listing (87/87), not the upload banner, which again reported '1 upload complete'. Tagged TTS script deliberately not uploaded."
+    }
+  },
+  "reserved_colours": {
+    "the four members": "coral red",
+    "the company": "charcoal grey",
+    "accent": "muted gold"
+  }
+}

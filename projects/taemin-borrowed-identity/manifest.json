@@ -1,0 +1,49 @@
+{
+  "video_title": "Taemin Finally Left SM. He Still Hasn't Found Home",
+  "created": "2026-08-23",
+  "style": "style-3",
+  "palette": "full warm picture-book; reserved: artist muted gold jacket + plum trousers, SM charcoal grey, BPM cornflower blue, Galaxy deep green",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "BPM is not G-Dragon's label (corrected); Galaxy Corporation signing 11 Mar 2026 added; BPM exit reframed as contested early termination"
+    },
+    "2_audio": {
+      "done": true,
+      "chars_sent": 9046,
+      "credits_billed": null,
+      "duration_s": 635.2,
+      "chunks": 2,
+      "notes": "re-rendered with Taeminn respelling (was Taemin, drifted to -meen)"
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 85,
+      "avg_hold_s": 7.5,
+      "style": "style-2",
+      "palette": "industry-cool"
+    },
+    "3_images": {
+      "done": true,
+      "generated": 85,
+      "expected": 85,
+      "last_scene": "84_10-29",
+      "account": "account-a@example.com (Gemini /u/0/, Work - Pro)",
+      "extraction": "download-button route; blob/canvas route no longer works",
+      "source_resolution": "2752x1536 downscaled to 1024x572 to match the set",
+      "notes": "85/85, no gaps, no duplicates, all 1024x572. First 28 frames were regenerated after the initial run went to the wrong account."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1DBErut2moY1ytDfiaIsiUySEJd5N0Z7u",
+      "folder_name": "Taemin Finally Left SM. He Still Hasn't Found Home",
+      "parent": "Kpop All Day images (shared)",
+      "account": "account-b@example.com",
+      "contents": "85 png + 02-narration.mp3 + 01-script.txt + 02-transcript-timed-clean.txt",
+      "verified": "all 88 filenames matched, no duplicates, no extras",
+      "note": "02-transcript-timed-clean.txt is a cleaned copy of the timed transcript: the working file carries the ElevenLabs respelling \"Taeminn\" 17 times, which reads as a typo. The tagged script was deliberately NOT uploaded - it has emotion tags and the respelling."
+    }
+  }
+}

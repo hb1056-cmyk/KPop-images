@@ -1,0 +1,13 @@
+# Cut list - one frame per line. Same words as 01-script-tagged.txt, re-broken
+# so no frame holds longer than about six seconds.
+Tutankhamun was an Egyptian pharaoh who became king as a boy
+and died at around nineteen.
+When he was buried in thirteen twenty-three BC,
+his face was covered with a mask made of over ten kilos of gold.
+His tomb was rediscovered in nineteen twenty-two,
+and when the mask was uncovered in nineteen twenty-five, more than three thousand years later,
+it still shone.
+Gold doesn't rust or flake.
+That isn't a brand promise; it's chemistry.
+It's the reason we only work in solid gold.
+Follow for more stories about gold, told properly.

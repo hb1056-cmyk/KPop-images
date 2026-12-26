@@ -1,0 +1,109 @@
+{
+  "slug": "rosabel-quietly-real",
+  "subproject": "Rosabel",
+  "title": "Quietly Real",
+  "source_received": "2026-10-05",
+  "channel": "Rosabel (not Kpop All Day)",
+  "output_format": {
+    "aspect": "9:16 vertical",
+    "resolution": "1080x1920",
+    "destination": "Instagram Reels"
+  },
+  "style": {
+    "file": "styles/style-4.md",
+    "name": "Style 4 - Rosabel",
+    "rendering": "Ref A (2D flat cel-shaded)",
+    "no_text_in_images": true
+  },
+  "scene_mode": "background-driven, host/insert split",
+  "repeat_subject": {
+    "is_repeat": false,
+    "siblings": [
+      "rosabel"
+    ],
+    "closest_sibling": "rosabel",
+    "distinction": "Tarnish-Free Jewelry argues against a marketing claim using solid gold's properties as evidence. This uses one of those same properties (doesn't peel or fade) as private reassurance instead. Same fact, opposite job. No other overlap.",
+    "note": "First repeat-subject diff run on the Rosabel channel."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "script_words": 90,
+      "corrections": 0,
+      "notes": "Script kept verbatim. Only one factual claim in the whole piece (solid gold doesn't peel or fade) and it is correct. Narration-only change: 14k spelled out as 'fourteen karat'. The ellipsis before the turn kept deliberately - v3 handles it as a breath."
+    },
+    "2_tts": {
+      "done": true,
+      "voice_id": "kF2XytjegyzOkKLFxpKX",
+      "voice_name": "Rosabel voice 1",
+      "model": "eleven_v3",
+      "duration_s": 42.2,
+      "billed_characters": 703,
+      "chunks": 1,
+      "notes": "No pronunciation probes needed. All 14 lines verified present against 01-script.txt."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Opus 5",
+      "scene_count": 10,
+      "host_frames": 6,
+      "insert_frames": 4,
+      "notes": "Balance deliberately inverted from the sibling project (which was 9 inserts to 4 host). That script explained an object; this one is interior - the argument is what she privately knows while nobody is looking - so the host carries it. The necklace replaces the ring as the recurring object."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Opus 5",
+      "frame_count": 10,
+      "duplicate_hashes": 0,
+      "account": "account-b@example.com (/u/1/)",
+      "model_degraded": "Gemini served Flash-Lite for this project, not the model used for the sibling project. Output is flatter and greyer, and it stalled far more often.",
+      "stalls": [
+        {
+          "scene": "00-00",
+          "detail": "two consecutive ~6min stalls on 'Creating your image' with no quota message; resend fixed it"
+        },
+        {
+          "scene": "00-12",
+          "detail": "~6min stall, resend fixed it"
+        }
+      ],
+      "rerolls": [
+        {
+          "scene": "00-00",
+          "reason": "letterboxed - a squarish illustration padded with grey bars top and bottom instead of filling the 9:16 frame",
+          "fix": "an explicit full-bleed clause had NO effect in the long thread; starting a FRESH thread fixed it immediately. The long thread was repeating its previous output."
+        },
+        {
+          "scene": "00-38",
+          "reason": "came back nearly identical to 00-16 - same pose, same cream field, same raised-finger gesture - and the torso ended in a hard flat horizontal cut",
+          "fix": "respecified as a distinct shot: eyes closed, head tipped down, whole palm flat over the pendant, no hard cut-off"
+        },
+        {
+          "scene": "00-03",
+          "reason": "visible horizontal seam across the upper third where the tone stepped abruptly, like two images stitched",
+          "fix": "explicit no-seam/continuous-background clause; clean on reroll"
+        }
+      ],
+      "notes": "Two findings for future runs. (1) On a long thread the degraded model repeats its last output and ignores corrections - a fresh thread is the fix, not better prompt wording. (2) The automated letterbox check (uniform pixel rows top and bottom) FALSE-POSITIVES on any frame with a flat colour background, since a flat field is uniform at every row. Flat-background frames must be checked by eye."
+    },
+    "5_drive": {
+      "done": true,
+      "account_used": "account-b@example.com (/u/1/)",
+      "parent_folder": {
+        "id": "1uKeu_G6bAykOt8BALb-4sBcaV1P4UAgQ",
+        "name": "Rosabel images"
+      },
+      "folder_name": "Quietly Real",
+      "folder_id": "1GRj7McVDfuflujvyGlYQp_YC5iSIZjfu",
+      "file_count": 19,
+      "contents": "9 project files + 10 frames",
+      "verification": "19/19 matched by name, 0 missing, 0 extra",
+      "ownership_transfer": {
+        "to": "drive-owner@example.com",
+        "method": "added as Editor and notified first (she does not inherit access on this parent), then Share -> role dropdown -> Transfer ownership -> Send Invitation",
+        "confirmed": "row reads 'Pending owner'"
+      }
+    }
+  }
+}

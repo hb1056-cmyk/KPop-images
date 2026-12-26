@@ -1,0 +1,74 @@
+{
+  "video_title": "Key Was Gone Six Months. So Was Someone With No Album To Come Back To.",
+  "created": "2026-09-05",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "words": 1398,
+      "chars_clean": 8043,
+      "paragraphs": 47,
+      "source_words": 865,
+      "notes": "Fact-check overturned the draft's central causal claim. The draft said the comeback schedule was locked in before the hiatus and set a ceiling on it; in fact the concert was announced 27 Mar 2026 and the album 11 May 2026, both DURING the hiatus. And Haetnim, caught in the same scandal with no group/album/anniversary, served the same six months - so six months is the going rate, not a length SHINee's calendar produced. Corrected thesis: the calendar decided HOW he returned, not WHEN. Also added the MBC Entertainment Awards loss, sharpened Seattle-to-statement to two days, dated the Christmas removal, and added that the probe is still open (Key questioned as a suspect Aug 2026, after the comeback). Branded intro and sign-off get NO scenes."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 8390,
+      "duration_s": 605.1,
+      "chunks": 2,
+      "tags": 33,
+      "tag_density": "70%",
+      "respellings": {
+        "Haetnim": "Haennim",
+        "Onew": "Ohnyu"
+      },
+      "verified": "full-file ASR diff vs script, 92.9% similarity, no insertions, all differences orthographic",
+      "notes": "Rendered TWICE. First render's MBC line decoded as 'NBC Entertainment Awards'. The matched minimal-pair control showed bare MBC and bare NBC BOTH decode as NBC - the ASR has no discriminating power there, so the isolated window never supported the 'confirmed defect' reading. But the ambiguity is real and acoustic: /n/ assimilates to [m] before /b/, so NBC and MBC are near-homophones in running speech and no respelling separates them. Fixed lexically instead - \"Korea's MBC Entertainment Awards\" - which resolved even the ASR prior. Sign-off scare: the full-file ASR looped and two tail clips dropped it entirely; RMS and a spectrogram showed unbroken clean speech to 604.5s. Audio was complete. Written up in docs/pronunciation.md."
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 90,
+      "avg_hold_s": 6.7,
+      "people_free": 63,
+      "branded_spans_skipped": [
+        "0:13.79-0:20.62 intro",
+        "9:53.64-end sign-off"
+      ],
+      "notes": "No cast.json - motifs written verbatim per scene. Reserved: Key coral red, the YouTuber in the same scandal grass green (the only woman), the other three members muted teal, the company charcoal graphite grey. Two spines: the SIX-SQUARE BAR (the tariff; coral and green bars always drawn the same length with ends aligned, because the identity IS the argument) and the OPEN FOLDER (the investigation, never closed - it closes once in scene 40, cracked across, as the false ending the script knocks down). The unlicensed practitioner is NEVER drawn as a person: an empty white coat with a blank badge. She is a private individual under active investigation; the point is a credential that was not there. The third member questioned is drawn as one of the teal figures, no name label, no coral red in those frames."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 90,
+      "expected": 90,
+      "last_scene": 90,
+      "verified": "all 90 frames present, no gaps, no duplicates, all 1024x572, filenames match the scene doc; every frame read at final audit",
+      "rerolls": [
+        "03 - crowd figure had teal trousers",
+        "12 - model drew a real US map and put SEATTLE on the east coast",
+        "18 30 37 45 15 - drawn borders",
+        "48 - SEVEN squares instead of six on the load-bearing tariff motif",
+        "88 - coral band cropped at the left edge"
+      ],
+      "known_defects": [
+        "54_5-43.png has a drawn border (daily image quota hit before it could be reshot)",
+        "88_9-37.png the coral band still touches the left edge after one reshoot; quota exhausted",
+        "crowd counts in frames 22, 23 and 24 are off by one or two from the doc - none of those counts carry the argument"
+      ],
+      "notes": "Three systemic doc gaps fixed early rather than at audit: the reserved-colour clause now covers EVERY garment not just jackets; scene 12 no longer asks for a landmass; a full-bleed clause was added after some coloured-ground frames came back with drawn borders. THE OPERATIONAL WIN: every single paste was verified against the page's own innerText (whitespace-normalised length + mojibake check) BEFORE sending - the check that was dropped mid-run last time. Zero clipboard incidents across 97 sends. Three Gemini threads, rotated at ~40 images each."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1qX_UYlwfyfcLPLXVVGNOGvaSAMc9aXVB",
+      "folder_name": "Key Was Gone Six Months. So Was Someone With No Album To Come Back To.",
+      "parent": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC (Kpop All Day images)",
+      "files": 100,
+      "contents": "10 project files + 90 frames; probe artifacts, the ASR verification transcript and the scene generator deliberately excluded",
+      "verified": "reloaded, scroll-harvested 137 rows, stripped type suffixes, diffed by name: 100/100 matched, none missing",
+      "ownership": "Transferred to drive-owner@example.com - 'Invitation sent', now shows Pending owner. account-b@example.com stays owner until she accepts.",
+      "note": "account-b@example.com was at /u/1/ IN THIS SESSION ONLY - probed both indices rather than reusing a mapping, and re-read the account label on the parent folder page itself before creating anything. Also ran clean_transcript.py before uploading: the timed transcript still held the respellings Ohnyu and Haennim, which must never reach a human reader."
+    }
+  }
+}

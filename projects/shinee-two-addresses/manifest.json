@@ -1,0 +1,79 @@
+{
+  "slug": "shinee-two-addresses",
+  "title": "The K-pop Group Split Across Three Companies",
+  "source_received": "2026-10-14",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "scene_mode": "fixed-grid",
+  "repeat_subject": {
+    "is_repeat": true,
+    "pass_number": 5,
+    "note": "Fifth SHINee video about the post-2024 group and the SECOND built on the March 2024 three-company split. Heaviest overlap the pipeline has seen. See the REPEAT SUBJECT table in 01-factcheck.md.",
+    "closest_sibling": "projects/shinee-home-base (Why SHINee Became Bigger After They Stopped Being One Group, shipped 2026-10-05, nine days before this source arrived)",
+    "shared_spine": "March 2024 split, four-members-three-companies count, Girls' Generation/Super Junior/EXO concession, the SM-owns-the-group sceptic beat, Taemin's second move absorbed, Atmos, and the company-is-not-the-group rule",
+    "distinction": "This is the capstone of a three-video arc (BTS / EXO / SHINee) and the only comparative one; EXO is a worked control case rather than a one-line concession; the May 2025 anniversary cycle and the February 2025 Billboard interview appear in no shipped script. The two scripts share a spine and almost none of their evidence.",
+    "owner_decision_needed": "Whether a second video on the same split should ship nine days after the first. Pipeline proceeded per the run-unattended rule; this is a programming call."
+  },
+  "branded_segments": {
+    "intro": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered.",
+    "signoff": null,
+    "note": "Source has no sign-off and none was invented. The script ends on its own line, which is content and gets a frame. Fixed-grid mode gives the intro window a frame too, drawn generic with no named cast."
+  },
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "source_words": 1485,
+      "script_words": 1757,
+      "script_clean_chars": 10004,
+      "paragraphs": 64,
+      "corrections": 5,
+      "additions": 2,
+      "notes": "One substantive correction: the draft's quiet-exit section asserts no accusations and no lawsuits and presents Taemin's 2026 move as frictionless. True of the 2024 SM split, false of the February 2026 Big Planet Made exit, which was an early termination amid reported settlement disputes (agency said it could not confirm the account and called the contract ended by agreement; no lawsuit, no confirmed figure, and the company went on to lose other artists). Scoped the quiet-exit claim to 2024 and moved the dispute into the Taemin stress test, where it strengthens the thesis instead of undermining it: the fight was at a solo address and never reached the group's, and Atmos shipped with all four men about fourteen weeks later. The unverified 10-billion-won figure and the CEO-consent allegation are deliberately not used. Four precision fixes (he described new SHINee music and concerts in order, not 'an album that year'; signings dated 1 and 3 April 2024 rather than 'a few weeks later'; Galaxy signing dated 11 March 2026 and the BPM exit separated out to February; 'the morning' to 'the day'), and 'Onew found a new home' rewritten because Griffin was newly created and because 'home' is the central metaphor of two videos shipped in the previous nine days. Two additions: the order Taemin gave Billboard (tour, encore, then SHINee's album, then SHINee's concert) which proves the shared-calendar argument instead of asserting it, and the fact that EXO's own 2023 settlement created the same group-at-SM/solo-elsewhere structure and the group still broke, which kills the 'SM just owns the name' explanation. Everything the draft asserted checked out, including the May 2025 anniversary cycle no shipped script mentions."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Opus 5",
+      "duration_s": 725.4,
+      "duration_human": "12:05.4",
+      "billed_characters": 10933,
+      "chunks": 3,
+      "notes": "Probed four names new to the glossary before rendering: G-Dragon, Girls' Generation, Super Junior and SM Entertainment. All four round-tripped exactly in BOTH the en and ko decodes of whisper-large-v3-turbo, which per docs/pronunciation.md is the cleanest possible result, so all four went into _confirmed_as_written with no respelling. The three company names this script leans on (Big Planet Made, Griffin Entertainment, Galaxy Corporation) were already confirmed on earlier runs and needed no probe, which is the return on keeping that file. Two existing respellings applied in the tagged script only: Taemin to Taeminn and Onew to Ohnyu. Three naming hazards were removed by the script rather than by a glossary entry, which is cheaper and permanent: the 2025 single album is never named (so the pipe in 'Poet | Artist' never reaches the renderer), the 2025 concert run is never named (so E.S.S.A.Y and its five periods never do either), and Big Planet Made is written out in full on both mentions so there is no 'BPM' acronym to mispronounce. Full-file ASR diff: 98.80% similarity after de-looping, in line with EXO (98.38%) and BTS (98.67%). The raw decode ended in a twelve-times repetition of the final line, the same whole-file Whisper hallucination loop seen on the EXO render two days ago; an isolated decode of the last 25.4s returned the closing lines word-perfect, proving the audio clean, so no re-render. Taemin is the load-bearing name here, so its count was checked explicitly rather than assumed: 11 of 12 correct, the twelfth a sentence-initial /t/ heard as /k/, which is noise rather than drift. See verify-asr.txt."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Opus 5",
+      "scene_count": 73,
+      "scene_mode": "fixed-grid",
+      "step_s": 10,
+      "notes": "Style 3. The script names its own device, so the visuals take it literally: a SOLO ADDRESS is a doorway with a coloured frame and no threshold that can be swapped as often as the story needs, and the GROUP ADDRESS is one warm cream doorway with a threshold slab, drawn identically in 21 of the 73 scenes. The argument is carried by what cracks: a crack through a solo frame is the February 2026 dispute, a crack through a door WITH a threshold is what happened to the other group, whose own settlement had built the same two-address structure and lost the group anyway. Deliberately not the siblings' vocabulary - shinee-home-base is a crate becoming a house and bts-leaving-safe a cage becoming a home, and a third consecutive video centred on a house would blur all three. Cast colours carried over unchanged for the third video running (Taemin deep indigo, Onew warm ochre, Key coral red, Minho olive green, company charcoal graphite grey). BUILDING and GAVEL inherited byte-identical from exo-blueprint-problem because the grey building is the same company and the gavel the same lawsuit; that project's DOORWAY was deliberately NOT inherited since it is warm taupe, a colour absent from this palette. FIG, SPARSE and FREE asserted byte-identical against three SHINee siblings. FOUND A LATENT BUG IN THE SIBLING AND DID NOT COPY IT: shinee-home-base types its reserved-colour block by hand and reserves SCARLET RED and GRASS GREEN while dressing Key in CORAL RED and Minho in OLIVE GREEN, so its shipped doc bans two colours nobody wears and leaves two the cast does wear unreserved. RES() and NOCAST() here are generated from the cast table and the audit proves every cast colour is named in both guards and that none of the sibling's stale names appear. Timestamps are derived from the chunker rather than typed, and asserted against the frame stems, so the doc and the filenames cannot drift. Three audit rules were added after they caught real defects on the first build: a warm cream door on a warm cream background (five scenes), a warm cream door on pale stone, which is too close in value (six scenes), and two pairs of consecutive frames sharing a background. One audit rule had to be retargeted after it silently stopped firing when a constant's wording changed - it now keys off the phrase 'WARM CREAM frame' rather than a constant's own text. Also rewrote all 73 bodies once: the first draft buried count clauses mid-sentence and followed a constant that ended without a full stop with a capitalised word, producing run-ons. Every constant is now a noun phrase, counts are their own trailing sentence, and the group door's invariant is a separate sentence so the noun phrase can sit anywhere. Scene headers follow the house **N. (M:SS)** format so bin/build_prompts.py parses them, and the NOTES people-free list holds ONLY the 44 scenes with zero figures - exo-blueprint-problem listed its no-named-cast scenes there too, which shipped prompts asserting 'This drawing has no people in it' alongside a scene that does contain a figure. Verified here: 15 named-cast scenes, 14 unnamed-figure scenes, 44 people-free, and zero prompts assert both at once."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Gemini (Pro, browser)",
+      "account": "Workspace workspace account",
+      "frame_count": 73,
+      "dimensions": "1024x572",
+      "thread": "https://gemini.google.com/app/4ddb7d1b57cd9165 (\"Four Minimalist Storybook Doorways\") — single thread, all 73 scenes, no thread switch needed",
+      "notes": "73 Style 3 prompts pre-built to /tmp/sh2a_prompts/NN_m-ss.txt with --style=3 passed explicitly. Generated one scene at a time via Playwright browser automation (type prompt, poll for the download button, click download, save via bin/save_frame.py). No content-safety refusals and no reserved-colour violations found on spot-check. One recurring failure mode this run, more frequent than on prior projects: an empty/blank 'Gemini said' response with no image and no error after generation appeared to finish (scenes 46, 47, 51, 53, 57, 60, 62, 63, 67, 70 — roughly a third of scenes from 46 onward). Each time, reloading the page surfaced a 'Redo' control under the stalled turn; clicking it regenerated the image successfully on the first retry with no re-rolls needed beyond that. No full thread switch was required. The more routine 'stale download file' timing issue (save_frame.py's freshness guard) also recurred on roughly half of scenes 1-45 and was resolved each time by a direct re-click of the last download button before retrying the save. End-of-stage audit: all 73 frames present with no gaps (01 through 73), all uniformly 1024x572, all 73 MD5 hashes distinct (no duplicate/stale saves). Visual spot-checks (scenes 1, 3, 9, 23, 50, 61, 67, 72, 73) confirmed reserved-colour discipline, correct figure counts, and the invariant warm-cream group-address doorway rendered identically throughout. One accepted cosmetic deviation, not re-rolled: scene 9 had two named figures facing the viewer rather than 'turned away from the building' as literally specified; colours and counts were correct."
+    },
+    "5_drive": {
+      "done": true,
+      "folder_name": "The K-pop Group Split Across Three Companies",
+      "folder_id": "1DtnbI2W5aNxO4vZbgJpYaetu0fY-oU8W",
+      "parent_folder": "Kpop All Day images (1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC)",
+      "account": "account-b@example.com (u/1)",
+      "file_count": 85,
+      "breakdown": "12 project files + 73 image frames",
+      "upload_list_source": "bin/upload_list.py projects/shinee-two-addresses (directory walk, not hand-built)",
+      "verification": "Independent harvest of the Drive folder listing (virtualized-list scroll-and-harvest, type-suffix stripped) diffed against bin/upload_list.py's own output, not against the upload call's argument list. 85/85 matched, 0 missing, 0 extra.",
+      "ownership_transfer": {
+        "recipient": "drive-owner@example.com",
+        "method": "Row More actions -> Share submenu -> existing Editor row's permission dropdown -> Transfer ownership -> Send Invitation",
+        "confirmed": "Row reads 'Pending owner' and dialog read 'Invitation sent.' after the action, not inferred from the toast alone."
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "account": "/u/3 (account-d@example.com)",
+  "captured": "2026-11-18",
+  "note": "Conversations that existed BEFORE this pipeline run. Thread cleanup must delete only titles NOT on this list. These belong to the account owner's own work (tax lien / GIS image generation) and are never touched.",
+  "titles": [
+    "Analyzing YouTube Competitors and Connectors",
+    "Tax Lien YouTube Competitors Analysis",
+    "Daily Image Generation Limit Reached",
+    "Image Generation Limit Reached",
+    "GIS Map Image Generation Limit",
+    "GIS Training Image Request Failed",
+    "GIS Map Image Generation Limit",
+    "GIS Training Image Generation Limit",
+    "Image Generation Request Limit",
+    "GIS Map Illustration Request Limit",
+    "Arkansas Tax Deed Auction Illustration",
+    "Texas Tax Deed Illustration Request"
+  ],
+  "warning": "Roughly twenty of the pre-existing threads are titled 'Image Generation Limit Reached' or a near variant. Those titles are NOT unique, so this run must NEVER delete by that title on this account - it would remove the owner's own threads. Delete only the distinctive scene titles this run creates, matched exactly."
+}

@@ -1,0 +1,714 @@
+{
+  "count": 59,
+  "runtime_s": 493.55,
+  "mode": "phrase-driven",
+  "branded": [
+    10,
+    58
+  ],
+  "frames": 57,
+  "phrases": [
+    {
+      "n": 1,
+      "start": 0.133,
+      "end": 8.48,
+      "frame": "00-00.png",
+      "tag": null,
+      "spoken_clean": "In April, two thousand twenty five, two members of BLACKPINK performed at Coachella, America's most famous music festival."
+    },
+    {
+      "n": 2,
+      "start": 8.92,
+      "end": 16.4,
+      "frame": "00-08.png",
+      "tag": null,
+      "spoken_clean": "Not as BLACKPINK. As solo artists. On the same weekend, on two different stages."
+    },
+    {
+      "n": 3,
+      "start": 16.94,
+      "end": 20.8,
+      "frame": "00-16.png",
+      "tag": null,
+      "spoken_clean": "And in the crowd, cheering them on, were their own bandmates."
+    },
+    {
+      "n": 4,
+      "start": 21.749,
+      "end": 31.525,
+      "frame": "00-21.png",
+      "tag": null,
+      "spoken_clean": "Most K-pop groups would be thrilled to get one spot at Coachella. BLACKPINK had two members there, on their own, with their own shows."
+    },
+    {
+      "n": 5,
+      "start": 32.372,
+      "end": 39.397,
+      "frame": "00-32.png",
+      "tag": null,
+      "spoken_clean": "Three months later, all four walked into one of the biggest stadiums in Los Angeles together, and sold it out two nights in a row."
+    },
+    {
+      "n": 6,
+      "start": 40.485,
+      "end": 42.533,
+      "frame": "00-40.png",
+      "tag": null,
+      "spoken_clean": "So what makes BLACKPINK so great?"
+    },
+    {
+      "n": 7,
+      "start": 43.312,
+      "end": 53.258,
+      "frame": "00-43.png",
+      "tag": null,
+      "spoken_clean": "Here's the short answer. BLACKPINK isn't one star. It's four. Each member became famous on her own, in a completely different way."
+    },
+    {
+      "n": 8,
+      "start": 53.365,
+      "end": 60.805,
+      "frame": "00-53.png",
+      "tag": null,
+      "spoken_clean": "So when the four of them come back together, it's not just another comeback. It's an event the whole world shows up for."
+    },
+    {
+      "n": 9,
+      "start": 61.845,
+      "end": 67.205,
+      "frame": "01-01.png",
+      "tag": null,
+      "spoken_clean": "And the craziest proof? They sold out stadiums around the world with just one new song."
+    },
+    {
+      "n": 10,
+      "start": 67.445,
+      "end": 74.992,
+      "frame": "01-07.png",
+      "tag": null,
+      "spoken_clean": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered."
+    },
+    {
+      "n": 11,
+      "start": 76.065,
+      "end": 87.685,
+      "frame": "01-16.png",
+      "tag": null,
+      "spoken_clean": "If you're new to BLACKPINK, here's who they are. They're a girl group from YG Entertainment that debuted in two thousand sixteen with four members: Jisoo, Jennie, Rosé and Lisa."
+    },
+    {
+      "n": 12,
+      "start": 89.125,
+      "end": 102.142,
+      "frame": "01-29.png",
+      "tag": null,
+      "spoken_clean": "And they got big fast. Today, BLACKPINK's YouTube channel has more subscribers than any musician on the planet. More than Justin Bieber. More than Taylor Swift."
+    },
+    {
+      "n": 13,
+      "start": 102.279,
+      "end": 110.245,
+      "frame": "01-42.png",
+      "tag": null,
+      "spoken_clean": "In two thousand twenty six, they became the first artist ever to reach one hundred million subscribers."
+    },
+    {
+      "n": 14,
+      "start": 111.005,
+      "end": 115.399,
+      "frame": "01-51.png",
+      "tag": null,
+      "spoken_clean": "But here's what makes BLACKPINK different from almost every other K-pop group."
+    },
+    {
+      "n": 15,
+      "start": 116.352,
+      "end": 126.085,
+      "frame": "01-56.png",
+      "tag": null,
+      "spoken_clean": "In K-pop, the usual rule is to keep releasing. Most acts come back every few months, because if fans don't see you, they might forget you."
+    },
+    {
+      "n": 16,
+      "start": 127.125,
+      "end": 137.705,
+      "frame": "02-07.png",
+      "tag": null,
+      "spoken_clean": "BLACKPINK barely follows that rule. They've gone years at a time without a new album together. And usually, that kind of silence is a sign something's wrong."
+    },
+    {
+      "n": 17,
+      "start": 138.677,
+      "end": 150.331,
+      "frame": "02-18.png",
+      "tag": null,
+      "spoken_clean": "In two thousand twenty three, it looked like something was. BLACKPINK's first contracts ended, and for months there was no news. A lot of fans thought this was the end."
+    },
+    {
+      "n": 18,
+      "start": 151.163,
+      "end": 161.371,
+      "frame": "02-31.png",
+      "tag": null,
+      "spoken_clean": "Then came the answer. All four members signed to stay together as BLACKPINK. But for their solo careers, each of them would go her own way."
+    },
+    {
+      "n": 19,
+      "start": 161.798,
+      "end": 166.667,
+      "frame": "02-41.png",
+      "tag": null,
+      "spoken_clean": "Some fans heard that and thought, well, that's it. They'll drift apart."
+    },
+    {
+      "n": 20,
+      "start": 167.547,
+      "end": 176.571,
+      "frame": "02-47.png",
+      "tag": null,
+      "spoken_clean": "Instead, something else happened. Each member went out and became a star on her own. And each one did it in a completely different way."
+    },
+    {
+      "n": 21,
+      "start": 177.269,
+      "end": 191.601,
+      "frame": "02-57.png",
+      "tag": null,
+      "spoken_clean": "Start with Rosé. In late two thousand twenty four, she released a song with Bruno Mars called \"APT.\" It's named after a Korean party game, and its chorus is basically just the title, chanted over and over."
+    },
+    {
+      "n": 22,
+      "start": 191.714,
+      "end": 196.945,
+      "frame": "03-11.png",
+      "tag": null,
+      "spoken_clean": "It sounds simple. But it was impossible to get out of your head."
+    },
+    {
+      "n": 23,
+      "start": 197.701,
+      "end": 201.558,
+      "frame": "03-17.png",
+      "tag": null,
+      "spoken_clean": "People made dance videos to it all over TikTok. It played everywhere."
+    },
+    {
+      "n": 24,
+      "start": 201.702,
+      "end": 209.953,
+      "frame": "03-21.png",
+      "tag": null,
+      "spoken_clean": "And on Billboard's global chart, it spent twelve weeks at number one, a record for a K-pop song at the time."
+    },
+    {
+      "n": 25,
+      "start": 210.062,
+      "end": 214.862,
+      "frame": "03-30.png",
+      "tag": null,
+      "spoken_clean": "It even earned Rosé nominations in the Grammys' biggest categories."
+    },
+    {
+      "n": 26,
+      "start": 215.602,
+      "end": 219.702,
+      "frame": "03-35.png",
+      "tag": null,
+      "spoken_clean": "Next, Lisa. Lisa grew up in Thailand."
+    },
+    {
+      "n": 27,
+      "start": 219.769,
+      "end": 231.222,
+      "frame": "03-39.png",
+      "tag": null,
+      "spoken_clean": "And for her first acting role, she landed a part in one of the biggest shows on TV, HBO's The White Lotus, in a season set and filmed in her home country."
+    },
+    {
+      "n": 28,
+      "start": 231.382,
+      "end": 241.762,
+      "frame": "03-51.png",
+      "tag": null,
+      "spoken_clean": "She said she cried when she found out she got the role. Millions of people who had never watched a K-pop video saw Lisa for the first time, as an actress."
+    },
+    {
+      "n": 29,
+      "start": 242.369,
+      "end": 249.066,
+      "frame": "04-02.png",
+      "tag": null,
+      "spoken_clean": "Then there's Jennie. Jennie started her own company and made music completely on her own terms."
+    },
+    {
+      "n": 30,
+      "start": 249.226,
+      "end": 257.466,
+      "frame": "04-09.png",
+      "tag": null,
+      "spoken_clean": "And at Coachella two thousand twenty five, she performed her own solo show, two days after Lisa performed hers."
+    },
+    {
+      "n": 31,
+      "start": 257.546,
+      "end": 266.026,
+      "frame": "04-17.png",
+      "tag": null,
+      "spoken_clean": "The festival that once wasn't sure what to make of BLACKPINK now had two of its members as solo acts in the same weekend."
+    },
+    {
+      "n": 32,
+      "start": 267.05,
+      "end": 279.897,
+      "frame": "04-27.png",
+      "tag": null,
+      "spoken_clean": "And finally, Jisoo. Jisoo had already been acting in Korean dramas. And when she finally released her first solo album in two thousand twenty three, it sold more than a million copies."
+    },
+    {
+      "n": 33,
+      "start": 280.014,
+      "end": 284.377,
+      "frame": "04-40.png",
+      "tag": null,
+      "spoken_clean": "No female solo artist in K-pop had ever done that before."
+    },
+    {
+      "n": 34,
+      "start": 285.582,
+      "end": 293.719,
+      "frame": "04-45.png",
+      "tag": null,
+      "spoken_clean": "Four members. Four completely different paths. Pop hits, Hollywood TV, festival stages and Korean dramas."
+    },
+    {
+      "n": 35,
+      "start": 295.13,
+      "end": 297.235,
+      "frame": "04-55.png",
+      "tag": null,
+      "spoken_clean": "And here's why that matters."
+    },
+    {
+      "n": 36,
+      "start": 297.638,
+      "end": 307.132,
+      "frame": "04-57.png",
+      "tag": null,
+      "spoken_clean": "Every one of those paths pulled in new people. Someone who loved \"APT.\" on TikTok. A viewer who watched The White Lotus. A fan who saw Jennie at Coachella."
+    },
+    {
+      "n": 37,
+      "start": 307.399,
+      "end": 311.839,
+      "frame": "05-07.png",
+      "tag": null,
+      "spoken_clean": "Each of them found their way back to the same name: BLACKPINK."
+    },
+    {
+      "n": 38,
+      "start": 312.466,
+      "end": 319.977,
+      "frame": "05-12.png",
+      "tag": null,
+      "spoken_clean": "So even when BLACKPINK was quiet as a group, they were never really gone. They were everywhere at once."
+    },
+    {
+      "n": 39,
+      "start": 320.777,
+      "end": 333.593,
+      "frame": "05-20.png",
+      "tag": null,
+      "spoken_clean": "And they never stopped acting like a team. At Coachella, when Jennie performed, Lisa and Rosé were in the crowd cheering for her. When Lisa performed, Jennie and Rosé showed up for her too."
+    },
+    {
+      "n": 40,
+      "start": 334.521,
+      "end": 338.601,
+      "frame": "05-34.png",
+      "tag": null,
+      "spoken_clean": "But there was still a big question."
+    },
+    {
+      "n": 41,
+      "start": 339.77299999999997,
+      "end": 346.88,
+      "frame": "05-39.png",
+      "tag": null,
+      "spoken_clean": "After years apart, with each of them this successful on her own, would people still care about BLACKPINK as a group?"
+    },
+    {
+      "n": 42,
+      "start": 347.827,
+      "end": 351.03999999999996,
+      "frame": "05-47.png",
+      "tag": null,
+      "spoken_clean": "In July, two thousand twenty five, they found out."
+    },
+    {
+      "n": 43,
+      "start": 351.933,
+      "end": 357.35999999999996,
+      "frame": "05-51.png",
+      "tag": null,
+      "spoken_clean": "BLACKPINK started a world tour, their first full shows together since two thousand twenty three."
+    },
+    {
+      "n": 44,
+      "start": 357.74399999999997,
+      "end": 366.0,
+      "frame": "05-57.png",
+      "tag": null,
+      "spoken_clean": "When tickets went on sale for their opening shows in Korea, they sold out almost immediately. Extra seats had to be added."
+    },
+    {
+      "n": 45,
+      "start": 366.87199999999996,
+      "end": 378.008,
+      "frame": "06-06.png",
+      "tag": null,
+      "spoken_clean": "Then they went to Los Angeles. This was their first concert in America in nearly two years. And they'd only released one new song, called \"JUMP,\" the day before."
+    },
+    {
+      "n": 46,
+      "start": 379.01599999999996,
+      "end": 388.248,
+      "frame": "06-19.png",
+      "tag": null,
+      "spoken_clean": "They sold out SoFi Stadium. Two nights in a row. More than a hundred thousand people. No girl group had ever done that there."
+    },
+    {
+      "n": 47,
+      "start": 389.163,
+      "end": 400.568,
+      "frame": "06-29.png",
+      "tag": null,
+      "spoken_clean": "And it kept going. Stadium after stadium, across America, Europe and Asia. By the end, they had played thirty three shows, to well over a million people."
+    },
+    {
+      "n": 48,
+      "start": 401.236,
+      "end": 404.816,
+      "frame": "06-41.png",
+      "tag": null,
+      "spoken_clean": "And they did all of that on the strength of a single new release."
+    },
+    {
+      "n": 49,
+      "start": 405.64799999999997,
+      "end": 414.501,
+      "frame": "06-45.png",
+      "tag": null,
+      "spoken_clean": "So why did so many people show up? Because they weren't coming for new music. They were coming to see all four of them on one stage again."
+    },
+    {
+      "n": 50,
+      "start": 414.82099999999997,
+      "end": 423.061,
+      "frame": "06-54.png",
+      "tag": null,
+      "spoken_clean": "Each of them is a star on her own now, so seeing them together has become rare. And people will always show up for something rare."
+    },
+    {
+      "n": 51,
+      "start": 424.048,
+      "end": 425.861,
+      "frame": "07-04.png",
+      "tag": null,
+      "spoken_clean": "So why is BLACKPINK great?"
+    },
+    {
+      "n": 52,
+      "start": 426.777,
+      "end": 437.467,
+      "frame": "07-06.png",
+      "tag": null,
+      "spoken_clean": "Because most groups need to keep releasing so people don't forget them. BLACKPINK never has to. Each member keeps the name alive on her own, in her own world."
+    },
+    {
+      "n": 53,
+      "start": 437.787,
+      "end": 447.62699999999995,
+      "frame": "07-17.png",
+      "tag": null,
+      "spoken_clean": "Rosé on the charts. Lisa on TV. Jennie on festival stages. Jisoo in dramas and on her own record-breaking album."
+    },
+    {
+      "n": 54,
+      "start": 448.60699999999997,
+      "end": 455.707,
+      "frame": "07-28.png",
+      "tag": null,
+      "spoken_clean": "Any one of them could be the biggest star in a group. BLACKPINK has four. And they still choose to come back to each other."
+    },
+    {
+      "n": 55,
+      "start": 456.683,
+      "end": 462.667,
+      "frame": "07-36.png",
+      "tag": null,
+      "spoken_clean": "Back in two thousand nineteen, when BLACKPINK first played Coachella, some people called them a novelty act."
+    },
+    {
+      "n": 56,
+      "start": 463.414,
+      "end": 470.027,
+      "frame": "07-43.png",
+      "tag": null,
+      "spoken_clean": "In two thousand twenty three, they came back as headliners, the first Asian act ever to headline the festival."
+    },
+    {
+      "n": 57,
+      "start": 470.727,
+      "end": 478.98699999999997,
+      "frame": "07-50.png",
+      "tag": null,
+      "spoken_clean": "And in two thousand twenty five, two of them came back on their own, while their bandmates stood in the crowd, cheering. That's BLACKPINK."
+    },
+    {
+      "n": 58,
+      "start": 479.49399999999997,
+      "end": 489.067,
+      "frame": "07-59.png",
+      "tag": null,
+      "spoken_clean": "If you're a BLINK, or you just found new respect for this group, hit like and subscribe. We're breaking down what makes K-pop's greatest groups really great."
+    },
+    {
+      "n": 59,
+      "start": 489.687,
+      "end": 493.467,
+      "frame": "08-09.png",
+      "tag": null,
+      "spoken_clean": "And tell me in the comments: whose solo era are you loving most?"
+    }
+  ],
+  "windows": [
+    {
+      "n": 1,
+      "stem": "00-00"
+    },
+    {
+      "n": 2,
+      "stem": "00-08"
+    },
+    {
+      "n": 3,
+      "stem": "00-16"
+    },
+    {
+      "n": 4,
+      "stem": "00-21"
+    },
+    {
+      "n": 5,
+      "stem": "00-32"
+    },
+    {
+      "n": 6,
+      "stem": "00-40"
+    },
+    {
+      "n": 7,
+      "stem": "00-43"
+    },
+    {
+      "n": 8,
+      "stem": "00-53"
+    },
+    {
+      "n": 9,
+      "stem": "01-01"
+    },
+    {
+      "n": 11,
+      "stem": "01-16"
+    },
+    {
+      "n": 12,
+      "stem": "01-29"
+    },
+    {
+      "n": 13,
+      "stem": "01-42"
+    },
+    {
+      "n": 14,
+      "stem": "01-51"
+    },
+    {
+      "n": 15,
+      "stem": "01-56"
+    },
+    {
+      "n": 16,
+      "stem": "02-07"
+    },
+    {
+      "n": 17,
+      "stem": "02-18"
+    },
+    {
+      "n": 18,
+      "stem": "02-31"
+    },
+    {
+      "n": 19,
+      "stem": "02-41"
+    },
+    {
+      "n": 20,
+      "stem": "02-47"
+    },
+    {
+      "n": 21,
+      "stem": "02-57"
+    },
+    {
+      "n": 22,
+      "stem": "03-11"
+    },
+    {
+      "n": 23,
+      "stem": "03-17"
+    },
+    {
+      "n": 24,
+      "stem": "03-21"
+    },
+    {
+      "n": 25,
+      "stem": "03-30"
+    },
+    {
+      "n": 26,
+      "stem": "03-35"
+    },
+    {
+      "n": 27,
+      "stem": "03-39"
+    },
+    {
+      "n": 28,
+      "stem": "03-51"
+    },
+    {
+      "n": 29,
+      "stem": "04-02"
+    },
+    {
+      "n": 30,
+      "stem": "04-09"
+    },
+    {
+      "n": 31,
+      "stem": "04-17"
+    },
+    {
+      "n": 32,
+      "stem": "04-27"
+    },
+    {
+      "n": 33,
+      "stem": "04-40"
+    },
+    {
+      "n": 34,
+      "stem": "04-45"
+    },
+    {
+      "n": 35,
+      "stem": "04-55"
+    },
+    {
+      "n": 36,
+      "stem": "04-57"
+    },
+    {
+      "n": 37,
+      "stem": "05-07"
+    },
+    {
+      "n": 38,
+      "stem": "05-12"
+    },
+    {
+      "n": 39,
+      "stem": "05-20"
+    },
+    {
+      "n": 40,
+      "stem": "05-34"
+    },
+    {
+      "n": 41,
+      "stem": "05-39"
+    },
+    {
+      "n": 42,
+      "stem": "05-47"
+    },
+    {
+      "n": 43,
+      "stem": "05-51"
+    },
+    {
+      "n": 44,
+      "stem": "05-57"
+    },
+    {
+      "n": 45,
+      "stem": "06-06"
+    },
+    {
+      "n": 46,
+      "stem": "06-19"
+    },
+    {
+      "n": 47,
+      "stem": "06-29"
+    },
+    {
+      "n": 48,
+      "stem": "06-41"
+    },
+    {
+      "n": 49,
+      "stem": "06-45"
+    },
+    {
+      "n": 50,
+      "stem": "06-54"
+    },
+    {
+      "n": 51,
+      "stem": "07-04"
+    },
+    {
+      "n": 52,
+      "stem": "07-06"
+    },
+    {
+      "n": 53,
+      "stem": "07-17"
+    },
+    {
+      "n": 54,
+      "stem": "07-28"
+    },
+    {
+      "n": 55,
+      "stem": "07-36"
+    },
+    {
+      "n": 56,
+      "stem": "07-43"
+    },
+    {
+      "n": 57,
+      "stem": "07-50"
+    },
+    {
+      "n": 59,
+      "stem": "08-09"
+    }
+  ]
+}

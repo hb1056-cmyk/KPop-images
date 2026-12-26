@@ -1,0 +1,23 @@
+Draw this as a single 2D digital illustration in a soft, modern storybook style. Flat cel-shaded colour with gentle soft-edged shadows, a subtle paper or canvas grain over the whole image, and clean confident line work of even weight. Matte finish throughout.
+
+Rendering rules:
+- Flat colour fills with one soft shadow pass, no harsh cel edges and no smooth airbrush gradients
+- No photorealism, no 3D render, no raytracing, no glossy highlights, no metallic specular shine, no neon, no heavy outlines, no anime style, no comic halftone
+- Soft ambient light, no strong directional sun, no lens flare, no bloom
+
+Absolutely no text anywhere in the image. No words, no letters, no numbers, no signage, no labels, no writing on objects, no watermark, no percentage marks. Captions are added later by the editor.
+
+Composition: vertical 9:16 portrait frame for Instagram Reels, 1080x1920. Not horizontal, not square. The subject sits in the middle band of the frame, roughly between 20% and 75% of the height. Keep the top 15% and the bottom 20% clear of anything important. Readable at a glance on a phone.
+
+Background: A muted slate blue-grey field, on the darker side, with canvas grain. Render the background in the same flat style, clearly behind the subject and never competing with it. Keep detail low and shapes large.
+
+This is a product insert frame. The fixed recipe, which does not vary between frames:
+- No people and no faces anywhere in the image.
+- The recurring object is a single plain rounded gold band: smooth, unadorned, no gemstones, no engraving, no maker's marks, no logos.
+- The object is seen straight on and very slightly from above, centred both horizontally and vertically, and drawn LARGE: it should span roughly two thirds of the frame width and sit at the vertical centre, not low in the frame.
+- No drop shadow or cast shadow beneath the object. It floats on the flat field.
+- The background is a flat colour field with canvas grain. No table, no surface, no cast shadow pooling underneath, no horizon. The object floats on the flat field.
+- Any supporting shapes are large, flat, simple and few. Never more than four. Never small or fiddly.
+- Keep the ring at a consistent large scale so this reads as one object being examined, not a catalogue of different rings.
+
+The image: A single plain gold band, centred and large, where the left half is bright clean gold and the right half is the same gold gone soft and dull and slightly grey. One ring, one object, the change reading gradually across it. Do not draw a dividing line. Do not show a second ring. Keep the dulling subtle - gently dull, never dirty or blackened.

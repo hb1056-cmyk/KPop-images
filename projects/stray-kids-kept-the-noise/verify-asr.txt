@@ -1,0 +1,34 @@
+duration                    : 491.44s
+similarity to 01-script.txt : 97.0%   (1287 script words vs 1283 decoded)
+difference blocks           : 24
+
+SPANS THAT LOOPED AND WERE RE-CUT: 2
+  336.0s +120.0s  6-gram x21: 'stray kids will have to keep'
+  396.0s +62.0s  6-gram x18: 'stray kids will have to keep'
+
+every span decoded cleanly; the figure covers the whole file
+
+  replace  script['two thousand twenty two'] -> asr['2022']
+  replace  script['kpop'] -> asr['k pop']
+  replace  script['thirteen'] -> asr['13']
+  replace  script['partway'] -> asr['part way']
+  replace  script['know'] -> asr['no']
+  replace  script['nine'] -> asr['9']
+  replace  script['two thousand eighteen'] -> asr['2018']
+  replace  script['nine'] -> asr['9']
+  replace  script['woojin'] -> asr['woo jin']
+  replace  script['eight'] -> asr['8']
+  replace  script["kids'"] -> asr['kids']
+  replace  script['two thousand twenty'] -> asr['2020']
+  replace  script['one hundred'] -> asr['100']
+  replace  script['two thousand twenty one'] -> asr['2021']
+  replace  script['noeasy'] -> asr['noisy']
+  replace  script['two thousand twenty two'] -> asr['2022']
+  replace  script['two thousand twenty six'] -> asr['2026']
+  insert   script[''] -> asr['and']
+  replace  script['should have'] -> asr["should've"]
+  insert   script[''] -> asr['and']
+  insert   script[''] -> asr['and that answers the whole story']
+  insert   script[''] -> asr['the songs and picks the members']
+  replace  script['two thousand twenty seven'] -> asr['2027']
+  replace  script['know'] -> asr['noh']

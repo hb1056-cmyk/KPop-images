@@ -1,0 +1,159 @@
+Stage 2 verification — Key Spent 17 Years Building a Career Outside SHINee
+Checked 2026-10-22. THREE RENDERS. The first two were defective and the
+reasons are the most useful thing in this file.
+
+Final render: 600.4s (10:00.4), 9,032 billable characters, 2 stitched requests.
+
+RESULT: 95.96% raw, 99.86% adjusted, and the script and ASR word counts match
+        EXACTLY at 1,476 each - so nothing is missing from the audio. The two
+        residual hunks are an inflection and a Korean-name spelling, both
+        described below. SHIPPED.
+
+===========================================================================
+RENDER 1 — A REAL TTS SKIP, AND THE ALIGNMENT FILE DID NOT REVEAL IT
+===========================================================================
+
+The script read:
+
+    Most idols try to build one. Very few build one that carries any weight
+    on its own.
+
+The ASR came back:
+
+    Most idols try to build one.
+    That carries any weight on its own.
+
+"Very few build one" was gone, and an orphan "One." appeared a line earlier.
+That is a whole clause, not an orthography class, so it was investigated.
+
+THE MISTAKE I MADE FIRST, recorded because it is an easy one. I checked
+02-transcript-timed.txt, saw
+
+    [1:27.20] Most idols try to build one.
+    [1:29.23] Very few build one that carries any weight on its own.
+    [1:33.62] The usual version is a few guest spots and a brand deal...
+
+and reasoned that the clause occupied a real 4.4-second slot, so the audio
+must contain it and Whisper must be collapsing the repetition.
+
+THAT REASONING IS WRONG. The alignment is ElevenLabs' character timing for the
+text that was SENT. It is not a recognition of the audio that came back. It
+will happily allocate timestamps to characters the model then declines to
+speak, so **the alignment can never be used as evidence that the audio
+contains something.**
+
+THE TEST THAT ACTUALLY SETTLED IT. Cut the exact window the alignment claims
+for the clause, 89.0s-93.8s, and measure it two ways:
+
+  - decode it alone        -> "That carries any weight on its own."
+  - silencedetect -35dB    -> speech from 0.51s to 2.78s, about 2.3 seconds
+
+"That carries any weight on its own" is about 2.3 seconds of speech. "Very few
+build one that carries any weight on its own" is nearer 4. The window holds
+only the shorter phrase. The words were never spoken.
+
+WHY IT HAPPENED, AND THE FIX. "build one. Very few build one that" repeats a
+three-word n-gram across a sentence boundary, which is exactly the shape a TTS
+model deduplicates. The fix was to remove the repetition rather than to
+re-render the same text and hope:
+
+    Most idols try to build one. Very few end up with something that carries
+    any weight on its own.
+
+Render 2 contained the clause, confirmed by ASR, first time.
+
+GENERAL RULE WORTH KEEPING: when the ASR is missing a whole phrase rather than
+differing on a word, cut the window and measure the speech duration against
+what the phrase should take. Do not consult the alignment - it cannot answer
+this question. And suspect a repeated n-gram before suspecting anything else.
+
+===========================================================================
+RENDER 2 — "FORTNIGHT" DECODED AS THE VIDEO GAME, IN THE HOOK
+===========================================================================
+
+    script   "almost all of it was gone inside a fortnight"
+    asr      "almost all of it was gone inside of Fortnite"
+
+"Fortnight" and "Fortnite" are near-homophones, so by the usual test this is an
+orthography artifact and the audio is fine. It was changed anyway, for two
+reasons that have nothing to do with the transcript:
+
+  - It is in the HOOK, 35 seconds in. A viewer who hears "gone inside of
+    Fortnite" is confused at exactly the moment the video can least afford it.
+  - If a model trained on this much speech reaches for the game, a K-pop
+    audience plausibly does too - the game is far more available to them than
+    the British fortnight.
+
+Note also that the ASR shifted "a" to "of", which suggests the articulation is
+genuinely ambiguous rather than merely ambiguously spelled.
+
+Both occurrences became "two weeks": unambiguous, no homophone, and natural for
+a non-British audience. Render 3 is clean and "fortni" appears nowhere in it.
+
+This is a case where the ASR check earned its keep WITHOUT finding an audio
+defect. It surfaced a comprehension risk the script had no other way to catch.
+
+===========================================================================
+THE FINAL RENDER
+===========================================================================
+
+ORTHOGRAPHY, none of it a defect.
+
+1. NUMBERS AND ORDINALS. Years and the two episode numbers spelled out in the
+   script so the voice cannot choose a reading, written back as digits:
+   2008, 2012, 2015, 2018, 2020, 2025, 17, 391, 626, 629.
+
+2. SHINee -> split 8 "SHINee" / 4 "Shiny" / 1 "Shiny's", totalling 13 of 13.
+   Both spellings are the same correct shy-nee sound; Whisper is simply
+   inconsistent about which it writes within one file, which is new but
+   harmless. Every occurrence is accounted for.
+
+3. Key -> split 7 "Key" / 6 "Ki" / 3 "Ki's", totalling 16 of 16. Identical
+   phonetics, /kee/ either way. The "Ki" spellings cluster in the section
+   dense with Korean context - SM Entertainment, Park Na-rae, the Medical
+   Service Act - which is presumably what tips the model toward a
+   romanised-name reading. Predicted by the probe, which returned "Key" in
+   English and "Ki" in Korean for the same audio.
+
+4. UK/US SPELLING: programme/program (x4), recognised/recognize.
+
+5. Park Na-rae -> "Park Nare". Exactly what the probe predicted.
+
+6. MBC -> "NBC". Adjudicated 2026-10-02 as ordinary M/N nasal confusion after
+   an isolated probe with a nonsense control came back clean; seen again on
+   2026-10-19 and 2026-10-20. No action.
+
+THE TWO RESIDUAL HUNKS, and why neither ships a defect:
+
+  recognised -> "recognize"   An inflection before a consonant cluster. The
+                              word counts match EXACTLY at 1,476/1,476, so no
+                              word was dropped - this is a rendering of the
+                              ending, not a missing one, and the sentence is
+                              unambiguous either way.
+  Park Na-rae -> "Narae"      Tokenisation of a hyphenated Korean name.
+
+NO TAIL ARTIFACT. The decode ends on "subscribe to K-pop All Day." with
+nothing after it. Third consecutive clean tail.
+
+===========================================================================
+PRONUNCIATION PROBES
+===========================================================================
+
+Four run, all before the first render, all clean, all added to
+_confirmed_as_written:
+
+  Park Na-rae  en "Park Nare" / ko 박나래 - her exact Hangul. The strongest
+               possible round-trip for a Korean name.
+  tvN          "TVN" in both. Read as three letters, not as a word. This was
+               the one with a real hazard - the lowercase-then-uppercase form
+               could have been read "tivven".
+  Taipei       "Taipei" in both.
+  Key          en "Key" / ko "Ki". Probed only because it is the subject's
+               entire name and had never been recorded, despite shipping in
+               key-six-month-tariff.
+
+Hazards removed by the script rather than by glossary entries: "Good & Great"
+and "Bonnie & Clyde" written with "and"; "G.O.A.T." never spoken; "KEYLAND:
+Uncanny Valley" avoided as a spoken title; no Korean spoken anywhere; and
+neither of the two I Live Alone cast members is named at all, because the
+fact-check established that neither replaced him.

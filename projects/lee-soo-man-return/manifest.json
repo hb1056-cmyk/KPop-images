@@ -1,0 +1,74 @@
+{
+  "video_title": "The Father of K-pop Lost His Company. Now He's Back.",
+  "created": "2026-11-18",
+  "style": "style-3",
+  "palette": "full-colour storybook; grounds deliberately diverge from the house six-beige list per the standing colourful-not-drab rule",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "2220-word draft rewritten to 3667 words in channel voice. Draft's 28-minute timing map was wrong by 75% (its own narration came to 16:02); real runtime 24:51. Chapter headings and 41 VISUAL cues removed from the narration - the cues were carried into 03-scenes.md instead. Repeat-subject diff CLEAN: Lee Soo-man has never been covered. Both [EDITOR: check] items resolved."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 20927,
+      "duration_s": 1490.97,
+      "chunks": 5,
+      "verify": "92.0% ASR similarity, 149 blocks, all adjudicated (numerals and orthography); one apparent duplicate confirmed a verifier stitch artifact on two reclips"
+    },
+    "3_scenes": {
+      "done": true,
+      "scene_count": 166,
+      "beats": 168,
+      "branded_skipped": [
+        13,
+        168
+      ],
+      "negtest": "60 of 60 perturbations caught",
+      "holds_s": {
+        "min": 1.2,
+        "median": 9.1,
+        "max": 18.8
+      }
+    },
+    "3_images": {
+      "done": true,
+      "generated": 166,
+      "expected": 166,
+      "last_scene": 167,
+      "verified": "check_frames.py 166/166, zero mismatches, zero inconclusive. All 1024x572. No missing stems, no extras, no duplicate images. All eleven contact sheets read.",
+      "model_provenance": {
+        "note": "The set was NOT generated on one model. Gemini's picker defaults to Hydrogen and the driver did not pin it until 2026-11-18. The editor was shown a side-by-side and chose to keep the off-model frames rather than spend quota redoing them.",
+        "Pro 3.1": "scenes 1-97 and 133-167",
+        "Gemini Auto": "scenes 98-118 (21 frames) - softer, rounder hand; 109 has mismatched trouser legs",
+        "Hydrogen Thinking": "scenes 119-132 (10 frames) - also returned text instead of an image on 3 of 8 sends, twice, and produced one duplicate image that the md5 guard rejected",
+        "decision": "kept, by the editor's call on 2026-11-18"
+      },
+      "model_pinned": "`.pwsend/drive.js` now asserts '3.1 Pro' on every new thread AND re-checks before every send, aborting rather than generating on the wrong model.",
+      "accounts_used": "/u/0 (scenes 1-97), /u/1 (98-118), /u/3 (119-167 and two re-rolls)",
+      "rerolled": {
+        "153": "had ~12 green figures against the nine spoken; now 8",
+        "154": "came back solid when the scene asks for dotted faint outlines; re-roll is better but still only partly dotted - accepted",
+        "126": "first attempt duplicated scene 119's image and was rejected by the md5 guard; regenerated clean"
+      },
+      "known_cosmetic": "Figures carry chin-length bob hair rather than the short flat hair FIG asks for - consistent across the set, so it reads as style. Scenes 107/111/116 (the Auto block) drew buildings in 3D perspective against the flat house style. Scenes 139/167 have the crowd facing the viewer rather than the screen. 114 has four figures where three were asked for. 109 has mismatched trouser legs. All left by the editor's decision to keep the off-model frames; none is visible to check_frames.py.",
+      "threads_cleaned": "29 on /u/0, 8 on /u/1, 32 on /u/3. Every deletion matched an explicit title list and was verified against a pre-run baseline; all three accounts confirmed back to their owner's own threads."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1fmeYguoBYU-f9EDXdkMre9CgAnpH2Iww",
+      "folder_name": "The Father of K-pop Lost His Company. Now He's Back.",
+      "parent": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC",
+      "uploaded_as": "account-b@example.com at /u/0",
+      "ownership": "NOT created as the Drive owner. drive-owner@example.com was not signed in to the browser profile (the account switcher held only account-b@example.com and every /u/N redirected to /u/0). The channel owner was told, and chose on 2026-11-18 to upload as Jeff and handle ownership himself. The folder is therefore owned by account-b@example.com - it still needs whatever the owner intends to do about that.",
+      "files": 178,
+      "breakdown": "12 project files + 166 frames",
+      "collision_check": "CLEAN. Parent held 44 folders; no exact match, no near neighbour. 'You Can Build the Dream. You Just Cant Own It' is the Min Hee-jin video this script was deliberately separated from; 'EXO-CBX vs SM' is SM but a different event.",
+      "verified": "178 rows harvested at a 20000px viewport, 178 distinct data-ids, zero duplicate names. Diffed against an INDEPENDENT bin/upload_list.py directory walk (not the list that drove the upload): zero missing, zero extra.",
+      "mp3_check": "02-narration.mp3 present. Confirmed by bytes as well as by name: account storage moved 8.47 GB -> 8.53 GB against a 67.5 MB local set; a failed 23.9 MB mp3 would have shown roughly 44 MB.",
+      "excluded": "run-logs/ (the Gemini thread baselines), gen/, contact/, superseded/ - pipeline internals, not editor deliverables."
+    }
+  },
+  "scene_mode": "cut-point / phrase-driven - one frame per content beat, timestamps MEASURED from the ElevenLabs character alignment via bin/phrase_times.py. NOT the 10s fixed grid the other Kpop All Day projects use; the editor asked for a timestamp per image with each image matching the audio at that moment."
+}

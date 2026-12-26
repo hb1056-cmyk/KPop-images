@@ -1,0 +1,23 @@
+duration                    : 508.88s
+similarity to 01-script.txt : 97.5%   (1176 script words vs 1188 decoded)
+difference blocks           : 14
+
+SPANS THAT LOOPED AND WERE RE-CUT: 1
+  172.0s +180.0s  6-gram x20: 'and there was one more and'
+
+every span decoded cleanly; the figure covers the whole file
+
+  replace  script['kpop'] -> asr['k pop']
+  replace  script['handled'] -> asr['handle']
+  replace  script['k haku'] -> asr['kohlhaku']
+  replace  script['fifty thousand'] -> asr['50 000']
+  insert   script[''] -> asr["and that's exactly when"]
+  replace  script['jaejoong yoochun and junsu'] -> asr['jae joong yoo chun and joon soo']
+  replace  script['yunho and changmin'] -> asr['yoon ho and chang min']
+  replace  script['yunho and changmin'] -> asr['yoon ho and chang min']
+  replace  script['yunho'] -> asr['yoonho']
+  replace  script['artist'] -> asr['artists']
+  replace  script['twenty'] -> asr['20']
+  replace  script['lightsticks and yunho'] -> asr['light sticks and yoonho']
+  replace  script['twenty'] -> asr['20']
+  replace  script['five'] -> asr['5']

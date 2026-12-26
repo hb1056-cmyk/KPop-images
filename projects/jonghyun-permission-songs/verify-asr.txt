@@ -1,0 +1,123 @@
+Stage 2 verification — The K-pop Songs That Don't Tell You To Cheer Up
+Checked 2026-10-20.
+
+Full-file ASR (whisper-large-v3-turbo via mlx-whisper, --language en) diffed
+word-by-word against 01-script.txt after normalisation (lowercase, punctuation
+stripped).
+
+Render: 615.6s (10:15.6), 9,287 billable characters, 2 stitched requests.
+
+RESULT: 97.97% raw similarity (1,580 script words, 1,566 ASR words).
+        99.90% after normalising the orthography classes below.
+        TWENTY-THREE diff hunks, of which TWENTY-TWO are orthography and ONE is
+        a real difference, examined below. NO RE-RENDER.
+
+---
+
+ORTHOGRAPHY, none of it an audio defect.
+
+1. NUMBERS AND ORDINALS - fourteen hunks. The script spells years and ordinals
+   out so the voice cannot choose between "twenty fourteen" and "two thousand
+   fourteen"; Whisper writes digits back. 2014, 2015, 2016, 2017, 2018, 8th,
+   29th, 27, and the bare numerals one/two/ten.
+
+2. NAMES BEHAVING EXACTLY AS THE GLOSSARY PREDICTS. No probes were run this
+   stage - every proper noun here was settled on 2026-10-19 - and all three
+   produced the transcription their entry says to expect:
+     Tablo  -> "tableau"   English homophones. Correct.
+     Lee Hi -> "Lee Hai"   lee-HIGH, the correct vowel.
+     SHINee -> "shiny"     what a correct shy-nee reading looks like.
+   This is the whole return on keeping pronunciations.json: a stage-2 check
+   with zero probe spend and zero surprises.
+
+3. MBC -> "NBC". One occurrence. Adjudicated on 2026-10-02 after the
+   minho-the-long-way-around render did the same thing: an isolated probe of
+   "M B C" against a nonsense control came back clean and correct every time
+   with no pull toward NBC, ruling out lexical bias and leaving ordinary M/N
+   nasal confusion in running speech. Seen again on 2026-10-19. No action.
+
+4. UK/US SPELLING - favourite/favorite. TOKENISATION - kpop/"k pop", one
+   dropped possessive apostrophe.
+
+---
+
+THE ONE REAL DIFFERENCE, AND WHY IT SHIPS.
+
+  script "songs outlived the show"  ->  asr "songs outlive the show"
+
+A missing past-tense /d/, not a misread word. Investigated rather than waved
+through, because unlike every other hunk it is not an orthography class.
+
+Isolated decode of 258.0s-270.0s returns "outlive" as well, so it is stable
+and not a whole-file artifact.
+
+A CONTROL RULES OUT THE EASY EXPLANATION. If Whisper were simply dropping
+past-tense endings before a consonant, other verbs would show it. They do not.
+Every comparable verb in this render came back inflected and correct:
+
+  outlasted (him)   1/1      released   1/1      changed   1/1
+  opened            1/1      aired      1/1      hosted    1/1
+  wrote             5/5      asked      2/2
+
+"outlasted him" is the closest match in shape and it survived intact. So the
+elision is most likely in the AUDIO - the /d/ of "outlived" assimilating into
+the /th/ of "the" - rather than in the transcript.
+
+SHIPPED ANYWAY, DELIBERATELY. The sentence is correct under both readings:
+"why these particular songs outlive the show" is grammatical, means the same
+thing in context, and if anything reads slightly better as a generic present.
+Re-rendering 9,287 characters to recover one unstressed consonant that changes
+no meaning is a bad trade. 01-script.txt keeps "outlived" so it stays
+consistent with 01-script-tagged.txt and 02-alignment.json; the discrepancy is
+recorded here rather than papered over.
+
+---
+
+THE LOAD-BEARING NAMES, counted explicitly rather than assumed.
+
+  jonghyun      script 8 / asr 8     all correct
+  blue night    script 3 / asr 3
+  like you      script 2 / asr 2
+  story op one  script 2 / asr 2
+  end of a day  script 1 / asr 1
+  breathe       script 1 / asr 1
+  tablo         script 1 / asr 1     (as "Tableau")
+  lee hi        script 1 / asr 1     (as "Lee Hai")
+
+Eight of eight on the name the video hangs on. Jonghyun remains deliberately
+UNRESPELLED - pronunciations.json records a proven neighbourhood collapse in
+which six candidate respellings all decode identically and a control pair
+collapses the same way, so there is nothing to change it to. This is the sixth
+render to ship it as written.
+
+---
+
+NO TAIL ARTIFACT. The full-file decode ends on
+
+    subscribe to K-pop All Day.
+
+with nothing after it. Worth stating because the EXO, SHINee and Taemin renders
+all appended invented material at the end of a whole-file decode, and because
+this is now the second consecutive clean tail.
+
+---
+
+PRONUNCIATION PROBES RUN THIS STAGE: NONE, and none were needed. Jonghyun,
+Lee Hi, Tablo, MBC and SHINee are all on _confirmed_as_written with their
+expected transcriptions recorded.
+
+Hazards removed by the script rather than by new glossary entries:
+
+  - "Story Op.1" written "Story Op One" - a full stop inside a title is a
+    chunking hazard.
+  - "Poet | Artist" is not spoken at all. A pipe character has no spoken form,
+    so the album is referred to as "his final album".
+  - "Shinin'" is not spoken. A trailing apostrophe is unpredictable, and the
+    foundation is described by what it does rather than named.
+  - The MBC Entertainment Awards is not named in full - "a national
+    broadcaster" carries it with one fewer proper noun.
+  - No Korean is spoken. The meaning of the Korean title of "Breathe" is given
+    in English, as "a sigh".
+  - NO LYRICS ANYWHERE, in any language, quoted or closely paraphrased. The
+    draft's two "[insert clip]" placeholders were replaced with narration
+    describing what each song DOES.

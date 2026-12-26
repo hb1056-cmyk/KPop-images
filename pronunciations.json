@@ -1,0 +1,476 @@
+{
+  "_comment": "Applied to 01-script-tagged.txt only, never 01-script.txt. 'say' is the respelling ElevenLabs reads correctly. 'superseded' lists respellings that were tried and rejected, so an old script gets normalised rather than silently left alone.",
+  "SONE": {
+    "say": "So-won",
+    "superseded": [],
+    "note": "소원 (\"wish\"), target pronunciation so-won / so-one. Probed 2026-11-26 against 'SONE', 'So-won', 'So One', 'Sewon': plain 'SONE' round-tripped as 'sown' (rhyming with bone, wrong) in both en and ko decodes; 'So-won' and 'So One' round-tripped as 'so wan'/'so one', matching the target. 'So-won' chosen as the respelling."
+  },
+  "Onew": {
+    "say": "Ohnyu",
+    "superseded": [
+      "Ohnew"
+    ],
+    "note": "온유. Ohnew was tried first and read wrong."
+  },
+  "SinB": {
+    "say": "Shin-Bee",
+    "superseded": [],
+    "note": "신비. Plain 'SinB' round-tripped with a hard /s/ onset ('Sin be') against the correct palatalized /sh/ ('Shin be'), repeatably across a matched-pair probe (each spelling twice in one request) on 2026-11-26. The ko decode could not discriminate (writes 신B for both, since Korean script doesn't distinguish s/sh before this vowel), so the call rests on the en decode, which was consistent across two independent probes."
+  },
+  "Taemin": {
+    "say": "Taeminn",
+    "superseded": [
+      "Taymin",
+      "Tay-min",
+      "Tehmin"
+    ],
+    "note": "태민. Second syllable is a short i as in minute, not -meen. Doubled nn closes the vowel. Chosen from a 5-way probe."
+  },
+  "Hobi Hyung": {
+    "say": "Hobee Hyuhng",
+    "superseded": [
+      "Hobee Hyung",
+      "Hoh-bee Hyung",
+      "Hobi Hyoong"
+    ],
+    "note": "호비 형. Hobi is HOH-bee, not HOB-ee, and Hyung is one syllable - the bare spelling read it as high-ung. Chosen from a 5-way probe."
+  },
+  "Hyung": {
+    "say": "Hyuhng",
+    "superseded": [],
+    "note": "형. Same syllable validated inside the Hobi Hyung probe. Catches bare uses such as 'RM Hyung'. Must stay AFTER 'Hobi Hyung' in this file - it round-trips harmlessly through that respelling, but the ordering is deliberate."
+  },
+  "hyung": {
+    "say": "hyuhng",
+    "superseded": [],
+    "note": "형, lowercase. The glossary is case-sensitive, so 'Onew hyung' inside a quoted line was slipping past the capitalised 'Hyung' entry. Same syllable, same reasoning. Must stay AFTER 'Hyung'."
+  },
+  "maknae": {
+    "say": "mangnae",
+    "superseded": [
+      "mahknay",
+      "mahngneh",
+      "mahk nay",
+      "mahk-neh",
+      "mangneh",
+      "mahngnay",
+      "maangneh",
+      "mahng neh"
+    ],
+    "note": "막내. Surface form is [mang-nae] - the k assimilates to ng. The plain spelling and four k-based respellings all round-tripped through ASR as 'makne'/마크니, which is wrong; every ng-based respelling came back as 망네. Chosen from two 5-way probes."
+  },
+  "Yoo Jae-suk": {
+    "say": "Yoo Jae-seok",
+    "superseded": [
+      "Yoo Jae Suk",
+      "Yoo Jaesuhk",
+      "Yu Jay Suk",
+      "Yoo Jeh Suhk",
+      "Yoojaesuhk",
+      "Yoo Jayseok",
+      "Yoo Jehsuhk",
+      "Yoo Jay Sawk"
+    ],
+    "note": "유재석. The plain -suk spelling is read as the English word 'suck' and the Jae as the letter J - ASR heard all five first-round candidates as 'You J suck'. Every -seok/-suhk form round-tripped as 유재석. Revised Romanisation gives Jae-seok anyway, so this is a correct spelling rather than a respelling."
+  },
+  "Showterview": {
+    "say": "Shohterview",
+    "superseded": [
+      "Show terview",
+      "Showtervyoo",
+      "Show-terview",
+      "Shoaterview"
+    ],
+    "note": "Jessi's talk show, a show + interview portmanteau. The plain spelling reads with an R - ASR heard 'shorter view'. Shohterview is correct and VERIFIED IN THE FINAL RENDER, but ASR will not tell you so: whisper writes 'shoulder view' for it in every carrier, including for a control that physically cannot contain an L. Settled instead with a matched minimal pair - see docs/pronunciation.md. Do not 'fix' this entry on the strength of a transcript alone."
+  },
+  "Manon": {
+    "say": "mah-NAWn",
+    "superseded": [
+      "Mahnohn",
+      "Manohn",
+      "Mah-nawn",
+      "Ma-nohn",
+      "Mahnawn",
+      "Mahnaw",
+      "Mahno",
+      "mah-NAWN"
+    ],
+    "note": "Swiss-French given name, mah-NAW(n): stress on the second syllable, final n a soft nasal close to 'mah-no'/'mah-naw'. The plain spelling reads as English MAN-on. SETTLED BY EAR, and it had to be: whisper writes the same token for every candidate in both an English and a French decode, and DTW minimal pairs sit inside the eleven_v3 render-noise floor (see docs/pronunciation.md). The trailing lowercase n is load-bearing - all-caps NAWN was tried and rejected. Plain 'Manon' is UNSTABLE across renders, not merely anglicised: one render was acceptable and a second gave a long O. That instability is the eleven_v3 non-determinism documented in docs/pronunciation.md showing up in the output, and it is the real reason this entry exists - a name that varies run to run cannot be left to the plain spelling. Plain is NOT a safe fallback."
+  },
+  "Leeteuk": {
+    "say": "Eetuck",
+    "superseded": [
+      "Ee-tuhk",
+      "Leetuhk",
+      "Lee Teuk",
+      "Eetuk",
+      "Ee-tuck",
+      "Eeduck"
+    ],
+    "note": "이특. Two syllables, no initial L - the hangul is 이, not 리. Round one (Leeteuk, Ee-tuhk, Leetuhk, Lee Teuk, Eetuk) failed on every candidate: the ko decode returned three syllables, 리트익/이트익, so the final k was being released as its own syllable. Round two closed the vowel with English -uck; Eetuck, Eetuk, Ee-tuck and Eeduck all round-tripped as 이-tuck / 'E-tuck', while the deliberate control 'Lee Took' came back as 'Lee-tuck' with the L intact - so the transcript was discriminating and the L-less forms genuinely have no L. Chosen from two 5-way probes."
+  },
+  "Kibum": {
+    "say": "Kee Bum",
+    "superseded": [
+      "Kee-buhm",
+      "Ki Bum",
+      "Keebum",
+      "Gibum",
+      "Kibumm"
+    ],
+    "note": "기범, Revised Romanisation Gi-beom. JUDGEMENT CALL, NOT A CLEAN ROUND-TRIP. Every candidate across two probes transcribed as 'Kee-boom' in both languages - including the round-two control spelled 'Kee Boom', which cannot sound like anything else. When the control comes back identical to the candidates the transcript carries no information, so it was abandoned as evidence per docs/pronunciation.md. Written target from Revised Romanisation: the second syllable is 범 with the vowel eo (open-mid back unrounded), i.e. the vowel of English 'bum', never the /u:/ of 'boom'. 'Kee Bum' was chosen because it forces a real English word carrying exactly that vowel; the plain spelling was the one observed at risk of a -oo reading. If a listener ever hears 'kee-boom' in a finished render, this is the entry to revisit."
+  },
+  "Haetnim": {
+    "say": "Haennim",
+    "superseded": [
+      "Haen Nim",
+      "Hennim"
+    ],
+    "note": "Korean 햇님. The ㅅ+ㄴ cluster assimilates to [핸님], the same trap as maknae->mangnae: the plain spelling has a 't' that can surface as a stop. First probe of plain 'Haetnim' round-tripped as 'Headnim' in English; a second render of the SAME spelling gave 'Henim'. Plain is UNSTABLE across renders, not merely wrong, so it is NOT a safe fallback. All candidates decoded 헨님 under --language ko, which is the target (핸/헨 are merged in contemporary Seoul Korean). 'Haennim' is chosen because it has no orthographic route to a 'd' at all."
+  },
+  "Minjun": {
+    "say": "Minjoon",
+    "superseded": [],
+    "note": "민준, the pseudonym used by the trainee in the 600m-won case. JUDGEMENT CALL, NOT A CLEAN ROUND-TRIP. All five candidates (Minjun, Minjoon, Min-joon, Meenjoon, Minjune) round-tripped IDENTICALLY as 'Minjun' in the en decode and 민준 in the ko decode - including 'Minjune', which cannot sound like the target. When a candidate that must be wrong decodes the same as the rest, whisper is normalising to the common Korean name and the transcript carries no information, so it was abandoned as evidence per docs/pronunciation.md. Written target from Revised Romanisation: the second syllable is 준, vowel ㅜ = /u:/, the 'oo' of 'moon' - never the ʌ of English 'jungle', which is the reading an English speaker gives the bare spelling. 'Minjoon' is chosen because it has no orthographic route to ʌ. The source article the script came from also spelled it Minjoon, independently."
+  },
+  "EJAE": {
+    "say": "Ejae",
+    "superseded": [
+      "EE-jay",
+      "Eejay",
+      "Ee Jay",
+      "E J A E"
+    ],
+    "note": "Her stage name, romanised Ijae; target is two syllables, EE-jay. THE ALL-CAPS SPELLING IS SPELLED OUT AS LETTERS and must be respelled. SETTLED BY DURATION, NOT BY ASR: the round-trip is worthless here because whisper has learned the name - in round two all five candidates decoded as 'EJAE', including BOTH controls, 'E J A E' (which can only be four letters) and 'EJ' (which can only be ee-jay). Two controls that cannot sound alike decoding identically means the transcript carries no information, per docs/pronunciation.md. Round one appeared to discriminate (respellings came back as 'EJ') but did not reproduce in round two, so that was context priming, not signal. Measured instead with the with-timestamps alignment over three renders in an identical carrier: 'EJ' control 0.32-0.40s, title-case 'Ejae' 0.36-0.52s, all-caps 'EJAE' 0.92-1.16s, 'E J A E' letters control 1.52-1.68s. Title case tracks the two-syllable control; all-caps sits at roughly 2.5-3x it, in letter-spelling territory. 'Ejae' is also how Wikipedia titles her, so this is a correct spelling rather than a respelling. Same all-caps split as TVXQ (spelled out) versus HYBE/KATSEYE/HYROX (not) - all-caps is not predictable either way and must be measured per name."
+  },
+  "_confirmed_as_written": {
+    "_comment": "Probed and the plain spelling won, so these get NO entry above - an entry whose 'say' equals the name would trip the clean-script leak guard. Recorded here so they are not re-probed.",
+    "VIVIZ": "probed 2026-11-26 against 'Vee Vee Zee' and 'Vivi Zee'; plain round-tripped as a two-syllable 'VVs' (vee-vees) in both en and ko, repeatably, while both letter-spelled respellings round-tripped as three-syllable 'VVZ'. The two-syllable reading matches how English-language K-pop coverage actually says the name; the three-syllable spelled-out alternative would sound like someone reading letters aloud.",
+    "GFRIEND": "probed 2026-11-26; round-tripped as 'GFriend' in both languages, which is an orthographic rendering of the correct 'Gee-friend' reading, not a defect.",
+    "Eunha": "probed 2026-11-26 against 'Oon-ha' in a matched pair (each spelling twice, interleaved with a Lee Mu-jin control) on the same request as SinB's resolution; both candidates round-tripped identically and correctly as 은하.",
+    "Umji": "probed 2026-11-26 in an 8-way batch with other VIVIZ-adjacent names; round-tripped as 'Umji' cleanly, matching 엄지.",
+    "MC Mong": "probed 2026-11-26; round-trips as 'MC Mong' cleanly, an English-letter stage name with no Korean ambiguity.",
+    "Lee Mu-jin": "probed 2026-11-26 against a deliberate wrong-pole control 'Lye Mu Jin'; the ko decode gave an identical '리 무진' for both the real spelling and the wrong pole, so the transcript carries no information on the surname's vowel. 'Lee' is the universal English-convention pronunciation for this Korean surname (as with Bruce Lee, Lee Hyun-woo, etc.) and is what this channel's audience expects; 'Mu-jin' round-tripped correctly and identically in every probe. Confirmed as written by convention, not by a clean round-trip.",
+    "Younha": "probed 2026-11-26. FIRST probe (plain vs 'Yoon-ha' vs 'Yun-ha' in one 8-way batch) round-tripped ALL THREE identically wrong, as 유니하 (an inserted extra syllable) - textbook probe-context noise, not a real failure. A clean follow-up probe (plain vs 'Yoonha' vs 'Yoon Ha', different carrier) round-tripped all three correctly as 윤하. Plain spelling confirmed; the first result was discarded per the matched-pair-settles-context-noise rule.",
+    "One Hundred": "probed 2026-11-26; round-trips as plain English 'One Hundred', no Korean content.",
+    "Source Music": "probed 2026-11-26; round-trips as plain English.",
+    "The Boyz": "probed 2026-11-26; round-trips as 'the boys' in both languages, a deliberate homophone stylization (same class as Carats/carrots), not a defect.",
+    "J-Hope": "probed 2026-08-29 against 'J Hope', 'Jay Hope', 'Jayhope'; the hyphenated spelling reads as one unit and is not spoken aloud.",
+    "Arirang": "probed 2026-08-29 against 'Ah-ree-rahng', 'Ahreerahng', 'Ari rang'; plain spelling gives even ah-ree-rahng stress.",
+    "Daegu": "probed 2026-08-31 against Daygoo, Dehgoo, Day-goo, Tegoo; all five round-tripped as 대구 under large-v3-turbo.",
+    "Gyeongsang": "probed 2026-08-31 against Gyuhngsahng, Kyung Sang, Gyung-sahng, Gyawngsahng; all five round-tripped as 경상.",
+    "Nonsan": "probed 2026-08-31 against Nohnsahn, Nonsahn, Non San; all four round-tripped as 논산.",
+    "Park Myung-soo": "probed 2026-08-31 against Park Myung Soo, Park Myuhngsoo, Park Myoung Soo, Pahk Myuhng Soo; all five round-tripped as 박명수.",
+    "Minho": "probed 2026-08-31; round-tripped as 민호.",
+    "Tohoshinki": "probed 2026-11-26 for tvxq-great-migration; en decode 'Toho-shinki' (correct sound, hyphenated by the transcriber), confirming the Japanese stage name is read correctly from the plain spelling. The ko decode (도호신기) is not a meaningful test here - Tohoshinki is the Japanese reading of the group's name, not a Korean word, so there is no correct Hangul target to round-trip against.",
+    "Yunho": "probed 2026-11-26 for tvxq-great-migration; round-tripped as 윤호, correct.",
+    "Changmin": "probed 2026-11-26 for tvxq-great-migration; round-tripped as 창민, correct. Re-used as control 2026-12-11 (probe-tvxq109-a/b): en decode exact both times; ko decode came back 장민 once (ch/j aspiration drift), en is the stronger evidence for this voice - no change.",
+    "Oricon": "probed 2026-11-26 for tvxq-great-migration; round-tripped as 오리콘, correct.",
+    "Avex": "probed 2026-11-26 for tvxq-great-migration; en decode exact match; ko decode left it in Latin letters, which is fine for a brand name.",
+    "Yokohama": "probed 2026-11-26 for tvxq-great-migration; en decode exact match ('Yokohama'). ko decode came back 요고하마 instead of 요코하마 - a go/ko consonant-voicing drift - but the clean English decode is the stronger evidence for an English-language channel reading a place name from plain spelling, so this is kept as written rather than treated as a defect.",
+    "Jonghyun": "probed 2026-08-31 in isolation; round-tripped as 종현, correct. On 2026-10-02, re-tested in the minho-the-long-way-around render and the transcript was inconsistent: the actual narration decoded 'Cheonghyun' (en) / 정현 (ko) on both occurrences; a fresh sentence-context probe gave 종현 (en, correct) / 정현 (ko, wrong); isolated-word probes of SIX different respellings (Jonghyun, Jawnghyun, Johng-hyun, Jong-hyun, Jonn-hyun, Jongue-hyun, Jawnghyoon) ALL collapsed to 정현 regardless of vowel. PROVEN NEIGHBOURHOOD COLLAPSE, not a render fault: a control pair, 'Song-hyun' and 'Sung-hyun' - which should decode as two DIFFERENT vowels - also collapsed to the SAME answer (성현) despite being spelled differently, showing the '-hyun' template cannot resolve fine vowel distinctions at all here, regardless of which name precedes it; meanwhile a genuine control ('banana', 'pineapple') discriminated correctly, so the probe methodology itself is sound in general, just blind to the 종/정 and 성/송 distinctions specifically. Same failure class as NME and Kyocera: whisper's language-model prior for the single most common real name overrides the audio. KEPT AS WRITTEN. This voice has shipped 'Jonghyun' correctly in three prior SHINee videos with no reported issue, and no respelling tested here changed the outcome, so there is nothing to change TO. This is a JUDGEMENT, not a transcript result.",
+    "SHINee": "probed 2026-08-31; round-tripped as 'shiny', which is correct.",
+    "Jessi": "probed 2026-08-31; round-tripped as 'Jesse', which is correct.",
+    "KATSEYE": "probed 2026-09-02. All-caps is NOT spelled out as letters. Basis is the ASR CONTROL, not DTW: whisper writes 'Katzai' for a literal \"the cat's eye\" control, which cannot be pronounced any other way, and writes the identical token for KATSEYE - so KATSEYE produces audio that maps where a guaranteed cat's eye maps. A DTW minimal pair was also run and agreed, but its margin (0.05) is INSIDE the render-noise floor measured later that day (same-spelling renders differ by up to 0.26), so that leg carries no weight. Do not cite it.",
+    "HYBE": "probed 2026-09-02 against Hybe, Hibe, High-b, Hyb; all five round-tripped as 'Hybe'. All-caps is not spelled out as letters.",
+    "Weverse": "probed 2026-09-02 against Weeverse, Wee-verse, Wehverse; all four round-tripped as 'Weverse'.",
+    "Geffen": "probed 2026-09-02; plain spelling round-tripped as 'Geffen'. Guhfen was rejected - it came back as 'Guffin'.",
+    "Laforteza": "probed 2026-09-02 against Lah-for-teh-zah, Lafortehza, Lafor-teza; all four round-tripped as 'La forteza', which is correct modulo spacing.",
+    "Raj": "probed 2026-09-02 against Rahj, Rahzh; all three round-tripped as 'Raj'.",
+    "Gangnam": "Round-tripped as Gangnam. No respelling needed.",
+    "Atmos": "SHINee's 6th mini album. Round-tripped as Atmos.",
+    "Fukuoka": "Round-tripped as Fukuoka.",
+    "SMTOWN": "Read correctly as 'SM Town' - the model splits it on its own. Do NOT respell to 'SM Town'; the plain token already works.",
+    "KSPO": "Read as the letters K-S-P-O. Correct.",
+    "MBC": "Read as the letters M-B-C. Correct (established). Re-tested 2026-10-02 after the minho-the-long-way-around narration decoded 'NBC' in en mode: an isolated probe against 'M B C' and a nonsense control ('Mim Bim Cim') gave clean, correct 'MBC' every time with no bias toward NBC at all, including on the nonsense control - ruling out the lexical-bias explanation. M/N is one of the most common ASR confusions in running speech (both nasals); this is ordinary ASR noise mid-sentence, not a render fault.",
+    "HYROX": "probed 2026-09-09 against Hyrox, High-rocks, Hyrocks, Hi-rox; all five round-tripped as 'high rocks' (en) and 하이ROX (ko). All-caps is not spelled out as letters. Plain spelling is correct.",
+    "Hong Beom-seok": "probed 2026-09-09 against Hong Beomseok, Hong Buhmsuhk, Hong Bumseok, Hong Buhm-seok. The KOREAN decode is the result: all five round-tripped as 홍범석, the exact target. The English decode wrote 'Hongpum suck' for all five - the Yoo Jae-suk snap - but it does so even for 'Hong Buhmsuhk', a spelling that cannot produce 'suck', so the English transcript is a control that comes back wrong and carries NO information here. Do not cite it as a defect and do not re-probe against it; no respelling moves it. Plain spelling wins.",
+    "Kangin": "probed 2026-09-11 against Kahng-in, Kang In, Kahngin, Gahngin; all five round-tripped as 강인 in both the en and ko decodes.",
+    "Sungmin": "probed 2026-09-11 against Suhngmin, Sung Min, Soongmin, Suhng-min; all five round-tripped as 성민 in both decodes.",
+    "Sinsa-dong": "probed 2026-09-11 against Shinsa-dong, Shin sa dong, Sheensahdong, Sinsadong; all five round-tripped as 신사동 in both decodes.",
+    "Hangeng": "probed 2026-09-11, two rounds. He is Chinese, so the written target is the pinyin Han Geng - eng is the mid-back vowel, roughly the -ung of English 'sung' - NOT the Korean adaptation 한경. The plain spelling and 'Hahn Gung' both round-tripped as 한궁, which is that target. The decode was discriminating: 'Hahn Gawng' gave 한광 and 'Hahn Gyung' gave 한경, three distinct outputs. Caveat: the control 'Hahn Geeng' also gave 한궁, so the ko decode cannot separate -eeng from -ung; the discrimination on the other two candidates is what carries the result. Do not 'correct' this to 한경 - that is the Korean reading of a Chinese name.",
+    "Park Hae-wan": "probed 2026-09-24 against Park Hay-wahn, Pahk Haewahn, Park Haewan, Park Hae Wan. All five round-tripped as 'Pak Hei Wan' (en) - hay-wahn, which is the target - and as 박혜원 (ko). Note the ko decode writes 혜원/Hye-won rather than the correct 해완: whisper is picking the far commoner name, not reporting a defect, and all five candidates share it, so that leg carries no information. The en decode is the result. Plain spelling wins; the dropped r in 'Pak' is a whisper artefact, not a render one - 'Park' is an ordinary English word.",
+    "TVXQ": "probed 2026-09-24 against 'T-V-X-Q' and 'Tee Vee Ex Cue'. All three round-tripped as 'TVXQ'. Basis is the CONTROL: 'Tee Vee Ex Cue' can only be pronounced as the four letters, and it maps to the same token as the plain spelling, so plain TVXQ is being read as letters and not as a word. Same logic as the KATSEYE entry. Plain spelling wins.",
+    "Kim Eun-jae": "probed 2026-09-26; round-tripped as 김은재 (ko) and 'Kim Eun Jae' (en), the exact target. Bare 'Eun-jae' also round-tripped as 은재. Note the ALL-CAPS stage name EJAE does NOT read correctly and has its own entry - only the hangul-derived spelling is safe as written.",
+    "Andrea Bocelli": "probed 2026-09-26; round-tripped as 'Andrea Bocelli' in both decodes. No respelling needed.",
+    "Claire Marie Lim": "probed 2026-09-26; round-tripped as 'Claire Marie Lim' in both decodes. Berklee professor quoted in the EJAE video.",
+    "aespa": "probed 2026-09-26; round-tripped as 에스파 (ko) and 'Espa' (en), which is the correct reading. Lowercase spelling is correct and is not spelled out as letters.",
+    "NMIXX": "probed 2026-09-26; round-tripped as 'Enmix' in both decodes, which is the target. All-caps is NOT spelled out here - contrast EJAE in the same probe set.",
+    "f(x)": "probed 2026-09-26; round-tripped as 'FX' in both decodes. The parentheses are not vocalised; reads as the two letters, which is correct.",
+    "EXO": "probed 2026-09-26; round-tripped as 'Exo' in both decodes, not spelled out as letters.",
+    "Le Sserafim": "probed 2026-09-26. JUDGEMENT CALL. Round-tripped as 'Le Seraphin' in both decodes - an ASR snap to the French word, so it cannot separate a correct final -feem from an anglicised -fin. Accepted as written because 'Seraphin' is phonetically adjacent to the target (luh seh-ruh-FEEM), the official romanisation is this spelling, and it appears once in a passing list rather than as a load-bearing name. If a finished render ever reads it '-fin', this is the entry to revisit.",
+    "Kyocera": "Plain spelling kept. ASR CARRIED NO INFORMATION: all four candidates in probe-kyocera.mp3 decoded as 'Kyocera', including the control 'Key Oh Sera', which is three words and cannot sound like the others - so the transcript was abandoned as evidence, exactly as with Showterview and EJAE. SETTLED BY DURATION: per-option spans were 8.28s (plain), 9.06s ('Kee-oh-sera'), 8.54s ('Kyohsera'), 9.04s ('Key Oh Sera'), each option containing the candidate three times. The plain spelling is the shortest by ~0.25s per occurrence, i.e. rendered as the compact three-syllable kyo-SE-ra rather than an elongated or spelled-out form. Written target: Japanese kyo-se-ra, from the venue's own name. JUDGEMENT, not a clean round-trip: the four-syllable anglicisation 'kee-oh-SE-ra' is also current in English and is what option two produced; the Japanese reading was preferred for a Japanese venue. If a listener ever objects, this is the entry to revisit.",
+    "Radio Star": "English words; the MBC programme title. No drift.",
+    "You Quiz on the Block": "English words; the tvN programme title. No drift.",
+    "Osaka": "Standard English rendering, no probe needed.",
+    "SuperM": "Read correctly as 'Super M'. Probed 'SuperM' against 'Super M' (2026-09-29): both decoded as 'Super M', and the unspaced form was the SHORTER span (8.70s vs 9.56s over three tokens), i.e. the space buys a small pause and nothing else. Keep the official unspaced spelling.",
+    "N M E": "Written SPACED as 'N M E' so it is read as three letters. This one could not be settled by transcript. Probed 'N M E' / 'NME' (both decoded 'NME'), then again with a control, 'Nemmy', which CANNOT be pronounced as three letters - it also decoded as 'NME'. Whisper's language model snaps the whole neighbourhood to the real magazine name, so the transcript carries no information at all and was abandoned (same failure as Kyocera and Showterview). Settled on DURATION over three tokens per option: 'Nemmy' 7.62s, 'N M E' 8.84s, 'en em ee' 10.14s. The spaced form runs 0.41s per token longer than a two-syllable word - if it were being read as one word it would match 'Nemmy' closely, and it does not - while staying well short of the fully spelled-out 'en em ee', which pays for real gaps between three separate written words. Read as clipped letters. This is a JUDGEMENT, not a transcript result. Verify against the finished render.",
+    "Incheon": "probed 2026-09-30 against 'Inchon', 'In-chon', 'Incheohn'; all four round-tripped as 인천 under large-v3-turbo (ko) and 'Incheon' (en), which is the target. Durations within 0.15s of each other, so nothing to choose on length either. Plain spelling kept.",
+    "Hwarang": "probed 2026-10-02; round-tripped as 화랑 under large-v3-turbo (ko), the exact target. The en decode collapsed it to Chinese characters, which is the usual en-decode failure on Korean input and carries no information - the ko decode is the test (docs/pronunciation.md).",
+    "Jangsari": "probed 2026-10-02 in isolation, round-tripped 장사리 (ko), correct - see the Hwarang/KBS/Godot probe the same day. Re-tested after the minho-the-long-way-around narration showed 'Changsari' in both en and ko full-file decode: a fresh phrase-context probe ('the Battle of Jangsari') round-tripped CORRECTLY as 'Jangsari' in both modes, twice. Treated as eleven_v3 single-render stochastic drift (same class as the FB-flatness non-determinism noted in docs/prompting.md 30), not a spelling problem - the phrase decodes right when freshly rendered. Kept as written; logged as a known, accepted defect for this one render rather than re-rendering a whole 4,674-char chunk over one background historical detail.",
+    "Godot": "probed 2026-10-02; round-tripped as 'Godot' in the ko decode. Used in the play title 'Waiting for Waiting for Godot', which is Dave Hanson's comedy and NOT Beckett - see projects/minho-the-long-way-around/01-factcheck.md correction 4.",
+    "KBS": "probed 2026-10-02; read as the letters K-B-S. Correct, and consistent with MBC and KSPO.",
+    "Coachella": "probed 2026-10-31. NO MACHINE ANSWER; this is a JUDGEMENT CALL, recorded as the doc requires. Both methods failed: the transcript snaps (a control spelled 'Co a chella' and another spelled 'Kotchella' both came back as 'Coachella'), and the syllable-nuclei envelope count drowned in render noise (the SAME spelling scored 3 and 4 nuclei on two renders in one request, against 5 for the deliberately four-syllable pole). Written target: ko-CHEL-la, three syllables. Judgement: leave plain. It is among the most common festival names in English-language media, the duration data points the right way (653/733 ms against 800 ms for the stretched pole), and every respelling candidate was indistinguishable on the only test that returned anything, so none is demonstrably better than the real spelling.",
+    "Galaxy Corporation": "probed 2026-10-05, same batch; en+ko round-trip clean.",
+    "Big Planet Made": "probed 2026-10-05, same batch; en+ko round-trip clean.",
+    "Griffin Entertainment": "probed 2026-10-05, same batch; en+ko round-trip clean.",
+    "RIIZE": "probed 2026-10-08 against 'Rise', 'Ree-zeh', 'R I I Z E', 'Reez'; plain spelling round-tripped as 'Rise' (en), the exact target. All-caps is NOT spelled out as letters here - the letter-spelled control 'R I I Z E' is the one that read as literal letters, confirming the plain form is read as a word.",
+    "ZEROBASEONE": "probed 2026-10-08 against 'Zero Base One', 'Zerobaseone', 'Zee Oh One'; all four round-tripped identically as 'zero base one', the exact target. No respelling needed.",
+    "TXT": "probed 2026-10-08 against 'T X T', 'Tee Ex Tee', 'Text'; the plain spelling and both letter-forms round-tripped as 'TXT', while the deliberate control 'Text' came back as 'next' [sic, decoded distinctly] - confirming plain TXT is read as the three letters, which is the target. All-caps is spelled out here, unlike KATSEYE/TVXQ.",
+    "NCT": "probed 2026-10-08 against 'N C T', 'En See Tee', 'Next'; plain spelling and both letter-forms round-tripped as 'NCT', while the control 'Next' broke off and read as 'next' - discriminating correctly. Plain spelling is read as the three letters, which is the target.",
+    "Yoo Young-jin": "probed 2026-10-08 against 'Yoo Young Jin', 'Yoo Yuhng-jin', 'You Young Jin'; all four round-tripped as 'you young jin' (en), which is the target modulo the Yoo/you ASR homophone. Plain spelling kept.",
+    "Lee Hyo-ri": "probed 2026-10-08 against 'Lee Hyoree', 'Lee Hyo Ree', 'Lee Hyawree'. JUDGEMENT CALL, NOT A CLEAN ROUND-TRIP. All four candidates collapsed IDENTICALLY to the same token (이혁이) in both en and ko decodes - including deliberately different respellings - so the transcript carries no information, per docs/pronunciation.md (same failure class as Kyocera, NME, Le Sserafim). The official romanisation 'Lee Hyo-ri' is kept as written on that basis; this is the entry to revisit if a listener ever objects.",
+    "Bebe Rexha": "probed 2026-10-08 against 'Bee Bee Rexa', 'Beebee Reksha', 'Bebe Rexa'. JUDGEMENT CALL, NOT A CLEAN ROUND-TRIP. All four candidates collapsed IDENTICALLY to 'Bibirexa' in the en decode, carrying no information (same failure class as Kyocera/NME/Le Sserafim). Her real, trademarked spelling 'Bebe Rexha' is kept as written; revisit if a listener ever objects.",
+    "RM": "probed 2026-10-10 against no alternates needed: RM is said as the two letters, same as BTS, TV, CEO. EN+KO decode round-tripped cleanly as 'RM' with no elision or mis-reading as a word (e.g. 'room', the unix command).",
+    "MAMA": "probed 2026-10-10: the Mnet Asian Music Awards, consistently read aloud as the English word 'mama', which IS the correct target (an English-style acronym, not a Korean word). EN+KO decode round-tripped as 'Mama', confirming it reads as the word rather than spelled-out letters.",
+    "Jungkook": "probed 2026-10-10 against 'Jung Kook' (spaced): both forms round-tripped identically and cleanly in EN+KO, no snap to a wrong real word. 정국: 정 (eŏ vowel, close to English 'jung' as in jungle) + 국 (u vowel, close to English 'kook'/'book') - the official western spelling's natural English reading already approximates this reasonably well, unlike Jin.",
+    "XOXO": "probed 2026-10-12 against 'XOXO', 'X O X O', 'Ex Oh Ex Oh'. Transcript carried no information (all three collapsed to the literal token 'XOXO', same failure class as KATSEYE/TVXQ). SETTLED BY DURATION: plain 'XOXO' measured 1.00s for the word, against 1.84s for the spaced letters and 1.73s for the fully spelled-out form - roughly half the length of either deliberate letter-by-letter control. Plain spelling is read as a single compact token, not spelled out as four letters. Album title; appears once, in a passing mention. JUDGEMENT, not a clean transcript result - revisit if a listener ever objects.",
+    "EXO-K": "probed 2026-10-12 together with EXO-M against 'EXO-K', 'EXO K', 'Exo Kay'. Transcript snapped to 'X-O-K' for all three (same failure class as XOXO above). SETTLED BY DURATION: plain 'EXO-K' (0.907s) matched 'Exo Kay' (0.907s) almost exactly, while the bare-letter spacing 'EXO K' ran longer (1.04s) - meaning the hyphen is doing the same work the word 'Kay' does, i.e. the plain spelling already reads as 'EXO' plus the letter K spoken as a letter, which is the target. Plain hyphenated spelling kept.",
+    "EXO-M": "probed 2026-10-12 in the same batch as EXO-K, same method. Plain 'EXO-M' (1.013s) sits between 'EXO M' (0.88s) and 'Exo Em' (1.04s) - no clean separation on duration alone, but the same hyphen-reads-as-a-letter mechanism established for EXO-K applies here (identical construction, same voice, same session). Plain hyphenated spelling kept; this is the weaker of the two legs and worth revisiting if EXO-M is ever a load-bearing name rather than a passing mention.",
+    "CBX": "probed 2026-10-12 against 'CBX', 'C B X', 'See Bee Ex'. All three round-tripped identically as the literal acronym 'CBX' in both en+ko, including the fully-spelled-letter control - the same basis used for TVXQ ('a control that can only be pronounced as the letters maps to the same token as the plain spelling'). Consistent with this voice's established pattern for short all-caps acronyms (MBC, KBS, KSPO, NCT, TXT): read as letters, not as a word. Plain spelling kept. (Plain 'CBX' ran shorter in isolation than the spelled-out control, but that is explained by the extra word-boundary pauses the three-separate-words spelling forces, not by a different number of sounds - the transcript match is the stronger evidence here.)",
+    "Xiumin": "probed 2026-10-12 against 'Xiumin', 'Shyoo-min', 'Shoe-min', 'See-oo-min'. JUDGEMENT CALL, NOT A CLEAN ROUND-TRIP: all four candidates collapsed identically to 'Shumin' (en) / 'Shuman' (ko), carrying no discriminating information (same failure class as Le Sserafim, Bebe Rexha, Lee Hyo-ri). The collapsed result is itself close to the common English fan pronunciation of Ҝ우민, 'SHOO-min', so the official romanisation is kept as written on that basis. Revisit if a listener ever objects.",
+    "Baekhyun": "probed 2026-10-12 against 'Baekhyun', 'Bek-hyun', 'Bake-hyun', 'Beh-khyun'. PROVEN NEIGHBOURHOOD COLLAPSE, same class as the Jonghyun entry: the en decode wrote the plain, correct 'Baekhyun' for all four candidates regardless of the respelling (carries no information either way), and the ko decode wrote 배경 ('background') identically for all four - the '-hyun' template cannot resolve the preceding vowel here, exactly as documented for Jonghyun's 종/정 collapse. KEPT AS WRITTEN. No respelling tested here moved the result, so there is nothing to change to. This is a JUDGEMENT, not a transcript result.",
+    "Luhan": "probed 2026-10-12 in a batch with Kris, Tao, Lay and Chen; en decode round-tripped as 'Luhan', clean and correct. (ko decode gave 'Luján', a Spanish-name snap that carries no information for a Chinese name read in English - expected, see the Hangeng entry's note on this failure mode.)",
+    "Kris": "probed 2026-10-12, same batch. Round-tripped as 'Chris'/'Kris' in en+ko - a spelling choice on a homophone, not a mispronunciation. Plain spelling kept.",
+    "Tao": "probed 2026-10-12, same batch. Round-tripped as 'Tao'/'Tau' in en+ko - same word, spelling variant of the same vowel. Plain spelling kept.",
+    "Lay": "probed 2026-10-12, same batch. Round-tripped as 'Lei' in en+ko, which is a homophone spelling of the same /leɪ/ sound (as in the Hawaiian flower garland) - not a different pronunciation. Load-bearing name in this script; plain spelling kept.",
+    "Chen": "probed 2026-10-12, same batch. Round-tripped as 'Chen' in en; the ko decode's single-token noise ('Tau', shared with the Tao slot) is ordinary short-clip ASR noise on an isolated one-syllable name, not a defect - see the general caveat in docs/pronunciation.md about ko decode reliability on short English-spelled names. Plain spelling kept, consistent with how 'Chen' already shipped unremarked in the earlier EXO video's narration.",
+    "G-Dragon": "probed 2026-10-14 for shinee-two-addresses; en and ko decodes of whisper-large-v3-turbo both returned the plain spelling exactly; the hyphen is not voiced, no 'G dash Dragon'.",
+    "Girls' Generation": "probed 2026-10-14 for shinee-two-addresses; en and ko decodes of whisper-large-v3-turbo both returned the plain spelling exactly; the possessive apostrophe is not voiced.",
+    "Super Junior": "probed 2026-10-14 for shinee-two-addresses; en and ko decodes of whisper-large-v3-turbo both returned the plain spelling exactly.",
+    "SM Entertainment": "probed 2026-10-14 for shinee-two-addresses; en and ko decodes of whisper-large-v3-turbo both returned the plain spelling exactly; the two letters read as S M, not as a word. SMTOWN was already confirmed and did not settle this.",
+    "Pigafetta": "probed 2026-10-15 against 'Peega-fetta'; both collapsed to the same ASR token, so the plain spelling wins. Antonio Pigafetta, Magellan's chronicler.",
+    "Tutankhamun": "probed 2026-10-15 against 'Too-tan-KAH-mun'; both read as too-tan-KAH-men. Plain spelling wins.",
+    "kilonovas": "probed 2026-10-15; reads KIL-uh-NO-vuhz, which is the standard English pronunciation. ASR renders it 'Kilanovas' - an orthography artefact, not a mispronunciation. Judgement call, kept as written.",
+    "Magellan": "probed 2026-10-15; clean round-trip, muh-JEL-un.",
+    "Cha Ga-won": "probed 2026-10-17 against 'Cha Ga Won', 'Chah Gah Won', 'Cha Gawon'; transcript collapsed all four to 'Chagawan' but durations clustered within 0.27s per occurrence, showing no candidate reads differently from the others. Kept as written on the same basis as the five hyphenated Korean personal names already confirmed here (Park Myung-soo, Yoo Jae-suk, Hong Beom-seok, Park Hae-wan, Kim Eun-jae).",
+    "One Hundred Label": "plain English words; no probe needed. Listed so it is not confused with the INB100 respelling, which it sits next to in the exo-cbx-two-verdicts script.",
+    "Lee Hi": "probed 2026-10-19 against 'Lee Hi', 'Lee High', 'Ee Hi', 'Lee-Hi'. The en decode returned the identical 'Lee Hai' for ALL FOUR candidates - i.e. lee-HIGH, the correct vowel - which per docs/pronunciation.md is the result that confirms a plain spelling. The ko decode did discriminate: 'Lee Hi', 'Lee High' and 'Lee-Hi' all gave 리하이 while 'Ee Hi' alone gave 이하이, which is her actual Hangul. 'Ee Hi' was REJECTED DELIBERATELY: the difference is only the L-initial of 이, and dropping it would make the voice say 'ee-high', which diverges from the standard English rendering of the name that every English-language source and the audience use. The vowel - the only part that could actually be wrong - is correct in all four. KEPT AS WRITTEN. This is a JUDGEMENT on the ko/en split, not a uniform result.",
+    "Tablo": "probed 2026-10-19. Decoded as 'Tableau' in both en and ko. Same orthography-collapse class as SHINee -> 'shiny': 'Tablo' and 'tableau' are English homophones, so writing the French word back is what a CORRECT TAB-loh reading looks like in a transcript, not a mispronunciation. KEPT AS WRITTEN. Expect 'Tableau' in the stage-2 ASR diff and do not treat it as a defect.",
+    "IU": "probed 2026-10-19. The two-letter all-caps form decoded as 'I you' (en) and 'IU' (ko) - both of which are eye-you, the correct reading. All-caps is normally a hazard because it can be read as a word rather than letters (see the EJAE entry), but a two-letter form with no vowel pattern does not trip that. KEPT AS WRITTEN.",
+    "WeFreaky": "probed 2026-10-19. Decoded as 'We freaky' in both en and ko - wee-FREE-kee, correct. The camel case is read as two words, which is right. KEPT AS WRITTEN.",
+    "Park Na-rae": "probed 2026-10-22. en decoded 'Park Nare'; ko decoded 박나래, which is her exact Hangul - the strongest possible round-trip result for a Korean name and the same class of clean answer as Cha Ga-won. The hyphen is read as a syllable break, not spoken. KEPT AS WRITTEN.",
+    "tvN": "probed 2026-10-22. Decoded 'TVN' in both en and ko - read as the three letters T-V-N, which is correct. The lowercase-then-uppercase form was the worry (it could have been read as a word, 'tivven'); it is not. KEPT AS WRITTEN.",
+    "Taipei": "probed 2026-10-22. Decoded 'Taipei' in both en and ko. Correct. KEPT AS WRITTEN.",
+    "Key": "probed 2026-10-22 because it is the subject's whole name and had never been recorded, despite shipping in key-six-month-tariff. en decoded 'Key', ko decoded 'Ki' - both the English word /kee/, which is right. No hazard: it is an ordinary English word and there is no competing reading. KEPT AS WRITTEN.",
+    "Calvin Klein": "probed 2026-10-31. The TRANSCRIPT CARRIES NO INFORMATION here: a control forcing both readings ('Calvin Kleen' and 'Calvin Kline') transcribed identically as 'Calvin Klein' under large-v3-turbo, so ASR snaps to the brand's real spelling whatever the audio says. Settled by MEASUREMENT instead, on the vowel rather than by another decode: /ii/ and /ai/ differ grossly in F2, so F2 was measured at the onset and offset of the stressed vowel in a matched carrier. Plain 'Klein' gave 1024 Hz rising to 1448; the two forced-/ai/ poles 'Kline' and 'Klyne' gave 1000->1425 and 1012->1459; the two forced-/ii/ poles 'Kleen' and 'Kleene' gave 1647->2669 and 2472->2699. NOISE FLOOR CHECKED as the doc requires: the same spelling rendered twice in one request differed by 110 Hz at onset and 17 Hz at offset, far below the 600-1400 Hz between-group gap. So v3 says KLINE, which is correct, and no respelling is needed.",
+    "Odd Atelier": "probed 2026-10-31. NO MACHINE ANSWER; JUDGEMENT CALL. Same two failures as Coachella above: 'Attelyay' and 'Atteleeer' both transcribed as 'Auditel Ye', identically, so the transcript is worthless here; and the nuclei count was pure noise (the same 'Atelier' scored 1 and 3 on two renders in one request, against 6 for the forced four-syllable pole, so within-spelling variance swamped the between-spelling difference completely). Written target from WordReference's US entry: /,aetel'jeI/, respelled at-l-YAY, with the '-ier' as a single /jeI/ syllable. THE FAILURE MODE TO WATCH FOR ON REVIEW is '-ee-er'. Judgement: leave plain. It is the standard English dictionary spelling of a word that is in English dictionaries, the measured duration of the plain render (707 ms mean) sits below the four-syllable pole (773 ms), and a nonsense respelling risks worse stress than the real word. The name appears ONCE in the script, so the exposure is one word.",
+    "Tyla": "probed 2026-11-02. CLEAN ROUND-TRIP and the decode was discriminating: plain 'Tyla' and 'Tie-la' both decoded as 'Tyla' while the deliberate wrong-vowel control 'Till-a' decoded distinctly as 'Tilla', in the same request. So the transcript carries real information here and plain reads TIE-lah, which is correct for the South African singer who won the first Best African Music Performance.",
+    "JYP": "probed 2026-12-21 (tw114): round-trips as 'JYP' in en and ko (letters).",
+    "YG": "probed 2026-11-02 against 'Y G'; both round-tripped as 'YG'. Two-letter all-caps, same class as IU - no vowel pattern to be misread as a word. NOTE: the tail of probe-tyla-letters.mp3 shows a whisper repetition loop inventing a nonexistent 'Option 9' after the eighth candidate. That is the documented end-of-file hallucination (docs/pronunciation.md), not a render fault; options seven and eight both decoded cleanly before it.",
+    "BINI": "probed 2026-11-02 against 'Bee-nee', 'Beenee' and a deliberate wrong-vowel control 'Bye-nye'. THE CONTROL FAILED TO DISCRIMINATE - all four decoded identically as 'Beanie' (en) / 비니 (ko) - so this is a JUDGEMENT, not a clean round-trip. Kept as written on the ground that the collapsed token IS the target: 'Beanie' is BEE-nee, and bini is Filipino for maiden, pronounced exactly that way. The hazard that mattered - all-caps being spelled out as B-I-N-I - did not occur in any candidate. Failure mode to listen for on review: 'bye-nye'.",
+    "Jhoanna": "probed 2026-11-02 against 'Jo-ah-nah', 'Joanna' and a control 'Zho-ah-nah' that should have produced a zh. THE CONTROL FAILED TO DISCRIMINATE - all four decoded identically as 'Joanna' in both en and ko - so this is a JUDGEMENT. Kept as written because the collapsed token is the target: BINI's Jhoanna is jo-AH-na, and the silent h in the Filipino spelling is not vocalised. Failure mode to listen for: a spoken h, 'juh-HO-ah-na'.",
+    "Unang Kilig": "probed 2026-11-02. THE TRANSCRIPT CARRIES NO INFORMATION: a deliberate control 'You-nang Kye-lig' decoded identically to the plain spelling ('Unang Kilig' in en, 은앙 기 리그 in ko), so ASR cannot separate the readings. SETTLED BY MEASUREMENT, on the vowel, exactly as Calvin Klein was. The one thing that could be wrong is the first vowel: Tagalog unang is OO-nahng, while an English reader defaults to YOO-nang, and /u/ against /ju/ is a gross F2 difference. F2 was measured by LPC at the first vowel onset in a matched carrier, three renders per spelling in one request. Plain 'Unang' gave 1899/1884/1813/1674/1858/1866 Hz (mean 1832); the explicit 'Oonang' respelling gave 1789/1736/1800/1840/1782/1791 (mean 1790); the forced 'Yoonang' pole gave 2025/2384/2619/2722/1931/2210 (mean 2315), and two of its windows lost F1 altogether, which is what a high-F2 palatal glide looks like. NOISE FLOOR MEASURED as the doc requires: within-spelling spread was 225 Hz (plain) and 104 Hz ('Oonang'), far below the 483 Hz gap to the 'Yoonang' pole, while plain and 'Oonang' sit 42 Hz apart - inside the noise, i.e. indistinguishable. So the voice already says oo-nahng and no respelling is needed. BINI's single, entered in the Asian Pop category.",
+    "Kim Hee-yon": "probed 2026-11-02 against 'Kim Hee Yon', 'Kim Hee Yawn' and 'Kim Hi Yon'. The KOREAN decode is the result: all four round-tripped as 김희연, the exact Hangul for the Cornell academic quoted in this script. The en decode wrote 'Kim Hee Yeon' for all four, also the target. Hyphen read as a syllable break, not voiced. Same clean class as Cha Ga-won and Park Na-rae.",
+    "SB19": "probed 2026-11-02 against 'S B 19', 'S B Nineteen' and 'Ess Bee Nineteen'. JUDGEMENT, not a clean result, and recorded as such. Leg one, the transcript: all four decoded identically as 'SB19', including the control that can ONLY be the letters plus the number - the TVXQ/CBX basis for reading a short all-caps form as letters - but a control that fails to discriminate carries no information on its own. Leg two, DURATION over three tokens in a matched carrier: plain 1.013s, the spaced-letters control 'Ess Bee Nineteen' 1.293s, a deliberately single-word control 'Sbeenineteen' 1.120s. Plain is the shortest of the three, i.e. it is not paying for inter-letter pauses, which is consistent with ess-bee-nineteen said smoothly; nothing in it suggests a degenerate reading, and it is NOT separable from the one-word pole on length alone, which is why this is a judgement. The digits are read as 'nineteen' in every candidate. Failure mode to listen for on review: 'sbee-nineteen' or 'sib-nineteen' as a single word. The name appears twice in the script.",
+    "SM": "bare 'SM', inside the list 'HYBE, SM, JYP or YG'. Not separately probed: 'SM Entertainment' was confirmed 2026-10-14 as reading S M rather than as a word, and the two letters are identical here. Listed so it is not re-probed.",
+    "Yongsan": "probed 2026-11-08; ko decode gives 용산, correct.",
+    "Pledis": "probed 2026-11-08; en 'Pledis', ko 'Pletis'. 햬레디스. The en/ko split is the voicing of a Korean lenis stop, which transcribes either way; the audio is right.",
+    "Carats": "probed 2026-11-08; both decodes write 'carrots'. NOT A DEFECT - 'carat' and 'carrot' are homophones in standard English, so this is the transcriber picking the commoner spelling of a sound that is already correct. Matched-minimal-pair case: there is nothing to respell TO.",
+    "La Chica": "probed 2026-11-08; 'La chica' in both decodes.",
+    "Badvillain": "probed 2026-11-08; both decodes write 'Bad villain', which IS the group's pronunciation. All-caps-adjacent compound read as two words, correctly.",
+    "ENHYPEN": "probed 2026-11-08 against 'En Hypen', 'Enhypen', 'En-Hy-Pen'. All four decoded 'en-hyphen' in en and 인-hyphen in ko, which looks like a /f/ error and is NOT one. SETTLED ACOUSTICALLY against a minimal pair I controlled - 'ENHYPEN' vs 'ENHYFEN' - by zero-crossing rate in the low-energy region before the final syllable: the P spelling holds ZCR 0.05-0.19 through a 70 ms near-silence, which is a STOP CLOSURE, while the F spelling's same region rises to ZCR 0.21-0.39 at the same low amplitude, which is FRICATION. The voice distinguishes them and reads ENHYPEN with a P. Whisper's 'hyphen' was pure orthographic snapping to the common word. NEW TECHNIQUE: energy alone cannot tell a stop closure from a weak fricative, but ZCR in the low-energy region can, and it works where the round-trip is blind.",
+    "suneung": "probed 2026-11-11 against 'soo-nung', 'soo-neung', 'Soonung'; then a second round of 'soo-nuhng', 'soonoong', 'su-nung', 'soo-nungg', 'sooNUNG'. ROUND ONE DECODED EVERY CANDIDATE AS THE WRONG WORD (수는, losing the final velar nasal) AND ROUND TWO DECODED EVERY CANDIDATE CORRECTLY AS 수능 - including spellings that differed from round one's by one character. That is not a spelling effect. A MATCHED PAIR INSIDE ONE PROBE settled it: 'suneung' and 'soo-nuhng' interleaved in a single request both decode 수능, in en and in ko, at both of their occurrences. The plain spelling was always right and round one was PROBE-CONTEXT NOISE. See docs/pronunciation.md, 'when every candidate fails for the other reason'.",
+    "Taeil": "probed 2026-11-11. Same false-failure pattern as suneung: a four-candidate probe decoded every spelling as 태유, dropping the final liquid. A matched pair of 'Taeil' against 'Tay-ill' in one probe decodes 태일 for both, twice each. Plain spelling confirmed; the respelling buys nothing.",
+    "Shawol": "probed 2026-11-11 against 'Sha-wol', 'Shawall', 'Shah-wol', 'Shaw-wall'. A first probe decoded the plain spelling as 샤올; a matched pair of 'Shawol' against 'Sha-wol' decodes IDENTICALLY for both (샤워 in ko, sha'wol in en), so the hyphen changes nothing and there is nothing to respell to. SHINee's fandom name, spoken once.",
+    "Haechan": "probed 2026-11-11. A first probe gave 혜찬 and a second gave 해찬 for the same plain spelling, which is the probe-context artefact again. 혜 and 해 are merged in modern Seoul Korean in any case, so the distinction the first decode appeared to find is not one a listener can hear.",
+    "Hoshi": "probed 2026-11-11; decodes 호시 in ko and 'Hoshi' in en. Correct first time.",
+    "Mojave": "probed 2026-11-11; decodes 'Mojave' in both languages. English place name, no issue.",
+    "Rino Nakasone": "probed 2026-11-11; decodes verbatim in both languages. Japanese choreographer, named once.",
+    "Shim Jae Won": "probed 2026-11-11; decodes 'Shim Jai Won' / 'Shim Jaiwon'. 재 and the transcriber's 'Jai' are the same sound, so this is an orthographic choice and not an error. Named once.",
+    "2NE1": "probed 2026-11-11 against 'Twenty One' and 'Too Anny Won'. The DIGITS ARE SAFE HERE, which is the opposite of the usual rule: ElevenLabs reads '2NE1' as 'twenty-one', which is the group's actual pronunciation, and the decode is '21' - byte-identical to the decode of the literal words 'Twenty One'. 'Too Anny Won' decoded 'to any one' and is wrong. Left as digits in the script, uniquely among numerals.",
+    "Lee Soo-man": "probed 2026-11-18 against 'Lee Soo Man' in one matched pair. Both decode identically as 리수 만 in ko and 'Lee Soo Man' in en, so the hyphen is not spoken and changes nothing. The central name of the video, said sixteen times.",
+    "Lee Sung-soo": "probed 2026-11-18, plain spelling only, decodes 이성수 in ko - correct - and the same audio gives 리성수 on its second occurrence, which is the decoder's usual wobble on an English 'Lee' and not a difference in the audio. SM's former co-CEO.",
+    "Hyun Jin-young": "probed 2026-11-18, decodes 현진영 in both en and ko. Correct. Lee's first signing, 1989.",
+    "Apgujeong": "probed 2026-11-18, decodes 압구정 - correct - in the eight-candidate Korean-name probe. A LATER CONTROLLED PROBE of the same spelling decoded it as 아프가정, which is PROBE-CONTEXT NOISE of exactly the kind recorded under 'suneung': the clean read stands, and the second read is not evidence against it.",
+    "Bang Si-hyuk": "probed 2026-11-18, decodes 방시혁 in both en and ko. Correct. HYBE's chairman.",
+    "Kim Beom-su": "probed 2026-11-18. ROUND ONE DECODED IT WRONG as 김펌수, losing the 범 - a plausible-looking failure that would have bought a respelling. A MATCHED PAIR of 'Kim Beom-su' against 'Kim Bum-soo' in one request then decoded the two IDENTICALLY (KIM BUM SU in en, KIM BOM SU in ko), so the spelling has no effect and round one was probe-context noise. Same pattern as suneung and Taeil. Kakao's founder.",
+    "Kim Heon-sik": "probed 2026-11-18, decodes 김헌식 in both en and ko. Correct. The culture critic quoted on early debuts.",
+    "Aijing": "probed 2026-11-18 against 'Eye-jing'. Both decode 아이징 in ko and 'Ai Jing' in en, identically, so the plain spelling already gives two syllables ai-jing. A2O LITE's thirteen-year-old Chinese member.",
+    "Kakao": "probed 2026-11-18 against 'Kah-kah-oh'. THE ENGLISH DECODE CARRIES NO INFORMATION: the plain spelling comes back as the real English word 'cacao', which is the snap-to-a-real-word failure in docs/pronunciation.md. The KOREAN decode separates nothing but settles everything - both candidates decode 카카오, which is correct. No respelling needed.",
+    "A2O": "probed 2026-11-18 against the explicit 'A two O'. Both decode as 'A2O', identically, in en and ko. CONFIRMED BY DURATION in a matched carrier as well: 0.68s, which is three spoken units (A-two-O) and not a single syllable. Lee Soo-man's new company, said eleven times, and the digit never reads as 'twenty'.",
+    "BoA": "probed 2026-11-18 against 'Bo-Ah' and 'Boh-Ah'. THE ENGLISH DECODE CARRIES NO INFORMATION - all three write 'BOA', the English word for the snake, and that is the one failure that would matter here. Settled two other ways. (1) A CONTROLLED KOREAN DECODE with a known-good Korean word in the same request: all three candidates decode to Hangul, as 보화 - two clear syllables bo-a - not to a Latin 'boa'. (2) DURATION in a matched carrier: 0.51s, i.e. two syllables. So the voice says bo-ah and the plain spelling needs nothing. Central to this script, said six times, and never rendered by this voice before today.",
+    "H.O.T.": "probed 2026-11-18 against the spaced 'H O T'; both decode as 'HOT', which cannot distinguish the spelled letters from the English word 'hot'. SETTLED BY DURATION in one matched carrier, against two controls: 'H.O.T.' ran 0.80s and 'S.E.S.' (which has no word reading and must be letters) ran 0.92s, while the bare word 'hot' ran 0.48s. The dotted form sits in the letter-spelling range at 1.7x the word, so it is being spelled out. Same method as EXO-K.",
+    "S.E.S.": "probed 2026-11-18, decodes 'SES' - the decoder strips the dots but keeps three letters, and there is no word reading to confuse it with. 0.92s in a matched carrier, the longest of the acronyms measured, i.e. fully spelled.",
+    "Shinhwa": "probed 2026-11-18 against the hyphenated 'Shin-hwa'. Both decode identically as SHIN HUA in en and in ko, so the hyphen changes nothing and there is nothing to respell to. Neither candidate produced Hangul, which is why this is recorded as a no-difference result rather than a verified one; listen for it on review. Said once.",
+    "Soulite": "probed 2026-11-18, decodes 'Soulite' as written in both languages. A2O's fictional planet, so there is no external correct pronunciation to miss - 'soul-ite' is the intended reading and is what comes back.",
+    "Zalpha": "probed 2026-11-18, decodes 'Zalpha' as written. Lee's coinage for Gen Z plus Gen Alpha, so again no external target; zal-fa is the reading.",
+    "Gaussian": "probed 2026-11-18, decodes 'Gaussian' as written. Part of '4D Gaussian splatting'.",
+    "NewJeans": "probed 2026-11-18, decodes as 'new genes'. NOT A DEFECT: 'jeans' and 'genes' are exact homophones in English, so the transcript cannot tell them apart and the audio is correct either way. See the ASR-homophone rule - check once, record, never chase.",
+    "Krystal": "probed 2026-11-18, decodes as 'crystal', which is the same homophone case as NewJeans. Correct as written.",
+    "Melon": "probed 2026-11-18, decodes 'melon'. Korea's largest streaming chart; the fruit reading is the correct sound.",
+    "Bugs": "probed 2026-11-18, decodes 'bugs'. The streaming service, correct as written.",
+    "ADOR": "Probed 2026-11-22 (newjeans-optional-floor). MATCHED PAIR: 'ADOR' and 'Adore' decoded byte-identically ('Adore' bare, 'a door' mid-sentence). The plain spelling already produces the intended sound, so no respelling. 'a door' in a transcript is an ASR snap to an English phrase, NOT a defect - do not chase it through the verify diff.",
+    "Minji": "Probed 2026-11-22. Round-tripped as 'Minji'. Control (Taemin) decoded correctly in the same probe.",
+    "Hanni": "Probed 2026-11-22. Round-tripped as 'Hani' - one n. Same sound, orthographic only. Not a defect.",
+    "Danielle": "Probed 2026-11-22. Round-tripped as 'Danielle'. Ordinary English given name, no Korean decode needed.",
+    "Min Hee-jin": "Probed 2026-11-22. Round-tripped as 'Minheejin' - correct sounds, joined orthography. Not a defect. Expect the joined form in the verify diff.",
+    "Noh Jong-eon": "Probed 2026-11-22 (노종언, the Seoul entertainment lawyer quoted by the NYT). Round-tripped as 노 종언, correct. REJECTED: 'Noh Jong-un', which decodes as 노 종은 - wrong vowel, and it also collides with a far more famous name. Keep the -eon spelling.",
+    "Haerin": "Re-probed 2026-11-22 and the earlier verdict HOLDS: leave as written. Three probes. (1) Latin decode renders it 'Hedin' and 'Heading' - an ASR snap to an English word, the documented failure class. (2) Hangul decode of four respellings (Hae-rin, Hay-rin, Heh-rin, Hairin) returned 헤린 for ALL FOUR; 헤 and 해 are merged in modern Seoul Korean, so the sound is right. (3) MATCHED PAIR: plain 'Haerin' and 'Hae-rin' in one request decoded identically, so the hyphen buys nothing. The control (Taemin) FAILED in that third round, so round three carries no information about correctness - but the matched pair still stands, because both members failed the same way. JUDGEMENT CALL, recorded: no candidate beats the plain spelling. Expect 'heading' in the verify diff and ignore it.",
+    "won (Korean currency)": "NOT probed, and deliberately not respelled. 'won' is a homophone of 'one' in English speech, so a verify diff will show replacements like script['billion won'] -> asr['billion one'] everywhere a figure appears. This is the ASR-homophone class: check once, record, never chase. Any respelling would make the narration wrong.",
+    "Gwanghwamun": "probed 2026-11-26 against Gwanghwamun, Gwang-hwa-mun, Kwanghwamun; all three round-tripped identically as 광화문 under large-v3-turbo ko decode, the correct target - plain spelling safe.",
+    "Suho": "Probed 2026-11-26 against Suho (EXO member). Round-tripped as 수호, the correct name, in a single 8-way batch probe. Confirmed as written.",
+    "Chanyeol": "Probed 2026-11-26 against Chanyeol (EXO member). JUDGEMENT CALL, not a clean round-trip: four renders of the plain spelling, in one request, all decoded (ko) as 찬양 ('chan-yang', 'praise/hymn') rather than the real name 찬열 ('chan-yeol'), while the en decode consistently wrote 'chanyol' - phonetically closer to the correct -yeol ending than to -yang. Read per docs/pronunciation.md as the documented failure where a Korean ASR snaps an uncommon proper noun to a common real dictionary word regardless of audio; the en decode, lacking a comparable 'chanyang' prior, tracked the audio more faithfully. Confirmed as written on that basis. If revisited, listen for whether the render ends on '-yeol' or drifts to '-yang'.",
+    "D.O.": "Probed 2026-11-26 against D.O. (EXO member, Do Kyung-soo). Round-tripped as 디오 / 'Dio' across renders - correct, this stage name is spoken 'Dee-Oh', which is exactly what that reading is. Confirmed as written.",
+    "Kai": "Probed 2026-11-26 against Kai (EXO member). Round-tripped as 카이, correct, in an 8-way batch probe. Confirmed as written.",
+    "Sehun": "Probed 2026-11-26 against Sehun (EXO member). Round-tripped as 세훈, correct, in an 8-way batch probe. Confirmed as written.",
+    "THAAD": "Probed 2026-11-26. En decode consistently wrote 'Thad', matching the real-world pronunciation of the missile-defense acronym (not spelled out letter by letter); ko decode left it as the Latin acronym rather than transliterating, which is the expected behaviour for an untranslated English initialism. Confirmed as written.",
+    "Company Soo Soo": "Probed 2026-11-26 (D.O.'s agency). Round-tripped cleanly as 'Company Susu' in both languages across two separate renders - two clean syllables, no stutter, no drift toward 'Sue Sue'. Confirmed as written.",
+    "EX'ACT": "Probed 2026-11-26 (EXO's 2016 album). Round-tripped as 'Exact' consistently, which is the correct spoken form of the stylised title. Confirmed as written.",
+    "Changbin": "probed 2026-12-04 for stray-kids-turned-it-down; round-tripped as 창빈 in ko and Changbin in en, both occurrences, matching a hyphenated Chang-bin control exactly.",
+    "Hyunjin": "probed 2026-12-04 for stray-kids-turned-it-down; round-tripped as 현진 in ko and Hyunjin in en, matching the real name.",
+    "Seungmin": "probed 2026-12-04 for stray-kids-turned-it-down. First batch (an 8-candidate request) came back with a corrupted ko decode from this point in the batch onward - spurious repeated \"창빈\" fragments bleeding into later options, the same probe-context-is-a-variable failure documented elsewhere in this file. A clean, isolated matched-pair re-probe (Seungmin, Woojin, Seungmin, Woojin) round-tripped both occurrences correctly as 승민 in ko and Seungmin in en - the long batch was the variable, not the name.",
+    "Woojin": "probed 2026-12-04 for stray-kids-turned-it-down (the group's former member, name only - he is not the current KP-111 subject). Same corrupted-batch/clean-reprobe story as Seungmin above: the isolated re-probe round-tripped both occurrences correctly as 우진 in ko, no spurious -ng, and Woojin in en.",
+    "3RACHA": "probed 2026-12-04 for stray-kids-turned-it-down against a spelled-out \"Three Racha\" control; both the stylized numeral spelling and the control round-tripped identically to \"Three Racha\" in en, in both renders, confirming the numeral-prefixed stylization already reads correctly - no respelling needed, same logic as The8/\"The Eight\" in seventeen-owns-the-machine.",
+    "ODDINARY": "probed 2026-12-04 for stray-kids-turned-it-down; en decode collapsed to the real word \"ordinary\" (dropping the doubled d), the classic ASR-snaps-to-a-real-word failure mode this file already documents for Calvin Klein/Coachella/Showterview. Not treated as a defect: ODDINARY is itself a deliberate ODD+ORDINARY portmanteau whose intended pronunciation IS a near-homophone of \"ordinary\" - same class as the Carats/carrots entry below. The ko decode (오디나리) stayed distinct from the Korean loanword spelling for \"ordinary\" rather than snapping, which is consistent with the audio actually saying the portmanteau rather than just the dictionary word.",
+    "Jennie": "probed 2026-12-04 for blackpink-four-empires; round-tripped as 'Jennie' in en and ko, 4-way batch with Rose/Lisa/Jisoo. Confirmed as written.",
+    "Rose": "probed 2026-12-04 for blackpink-four-empires (the script's own plain spelling, no accent mark - BLACKPINK's Rosé). Round-tripped as 'Rose' in en and ko in the same 4-way batch. Confirmed as written. WARNING added 2026-12-11: plain 'Rose' renders as the one-syllable flower word, which is WRONG for BLACKPINK's Rosé (roh-ZAY). Write her name with the accent, 'Rosé' - see that entry. This 2026-12-04 round-trip only showed the transcriber writes 'Rose' back, not that the sound was right.",
+    "Lisa": "probed 2026-12-04 for blackpink-four-empires; round-tripped as 'Lisa' in en and ko. Confirmed as written.",
+    "Jisoo": "probed 2026-12-04 for blackpink-four-empires; round-tripped as 'Jisoo' in en and ko. Confirmed as written.",
+    "Goyang": "probed 2026-12-04 for blackpink-four-empires (Goyang Stadium) against Goyang/Go-yang/Goh-yahng; all three round-tripped identically correct as 고양 in ko and 'Goyang' in en. Confirmed as written.",
+    "Heechul": "probed 2026-12-04 for super-junior-built-to-graduate against 'Hee-chul' with a Donghae control anchoring the probe (control confirmed clean, correct round-trip to 尊들해/동해 in every clean probe this project). Both 'Heechul' and 'Hee-chul' round-tripped identically to 히치얼 in both en and ko decode modes - not the target hangul 희철, but since both candidates (including the hyphenated control) land on the exact same wrong result, the transcript carries no information, same resolution class as the existing Kibum/THAAD entries. Confirmed as written by judgement call.",
+    "Kyuhyun": "probed 2026-12-04 for super-junior-built-to-graduate against 'Kyu-hyun' with a Donghae control anchoring the probe (control clean). Both 'Kyuhyun' and 'Kyu-hyun' stayed literal Latin-script 'Kyuhyun' in BOTH en and ko decode modes, across two separate clean probes - the model echoing a memorized canonical spelling regardless of audio. Same resolution class as the existing THAAD entry. Confirmed as written by judgement call.",
+    "Donghae": "used as the anchor/control name in every KP-113 pronunciation probe run 2026-12-04 (probes h through n); round-tripped correctly and consistently to 동해 in both en and ko decode modes across every clean probe, confirming both the name itself and that those probes' results are trustworthy.",
+    "Eunhyuk": "probed 2026-12-04 for super-junior-built-to-graduate (probe-sj113-n, Donghae control first) against a clean Donghae anchor; round-tripped correctly to the target hangul 은혁 in both en and ko decode modes.",
+    "Yesung": "probed 2026-12-04 for super-junior-built-to-graduate (probe-sj113-n, Donghae control first); ko-mode round-tripped correctly to the target hangul 예성. en-mode instead returned 예상 ('forecast'), a real/common Korean word the model snapped to - the documented ASR-snaps-to-a-real-word false-negative pattern, not a real defect, since the native-language (ko) decode is the one that matches the target. Confirmed as written.",
+    "Siwon": "probed 2026-12-04 for super-junior-built-to-graduate; three separate isolated probes (each paired with a clean anchor) all round-tripped correctly to the target hangul 시원 in both en and ko decode modes, after an earlier 4-candidate batch probe (Kyuhyun/Ryeowook/Shindong/Siwon) produced a corrupted 'Shihuan' result that did not replicate in isolation - see the probe-context-is-a-variable pattern documented elsewhere in this file. Confirmed as written.",
+    "Shindong": "probed 2026-12-04 for super-junior-built-to-graduate (probe-sj113-k, Donghae control first) against 'Shin-dong'; both candidates round-tripped cleanly and identically to the target hangul 신동 in both en and ko decode modes. An earlier batch probe had produced an untransliterated Latin-script result for this name, but that did not replicate in this clean, control-anchored re-probe - another instance of the probe-context-is-a-variable pattern. Confirmed as written.",
+    "Jaejoong": "probed 2026-12-11 for tvxq-three-restarts (probe-tvxq109-a, Changmin as control). Target established first: Kim Jae-joong, 재중, JEH-joong. ko decode 재중 (exact), en decode 'Jaejung'. Confirmed as written.",
+    "Yoochun": "probed 2026-12-11 for tvxq-three-restarts (probe-tvxq109-a). Target: Park Yoo-chun, 유천, YOO-chuhn (Korean 천 = cheon, an unrounded 'uh' vowel). ko decode left it in Latin as 'yuchun', en decode 'Yuchen' - the reduced second vowel is consistent with the target cheon rather than an English 'choon'. JUDGEMENT, not a clean Hangul round-trip; kept as written. Appears once.",
+    "Junsu": "probed 2026-12-11 for tvxq-three-restarts (probe-tvxq109-a). Target: Kim Jun-su, 준수, JOON-soo. en decode 'Junsu' exact, ko decode Latin 'junsu' (no Hangul emitted). Read as the target; confirmed as written. Appears once.",
+    "Kōhaku": "probed 2026-12-11 for tvxq-three-restarts (probe-tvxq109-b) against 'Kohaku' and the respelled control 'Koh-hah-koo'. Target: 紅白, KOH-hah-koo (long first o). All three, including the control that can only be read one way, decoded as 'Kohaku' in en and ko - the macron is not tripping the voice. The control matching means the transcript cannot rank candidates, but every candidate lands on the real word, which is the target. Keep the correctly-spelled 'Kōhaku' in 01-script.txt; confirmed as written.",
+    "Park Jin-young": "probed 2026-12-21 (tw114): en 'Park Jin-young', ko 박진영 = target.",
+    "STAY": "probed 2026-12-11 for stray-kids-kept-the-noise (probe-skz111-b); the Stray Kids fandom name. All-caps is NOT spelled out here - decoded as the word 'Stay' in en and ko, which is the target. Confirmed as written.",
+    "THIS & THAT": "probed 2026-12-11 for stray-kids-kept-the-noise (probe-skz111-b) against a 'This and That' control; both decoded identically 'This and that' in en and ko - the all-caps title and the ampersand read as words. Confirmed as written.",
+    "S.Coups": "probed 2026-12-11 for seventeen-nobody-left (KP-110), Hoshi-anchored batches probe-svt110-a/b/c; en+ko decode 'S-coops' (es-coops, the member's own pun on 'scoop'), correct as written.",
+    "Jeonghan": "probed 2026-12-11 for seventeen-nobody-left (KP-110), Hoshi-anchored batches probe-svt110-a/b/c; en decode 'Cheonghan' - the documented pattern where an unaspirated Korean j reads as 'ch' to an English transcriber; the prior seventeen-owns-the-machine probe's ko decode gave 정한 exactly. Correct as written (judgement on the en leg).",
+    "Wonwoo": "probed 2026-12-11 for seventeen-nobody-left (KP-110), Hoshi-anchored batches probe-svt110-a/b/c; decode 'Wonu', the right sound for 원우 (won-u); correct as written.",
+    "Mingyu": "probed 2026-12-11 for seventeen-nobody-left (KP-110), Hoshi-anchored batches probe-svt110-a/b/c; ko decode 민규, exact.",
+    "Seungkwan": "probed 2026-12-11 for seventeen-nobody-left (KP-110), Hoshi-anchored batches probe-svt110-a/b/c; ko decode 승관, exact (en 'Sungguan', same vowel drift as the prior probe).",
+    "Vernon": "probed 2026-12-11 for seventeen-nobody-left (KP-110), Hoshi-anchored batches probe-svt110-a/b/c; en+ko 'Vernon', ordinary English name, correct.",
+    "DK": "probed 2026-12-11 for seventeen-nobody-left (KP-110), Hoshi-anchored batches probe-svt110-a/b/c; en+ko 'DK', read as the two letters D-K, which is the target.",
+    "Dino": "probed 2026-12-11 for seventeen-nobody-left (KP-110), Hoshi-anchored batches probe-svt110-a/b/c; en+ko 'Dino', correct.",
+    "Bulacan": "probed 2026-12-11 for seventeen-nobody-left (KP-110), Hoshi-anchored batches probe-svt110-a/b/c; decode 'Bulakan' (boo-LAH-kahn), the right Tagalog sound; spelling difference only.",
+    "FML": "probed 2026-12-11 for seventeen-nobody-left (KP-110), Hoshi-anchored batches probe-svt110-a/b/c; en+ko 'FML', read as the three letters; the album title is the acronym, so that is the target.",
+    "Rosé": "probed 2026-12-11 for blackpink-four-stars (KP-112). TARGET from outside sources first: BLACKPINK's Rosé is pronounced roh-ZAY, two syllables (Hangul 로제), not the flower. ASR transcript carried no information in a mixed batch (every candidate, including a plain 'Rose' control, came back 'Rosé' - and the energy envelope showed the 'Rose' control itself rendered two-syllable there, i.e. context bleed from the preceding 'Rosé' candidate, the probe-context-is-a-variable trap). Re-probed ISOLATED, one candidate per request with a Jennie control: plain 'Rose' -> transcript 'Rose', a single voiced nucleus ending in z-frication, 0.26-0.38s per token; 'Rosé' -> transcript 'Rosé', two voiced nuclei split by the z, 0.58-0.68s. So the accented spelling renders the correct roh-ZAY and is CONFIRMED AS WRITTEN. Keep the accent in both 01-script.txt and the tagged file. probe-bp112b-rose-plain/-accent.mp3.",
+    "SoFi": "probed 2026-12-11 for blackpink-four-stars (SoFi Stadium) against 'So-Fi'; both round-tripped as 'SoFi' in a Jennie-anchored batch. Confirmed as written.",
+    "BLINK": "probed 2026-12-11 for blackpink-four-stars (BLACKPINK's fandom name) against 'Blink'; both round-tripped as 'Blink' - all-caps is read as the word, not spelled out. Confirmed as written.",
+    "JUMP": "probed 2026-12-11 for blackpink-four-stars (BLACKPINK's 2025 single) against 'Jump'; both round-tripped as 'Jump' - read as the word. (The probe tail shows the documented whisper 'Option 8' repetition loop; ignore.) Confirmed as written.",
+    "Jihyo": "probed 2026-12-21 (tw114): four spellings (Jihyo, Jee Hyo, Jee-hyoh, Ji-hyo) all round-tripped IDENTICALLY (en: 'Jihyo'/hangul 지혁, ko: 지혜) - identical across candidates means the large model cannot separate them, so the plain spelling is safe. JUDGEMENT CALL: ko decode 지혜/지혁 is ASR snapping to a commoner name, not a defect.",
+    "Chaeyoung": "probed 2026-12-21 (tw114): Chaeyoung / Chae-young / Chay Young / Cheh Young all round-tripped identically ('Chae-young', ko 최영). Plain spelling kept; ko 최영 vs target 채영 is ASR snapping. JUDGEMENT CALL.",
+    "Jeongyeon": "probed 2026-12-21 (tw114): en 'Jungyeon', ko 정연 = target 정연. Plain spelling right.",
+    "Mina": "probed 2026-12-21 (tw114): en 'Mina' in three probes; ko decode was carrier noise (정연/미니라) so uninformative; Mina/Meena/Mee-na identical. Plain spelling kept.",
+    "Sana": "probed 2026-12-21 (tw114): en/ko 'Sana' for Sana / Sah-nah / Sahna. Plain spelling kept.",
+    "TWICE": "probed 2026-12-21 (tw114): en 'Twice'/'TWICE', ko 'TWICE'.",
+    "Feel Special": "probed 2026-12-21 (tw114): en 'Feel special'."
+  },
+  "Jin": {
+    "say": "Jeen",
+    "superseded": [],
+    "note": "김석진 / stage name 진. Korean ㅣ is a tense long /i/ (\"ee\" as in \"see\"), never English short-i as in \"win\". Two probes: round one, plain \"Jin\" and a forced-long \"Jeen\" BOTH round-tripped as the English word \"Gene\" (long ee) - no discrimination. Round two, a control set (Jin / Jinn / Jeen / Gin) broke the tie: \"Jin\" came back as \"gin\" (short i, wrong), \"Jinn\" and \"Gin\" also read short, and \"Jeen\" alone came back as \"jean\" (long ee, correct) - the ko-mode decode even wrote 진 for every short-i take and broke into English only for \"Jeen\", confirming it sounds meaningfully different. Plain \"Jin\" is unstable across renders (right in round one, wrong in round two); \"Jeen\" was correct every time it appeared. Chosen for reliability, not a single clean round-trip."
+  },
+  "Suga": {
+    "say": "Shuga",
+    "superseded": [],
+    "note": "슈가, Min Yoongi's stage name. Revised Romanisation Syuga: the 슈 syllable is ㅅ + the ㅠ y-glide, which palatalises to \"sh\" in standard Korean phonology - the same rule that makes 시 \"shi\" not \"see\". The name is also explicitly inspired by being told he was \"always cool like sugar\", and English \"sugar\" itself starts with /ʃ/ (sh), not /s/, despite the spelling. Both sources point to an sh onset. ASR could not confirm this: \"Suga\" and \"Shuga\" rendered side by side transcribed identically as \"Suga\" in both languages - the model defaulting to the famous spelling regardless of audio, the same pattern as Kibum and Showterview in docs/pronunciation.md. Judgement call, not a clean round-trip: \"Shuga\" is chosen because it forces the correct onset unambiguously in English spelling, where the plain form risks a reader - human or model - defaulting to the regular, uncued /s/."
+  },
+  "Reverxe": {
+    "say": "Reverse",
+    "superseded": [],
+    "note": "Album title, stylised REVERXE for an S->X logo swap; real pronunciation is 'reverse' per Sports Khan's Korean coverage (리버스, ri-beo-seu). A 2026-10-12 three-way probe ('Reverxe', 'Reverse', 'Rih-verz') round-tripped IDENTICALLY as 'reverse' and the plain spelling was initially kept as written on that basis. The full exo-blueprint-problem render then produced 'Reverks' on its one real occurrence - eleven_v3 single-render stochastic drift on the stylised X, same failure class as the Jangsari drift noted elsewhere in this file, but this is the album the whole fourth crack is about, not a background detail, so it gets a respelling rather than being logged as an accepted defect. Re-probe if this word becomes load-bearing again elsewhere."
+  },
+  "1521": {
+    "say": "fifteen twenty-one",
+    "note": "Year/date. Magellan's expedition reaching the Philippines. A bare numeral is read as a cardinal."
+  },
+  "1922": {
+    "say": "nineteen twenty-two",
+    "note": "Year/date. Tutankhamun's tomb rediscovered. A bare numeral is read as a cardinal."
+  },
+  "1925": {
+    "say": "nineteen twenty-five",
+    "note": "Year/date. The mask uncovered. A bare numeral is read as a cardinal."
+  },
+  "2017": {
+    "say": "twenty seventeen",
+    "note": "Year/date. GW170817, the first observed neutron-star merger. A bare numeral is read as a cardinal."
+  },
+  "1323 BC": {
+    "say": "thirteen twenty-three BC",
+    "note": "Year/date. Tutankhamun's burial. Written without full stops: 'B.C.' makes the transcript splitter break the line at 'B.' and 'C.' A bare numeral is read as a cardinal."
+  },
+  "INB100": {
+    "say": "I N B one hundred",
+    "note": "probed 2026-10-17 against 'I N B 100', 'I N B one hundred' and a fully spelled control 'Eye En Bee One Hundred'. Transcript snapped all four to 'INB 100' and could not discriminate (same class as XOXO/TVXQ/KATSEYE), so settled by duration: the spelled control ran 11.96s and 'I N B one hundred' 12.16s - a match - while the plain 'INB100' ran 10.28s, about 0.57s short PER OCCURRENCE. The plain spelling is compressing rather than reading the letters."
+  },
+  "ILLIT": {
+    "say": "Eyelit",
+    "superseded": [
+      "Eye-lit",
+      "Aye-lit"
+    ],
+    "note": "아일릿. The bare spelling is read ILL-it, which is wrong - the group is EYE-lit. Settled by a MINIMAL PAIR on a clean probe: 'Illit' round-tripped as 'illet' (short i) while 'Eyelit' round-tripped as 'islet', a real English word pronounced EYE-let, which is the onset we want. The hyphenated forms were tried first inside a probe whose earlier option had been spelled out letter by letter; whisper had dropped into spelling mode and transcribed ALL of them as letters, so that round proved nothing. Re-probe with the respelling FIRST when a previous option may have been spelled out."
+  },
+  "Hyein": {
+    "say": "Hyeh-in",
+    "superseded": [],
+    "note": "혜인, NewJeans. JUDGEMENT CALL, not a clean round-trip. The bare spelling demonstrably collapses to one syllable - it round-tripped as 'hain' on an uncontaminated probe, and the name is two syllables, hye + in. But ASR could not discriminate between Hyeh-in, Hey-in and 'Hyeh in': the carrier sentence turns all three into 'hieing', and it mangled the control 'Haerin' into 'heading' in the same round, so the probe was measuring the carrier rather than the name. Chosen from Korean phonology, with the hyphen forcing the syllable break. Haerin was left as written for the same reason - its probe failed, so there was no evidence to act on."
+  },
+  "Ha Sang-beg": {
+    "say": "Ha Sang Beck",
+    "why": "Probed 2026-10-30 for key-dressed-the-song. The correct spelling, and the variants Ha Sang Beg / Hah Sang Beg, all render the final syllable as 'bayg'. The Korean is closer to 'bek'. Beck/Bek/Sahng-Beck all give the right vowel; Beck is the plainest."
+  },
+  "Woozi": {
+    "say": "Woojee",
+    "superseded": [
+      "Woo-jee",
+      "Woojie"
+    ],
+    "note": "우지, WOO-jee. The plain spelling reads with an English /z/ - whisper wrote 'woozy' for it in both the en and ko decodes. All three /dZ/ respellings came back as 'wooji'. The Korean decode is useless here: it collapsed to 우지 for ALL FOUR candidates including the wrong one, which is the neighbourhood collapse docs/pronunciation.md records for '-hyun'. The EN decode is the discriminating one and it separated the plain spelling from the other three cleanly. Woojee chosen over Woo-jee and Woojie because it held as 'wooji' BOTH in isolation and mid-sentence in both decodes, while Woojie drifted back to 'woozy' mid-sentence in the ko decode."
+  },
+  "Gabee": {
+    "say": "Gah-bee",
+    "superseded": [
+      "Gabi",
+      "Ga Bee"
+    ],
+    "note": "가미, the dancer who leads La Chica; target GAH-bee. SETTLED BY FORMANT, NOT BY ASR: all four candidates decoded as 'Gabby' in both languages, because whisper snaps to the common English name - the matched-minimal-pair failure in docs/pronunciation.md. LPC F1/F2 at the first vowel over three windows each separates them decisively: plain 'Gabee' F1 376-529 Hz / F2 2213-2315 Hz, i.e. a FRONT vowel (gay-bee or gab-ee); 'Gah-bee' F1 788-902 Hz / F2 1631-1748 Hz, an open back vowel, which is 가. Within-spelling spread is 102 Hz and 117 Hz on F2 against a 570 Hz gap, and F1 moves 400 Hz the other way, so this is signal and not noise."
+  },
+  "THAAD": {
+    "say": "Thad",
+    "superseded": [],
+    "note": "Acronym for Terminal High Altitude Area Defense, universally read in English-language news as one syllable, thad, rhyming with sad. ASR round-trip carried no information: THAAD, Thad, and a deliberately letter-spelled T H A A D control all transcribed back as the acronym THAAD in both en and ko decodes - the model snapping to the canonical spelling regardless of audio, the same failure mode documented for Calvin Klein and Coachella. Judgement call from the established target, not a clean round-trip."
+  },
+  "I.N": {
+    "say": "I-N",
+    "superseded": [],
+    "note": "probed 2026-12-04 for stray-kids-turned-it-down. Plain \"I.N\" (with the period) collapsed to the real word \"in\" in en (single syllable, 인 in ko) - an ASR-snap-to-a-real-word failure, and a real ambiguity risk since the stage name IS two letter-names, not the preposition. \"I-N\" and \"Eye-En\" (hyphenated, no period) both round-tripped as a clear two-syllable \"i-in\"/아인 in both languages, discriminating cleanly from the plain spelling. Adopted I-N as the respelling."
+  },
+  "APT": {
+    "say": "Apateu",
+    "superseded": [],
+    "note": "probed 2026-12-04 for blackpink-four-empires (Rose & Bruno Mars' song title, stylised \"APT.\" with a trailing period - glossary key deliberately omits the period so edge()'s trailing \\b matches inside the quoted/punctuated title rather than failing against it, per bin/apply_pronunciations.py). TARGET ESTABLISHED IN WRITING FIRST: Official Charts and The Mary Sue both independently describe the title's correct spoken form, in English-language coverage, as \"ap-a-teu\"/\"a-pa-teu\" - the Korean word for apartment (the song's actual subject, a Korean drinking game) - and The Mary Sue explicitly flags that the plain lettered reading would be confusing. ASR round-trip then DISCRIMINATED cleanly rather than snapping uniformly: plain \"APT.\" and spelled-out \"A.P.T.\" both decoded as the real English word \"APT\" in both languages, while \"Apateu\" decoded distinctly as \"APATIU\" in both - proving the plain spelling produces the wrong target (the English adjective, not the Korean word) and that a respelling is both necessary and effective. Adopted Apateu."
+  },
+  "Ryeowook": {
+    "say": "Ryuh-wook",
+    "superseded": [
+      "Ryeo-wook",
+      "Lyeo-wook"
+    ],
+    "note": "렵욱. Target hangul is 렵욱 (ryeo-uk). Probed 2026-12-04 for super-junior-built-to-graduate with a Donghae control anchoring every probe (control clean throughout): plain 'Ryeowook' round-tripped as 여우욱 (close but drops the leading ㄹ and adds an extra vowel); 'Ryeo-wook' and 'Lyeo-wook' both round-tripped as 요구 (wrong, worse); 'Ryuh-wook' round-tripped as 리욱, the closest 2-syllable match to the target 렵욱 and the only candidate that produced a real discriminating signal rather than an identical/uninformative result across candidates. An earlier un-anchored batch probe for this name produced an internally-inconsistent result (the same probe's Donghae control also failed to decode correctly) and was discarded as corrupted per the probe-context-is-a-variable pattern."
+  },
+  "NOEASY": {
+    "say": "Noisy",
+    "superseded": [],
+    "note": "REVISED 2026-12-11 for stray-kids-kept-the-noise (KP-111, rewritten script). The 2026-12-04 entry had this under confirmed-as-written because plain NOEASY round-trips as 'No easy' in en - but that was checked against the wrong target. The album's Korean title is 노이지, i.e. it is SAID 'noisy' (the spelling puns on 'no easy'), and this script introduces it as 'a play on the word noise', which only lands if the listener hears 'noisy'. Probe probe-skz111-a (Changbin control): plain NOEASY decoded en 'No easy' but ko 노이지; 'Noisy' decoded en 'Noisy' / ko 'noisy' (its in-sentence repeats bled to 'no easy' from the preceding option - probe-context bleed, the first, isolated read is the evidence). Respelled to 'Noisy' in the tagged script only. Previous note: probed 2026-12-04 for stray-kids-turned-it-down; round-tripped cleanly as \"No easy\" (two words) in en, matching the group's own stated reading of the stylized compound."
+  },
+  "E.L.F.": {
+    "say": "Elf",
+    "superseded": [],
+    "note": "Super Junior's fandom name (Ever Lasting Friends), said as one word, 'elf'. Probed 2026-12-11 for super-junior-refused-to-end (probe-sj113b-elf, Donghae control first, clean). Transcript carried no information: 'E.L.F.', 'Elf' and the letters control 'Ee Ell Eff' all decoded as 'ELF' in en and ko. SETTLED BY DURATION (whisper word timestamps, same carrier): mid-sentence 'E.L.F.' 1.20s vs letters control 1.36s vs 'Elf' 0.60s; in-line 0.74s vs 1.02s vs 0.48s. The dotted spelling is being read as letters, so respell 'Elf' in the tagged file. NOTE: bin/apply_pronunciations.py's edge() ends the pattern with \\b, which cannot match after a trailing '.', so this key is NOT applied automatically - hand-apply it in 01-script-tagged.txt (or fix edge() for keys ending in punctuation)."
+  },
+  "2NE1": {
+    "say": "Two N E One",
+    "note": "Girl group (YG, 2009-2016). Probed 2026-12-21 for twice-still-sells-out-stadiums (tw114): plain '2NE1' round-tripped as '21' in both en and ko (the letters were dropped); 'Two N E One' and 'Two N E Won' both round-tripped as '2-N-E-1' (en) / '2NE1' (ko). Chose 'Two N E One'."
+  }
+}

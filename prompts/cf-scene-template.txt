@@ -1,0 +1,9 @@
+A naive children's storybook illustration drawn in coloured pencil on paper, with heavy visible pencil grain and crosshatching, thick wobbly uneven black ink outlines, and every shape filled in with flat solid colour.
+
+THE {BG} FILLS 100% OF THE IMAGE, edge to edge, like a photograph. Every pixel at the outer edge is {BG}. The top edge is {BG}, the bottom edge is {BG}, the left edge is {BG}, the right edge is {BG}, and all four corners are {BG}. There is NO white edge, NO paper edge, NO border, NO margin and NO frame around the picture. The {BG} IS the entire image, one flat even shade throughout.
+
+{OBJECTS}
+
+{FIGURES}
+
+Only these things in the picture: {INVENTORY}. Everything is drawn flat and simple, with no 3D and no perspective anywhere. Wide empty {BG} space fills the rest of the frame.

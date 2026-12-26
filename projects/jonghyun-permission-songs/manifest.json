@@ -1,0 +1,91 @@
+{
+  "created": "2026-10-20",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "stages": {
+    "1_factcheck_script": {
+      "done": true,
+      "model": "Opus 5",
+      "source_words": 950,
+      "script_words": 1577,
+      "script_clean_chars": 8419,
+      "paragraphs": 68,
+      "corrections": 7,
+      "notes": "THE HEADLINE CORRECTION IS A REPEAT. The draft says of 'Like You' that 'Jonghyun wrote it from hers' - the exact claim corrected in yesterday's video, one day earlier. The sourcing says he wrote from the MALE LISTENER's perspective, guessing the feelings of the person he liked, and the draft builds on the inversion twice. Also: the Lee Hi gratitude is mis-attributed (the discarded-songs volume and the enthusiasm are his, the gratitude is HERS); the radio award pinned to the Excellence Award, Radio DJ, at the 2015 MBC Entertainment Awards on 29 Dec 2015, with a caution that the source carrying it also misdates Blue Night's start to 2015; the show/segment distinction restored (show Feb 2014, segment July 2014); and 'End of a Day' explicitly stated NOT to have come from a listener's letter, which the draft's placement implies and which would have contradicted our own shipped script. Two '[insert clip]' production placeholders were written out as narration describing what each song does; NO LYRICS appear anywhere. The '[add personal take]' placeholder was deliberately NOT written out - this channel's scripts carry no first-person host opinion - and the beat it reserved is made as an argument instead."
+    },
+    "2_tts": {
+      "done": true,
+      "model": "Opus 5",
+      "duration_s": 615.6,
+      "duration_human": "10:15.6",
+      "billed_characters": 9287,
+      "chunks": 2,
+      "asr_similarity_raw": "97.97%",
+      "asr_similarity_adjusted": "99.90%",
+      "notes": "ZERO pronunciation probes needed and none run - every proper noun was already on _confirmed_as_written, and Tablo, Lee Hi and SHINee all produced exactly the transcription their entries say to expect. That is the whole return on keeping the glossary. 23 diff hunks, 22 of them orthography. The one real difference, 'outlived' decoding as 'outlive', was investigated rather than waved through: an isolated decode reproduced it, and a CONTROL ruled out the easy explanation - every other past-tense verb in the render came back inflected and correct, including the structurally identical 'outlasted him'. So the elision is probably in the audio. Shipped deliberately: the sentence is grammatical and means the same thing either way, and re-rendering 9,287 characters to recover one unstressed consonant is a bad trade. Recorded in verify-asr.txt rather than papered over. Second consecutive clean tail."
+    },
+    "3_scenes": {
+      "done": true,
+      "model": "Opus 5",
+      "scene_count": 62,
+      "scene_mode": "fixed-grid",
+      "step_s": 10,
+      "notes": "THE DEVICE is posture and height, taken from the script's own argument. An INSTRUCTION picture is a figure raised on a platform, arms above its head, a speech bubble over it, people below looking up; a PERMISSION picture is a figure seated on a low bench at ground level, no bubble, no platform, nobody raised. 5 instruction and 18 permission scenes, invariants byte-identical, never mixed, each proved to contain what it needs and exclude the other's furniture. Deliberately NOT the siblings' staging: ten banned motif names raise NameError, including yesterday's one-way/reply compositions and the first video's wall, rack and room. Twelve objects are asserted byte-identical against yesterday's clauses.py - same man, same jacket, same lamp, one day apart - and the ungeneratable LETTER is proved undefined with the doc grepped for 'folded sheet'. FOUR AUDIT FAILURES WERE ALL THE SAME BUG, worth recording: a guard scanning text that NAMES what it forbids. 'speech bubble' matched inside 'there is NO speech bubble'; 'sitting' matched inside FB()'s 'framed picture sitting on a lighter surface' and inside 'nobody sitting on it'; 'slumped' matched inside SEATED's 'never slumped'. Each fixed by scanning with the negation clause removed rather than by weakening the guard. A fifth change was REVERTED on purpose: capitalising interpolated clauses at sentence starts breaks every byte-exact constant assertion, and the byte-identity guarantee is worth more than the capital."
+    },
+    "4_images": {
+      "done": true,
+      "model": "Gemini (browser)",
+      "generated": 62,
+      "expected": 62,
+      "dimensions": "1024x572",
+      "verified_against_scene_text": 62,
+      "accounts": [
+        "account-a@example.com (u/0) - scenes 1-50 and 51-62",
+        "account-b@example.com (u/1) - the 16 regenerated frames"
+      ],
+      "quota": "All three accounts had reset by this run and a control send confirmed each before starting. No cap was hit; ~78 generations for 62 frames.",
+      "method": "Long threads with the download button scoped to the LAST model-response turn, which is the fix yesterday's run arrived at. It is necessary but NOT sufficient - see below.",
+      "mis_assignment": "SIXTEEN frames (15, 16, 17, 18, 21, 22, 23, 26, 27, 28, 32, 33, 34, 35, 36, 38) came back holding a neighbouring scene's composition and had to be regenerated. The pattern is sharp and worth recording: in a single thread, sends 1-14 were correct and sends 15 onward were wrong, in clusters - frames 21, 22 and 23 were three different renders of scene 20, and 26, 27 and 28 three of scene 25. Scenes 51-62, sent in a fresh thread, were correct. The sixteen repairs, done in fresh threads of EIGHT, were all correct. So THREAD LENGTH is the variable, not the selector. The likely mechanism is that querySelectorAll('model-response').length is not monotonic once the conversation virtualizes - older turns unmount, the count can fall as well as rise, so a 'count went up' gate can fire on a re-render and leave .last() on a stale node. docs/fixed-grid-mode.md now carries the corrected rule: a fresh thread every 8-12 sends, WITH the turn-scoped selector.",
+      "yesterdays_conclusion_was_wrong": "jonghyun-reply-songs concluded that the turn-scoped selector fixed the problem and long threads were safe again. That was half right and it cost sixteen frames here. The doc and the memory entry have both been corrected rather than appended to.",
+      "visual_verification": "All 62 read by eye against their own scene text using PIL contact sheets of 16 labelled thumbnails - four sheets plus one for the repairs. THIS IS THE THIRD CONSECUTIVE RUN IN WHICH THAT CHECK WAS THE ONLY THING THAT FOUND A DEFECT. The mechanical audit passed cleanly both before and after the repairs: 62/62, no gaps, every stem matched against the chunker, all 1024x572, all hashes distinct, nothing shared with any other project.",
+      "colour_violations": "NONE, across all 62 frames. The strengthened RES() trouser clause that five re-rolls bought on 2026-10-19 was inherited and carried: every named figure came back with a coloured jacket and pale neutral trousers, and no crowd figure took a reserved colour. The audit asserts that clause is still present.",
+      "stalls": "One, scene 51, 'I seem to be encountering an error'. A fresh thread rendered it first time."
+    },
+    "5_drive": {
+      "done": true,
+      "model": "Opus 5",
+      "account": "account-b@example.com (u/1)",
+      "folder_name": "The K-pop Songs That Don't Tell You To Cheer Up",
+      "folder_id": "1I8yogFdcOjjlqr9jMZFg_Tw8HPI8Ocv5",
+      "parent_folder": "Kpop All Day images (1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC)",
+      "file_count": 73,
+      "file_breakdown": "62 frames + 11 project files, including 02-narration.mp3 (9.4 MB)",
+      "upload_list_source": "bin/upload_list.py walking the project directory, per the standing rule",
+      "verification": "Drive's own row list harvested and diffed against a FRESH os.walk of the project directory rather than against the upload list that built it: 73 drive / 73 local, MISSING none, EXTRA none. Names counted WITH MULTIPLICITY as well as by set - no duplicates this time, which is the check that caught a doubled file on 2026-10-19 and that neither a file-count nor a name-set comparison would have found. The mp3 was confirmed present by name and size.",
+      "ownership_transfer": "Two stages, per the rule learned yesterday. The add-people panel offers only Viewer/Commenter/Editor and no ownership option at all, so the Drive owner was shared as Editor and sent; the share dialog was then REOPENED against her existing row, where the role dropdown exposed 'Transfer ownership' -> 'Send Invitation'. The confirm button was matched EXACTLY, since a loose matcher once reported success without transferring.",
+      "automation_note": "The role dropdown opens only on a real page.mouse.click() at coordinates computed from the button's bounding box PLUS the iframe element's bounding box. Neither element.click() inside the frame nor Playwright's .click({force:true}) opens it. The whole sequence runs in one tool call because the menus dismiss between calls.",
+      "ownership_confirmation": "Confirmed independently, per the standing rule that the transfer dialog lies. The post-send 'Pending owner' was NOT accepted. Escape, navigate to my-drive, navigate back to the parent, reopen Share from the row's context menu, and re-read the Drive owner's row from the drivesharing iframe on that fresh load: still 'Editor / Pending owner', with account-b@example.com still Owner, which is correct until she accepts."
+    }
+  },
+  "slug": "jonghyun-permission-songs",
+  "title": "The K-pop Songs That Don't Tell You To Cheer Up",
+  "source_received": "2026-10-20",
+  "scene_mode": "fixed-grid",
+  "repeat_subject": {
+    "is_repeat": true,
+    "pass_number": 3,
+    "note": "THIRD video on Blue Night and the SECOND IN TWO DAYS. jonghyun-blue-night shipped 2026-08-29; jonghyun-reply-songs shipped 2026-10-19, the day before this draft arrived.",
+    "overlap": "Roughly two thirds of the supplied draft is yesterday's video. Its part 1 (letters become songs, the segment, 'Like You', the diary line), its part 3 (Tablo, Lee Hi, 'Breathe' working without him) and its closing movement (the final album, the foundation, care pointed outward) are jonghyun-reply-songs almost beat for beat.",
+    "distinction": "Part 2 only, and it is genuinely new: comfort in idol music almost always arrives as an INSTRUCTION - rise up, don't give up, prove them wrong - and his arrived as PERMISSION, which at 2am is a different thing entirely. Neither shipped video contains that argument. The reading of 'End of a Day' that goes with it is new as well, and is strengthened rather than weakened by yesterday's finding that he wrote that song about himself.",
+    "owner_decision": "The owner was shown this overlap BEFORE the run, with three options (rebuild on the new idea / run the draft as supplied / don't produce it), and chose to run the draft as supplied. Recorded because the pipeline would otherwise be unable to distinguish this from an unnoticed repeat.",
+    "withheld": "The one-way/reply vocabulary and the 'written back to someone' framing; 'U & I'; Base and the commercial-shape argument; the Esquire interview; the on-air 'including myself' quote; the 1,155 broadcast count; KOCCA 2021; agency counselling; the Q2 2025 revenue table."
+  },
+  "branded_segments": {
+    "intro": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered.",
+    "signoff": "Let me know what you think in the comments. And if you want more stories about the decisions and systems shaping K-pop careers, subscribe to Kpop All Day.",
+    "note": "Fixed-grid mode gives the intro window (scene 5) and the sign-off windows (scenes 61-62) frames anyway, drawn with no named cast."
+  },
+  "handling": "This subject died by suicide. jonghyun-blue-night's handling rules are carried forward VERBATIM for the THIRD time and are binding on script and scene doc. Scene 16 carries that sentence in narration and contains no figure at all, by design. THE BENCH is the one new object that could break the rules: a seated figure sits upright and composed, feet flat, hands on knees - rest, never collapse - and the audit asserts every seated figure carries that single posture clause and greps all 62 scenes for slump/hunch/curl/memorial vocabulary."
+}

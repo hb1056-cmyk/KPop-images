@@ -1,0 +1,52 @@
+[
+  {
+    "num": 2,
+    "file": "00-04.png",
+    "kind": "insert"
+  },
+  {
+    "num": 4,
+    "file": "00-15.png",
+    "kind": "insert"
+  },
+  {
+    "num": 5,
+    "file": "00-18.png",
+    "kind": "insert"
+  },
+  {
+    "num": 6,
+    "file": "00-21.png",
+    "kind": "insert"
+  },
+  {
+    "num": 7,
+    "file": "00-27.png",
+    "kind": "insert"
+  },
+  {
+    "num": 8,
+    "file": "00-30.png",
+    "kind": "insert"
+  },
+  {
+    "num": 10,
+    "file": "00-40.png",
+    "kind": "insert"
+  },
+  {
+    "num": 11,
+    "file": "00-41.png",
+    "kind": "insert"
+  },
+  {
+    "num": 12,
+    "file": "00-45.png",
+    "kind": "insert"
+  },
+  {
+    "num": 13,
+    "file": "00-48.png",
+    "kind": "host"
+  }
+]

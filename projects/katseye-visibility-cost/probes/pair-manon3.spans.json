@@ -1,0 +1,29 @@
+{
+  "text": "This is a sentence about Manon in the middle of a line. This is a sentence about Mannon in the middle of a line. This is a sentence about Mahnawn in the middle of a line. This is a sentence about Mahnaw in the middle of a line. This is a sentence about Mahno in the middle of a line. This is a sentence about Mahnohn in the middle of a line.",
+  "spans": {
+    "Manon": [
+      1.36,
+      1.92
+    ],
+    "Mannon": [
+      5.32,
+      5.92
+    ],
+    "Mahnawn": [
+      9.52,
+      10.16
+    ],
+    "Mahnaw": [
+      13.68,
+      14.32
+    ],
+    "Mahno": [
+      17.84,
+      18.48
+    ],
+    "Mahnohn": [
+      22.0,
+      22.72
+    ]
+  }
+}

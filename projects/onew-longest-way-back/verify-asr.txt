@@ -1,0 +1,41 @@
+# ASR verification — onew-longest-way-back narration
+
+Full-length en decode of 02-narration.mp3 against 01-script.txt via
+whisper-large-v3-turbo (mlx).
+
+## Tail hallucination loop, not a dropped sign-off
+
+The transcript's last ~15 lines degenerate into a stuck repetition:
+
+    He came back to the next one.
+    He came back to the next one.
+    He came back to the next one.
+    [... repeated ~12 times with zero-duration timestamps ...]
+    !
+
+This is whisper garbling "we will see you in the next one" (the sign-off)
+and then looping on its own hallucination near the end of a long single-file
+decode — the same failure class documented for the Minho and SHINee-home-base
+runs' tail artifacts, just a worse instance (a stuck loop rather than one
+repeated line).
+
+Disproven by two independent checks against the actual render:
+
+1. **ElevenLabs character alignment.** 02-alignment.json has "Thanks for
+   watching Kpop All Day. If this gave you a new way to look at it,
+   subscribe, and..." starting at 656.6s and running to the file's end at
+   665.1s — present, timed, and the correct text in the authoritative
+   source, which whisper never sees.
+2. **ffmpeg silencedetect from 620s to the end.** Ordinary inter-sentence
+   pauses (0.4-1.2s) at regular intervals all the way to 665s, consistent
+   with short declarative sentences read one after another. No dead air
+   where a dropped line would leave a gap.
+
+No action taken. Narration is complete and correct; the loop is purely a
+whisper artifact on the decode side.
+
+## Overall
+
+No other transcript divergence worth recording outside the tail loop — the
+decode tracks the script sentence-for-sentence until whisper's own repetition
+kicks in after the final line.

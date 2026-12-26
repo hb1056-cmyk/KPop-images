@@ -1,0 +1,882 @@
+{
+  "count": 73,
+  "runtime_s": 667.44,
+  "mode": "phrase-driven",
+  "branded": [
+    8,
+    55
+  ],
+  "frames": 71,
+  "phrases": [
+    {
+      "n": 1,
+      "start": 0.07,
+      "end": 8.0,
+      "frame": "00-00.png",
+      "tag": null,
+      "spoken_clean": "In April, two thousand twenty six, TWICE walked into Tokyo's National Stadium, the stadium Japan built for the Olympics."
+    },
+    {
+      "n": 2,
+      "start": 8.48,
+      "end": 18.08,
+      "frame": "00-08.png",
+      "tag": null,
+      "spoken_clean": "No act from outside Japan had ever headlined a solo concert there. TWICE played it three nights, with about eighty thousand fans each night."
+    },
+    {
+      "n": 3,
+      "start": 18.816,
+      "end": 33.2,
+      "frame": "00-18.png",
+      "tag": null,
+      "spoken_clean": "Half a year earlier, a K-pop news site had called TWICE's tenth year a \"harsh reality.\" Their songs weren't topping the Korean charts the way they used to, and to a lot of people, that meant TWICE's best days were over."
+    },
+    {
+      "n": 4,
+      "start": 33.988,
+      "end": 43.2,
+      "frame": "00-33.png",
+      "tag": null,
+      "spoken_clean": "The stadium said the opposite. By the end of the year, TWICE was the only K-pop girl group on Billboard's list of the biggest tours in the world."
+    },
+    {
+      "n": 5,
+      "start": 43.88,
+      "end": 51.68,
+      "frame": "00-43.png",
+      "tag": null,
+      "spoken_clean": "The reason is what makes TWICE one of the greatest groups K-pop has ever had. Fans don't only come for the songs."
+    },
+    {
+      "n": 6,
+      "start": 51.84,
+      "end": 64.0,
+      "frame": "00-51.png",
+      "tag": null,
+      "spoken_clean": "They come to see nine women who have stayed together for more than ten years, in an industry that almost never lets that happen. You can stream a song at home. You can't stream that."
+    },
+    {
+      "n": 7,
+      "start": 64.34,
+      "end": 70.16,
+      "frame": "01-04.png",
+      "tag": null,
+      "spoken_clean": "You have to be in the room to see it. And that is why TWICE still sells out stadiums."
+    },
+    {
+      "n": 8,
+      "start": 70.5,
+      "end": 76.64,
+      "frame": "01-10.png",
+      "tag": null,
+      "spoken_clean": "Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered."
+    },
+    {
+      "n": 9,
+      "start": 77.339,
+      "end": 85.92,
+      "frame": "01-17.png",
+      "tag": null,
+      "spoken_clean": "TWICE did three things that almost no other K-pop group has managed. They stayed together when the system was built to split them up."
+    },
+    {
+      "n": 10,
+      "start": 86.096,
+      "end": 97.04,
+      "frame": "01-26.png",
+      "tag": null,
+      "spoken_clean": "They let fans see them at their lowest point, and came back stronger. And they grew up alongside their fans instead of being replaced by the next new group."
+    },
+    {
+      "n": 11,
+      "start": 97.875,
+      "end": 101.04,
+      "frame": "01-37.png",
+      "tag": null,
+      "spoken_clean": "Let's start with the first one, because it's the rarest."
+    },
+    {
+      "n": 12,
+      "start": 101.667,
+      "end": 111.12,
+      "frame": "01-41.png",
+      "tag": null,
+      "spoken_clean": "K-pop groups are not built to last. This year, a professor in Korea studied almost twelve hundred K-pop groups from the last thirty years."
+    },
+    {
+      "n": 13,
+      "start": 111.36,
+      "end": 120.24,
+      "frame": "01-51.png",
+      "tag": null,
+      "spoken_clean": "Fewer than one in five were still active ten years after their debut. Girl groups lasted about three years on average."
+    },
+    {
+      "n": 14,
+      "start": 120.745,
+      "end": 132.325,
+      "frame": "02-00.png",
+      "tag": null,
+      "spoken_clean": "The cause is the contract. Most idols sign a seven-year deal with their company. When it ends, members often go their separate ways, and the company moves on to a newer group."
+    },
+    {
+      "n": 15,
+      "start": 132.805,
+      "end": 143.765,
+      "frame": "02-12.png",
+      "tag": null,
+      "spoken_clean": "It happens so often that fans have a name for it: the seven-year curse. It is often blamed for ending famous girl groups like 2NE1 and GFriend."
+    },
+    {
+      "n": 16,
+      "start": 144.385,
+      "end": 157.772,
+      "frame": "02-24.png",
+      "tag": null,
+      "spoken_clean": "TWICE reached their seven-year mark in two thousand twenty two. That July, months before their contracts were due to end, their company, JYP Entertainment, announced that all nine members had already signed again."
+    },
+    {
+      "n": 17,
+      "start": 158.781,
+      "end": 167.778,
+      "frame": "02-38.png",
+      "tag": null,
+      "spoken_clean": "Signing early is the important part. It meant no member was waiting to see if a better offer came along. Nobody was halfway out the door."
+    },
+    {
+      "n": 18,
+      "start": 168.278,
+      "end": 183.298,
+      "frame": "02-48.png",
+      "tag": null,
+      "spoken_clean": "All nine had already decided they wanted to keep going as TWICE. For a K-pop girl group, keeping every single original member past seven years is extremely rare. TWICE did it without losing anyone."
+    },
+    {
+      "n": 19,
+      "start": 183.951,
+      "end": 192.978,
+      "frame": "03-03.png",
+      "tag": null,
+      "spoken_clean": "Their leader, Jihyo, later said the decision wasn't easy, because a contract decides each member's own future, not just her job."
+    },
+    {
+      "n": 20,
+      "start": 193.278,
+      "end": 206.098,
+      "frame": "03-13.png",
+      "tag": null,
+      "spoken_clean": "But they talked it through together, and they chose to stay. Sana celebrated by posting a photo of all nine members' hands joined together. Chaeyoung wrote two words: TWICE forever."
+    },
+    {
+      "n": 21,
+      "start": 206.788,
+      "end": 216.338,
+      "frame": "03-26.png",
+      "tag": null,
+      "spoken_clean": "For fans, that was the moment they knew the group they loved wasn't going anywhere. And everything TWICE has done since is built on that promise."
+    },
+    {
+      "n": 22,
+      "start": 216.948,
+      "end": 229.938,
+      "frame": "03-36.png",
+      "tag": null,
+      "spoken_clean": "But the moment that turned TWICE's fans into lifelong fans came three years before that. It wasn't a trophy or a record. It was the year TWICE almost cracked, and chose to be honest about it."
+    },
+    {
+      "n": 23,
+      "start": 230.56,
+      "end": 234.258,
+      "frame": "03-50.png",
+      "tag": null,
+      "spoken_clean": "In two thousand nineteen, TWICE was at the top of K-pop."
+    },
+    {
+      "n": 24,
+      "start": 234.498,
+      "end": 246.578,
+      "frame": "03-54.png",
+      "tag": null,
+      "spoken_clean": "Then, in the middle of their world tour, JYP announced that Mina, one of the group's three Japanese members, would step away from activities. She was later diagnosed with an anxiety disorder."
+    },
+    {
+      "n": 25,
+      "start": 247.174,
+      "end": 257.547,
+      "frame": "04-07.png",
+      "tag": null,
+      "spoken_clean": "In K-pop, idols are expected to look happy all the time and keep their struggles private. And TWICE had the brightest, happiest image in the whole industry."
+    },
+    {
+      "n": 26,
+      "start": 257.84,
+      "end": 263.547,
+      "frame": "04-17.png",
+      "tag": null,
+      "spoken_clean": "So this was a hard moment for the group, and for fans who had only ever seen them smiling."
+    },
+    {
+      "n": 27,
+      "start": 264.174,
+      "end": 268.667,
+      "frame": "04-24.png",
+      "tag": null,
+      "spoken_clean": "What happened next turned it into one of the best things that ever happened to TWICE."
+    },
+    {
+      "n": 28,
+      "start": 269.362,
+      "end": 276.909,
+      "frame": "04-29.png",
+      "tag": null,
+      "spoken_clean": "JYP's founder, Park Jin-young, sat down for dinner with the members, and they talked honestly about their first four years."
+    },
+    {
+      "n": 29,
+      "start": 277.101,
+      "end": 287.309,
+      "frame": "04-37.png",
+      "tag": null,
+      "spoken_clean": "They told him about the pressure, the doubts, and the days they felt like they were worth nothing. He took what they said and turned it into a song called Feel Special."
+    },
+    {
+      "n": 30,
+      "start": 287.549,
+      "end": 292.589,
+      "frame": "04-47.png",
+      "tag": null,
+      "spoken_clean": "It's about feeling like you've lost your worth, and having someone remind you that you matter."
+    },
+    {
+      "n": 31,
+      "start": 293.393,
+      "end": 300.913,
+      "frame": "04-53.png",
+      "tag": null,
+      "spoken_clean": "Mina took part in recording the song, even though she wasn't ready to perform yet. The rest of the members promoted it without her."
+    },
+    {
+      "n": 32,
+      "start": 301.113,
+      "end": 307.793,
+      "frame": "05-01.png",
+      "tag": null,
+      "spoken_clean": "And Feel Special became one of TWICE's biggest hits, winning seven music show trophies in Korea."
+    },
+    {
+      "n": 33,
+      "start": 308.537,
+      "end": 317.161,
+      "frame": "05-08.png",
+      "tag": null,
+      "spoken_clean": "Here's why that song matters so much. Before Feel Special, fans knew TWICE as the group with cheerful songs and cute dances."
+    },
+    {
+      "n": 34,
+      "start": 317.401,
+      "end": 327.04,
+      "frame": "05-17.png",
+      "tag": null,
+      "spoken_clean": "With Feel Special, fans heard the members' real story for the first time. Fans who were going through their own hard times saw themselves in it."
+    },
+    {
+      "n": 35,
+      "start": 327.34000000000003,
+      "end": 331.44,
+      "frame": "05-27.png",
+      "tag": null,
+      "spoken_clean": "The song made the connection between TWICE and their fans personal."
+    },
+    {
+      "n": 36,
+      "start": 332.14,
+      "end": 337.84000000000003,
+      "frame": "05-32.png",
+      "tag": null,
+      "spoken_clean": "And the members proved that connection was real by coming back. Mina returned."
+    },
+    {
+      "n": 37,
+      "start": 338.02700000000004,
+      "end": 346.64,
+      "frame": "05-38.png",
+      "tag": null,
+      "spoken_clean": "Jeongyeon, one of the group's vocalists, needed neck surgery and took two breaks for her own anxiety, and she came back too."
+    },
+    {
+      "n": 38,
+      "start": 346.992,
+      "end": 357.20000000000005,
+      "frame": "05-46.png",
+      "tag": null,
+      "spoken_clean": "When TWICE opened their two thousand twenty two US tour in Los Angeles, it was the first time they had ever toured America with all nine members."
+    },
+    {
+      "n": 39,
+      "start": 357.728,
+      "end": 364.16,
+      "frame": "05-57.png",
+      "tag": null,
+      "spoken_clean": "That first night, Jeongyeon cried on stage and told fans how nervous she had been to perform again."
+    },
+    {
+      "n": 40,
+      "start": 365.015,
+      "end": 374.007,
+      "frame": "06-05.png",
+      "tag": null,
+      "spoken_clean": "That's what fans saw in TWICE. When a member was struggling, the group didn't replace her or move on. They waited for her to come back."
+    },
+    {
+      "n": 41,
+      "start": 374.35400000000004,
+      "end": 380.72700000000003,
+      "frame": "06-14.png",
+      "tag": null,
+      "spoken_clean": "So when all nine renewed their contracts a few months later, fans didn't doubt it for a second."
+    },
+    {
+      "n": 42,
+      "start": 380.967,
+      "end": 386.40700000000004,
+      "frame": "06-20.png",
+      "tag": null,
+      "spoken_clean": "They had already watched this group stick together through the hardest time in their career."
+    },
+    {
+      "n": 43,
+      "start": 387.432,
+      "end": 391.52700000000004,
+      "frame": "06-27.png",
+      "tag": null,
+      "spoken_clean": "The third reason TWICE is great is that they grew up with their fans."
+    },
+    {
+      "n": 44,
+      "start": 392.50300000000004,
+      "end": 406.64700000000005,
+      "frame": "06-32.png",
+      "tag": null,
+      "spoken_clean": "Most K-pop groups have a short window. They're popular with one generation of fans, and when those fans get older, a younger group takes their place. TWICE never got replaced, because their fans never left."
+    },
+    {
+      "n": 45,
+      "start": 407.33000000000004,
+      "end": 418.33000000000004,
+      "frame": "06-47.png",
+      "tag": null,
+      "spoken_clean": "A fan who was fifteen when TWICE's song Cheer Up took over Korea in two thousand sixteen is twenty-five now. They have jobs. They have their own money."
+    },
+    {
+      "n": 46,
+      "start": 418.49,
+      "end": 427.29,
+      "frame": "06-58.png",
+      "tag": null,
+      "spoken_clean": "And they have ten years of memories tied to this group. When TWICE comes to their city, buying a ticket isn't just about seeing a concert."
+    },
+    {
+      "n": 47,
+      "start": 427.50300000000004,
+      "end": 434.33000000000004,
+      "frame": "07-07.png",
+      "tag": null,
+      "spoken_clean": "It's about seeing the group that's been with them through school, their first job, and everything in between."
+    },
+    {
+      "n": 48,
+      "start": 435.178,
+      "end": 440.17,
+      "frame": "07-15.png",
+      "tag": null,
+      "spoken_clean": "That's why TWICE's concerts kept getting bigger even when their chart numbers didn't."
+    },
+    {
+      "n": 49,
+      "start": 440.597,
+      "end": 447.13,
+      "frame": "07-20.png",
+      "tag": null,
+      "spoken_clean": "In two thousand twenty two, they became the first K-pop girl group to headline a stadium in America."
+    },
+    {
+      "n": 50,
+      "start": 447.58000000000004,
+      "end": 455.21000000000004,
+      "frame": "07-27.png",
+      "tag": null,
+      "spoken_clean": "The next year, they sold out SoFi Stadium in Los Angeles, the first girl group from any country to do it."
+    },
+    {
+      "n": 51,
+      "start": 455.557,
+      "end": 466.33000000000004,
+      "frame": "07-35.png",
+      "tag": null,
+      "spoken_clean": "On their latest tour, This Is For, their North American run was planned at twenty-two shows. Fans bought so many tickets that it grew to thirty-five."
+    },
+    {
+      "n": 52,
+      "start": 467.115,
+      "end": 470.25,
+      "frame": "07-47.png",
+      "tag": null,
+      "spoken_clean": "You can see the same loyalty outside of concerts."
+    },
+    {
+      "n": 53,
+      "start": 470.49,
+      "end": 482.889,
+      "frame": "07-50.png",
+      "tag": null,
+      "spoken_clean": "In May, two thousand twenty six, TWICE won their first American Music Award, making them the first K-pop girl group ever to win one. It was a category decided by fan votes."
+    },
+    {
+      "n": 54,
+      "start": 483.31,
+      "end": 492.17,
+      "frame": "08-03.png",
+      "tag": null,
+      "spoken_clean": "The charts measure who's new. The stadiums measure who people love. And ten years in, TWICE is still winning the second one."
+    },
+    {
+      "n": 55,
+      "start": 492.49,
+      "end": 502.49,
+      "frame": "08-12.png",
+      "tag": null,
+      "spoken_clean": "If you're enjoying this video, hit like. It really helps the channel. And subscribe, because we're breaking down what makes K-pop's greatest groups last."
+    },
+    {
+      "n": 56,
+      "start": 503.28,
+      "end": 508.576,
+      "frame": "08-23.png",
+      "tag": null,
+      "spoken_clean": "This year, TWICE's bond faced its biggest test yet, and it passed."
+    },
+    {
+      "n": 57,
+      "start": 509.096,
+      "end": 519.696,
+      "frame": "08-29.png",
+      "tag": null,
+      "spoken_clean": "After their tour ended in July, three members, Jeongyeon, Chaeyoung, and Jihyo, each left JYP Entertainment to handle their solo careers elsewhere."
+    },
+    {
+      "n": 58,
+      "start": 520.123,
+      "end": 528.336,
+      "frame": "08-40.png",
+      "tag": null,
+      "spoken_clean": "In the past, members leaving their company usually meant the group was finished. But every one of them made the same promise."
+    },
+    {
+      "n": 59,
+      "start": 528.836,
+      "end": 533.5360000000001,
+      "frame": "08-48.png",
+      "tag": null,
+      "spoken_clean": "Chaeyoung said TWICE's group activities would continue as always."
+    },
+    {
+      "n": 60,
+      "start": 534.076,
+      "end": 545.696,
+      "frame": "08-54.png",
+      "tag": null,
+      "spoken_clean": "Jihyo, who had been with JYP for twenty-one years, called TWICE an irreplaceable part of her life and said she looks forward to all the moments still ahead for the group."
+    },
+    {
+      "n": 61,
+      "start": 546.415,
+      "end": 558.585,
+      "frame": "09-06.png",
+      "tag": null,
+      "spoken_clean": "Reports describe this as \"separate but together.\" Each member runs her own solo work, and TWICE stays one group. The full test of this new chapter is still ahead."
+    },
+    {
+      "n": 62,
+      "start": 558.885,
+      "end": 567.225,
+      "frame": "09-18.png",
+      "tag": null,
+      "spoken_clean": "But it shows exactly what this whole story has been about. The company was never what held TWICE together. The nine of them were."
+    },
+    {
+      "n": 63,
+      "start": 567.841,
+      "end": 571.5450000000001,
+      "frame": "09-27.png",
+      "tag": null,
+      "spoken_clean": "And that's a lesson the whole K-pop industry is starting to learn."
+    },
+    {
+      "n": 64,
+      "start": 572.46,
+      "end": 583.865,
+      "frame": "09-32.png",
+      "tag": null,
+      "spoken_clean": "For most of its history, K-pop has treated youth as the product. Debut young, peak fast, then make room for the next group. Groups that lasted were the exception."
+    },
+    {
+      "n": 65,
+      "start": 584.633,
+      "end": 592.505,
+      "frame": "09-44.png",
+      "tag": null,
+      "spoken_clean": "TWICE is one of the few groups proving that lasting can be the goal. If you've watched our SHINee videos, you've seen this before."
+    },
+    {
+      "n": 66,
+      "start": 592.905,
+      "end": 600.905,
+      "frame": "09-52.png",
+      "tag": null,
+      "spoken_clean": "SHINee's members are now with different companies, and SHINee is still SHINee. Super Junior has done something similar."
+    },
+    {
+      "n": 67,
+      "start": 601.318,
+      "end": 612.745,
+      "frame": "10-01.png",
+      "tag": null,
+      "spoken_clean": "These groups showed that after enough years, fans don't only love the music. They love the members being together. And that love doesn't depend on whose name is on a contract."
+    },
+    {
+      "n": 68,
+      "start": 613.412,
+      "end": 616.0250000000001,
+      "frame": "10-13.png",
+      "tag": null,
+      "spoken_clean": "So let's go back to Tokyo's National Stadium."
+    },
+    {
+      "n": 69,
+      "start": 616.758,
+      "end": 620.265,
+      "frame": "10-16.png",
+      "tag": null,
+      "spoken_clean": "Eighty thousand people a night didn't come because of a chart ranking."
+    },
+    {
+      "n": 70,
+      "start": 620.457,
+      "end": 633.145,
+      "frame": "10-20.png",
+      "tag": null,
+      "spoken_clean": "They came because ten years ago, nine trainees were put together on a TV show, and through every hard year, every break, and every contract talk, they kept choosing each other."
+    },
+    {
+      "n": 71,
+      "start": 633.972,
+      "end": 648.24,
+      "frame": "10-33.png",
+      "tag": null,
+      "spoken_clean": "TWICE's very first mini album, back in two thousand fifteen, was called The Story Begins. For their tenth anniversary, they named it The Story Goes On. Ten years later, they've lived up to that title."
+    },
+    {
+      "n": 72,
+      "start": 649.0020000000001,
+      "end": 659.44,
+      "frame": "10-49.png",
+      "tag": null,
+      "spoken_clean": "That's why TWICE still sells out stadiums. Not because they're the newest group. Because they're still together, and their fans have never stopped showing up for them."
+    },
+    {
+      "n": 73,
+      "start": 660.45,
+      "end": 667.2,
+      "frame": "11-00.png",
+      "tag": null,
+      "spoken_clean": "Now I want to hear from you. Which TWICE song or era made you a fan? Tell me in the comments."
+    }
+  ],
+  "windows": [
+    {
+      "n": 1,
+      "stem": "00-00"
+    },
+    {
+      "n": 2,
+      "stem": "00-08"
+    },
+    {
+      "n": 3,
+      "stem": "00-18"
+    },
+    {
+      "n": 4,
+      "stem": "00-33"
+    },
+    {
+      "n": 5,
+      "stem": "00-43"
+    },
+    {
+      "n": 6,
+      "stem": "00-51"
+    },
+    {
+      "n": 7,
+      "stem": "01-04"
+    },
+    {
+      "n": 9,
+      "stem": "01-17"
+    },
+    {
+      "n": 10,
+      "stem": "01-26"
+    },
+    {
+      "n": 11,
+      "stem": "01-37"
+    },
+    {
+      "n": 12,
+      "stem": "01-41"
+    },
+    {
+      "n": 13,
+      "stem": "01-51"
+    },
+    {
+      "n": 14,
+      "stem": "02-00"
+    },
+    {
+      "n": 15,
+      "stem": "02-12"
+    },
+    {
+      "n": 16,
+      "stem": "02-24"
+    },
+    {
+      "n": 17,
+      "stem": "02-38"
+    },
+    {
+      "n": 18,
+      "stem": "02-48"
+    },
+    {
+      "n": 19,
+      "stem": "03-03"
+    },
+    {
+      "n": 20,
+      "stem": "03-13"
+    },
+    {
+      "n": 21,
+      "stem": "03-26"
+    },
+    {
+      "n": 22,
+      "stem": "03-36"
+    },
+    {
+      "n": 23,
+      "stem": "03-50"
+    },
+    {
+      "n": 24,
+      "stem": "03-54"
+    },
+    {
+      "n": 25,
+      "stem": "04-07"
+    },
+    {
+      "n": 26,
+      "stem": "04-17"
+    },
+    {
+      "n": 27,
+      "stem": "04-24"
+    },
+    {
+      "n": 28,
+      "stem": "04-29"
+    },
+    {
+      "n": 29,
+      "stem": "04-37"
+    },
+    {
+      "n": 30,
+      "stem": "04-47"
+    },
+    {
+      "n": 31,
+      "stem": "04-53"
+    },
+    {
+      "n": 32,
+      "stem": "05-01"
+    },
+    {
+      "n": 33,
+      "stem": "05-08"
+    },
+    {
+      "n": 34,
+      "stem": "05-17"
+    },
+    {
+      "n": 35,
+      "stem": "05-27"
+    },
+    {
+      "n": 36,
+      "stem": "05-32"
+    },
+    {
+      "n": 37,
+      "stem": "05-38"
+    },
+    {
+      "n": 38,
+      "stem": "05-46"
+    },
+    {
+      "n": 39,
+      "stem": "05-57"
+    },
+    {
+      "n": 40,
+      "stem": "06-05"
+    },
+    {
+      "n": 41,
+      "stem": "06-14"
+    },
+    {
+      "n": 42,
+      "stem": "06-20"
+    },
+    {
+      "n": 43,
+      "stem": "06-27"
+    },
+    {
+      "n": 44,
+      "stem": "06-32"
+    },
+    {
+      "n": 45,
+      "stem": "06-47"
+    },
+    {
+      "n": 46,
+      "stem": "06-58"
+    },
+    {
+      "n": 47,
+      "stem": "07-07"
+    },
+    {
+      "n": 48,
+      "stem": "07-15"
+    },
+    {
+      "n": 49,
+      "stem": "07-20"
+    },
+    {
+      "n": 50,
+      "stem": "07-27"
+    },
+    {
+      "n": 51,
+      "stem": "07-35"
+    },
+    {
+      "n": 52,
+      "stem": "07-47"
+    },
+    {
+      "n": 53,
+      "stem": "07-50"
+    },
+    {
+      "n": 54,
+      "stem": "08-03"
+    },
+    {
+      "n": 56,
+      "stem": "08-23"
+    },
+    {
+      "n": 57,
+      "stem": "08-29"
+    },
+    {
+      "n": 58,
+      "stem": "08-40"
+    },
+    {
+      "n": 59,
+      "stem": "08-48"
+    },
+    {
+      "n": 60,
+      "stem": "08-54"
+    },
+    {
+      "n": 61,
+      "stem": "09-06"
+    },
+    {
+      "n": 62,
+      "stem": "09-18"
+    },
+    {
+      "n": 63,
+      "stem": "09-27"
+    },
+    {
+      "n": 64,
+      "stem": "09-32"
+    },
+    {
+      "n": 65,
+      "stem": "09-44"
+    },
+    {
+      "n": 66,
+      "stem": "09-52"
+    },
+    {
+      "n": 67,
+      "stem": "10-01"
+    },
+    {
+      "n": 68,
+      "stem": "10-13"
+    },
+    {
+      "n": 69,
+      "stem": "10-16"
+    },
+    {
+      "n": 70,
+      "stem": "10-20"
+    },
+    {
+      "n": 71,
+      "stem": "10-33"
+    },
+    {
+      "n": 72,
+      "stem": "10-49"
+    },
+    {
+      "n": 73,
+      "stem": "11-00"
+    }
+  ]
+}

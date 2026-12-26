@@ -1,0 +1,48 @@
+verify_asr.py result (2026-11-26, after script was split to fix an over-cap
+hold — see manifest.json stage 3_scenes notes)
+
+duration: 520.40s
+raw similarity to 01-script.txt: 91.3% (1307 script words vs 1174 decoded)
+35 diff blocks; 2 looping spans caught and re-cut before scoring.
+
+Nearly all surviving diff blocks are whisper writing digits/ordinals for
+spelled-out numbers ("two thousand ten" -> "2010", "fifteenth" -> "15th",
+etc.) — per docs/pronunciation.md this is POSITIVE evidence the number was
+spoken correctly, not a defect. This script has an unusually high density of
+spelled-out years and ordinals, which is why the raw score sits below this
+channel's usual ~95%+.
+
+Two blocks looked like real content loss and were checked directly rather
+than trusted, per docs/pronunciation.md's documented failure modes:
+
+1. "delete script['covering seven asian countries their faces were on
+   products '] -> asr['']" — looked like a dropped clause mid-file.
+   silencedetect over that span showed only normal inter-sentence pauses
+   (0.3-0.6s), no abnormal gap. A fresh-context decode of a clip starting at
+   116s ("...models award at the Korea advertising awards in 2011 Intel
+   chose them as the face of a new processor line with a marketing campaign
+   covering seven Asian countries their...") came back complete. Confirmed
+   present; the full-file diff was a cascading misalignment from a nearby
+   numeral mismatch, not a dropped phrase.
+
+2. "insert script[''] -> asr['i will see you there']" at the very end —
+   the documented whisper end-of-window drop (the full-file pass and a
+   515s-to-EOF clip both stopped after "I will see you there." and dropped
+   the sign-off that follows). silencedetect showed unbroken speech-level
+   energy from 518.1s to the 520.4s EOF (2.3s, right for a five-word
+   sign-off) after a normal 0.3-0.4s pause. A clip starting INSIDE the
+   suspected gap (517.5s to EOF, per the doc's rule to start inside rather
+   than end at it) decoded clean and complete: "Thanks for watching K-Pop
+   All Day." Sign-off confirmed present, in full, in the right place.
+
+Other minor blocks (psy's -> sai's, gee -> g, there is -> there's, kpop ->
+k pop) are orthographic/homophone artifacts, not defects.
+
+"sone" -> "so on" (this render) vs "sohwan" (the discarded first render) —
+inconsistent exact ASR text across two different eleven_v3 takes of the same
+respelling, both phonetically in the neighborhood of the established target
+(소원, "so-won"/"so-one"; see pronunciations.json). Low-stakes, single
+occurrence, not re-probed further given the render-to-render noise this
+channel's pronunciation doc already documents for eleven_v3.
+
+No real defects found. No further re-render needed.

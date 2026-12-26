@@ -1,0 +1,66 @@
+ASR verification of 02-narration.mp3
+====================================
+whisper large-v3-turbo (mlx), --language en, 2026-10-24
+
+duration                    : 636.40s (10:36.4)
+similarity to 01-script.txt : 96.9%   (1578 script words vs 1564 decoded)
+difference blocks           : 35, every one of them orthographic
+
+NARRATION IS COMPLETE. Nothing was dropped. See the loop note below, which is
+the only reason this file is longer than usual.
+
+
+TWO WHISPER HALLUCINATION LOOPS, NOT TWO TTS FAULTS
+---------------------------------------------------
+A single full-file pass produced 3,438 words against a 1,561-word script, because
+whisper derailed TWICE into a one-second-per-line repeat loop:
+
+  loop A  from 01:13  "The show must be the first time."  (x~20 and on)
+  loop B  from 04:33  "Part N on the 11th of June."       (x~330, running past
+                                                           the end of the file
+                                                           to 10:52 on a 10:36 file)
+
+Loop B is the documented end-of-file invention described in docs/pronunciation.md.
+Loop A is the same mechanism firing mid-file. Both triggered immediately after a
+line with internal repetition nearby ("the show must go on"; the three "Part one
+/ Part two / Part three ... of May / of June / of June" lines), which is the same
+n-gram neighbourhood that caused the genuine TTS skip on key-second-stage. So the
+suspicion was reasonable and had to be settled on the audio, not on a transcript.
+
+HOW IT WAS SETTLED (energy and fresh context, never a second full-file guess):
+
+  1. silencedetect over the whole file at -40dB found NO gap anywhere, at any
+     duration threshold down to 0.4s. Continuous speech energy for all 636.4s.
+     If either loop region were a dead or skipped span, it would show here.
+  2. The 01:06-01:46 window was clipped out and transcribed in a FRESH context.
+     It returned the full paragraph verbatim: "The easy answer is that the show
+     must go on. Tickets were sold, a company had money on the line, Kpop
+     schedules are locked in months, sometimes a year ahead." No loop.
+  3. The 04:25-end span was clipped out and transcribed in a fresh context. It
+     returned clean text throughout AND the complete sign-off at 10:26-10:36,
+     which lands exactly on the file's true duration.
+  4. The final similarity figure above was then built from three loop-free
+     segment transcripts (0-162s, 160-322s, 265-636s), stitched on their
+     overlaps. A per-segment repeated-6-gram check was run on each before use;
+     one four-way split had a third loop in its 320-482s segment and that
+     segment was discarded rather than patched.
+
+LESSON ALREADY IN THE DOCS, CONFIRMED AGAIN: a whisper loop is evidence about
+whisper, not about the audio. Clip the window and re-decode with a fresh context.
+
+
+WHAT THE 35 DIFFERENCES ARE
+   24  numbers: the script spells them out, whisper writes numerals
+       "two thousand eighteen" -> "2018", "tenth" -> "10th",
+       "a hundred and eighty thousand" -> "180 000",
+       "twenty-eighth of May" -> "28th", "fourteen days" -> "14 days"
+    5  US spellings for the script's British ones
+       centre/center, honour/honor, colour/color (x2)
+    3  "K-pop" vs "Kpop" spacing, in both directions
+    1  "Onew" -> "onyu"  — the pronunciation respelling working as designed
+       (Onew -> Ohnyu is the only glossary entry this script triggers)
+    2  ASR noise with no audio consequence: "Our Page" -> "R Page" (x2),
+       "hole" -> "whole" (a true homophone, so ASR cannot discriminate it;
+       the TTS reads the written word, which is "hole")
+
+No re-render needed.

@@ -1,0 +1,53 @@
+ASR verification - Taemin Came Back Different
+Transcriber: mlx-community/whisper-large-v3-turbo, --language en
+
+script words 1934  |  ASR words 1983  |  similarity 93.4%
+
+NOTE ON THE TAIL: whisper hallucinated a repeating 'he came back' loop
+past the end of the file and dropped the 26-word sign-off. The sign-off IS
+present in the audio - ElevenLabs' own character alignment places it at
+13:16.64 through 804.03s. Same artifact recorded in docs/pronunciation.md.
+The final diff block below is that hallucination, not a missing sign-off.
+
+DIFFERENCES
+  replace  script='shinee'  asr='shiny'
+  replace  script='superm'  asr='super m'
+  replace  script='two thousand twenty one'  asr='2021'
+  replace  script='eleven'  asr='11'
+  replace  script='fourteen'  asr='14'
+  replace  script='kpop'  asr='k pop'
+  replace  script='thirty first'  asr='31st'
+  replace  script='two thousand twenty one'  asr='2021'
+  replace  script='defence'  asr='defense'
+  replace  script='fourteenth'  asr='14th'
+  replace  script='two thousand twenty two'  asr='2022'
+  replace  script='eight'  asr='8'
+  replace  script='counselling'  asr='counseling'
+  replace  script='retellings'  asr='retelling'
+  replace  script='fourth'  asr='4th'
+  replace  script='two thousand twenty three twenty two'  asr='2023 22'
+  insert   script=''  asr='time'
+  replace  script='lee'  asr='li'
+  replace  script='superm'  asr='super m'
+  replace  script='two thousand twenty three'  asr='2023'
+  replace  script='two thousand twenty three'  asr='2023'
+  replace  script='colour'  asr='color'
+  replace  script='two thousand twenty one'  asr='2021'
+  replace  script='two thousand twenty three'  asr='2023'
+  replace  script='n m e'  asr='nme'
+  replace  script='realises'  asr='realizes'
+  replace  script='s m'  asr='sm'
+  replace  script='twelve'  asr='12'
+  replace  script='twelve'  asr='12'
+  replace  script='off stage'  asr='offstage'
+  replace  script='two thousand twenty four taemin'  asr='2024 tayman'
+  replace  script='s m'  asr='sm'
+  replace  script='sixteen'  asr='16'
+  replace  script='realisation'  asr='realization'
+  replace  script='a fence'  asr='offense'
+  replace  script='and in two thousand twenty four'  asr='happiness and in 2024'
+  replace  script='thirty first'  asr='31st'
+  replace  script='eleven'  asr='11'
+  replace  script='s m'  asr='sm'
+  replace  script='thanks for watching kpop all day if this gave you a new way to look at'  asr='he came back and he came back to'
+  insert   script=''  asr='he came back and he came back and he came back and he came back and he'

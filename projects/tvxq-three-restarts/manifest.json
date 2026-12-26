@@ -1,0 +1,58 @@
+{
+  "video_title": "TVXQ Started Over Three Times. Every Time, They Came Back Bigger.",
+  "created": "2026-12-11",
+  "style": "style-3",
+  "palette": "full-colour-storybook",
+  "voice_id": "B6fNWrPIxY0nyTY8X99N",
+  "model": "eleven_v3",
+  "script_id": "KP-109",
+  "stages": {
+    "1_script": {
+      "done": true,
+      "notes": "Rewritten KP-109 script, fact-checked 2026-12-11 (01-factcheck.md). 6 corrections: five-domes 'first Korean act', Nissan Stadium framing x2, 'lost almost everything', 'talked to the crowd in Japanese', 'Here's the short answer'. Repeat-subject diff clean (old tvxq-great-migration prep was discarded). a-nation walk-out thinly sourced but kept as phrased."
+    },
+    "2_audio": {
+      "done": true,
+      "chars": 7248,
+      "duration_s": 508.88,
+      "chunks": 2,
+      "verify": "verify-asr.txt: 97.5% similarity, no real defects; loop at ~172s re-cut, 'and that's exactly when' insert confirmed as stitch artifact by fresh reclip 240-285s",
+      "pronunciations": "Changmin reused; Jaejoong, Yoochun (judgement), Junsu, Kōhaku added as confirmed-as-written (probe-tvxq109-a/b)"
+    },
+    "3_scenes": {
+      "done": true,
+      "beats": 65,
+      "scene_count": 63,
+      "scene_mode": "cut-point",
+      "branded": [
+        9,
+        64
+      ],
+      "longest_hold_s": 14.6,
+      "reserved_colours": {
+        "DEEP INDIGO": "Yunho",
+        "GRASS GREEN": "Changmin",
+        "CHARCOAL GRAPHITE GREY": "SM building/contract only (beats 10, 36)"
+      },
+      "count_split_beat": 36,
+      "readable_text_frames": 35,
+      "notes": "gen/ pipeline (clauses.py, scenes.py, gen_scenes.py audit, build_prompts.py, negtest.py 15/15 caught). Prompts: .gemini-run/prompts-tvxq-three-restarts.json (63, stems 00-00..08-21)."
+    },
+    "3_images": {
+      "done": true,
+      "generated": 63,
+      "expected": 63,
+      "last_scene": "08-21",
+      "notes": "2026-12-12: all 63 frames generated on account-a@example.com (Gemini /u/0, discovered fresh) via Create image + 16:9 + Format Image, model Auto = 'Nano Banana 3', native 2720x1530 downscaled with sips to the house 1024x572 (sibling style-3 size). 10 frames per thread, 3 per tool call, every thread deleted by exact conversation id after its frames were on disk (0 conversations left). Gemini UI changed: ticking Create image now opens a dedicated /image surface whose Aspect ratio/Format controls stay hidden until the composer has text, and the Count control is gone; .pwsend/drive.js patched (type a throwaway char to reveal controls, Count optional). A thread that returned two consecutive 'encountered an error' turns was cured by a fresh thread; several frames needed 1-2 driver recoveries (error/stalled) and all saved. Review: bin/check_frames.py 63/63, 0 mismatches, 0 inconclusive; every frame then read against its exact prompt. One defect found and fixed: 04-26 (three departing members) first came with charcoal/black/grey-blue trousers, which muddied the reserved CHARCOAL GRAPHITE GREY = SM signal on the contract beat; regenerated once in a fresh thread, trousers now plum/brown/marigold, original backed up before promotion. Accepted minor deviations: crowd figures sometimes wear the same amber/plum/rose jackets as the three non-lead members (prompts only say 'free colour', frames 00-51, 02-42, 03-17, 03-29, 05-09, 06-06, 07-18, 08-06) - crowds are separated from members by state (always 4/3/5/6 figures, never beside the two leads), but an editor may want to know; 03-22 staircase draws ~9 steps not 7; 00-06 map is more realistic than flat; 05-09 two crowd figures are near-identical yellow. 5-member beats all show five, 2-member beats show two, Yunho INDIGO / Changmin GREEN consistent, no scarlet except pinned red lightsticks/dots/TV half, all 35 text frames spelled correctly (START, KOREA, JAPAN, GUEST, JAPANESE 101, TOHOSHINKI, 2005, No. 37, OPENING ACT, FOOD, WC, PRACTICE, 2003, 2006/2007, SLOW, PURPLE LINE, NEW YEAR'S EVE, TOKYO DOME, SOLD OUT, FINISHED?, 2012, HELLO AGAIN, 5 DOMES, 2013, NISSAN STADIUM, 2015 - 2017, BEGIN AGAIN, 1,000,000+, FIRST, NIGHT 1-3, 1/2/3, SUPER JUNIOR, GIRLS' GENERATION, SHINEE, 20 YEARS, ARIGATO, 5, 2)."
+    },
+    "4_drive": {
+      "done": true,
+      "folder_id": "1VfthJ3p26meP7TWvosKhKtOStEmc-Y8D",
+      "folder_name": "TVXQ Started Over Three Times. Every Time, They Came Back Bigger",
+      "parent": "1jNx537xNMo-vgNLX8i_yVMCxNQ9JnEjC (Kpop All Day images)",
+      "account": "drive-owner@example.com (Drive /u/1, discovered fresh; created and uploaded directly as her, no ownership transfer)",
+      "files": 76,
+      "notes": "2026-12-12: 76 files (13 project incl. clean timed transcript from bin/clean_transcript.py + 63 frames) from bin/upload_list.py. Parent's 53 existing names checked first, no collision; her storage 12.97 of 15 GB (86%) with ~46 MB uploaded. Verified from a fresh 1500x9000 list-layout harvest, not the toast: 76 rows, 76 distinct ids, name set identical to an independent upload_list walk (0 missing, 0 extra, 0 duplicate names), every row owner = me, narration mp3 7.8 MB on Drive vs 8,143,142 bytes (7.77 MiB) local, 04-26 on Drive is the regenerated 514 KB version."
+    }
+  }
+}

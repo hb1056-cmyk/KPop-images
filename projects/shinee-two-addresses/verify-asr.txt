@@ -1,0 +1,82 @@
+Stage 2 verification — The K-pop Group Split Across Three Companies
+Checked 2026-10-14.
+
+Full-file ASR (whisper-large-v3-turbo, --language en) diffed word-by-word
+against 01-script.txt after normalisation (lowercase, punctuation stripped).
+
+Render: 725.4s (12:05), 10,933 billable characters, 3 stitched requests.
+
+RESULT: 98.80% similarity (1,838 script words, 1,842 ASR words) after
+de-looping the tail artifact described below. In line with the two most
+recent projects — EXO 98.38%, BTS 98.67% — and above the ~96% baseline for
+a clean render. NO RE-RENDER NEEDED.
+
+---
+
+THE TAIL ARTIFACT — a Whisper defect, not an audio defect.
+
+The raw full-file decode ends with the final line repeated twelve times:
+"SHINee didn't need one place to meet." That inflated the ASR word count to
+1,962 against 1,838 and dragged the raw similarity to 95.68%.
+
+This is the same whole-file hallucination loop seen on the EXO render two
+days ago, and it was diagnosed the same way: isolate the tail and decode it
+on its own. Extracting 700.0s-725.4s and decoding that clip alone returns,
+exactly:
+
+  "...but it can't hold one together. Only the members can do that.
+   Back in March 2024, fans read that two members were leaving SM and
+   braced for the end.
+   Two years later, SHINee lives at three different companies and has
+   released two more records.
+   SHINee didn't need one home. They needed one place to meet, and they
+   never stopped showing up to it."
+
+Word-perfect against the script, including the closing line the full-file
+decode mangled into a loop. The audio is clean. The loop is an artifact of
+the long single-pass decode, and the de-looped figure above is the honest
+one.
+
+Worth recording for the third time: a repeated trailing line in a long
+Whisper decode is not evidence of a bad render. Isolate the tail before
+spending credits on a re-render.
+
+---
+
+EVERY REMAINING DIFFERENCE, and why none is a defect:
+
+  onew -> onyu (x3), onew's -> onyuz
+    The Ohnyu respelling working exactly as intended. The tagged script
+    says Ohnyu, so the audio says it, so Whisper writes it. The clean
+    transcript reverses it (4 occurrences, confirmed by
+    bin/clean_transcript.py).
+
+  key -> ki, qi (x3)
+    "Key" is pronounced /kee/, and Whisper chose homophone spellings for
+    the sound. This confirms the audio is right rather than flagging a
+    problem. No glossary entry needed, same class as kris/chris and lay/lei
+    adjudicated on the EXO run.
+
+  taemin -> kaemin (1 of 12)
+    One instance, sentence-initial: "Kaemin's new company has big plans for
+    him." The other eleven came through as taemin. A sentence-initial /t/
+    heard as /k/ on one occurrence out of twelve is ASR noise, not drift —
+    drift would be consistent. The Taeminn respelling is working 11/12, and
+    since Taemin is the load-bearing name in this script the count was
+    checked explicitly rather than assumed.
+
+  three -> 3, two -> 2, one -> 1
+    Numerals against spelled-out words, over the three-part structure.
+    Orthographic.
+
+  k pop -> kpop (x2), group's -> groups
+    Spacing.
+
+  that -> it, finish -> finished
+    Two single-word ASR slips in running speech. Neither changes meaning and
+    neither is a name.
+
+No pronunciation drift on any probed name. The four names newly probed for
+this script (G-Dragon, Girls' Generation, Super Junior, SM Entertainment)
+all appear correctly in the full-file decode, which is a second confirmation
+on top of the probe.

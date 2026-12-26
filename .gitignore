@@ -1,0 +1,42 @@
+# Secrets — never commit
+.env
+.env.local
+*.key
+
+# Browser automation artifacts (large; snapshots contain account details)
+.playwright-mcp/
+
+# Scratch files from the generation loop
+img.json
+imgurl.json
+save.py
+
+# macOS
+.DS_Store
+
+# Full generated image sets — kept locally, not tracked.
+# A curated subset lives in examples/.
+images/
+images-bts/
+images-shinee/
+images-grammy/
+images-exo/
+projects/*/images/
+# labelled contact sheets - derived from images/, rebuilt by bin/contact_sheet.py
+projects/*/contact/
+projects/*/02-narration.mp3
+projects/*/**/*.mp3
+projects/*/.chunks/
+
+# transient staging dirs for Drive folder-upload (browser can only read paths inside the repo)
+.upload-staging/
+.pwsend/
+
+# python bytecode
+__pycache__/
+*.pyc
+.gemini-run/
+
+# python venv for the Cloudflare image test
+.venv/
+out/

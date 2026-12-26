@@ -1,0 +1,695 @@
+{
+  "step": 10.0,
+  "duration_s": 856.68,
+  "count": 86,
+  "windows": [
+    {
+      "n": 1,
+      "start": 0.0,
+      "end": 10.0,
+      "dur": 10.0,
+      "stem": "01_0-00",
+      "text": "On the twenty-fifth of February, two thousand twenty-four, SHINee finished a two-night stand at the Tokyo Dome. A hundred thousand people across"
+    },
+    {
+      "n": 2,
+      "start": 10.0,
+      "end": 20.0,
+      "dur": 10.0,
+      "stem": "02_0-10",
+      "text": "the two shows. Nearly sixteen years after they debuted. Ten days later, two of them left the company that built them."
+    },
+    {
+      "n": 3,
+      "start": 20.0,
+      "end": 30.0,
+      "dur": 10.0,
+      "stem": "03_0-20",
+      "text": "Taemin and Onew did not renew their solo contracts with SM Entertainment. Key and Minho did. In K-pop, that announcement"
+    },
+    {
+      "n": 4,
+      "start": 30.0,
+      "end": 40.0,
+      "dur": 10.0,
+      "stem": "04_0-30",
+      "text": "usually sounds like the beginning of the end. So why, two years later, were all four of them back on the same stage, with"
+    },
+    {
+      "n": 5,
+      "start": 40.0,
+      "end": 50.0,
+      "dur": 10.0,
+      "stem": "05_0-40",
+      "text": "a new record their own company called the most SHINee-like music they had ever made? The easy answer is loyalty. But"
+    },
+    {
+      "n": 6,
+      "start": 50.0,
+      "end": 60.0,
+      "dur": 10.0,
+      "stem": "06_0-50",
+      "text": "loyalty does not explain Coachella. Welcome to Kpop All Day, where we go beyond what happened, to understand why it mattered."
+    },
+    {
+      "n": 7,
+      "start": 60.0,
+      "end": 70.0,
+      "dur": 10.0,
+      "stem": "07_1-00",
+      "text": "Start with why that March announcement was so strange. A group that has just filled the Tokyo Dome twice is not a group"
+    },
+    {
+      "n": 8,
+      "start": 70.0,
+      "end": 80.0,
+      "dur": 10.0,
+      "stem": "08_1-10",
+      "text": "in decline. No scandal, no falling out, no drop in demand. And yet half of it walked. When the news broke,"
+    },
+    {
+      "n": 9,
+      "start": 80.0,
+      "end": 90.0,
+      "dur": 10.0,
+      "stem": "09_1-20",
+      "text": "fans braced for the worst, because K-pop had already taught them the sequence. The members drift apart. The group releases less."
+    },
+    {
+      "n": 10,
+      "start": 90.0,
+      "end": 100.0,
+      "dur": 10.0,
+      "stem": "10_1-30",
+      "text": "And one day there is a short, careful statement about cherishing the memories. But the statement that actually came out said something"
+    },
+    {
+      "n": 11,
+      "start": 100.0,
+      "end": 110.0,
+      "dur": 10.0,
+      "stem": "11_1-40",
+      "text": "different. SHINee's group activities would continue at SM, unchanged. Solo work would be decided by what each member wanted."
+    },
+    {
+      "n": 12,
+      "start": 110.0,
+      "end": 120.0,
+      "dur": 10.0,
+      "stem": "12_1-50",
+      "text": "Taemin signed with a smaller label called Big Planet Made. Onew signed with Griffin Entertainment. Key and Minho"
+    },
+    {
+      "n": 13,
+      "start": 120.0,
+      "end": 130.0,
+      "dur": 10.0,
+      "stem": "13_2-00",
+      "text": "re-signed with SM. Four members. Three companies. One group. SHINee has been a four-member group since"
+    },
+    {
+      "n": 14,
+      "start": 130.0,
+      "end": 140.0,
+      "dur": 10.0,
+      "stem": "14_2-10",
+      "text": "Jonghyun died in two thousand seventeen. And in two thousand twenty-four, those four men chose four different arrangements. So"
+    },
+    {
+      "n": 15,
+      "start": 140.0,
+      "end": 150.0,
+      "dur": 10.0,
+      "stem": "15_2-20",
+      "text": "what held them together? The easy explanation is that they simply love each other. And honestly, that is not wrong. These four have"
+    },
+    {
+      "n": 16,
+      "start": 150.0,
+      "end": 160.0,
+      "dur": 10.0,
+      "stem": "16_2-30",
+      "text": "spent most of their lives in the same room. They have talked about SHINee as family for years, and nobody watching them doubts it."
+    },
+    {
+      "n": 17,
+      "start": 160.0,
+      "end": 170.0,
+      "dur": 10.0,
+      "stem": "17_2-40",
+      "text": "But here is the problem with that answer. Loyalty explains why they came back. It does not explain what happened while they were apart."
+    },
+    {
+      "n": 18,
+      "start": 170.0,
+      "end": 180.0,
+      "dur": 10.0,
+      "stem": "18_2-50",
+      "text": "Because in the two years after the split, every single one of them did something he had never done before. A first full-length solo"
+    },
+    {
+      "n": 19,
+      "start": 180.0,
+      "end": 190.0,
+      "dur": 10.0,
+      "stem": "19_3-00",
+      "text": "album. A first world tour. A first solo tour of North America. A first Coachella. And when they came"
+    },
+    {
+      "n": 20,
+      "start": 190.0,
+      "end": 200.0,
+      "dur": 10.0,
+      "stem": "20_3-10",
+      "text": "back as a group, SHINee did not sound watered down. It sounded more like itself. If splitting the contracts was supposed to weaken the group,"
+    },
+    {
+      "n": 21,
+      "start": 200.0,
+      "end": 210.0,
+      "dur": 10.0,
+      "stem": "21_3-20",
+      "text": "why did it do the opposite? Now, a sceptical viewer might say this is just what SM does with every senior group. And"
+    },
+    {
+      "n": 22,
+      "start": 210.0,
+      "end": 220.0,
+      "dur": 10.0,
+      "stem": "22_3-30",
+      "text": "that is fair. Girls' Generation, Super Junior, EXO. All of them ended up with members doing solo work outside SM while the group"
+    },
+    {
+      "n": 23,
+      "start": 220.0,
+      "end": 230.0,
+      "dur": 10.0,
+      "stem": "23_3-40",
+      "text": "itself stayed. SHINee did not invent this. So the real question is not whether the model exists. It is why it worked this"
+    },
+    {
+      "n": 24,
+      "start": 230.0,
+      "end": 240.0,
+      "dur": 10.0,
+      "stem": "24_3-50",
+      "text": "well for SHINee. And to answer that, you have to look at the rule the model quietly broke. For most of K-pop history,"
+    },
+    {
+      "n": 25,
+      "start": 240.0,
+      "end": 250.0,
+      "dur": 10.0,
+      "stem": "25_4-00",
+      "text": "the group was the container for an idol's entire career. That rule existed for a good reason. Companies spend years training people"
+    },
+    {
+      "n": 26,
+      "start": 250.0,
+      "end": 260.0,
+      "dur": 10.0,
+      "stem": "26_4-10",
+      "text": "before anyone debuts, and the group name is the brand that pays that investment back. Attention, money and loyalty all"
+    },
+    {
+      "n": 27,
+      "start": 260.0,
+      "end": 270.0,
+      "dur": 10.0,
+      "stem": "27_4-20",
+      "text": "flow into one place. Keep everything under one roof and you can plan comebacks, tours and solo records around a single calendar."
+    },
+    {
+      "n": 28,
+      "start": 270.0,
+      "end": 280.0,
+      "dur": 10.0,
+      "stem": "28_4-30",
+      "text": "It is efficient. For a young group, it is even protective. But look at what that container becomes after a decade. Every"
+    },
+    {
+      "n": 29,
+      "start": 280.0,
+      "end": 290.0,
+      "dur": 10.0,
+      "stem": "29_4-40",
+      "text": "solo project has to fit around the group's schedule. Every creative risk has to make sense for the company's wider roster. And"
+    },
+    {
+      "n": 30,
+      "start": 290.0,
+      "end": 300.0,
+      "dur": 10.0,
+      "stem": "30_4-50",
+      "text": "the only way to fully leave the container is to leave everything inside it. Including the group. That is why, for years,"
+    },
+    {
+      "n": 31,
+      "start": 300.0,
+      "end": 310.0,
+      "dur": 10.0,
+      "stem": "31_5-00",
+      "text": "leaving the company sounded exactly like leaving the group. What SHINee did in two thousand twenty-four was turn the container"
+    },
+    {
+      "n": 32,
+      "start": 310.0,
+      "end": 320.0,
+      "dur": 10.0,
+      "stem": "32_5-10",
+      "text": "into something else. Call it a home base. Not the place you are stuck. The place you come back to. And you can hear that in"
+    },
+    {
+      "n": 33,
+      "start": 320.0,
+      "end": 330.0,
+      "dur": 10.0,
+      "stem": "33_5-20",
+      "text": "how the two who stayed described it. SM said Key and Minho re-signed on a strong foundation of trust. Months later,"
+    },
+    {
+      "n": 34,
+      "start": 330.0,
+      "end": 340.0,
+      "dur": 10.0,
+      "stem": "34_5-30",
+      "text": "asked directly why he renewed, Minho put it almost the same way. Rather than focusing on the good conditions, he said, it is more"
+    },
+    {
+      "n": 35,
+      "start": 340.0,
+      "end": 350.0,
+      "dur": 10.0,
+      "stem": "35_5-40",
+      "text": "about trust. Not the best offer. The place that knew him. That is a home base, described by someone living in one."
+    },
+    {
+      "n": 36,
+      "start": 350.0,
+      "end": 360.0,
+      "dur": 10.0,
+      "stem": "36_5-50",
+      "text": "And the reason this change made SHINee bigger comes down to three things. The first is that the solo careers stopped being side projects."
+    },
+    {
+      "n": 37,
+      "start": 360.0,
+      "end": 370.0,
+      "dur": 10.0,
+      "stem": "37_6-00",
+      "text": "Keep an eye on Minho here, because he matters again later. Minho was the last SHINee member to put out a full-length solo album. Call"
+    },
+    {
+      "n": 38,
+      "start": 370.0,
+      "end": 380.0,
+      "dur": 10.0,
+      "stem": "38_6-10",
+      "text": "Back arrived in November two thousand twenty-four, sixteen years after he debuted. And he was not embarrassed about going last. He had said,"
+    },
+    {
+      "n": 39,
+      "start": 380.0,
+      "end": 390.0,
+      "dur": 10.0,
+      "stem": "39_6-20",
+      "text": "when his first solo record came out, that all of the members had albums and he was the last piece of the puzzle, so he was happy and excited to be the last"
+    },
+    {
+      "n": 40,
+      "start": 390.0,
+      "end": 400.0,
+      "dur": 10.0,
+      "stem": "40_6-30",
+      "text": "one. Asked about the pressure, he said he quite liked it. And something else happened with that album. He originally wanted an intense, powerful"
+    },
+    {
+      "n": 41,
+      "start": 400.0,
+      "end": 410.0,
+      "dur": 10.0,
+      "stem": "41_6-40",
+      "text": "title track, the kind of song SHINee is known for. The company talked him out of it. The advice was to build his own sound instead of reaching"
+    },
+    {
+      "n": 42,
+      "start": 410.0,
+      "end": 420.0,
+      "dur": 10.0,
+      "stem": "42_6-50",
+      "text": "for the obvious. Hold on to that. It comes back. Onew left SM, and within about a year he did something he had never done as a soloist."
+    },
+    {
+      "n": 43,
+      "start": 420.0,
+      "end": 430.0,
+      "dur": 10.0,
+      "stem": "43_7-00",
+      "text": "He toured outside Asia. First the United States in the spring of two thousand twenty-five, eight cities, his first solo run"
+    },
+    {
+      "n": 44,
+      "start": 430.0,
+      "end": 440.0,
+      "dur": 10.0,
+      "stem": "44_7-10",
+      "text": "there. Then his first proper world tour, from August of that year into February of this one. Twenty-six shows, across Asia,"
+    },
+    {
+      "n": 45,
+      "start": 440.0,
+      "end": 450.0,
+      "dur": 10.0,
+      "stem": "45_7-20",
+      "text": "South America, Europe and North America. He left the company. He did not leave the group. Twenty-six nights on another label's budget,"
+    },
+    {
+      "n": 46,
+      "start": 450.0,
+      "end": 460.0,
+      "dur": 10.0,
+      "stem": "46_7-30",
+      "text": "while SHINee stayed exactly where it was. Key stayed with SM and used his freedom differently. He went back to the dark, conceptual"
+    },
+    {
+      "n": 47,
+      "start": 460.0,
+      "end": 470.0,
+      "dur": 10.0,
+      "stem": "47_7-40",
+      "text": "music he had been wanting to make. Hunter came out in August two thousand twenty-five, took two first-place trophies on the music shows, and landed"
+    },
+    {
+      "n": 48,
+      "start": 470.0,
+      "end": 480.0,
+      "dur": 10.0,
+      "stem": "48_7-50",
+      "text": "in the iTunes top ten in twenty-seven countries. Then it took him to North America for the first time in his career, six cities in December."
+    },
+    {
+      "n": 49,
+      "start": 480.0,
+      "end": 490.0,
+      "dur": 10.0,
+      "stem": "49_8-00",
+      "text": "And then there is Taemin. Taemin left SM for Big Planet Made and ran his first world tour. Thirty-seven shows across"
+    },
+    {
+      "n": 50,
+      "start": 490.0,
+      "end": 500.0,
+      "dur": 10.0,
+      "stem": "50_8-10",
+      "text": "four continents, with the North American and European dates selling fast enough that venues added seating. He opened this year with a sold-out"
+    },
+    {
+      "n": 51,
+      "start": 500.0,
+      "end": 510.0,
+      "dur": 10.0,
+      "stem": "51_8-20",
+      "text": "headline show in Las Vegas. Then he changed companies again, to Galaxy Corporation, the agency that represents G-Dragon."
+    },
+    {
+      "n": 52,
+      "start": 510.0,
+      "end": 520.0,
+      "dur": 10.0,
+      "stem": "52_8-30",
+      "text": "On the first of April, the Grammy Museum in Los Angeles opened a display devoted to him. His tour outfits, his stage microphone, a handwritten"
+    },
+    {
+      "n": 53,
+      "start": 520.0,
+      "end": 530.0,
+      "dur": 10.0,
+      "stem": "53_8-40",
+      "text": "note to fans. It was the first exhibit the museum had ever given a solo K-pop artist, and they extended its run. Ten days"
+    },
+    {
+      "n": 54,
+      "start": 530.0,
+      "end": 540.0,
+      "dur": 10.0,
+      "stem": "54_8-50",
+      "text": "after that, he became the first male K-pop soloist to play Coachella. Now here is the part the old container could never have produced."
+    },
+    {
+      "n": 55,
+      "start": 540.0,
+      "end": 550.0,
+      "dur": 10.0,
+      "stem": "55_9-00",
+      "text": "Seven weeks later, on the twenty-ninth of May, Taemin was on a stage in Seoul with SHINee. Under SM. So the solo careers"
+    },
+    {
+      "n": 56,
+      "start": 550.0,
+      "end": 560.0,
+      "dur": 10.0,
+      "stem": "56_9-10",
+      "text": "did not compete with the group. They left the building and came back with more. That is the first reason. But it raises an obvious objection."
+    },
+    {
+      "n": 57,
+      "start": 560.0,
+      "end": 570.0,
+      "dur": 10.0,
+      "stem": "57_9-20",
+      "text": "Why did all that growth not pull the group apart? That is the second reason, and to see it you have to picture how this could have gone wrong."
+    },
+    {
+      "n": 58,
+      "start": 570.0,
+      "end": 580.0,
+      "dur": 10.0,
+      "stem": "58_9-30",
+      "text": "Best case, four men grow in four directions and bring the growth home. Worst case, SHINee becomes an anniversary obligation. A"
+    },
+    {
+      "n": 59,
+      "start": 580.0,
+      "end": 590.0,
+      "dur": 10.0,
+      "stem": "59_9-40",
+      "text": "reunion every few years because the calendar says so, that people clap for and do not really listen to. That worst case is real. It"
+    },
+    {
+      "n": 60,
+      "start": 590.0,
+      "end": 600.0,
+      "dur": 10.0,
+      "stem": "60_9-50",
+      "text": "is what happens to groups kept alive on nostalgia. So what kept SHINee out of it? The group stopped being the only place any of them could be"
+    },
+    {
+      "n": 61,
+      "start": 600.0,
+      "end": 610.0,
+      "dur": 10.0,
+      "stem": "61_10-00",
+      "text": "himself. Minho does not need SHINee to be his experiment. Key does not need SHINee to carry a horror concept. Taemin does not need"
+    },
+    {
+      "n": 62,
+      "start": 610.0,
+      "end": 620.0,
+      "dur": 10.0,
+      "stem": "62_10-10",
+      "text": "SHINee to reach Coachella. So when they come back, the group does not have to be everything. It only has to be SHINee. Taking the pressure off"
+    },
+    {
+      "n": 63,
+      "start": 620.0,
+      "end": 630.0,
+      "dur": 10.0,
+      "stem": "63_10-20",
+      "text": "the group is exactly what kept the group intact. That is the second reason. But can you actually hear it in the music? That is the third"
+    },
+    {
+      "n": 64,
+      "start": 630.0,
+      "end": 640.0,
+      "dur": 10.0,
+      "stem": "64_10-30",
+      "text": "one. Remember what the company told Minho. Do not repeat the group's sound. Find your own. Now look at what happened when the group came back."
+    },
+    {
+      "n": 65,
+      "start": 640.0,
+      "end": 650.0,
+      "dur": 10.0,
+      "stem": "65_10-40",
+      "text": "Three nights at KSPO Dome in Seoul at the end of May, then two more at a dome in Japan in June. And on the first of June, a new"
+    },
+    {
+      "n": 66,
+      "start": 650.0,
+      "end": 660.0,
+      "dur": 10.0,
+      "stem": "66_10-50",
+      "text": "mini album called Atmos. SM had pitched their two thousand twenty-three record, Hard, as a new form of SHINee. Atmos, they"
+    },
+    {
+      "n": 67,
+      "start": 660.0,
+      "end": 670.0,
+      "dur": 10.0,
+      "stem": "67_11-00",
+      "text": "said, would be the most SHINee-like music the group had made. And the title track goes straight back to house. The same lineage as View in two thousand"
+    },
+    {
+      "n": 68,
+      "start": 670.0,
+      "end": 680.0,
+      "dur": 10.0,
+      "stem": "68_11-10",
+      "text": "fifteen and Good Evening in two thousand eighteen, two songs that helped bring that sound into K-pop in the first place. But"
+    },
+    {
+      "n": 69,
+      "start": 680.0,
+      "end": 690.0,
+      "dur": 10.0,
+      "stem": "69_11-20",
+      "text": "it does not play like a throwback. It sounds like SHINee now. That is the connection most people miss. The solo careers became the place"
+    },
+    {
+      "n": 70,
+      "start": 690.0,
+      "end": 700.0,
+      "dur": 10.0,
+      "stem": "70_11-30",
+      "text": "to experiment. So the group became the place to be SHINee. Four separate careers did not dilute the group's identity. They protected"
+    },
+    {
+      "n": 71,
+      "start": 700.0,
+      "end": 710.0,
+      "dur": 10.0,
+      "stem": "71_11-40",
+      "text": "it. Now, this is where I have to be honest about the word bigger. Taemin played Coachella. But Onew's Paris show was in a hall that"
+    },
+    {
+      "n": 72,
+      "start": 710.0,
+      "end": 720.0,
+      "dur": 10.0,
+      "stem": "72_11-50",
+      "text": "seats about two thousand four hundred. Key's first American tour played theatres. Not one of those solo rooms comes close to what SHINee"
+    },
+    {
+      "n": 73,
+      "start": 720.0,
+      "end": 730.0,
+      "dur": 10.0,
+      "stem": "73_12-00",
+      "text": "did at the Tokyo Dome in a single night. So if bigger means bigger crowds for each member, the answer is no. What"
+    },
+    {
+      "n": 74,
+      "start": 730.0,
+      "end": 740.0,
+      "dur": 10.0,
+      "stem": "74_12-10",
+      "text": "got bigger is the footprint. Four careers reaching rooms the group alone never reached, and all four of them pointing back at one"
+    },
+    {
+      "n": 75,
+      "start": 740.0,
+      "end": 750.0,
+      "dur": 10.0,
+      "stem": "75_12-20",
+      "text": "name. And there is still a lot we do not know. Nobody has said why Taemin changed agencies a second time. Nobody knows"
+    },
+    {
+      "n": 76,
+      "start": 750.0,
+      "end": 760.0,
+      "dur": 10.0,
+      "stem": "76_12-30",
+      "text": "how long three companies can keep coordinating one group's calendar. The May concert was billed as The Trilogy One, which suggests two"
+    },
+    {
+      "n": 77,
+      "start": 760.0,
+      "end": 770.0,
+      "dur": 10.0,
+      "stem": "77_12-40",
+      "text": "more records are planned, but none of this is guaranteed. Although it is worth noticing what that second move already proved. A member changed"
+    },
+    {
+      "n": 78,
+      "start": 770.0,
+      "end": 780.0,
+      "dur": 10.0,
+      "stem": "78_12-50",
+      "text": "companies twice in two years and the group absorbed it both times. Under the old model, one of those moves ends a group. This"
+    },
+    {
+      "n": 79,
+      "start": 780.0,
+      "end": 790.0,
+      "dur": 10.0,
+      "stem": "79_13-00",
+      "text": "one did not. Still, it depends on every company, and every member, continuing to choose it. A home base only works if people"
+    },
+    {
+      "n": 80,
+      "start": 790.0,
+      "end": 800.0,
+      "dur": 10.0,
+      "stem": "80_13-10",
+      "text": "want to come home. And that is why this matters beyond SHINee. More and more long-running groups are arriving at this exact moment."
+    },
+    {
+      "n": 81,
+      "start": 800.0,
+      "end": 810.0,
+      "dur": 10.0,
+      "stem": "81_13-20",
+      "text": "Contracts end, members want different things, and for most of K-pop's history that moment was treated as the end of the story."
+    },
+    {
+      "n": 82,
+      "start": 810.0,
+      "end": 820.0,
+      "dur": 10.0,
+      "stem": "82_13-30",
+      "text": "SHINee is the evidence that it can be a change of shape instead. But only if the group stops behaving like a container and starts behaving like"
+    },
+    {
+      "n": 83,
+      "start": 820.0,
+      "end": 830.0,
+      "dur": 10.0,
+      "stem": "83_13-40",
+      "text": "a home base. At first, the two thousand twenty-four announcement looked like the beginning of the end. Two members leaving the company that made them."
+    },
+    {
+      "n": 84,
+      "start": 830.0,
+      "end": 840.0,
+      "dur": 10.0,
+      "stem": "84_13-50",
+      "text": "It was really the moment SHINee stopped needing to hold on so tightly. SHINee did not survive because they refused to leave. They survived"
+    },
+    {
+      "n": 85,
+      "start": 840.0,
+      "end": 850.0,
+      "dur": 10.0,
+      "stem": "85_14-00",
+      "text": "because leaving stopped meaning goodbye. And every time they come back now, it is because they chose to. Thanks for watching Kpop"
+    },
+    {
+      "n": 86,
+      "start": 850.0,
+      "end": 856.68,
+      "dur": 6.68,
+      "stem": "86_14-10",
+      "text": "All Day. If this gave you a new way to look at it, subscribe, and we will see you in the next one."
+    }
+  ]
+}

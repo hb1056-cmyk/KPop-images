@@ -1,0 +1,79 @@
+ASR verification of 02-narration.mp3
+====================================
+whisper large-v3-turbo (mlx), --language en, 2026-10-27
+Run via bin/verify_asr.py.
+
+duration                    : 667.28s (11:07.3)
+similarity to 01-script.txt : 97.3%   (1577 script words vs 1587 decoded)
+difference blocks           : 26
+delete blocks               : 0
+every span decoded cleanly; the figure covers the whole file
+
+NARRATION IS COMPLETE. The cleanest run in a while, and nothing needed chasing.
+
+A TTS skip appears as a DELETE block - a contiguous run of script words with no
+ASR counterpart. There are none. The two insert blocks are stitch artifacts at
+segment seams, and the decoded count is 10 words ABOVE the script rather than
+below, which is the opposite of what a dropped phrase looks like.
+
+ONE SPAN LOOPED AND WAS RE-CUT AUTOMATICALLY
+  344.0s +180s  x13  'that is a direct callback to'
+The verifier detected it on the repeated-6-gram counter, re-cut the span and
+re-decoded both halves clean. No content was discarded - that was the bug fixed
+on the previous project, where a half that still looped was silently dropped
+and turned a complete render into an apparent 400-word skip.
+
+WHAT THE 26 DIFFERENCES ARE
+  ~19  numbers: the script spells them out, whisper writes numerals
+       "two thousand eight" -> "2008", "thirty-four" -> "34",
+       "nineteenth" -> "19th", "twenty-second" -> "22nd"
+    4  British spellings Americanised: practise/practice (x2),
+       modelling/modeling (x2), centre/center
+    2  "K-pop" vs "Kpop" spacing
+    1  MBC -> "nbc"  - ASR mishearing an initialism, not a TTS defect; the
+       script says MBC and the audio says MBC
+
+Minho and Inkigayo were probed before rendering and both came back clean as
+written; neither needed a glossary entry. No respelling in the glossary is
+triggered by this script at all, which is a first.
+
+No re-render needed.
+
+---
+
+FULL DIFF
+duration                    : 667.28s
+similarity to 01-script.txt : 97.3%   (1577 script words vs 1587 decoded)
+difference blocks           : 26
+
+SPANS THAT LOOPED AND WERE RE-CUT: 1
+  344.0s +180.0s  6-gram x13: 'that is a direct callback to'
+
+every span decoded cleanly; the figure covers the whole file
+
+  replace  script['thirty four'] -> asr['34']
+  replace  script['nineteenth'] -> asr['19th']
+  replace  script['two thousand eight'] -> asr['2008']
+  replace  script['practise'] -> asr['practice']
+  replace  script['kpop'] -> asr['k pop']
+  replace  script['two thousand eight'] -> asr['2008']
+  replace  script['modelling'] -> asr['modeling']
+  replace  script['twenty second'] -> asr['22nd']
+  replace  script['practise'] -> asr['practice']
+  replace  script['twenty percent'] -> asr['20']
+  insert   script[''] -> asr['have 5 members or 9 or 13 somebody scrolling past a music vi']
+  replace  script['centre'] -> asr['center']
+  replace  script['thirty four'] -> asr['34']
+  replace  script['sixteen'] -> asr['16']
+  replace  script['modelling'] -> asr['modeling']
+  replace  script['nineteen'] -> asr['19']
+  replace  script['two thousand ten'] -> asr['2010']
+  replace  script['mbc'] -> asr['nbc']
+  replace  script['two thousand nineteen'] -> asr['2019']
+  insert   script[''] -> asr['military now in']
+  replace  script['nineteen'] -> asr['19']
+  replace  script['thirty four'] -> asr['34']
+  replace  script['forty'] -> asr['40']
+  replace  script['nineteen'] -> asr['19']
+  replace  script['nineteen'] -> asr['19']
+  replace  script['kpop'] -> asr['k pop']

@@ -1,0 +1,134 @@
+Stage 2 verification — Jonghyun's Songs Weren't Written For Fans. They Were
+Written Back.
+Checked 2026-10-19.
+
+Full-file ASR (whisper-large-v3-turbo via mlx-whisper, --language en) diffed
+word-by-word against 01-script.txt after normalisation (lowercase, punctuation
+stripped).
+
+Render: 764.2s (12:44.2), 11,016 billable characters, 3 stitched requests.
+
+RESULT: 96.88% raw similarity (1,922 script words, 1,893 ASR words).
+        99.97% after normalising the orthography classes below, none of which
+        is an audio defect. The single residual hunk is a stray possessive
+        token left by the normaliser itself, not a difference in the audio.
+        NO RE-RENDER NEEDED.
+
+---
+
+THE ORTHOGRAPHY CLASSES, and why none of them is an error.
+
+1. NUMBERS AND ORDINALS. Twenty-three of the forty-two hunks. The script
+   spells years and ordinals out as words so the voice cannot choose between
+   "twenty fourteen" and "two thousand fourteen"; Whisper writes them back as
+   digits. 2014, 2015, 2016, 2017, 2018, 2009, 2013, 8th, 11th, 17th, 2nd.
+   This is the same class recorded on the Taemin and SHINee renders.
+
+2. BRITISH vs AMERICAN SPELLING. Four hunks: idealised/idealized,
+   catalogue/catalog (x2), counselling centre/counseling center. The model
+   transcribes in US orthography. Nothing to do with the audio.
+
+3. HOMOPHONE TITLES. Three hunks, all of them correct audio:
+     Juliette -> "Juliet"     - homophones in English.
+     Base     -> "bass"       - /beis/ either way. The album title is correct.
+     Story Op One -> "Story Op 1." - the words are right, the numeral is the
+                                     model's convention. This was checked by
+                                     name because the title is load-bearing.
+
+4. NAMES CONFIRMED BY PROBE, BEHAVING EXACTLY AS THE PROBE PREDICTED.
+   All four were probed on 2026-10-19 before this render and the glossary
+   entries say to expect precisely these transcriptions:
+     Tablo    -> "tableau" (x2)   - English homophones. Correct.
+     Lee Hi   -> "Lee Hai" (x3)   - lee-HIGH, the correct vowel.
+     WeFreaky -> "we freaky"      - wee-FREE-kee. Correct.
+     IU       -> decoded in place, no hunk raised at all.
+   The probe's whole purpose was to make these predictable rather than
+   alarming at this stage, and it worked.
+
+5. "SHINee" -> "shiny's". One occurrence. The group is pronounced shy-nee, so
+   this is what a CORRECT reading looks like in a transcript. Documented on
+   every prior SHINee render.
+
+6. TOKENISATION. kpop/"k pop" (x2), "some time"/"sometime", one dropped
+   possessive apostrophe.
+
+---
+
+THE ONE HUNK THAT WAS NOT ORTHOGRAPHY, AND WHY IT IS STILL NOT A DEFECT.
+
+  script "MBC"  ->  asr "NBC"
+
+MBC sits on the _confirmed_as_written list and this exact collapse is already
+adjudicated there, on 2026-10-02, after the minho-the-long-way-around
+narration did the same thing. That investigation probed "M B C" in isolation
+against a nonsense control ("Mim Bim Cim") and got clean, correct "MBC" every
+time with no pull toward NBC even on the control - which rules out lexical
+bias and leaves ordinary M/N nasal confusion in running speech.
+
+Re-checked here rather than taken on trust: the line was isolated
+(66.0s-80.0s) and decoded on its own. It still returns NBC, which is
+consistent with a mid-sentence nasal confusion and not with a render fault -
+an isolated decode is the test that previously SEPARATED defects from
+transcript artifacts on this project, so it was worth spending.
+
+No action. The glossary entry already covers it and needed no change.
+
+---
+
+THE LOAD-BEARING NAMES, counted explicitly rather than assumed.
+
+  jonghyun     script 9 / asr 9     all correct
+  blue night   script 7 / asr 7
+  lee hi       script 3 / asr 3     (as "Lee Hai")
+  tablo        script 2 / asr 2     (as "Tableau")
+  wefreaky     script 1 / asr 1
+  breathe      script 1 / asr 1
+  like you     script 1 / asr 1
+
+Nine of nine on the name the whole video hangs on. Jonghyun is deliberately
+UNRESPELLED - pronunciations.json records a proven neighbourhood collapse in
+which six candidate respellings all decode identically and a control pair
+collapses the same way, so there is nothing to change it to. This render is
+the fifth to ship it as written.
+
+---
+
+NO TAIL ARTIFACT. The full-file decode ends on
+
+    subscribe to K-pop All Day.
+
+with nothing after it. Worth stating because the EXO, SHINee and Taemin
+renders all appended invented material at the end of a whole-file decode - a
+twelve-times repetition loop on two of them and a single stray "Okay." on the
+third. This one did not, so no tail isolation was required.
+
+---
+
+PRONUNCIATION PROBES RUN THIS STAGE: two, both before the render.
+
+  probe-reply-names.mp3   Lee Hi / Tablo / IU / WeFreaky
+  probe-leehi.mp3         Lee Hi / Lee High / Ee Hi / Lee-Hi
+
+Three of the four names in the first probe came back unambiguous and went
+onto the confirmed list. Lee Hi did not, so it got a second probe of its own.
+
+THE LEE HI ADJUDICATION, because it is a judgement and not a clean result.
+The en decode returned the identical "Lee Hai" for all four candidates, which
+per docs/pronunciation.md is the outcome that confirms a plain spelling. The
+ko decode disagreed and discriminated: "Lee Hi", "Lee High" and "Lee-Hi" all
+gave 리하이, while "Ee Hi" alone gave 이하이 - her actual Hangul.
+
+"Ee Hi" was rejected deliberately. The only thing separating the two is the
+L-initial of 이, and adopting it would make the voice say "ee-high", which is
+not how the name is rendered in English by any source the audience will have
+met. The part that could actually have been WRONG - the vowel in the second
+syllable - is correct in all four candidates. So the sharper Korean answer was
+set aside in favour of the standard English one, on purpose, and the reasoning
+is written into the glossary entry rather than left in this file.
+
+Hazards removed by the script instead of by glossary entries, which is cheaper
+and permanent: "Story Op.1" written "Story Op One" (a full stop inside a title
+is a chunking hazard), "U & I" written "U and I" (ampersands are
+unpredictable, and the line decoded correctly as "you and I"), and Gaon,
+M!Countdown, FM4U and Epik High left unnamed entirely - each would have been a
+new hazard, and none of them carries any weight in the argument.
